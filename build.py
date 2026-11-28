@@ -51,7 +51,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     bc = "" if not crumbs else '<div class="crumbs">' + " › ".join(
         f'<a href="{h}">{e(n)}</a>' if h else e(n) for n, h in [("Ana Sayfa", link()), *crumbs]) + "</div>"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
-    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues] + [
+    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1] + [
         ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
         ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
@@ -390,7 +390,11 @@ def build():
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
 
     # ana sayfa
-    lcards = "".join(f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>" for lg in leagues)
+    tile = lambda lg: f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>"
+    lcards = "".join(tile(lg) for lg in leagues if lg.get("tier", 1) == 1)
+    lower = [lg for lg in leagues if lg.get("tier", 1) > 1]
+    if lower:
+        lcards += "</div><h2>Alt ligler</h2><div class='tiles'>" + "".join(tile(lg) for lg in lower)
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>

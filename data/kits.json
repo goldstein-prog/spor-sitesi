@@ -669,5 +669,65 @@
   "#f2c300",
   "#0b4ea2",
   "cizgili"
+ ],
+ "bursaspor": [
+  "#00753a",
+  "#ffffff",
+  "cizgili"
+ ],
+ "kayserispor": [
+  "#ffd200",
+  "#e30613",
+  "cizgili"
+ ],
+ "keciorengucu": [
+  "#5b2a86",
+  "#ffffff",
+  "duz"
+ ],
+ "bodrum-fk": [
+  "#0a7a3c",
+  "#ffffff",
+  "duz"
+ ],
+ "fatih-karagumruk": [
+  "#d71920",
+  "#111111",
+  "cizgili"
+ ],
+ "antalyaspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "sariyer": [
+  "#1b2a5c",
+  "#ffffff",
+  "duz"
+ ],
+ "umraniyespor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "pendikspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "sivasspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "istanbulspor": [
+  "#ffd200",
+  "#111111",
+  "duz"
+ ],
+ "boluspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
  ]
 }

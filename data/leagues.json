@@ -89,5 +89,19 @@
    "el": 4,
    "rel": 3
   }
+ },
+ {
+  "id": "tff-1-lig",
+  "name": "Trendyol 1. Lig",
+  "short": "1. Lig",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.6,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 4
+  }
  }
 ]
