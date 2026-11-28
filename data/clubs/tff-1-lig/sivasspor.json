@@ -53,11 +53,11 @@
    "pos_src": "TFF"
   },
   {
-   "name": "Mert Celik",
+   "name": "Mert Çelik",
    "num": 4,
    "pos": "DF",
    "age": 26,
-   "nat": "Azerbaycan",
+   "nat": "Türkiye",
    "apps": 15,
    "sub": 3,
    "goals": 0,
@@ -113,11 +113,11 @@
    "pos_src": "ESPN"
   },
   {
-   "name": "Okan Erdogan",
+   "name": "Okan Erdoğan",
    "num": 22,
    "pos": "DF",
    "age": 28,
-   "nat": "Almanya",
+   "nat": "Türkiye",
    "apps": 8,
    "sub": 3,
    "goals": 0,
@@ -158,11 +158,11 @@
    "pos_src": "ESPN"
   },
   {
-   "name": "Turan Tuzlacik",
+   "name": "Turan Tuzlacık",
    "num": 34,
    "pos": "OS",
    "age": 25,
-   "nat": "Hollanda",
+   "nat": "Türkiye",
    "apps": 5,
    "sub": 2,
    "goals": 0,

@@ -56,7 +56,15 @@ LABEL = {"tff-2-lig-beyaz": "Nesine 2. Lig Beyaz Grup", "tff-2-lig-kirmizi": "Ne
 NAMES = dict(NAMES_1)
 
 # Editör seviyeleri: kulüp slug -> {oyuncu adı: seviye}
-CLASSES = {}
+CLASSES = {
+    "sakaryaspor": {"Kerim Frei": 4.5, "İlhan Depe": 4, "Berk İsmail Ünsal": 4, "Serkan Odabaşoğlu": 4, "Evren Korkmaz": 4},
+    "ankaragucu": {"Mahmut Tekdemir": 4, "Halil İbrahim Pehlivan": 4, "Osman Çelik": 4, "Enes Tepecik": 4},
+    "kutahyaspor": {"Halil İbrahim Sönmez": 4, "Serkan Köse": 4},
+    "aliaga-fk": {"Okan Derici": 4, "Ahmet Metin Arslan": 4},
+    "mus-spor": {"Erkam Reşmen": 4, "Seçim Can Koç": 4},
+    "68-aksaray-belediyespor": {"Özkan Yıldırım": 4},
+    "inegolspor": {"Harun Tekin": 4},
+}
 
 if __name__ == "__main__":
     for lg in sys.argv[1:] or GROUPS:

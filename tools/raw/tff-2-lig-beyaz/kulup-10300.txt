@@ -1,0 +1,25 @@
+Ahmet Daş|43|G|26|Türkiye|13|0|0||1617792
+Erman Ayvaz|98|G|19|Türkiye|0|0|0||1958586
+Efe Eren Sancak|1|G|21|Türkiye|0|0|0||1912220
+Furkan Şan|22|D|27|Türkiye|13|0|1||1406451
+Burak Yamaç|23|D|28|Türkiye|10|0|1||1514523
+Rahmi Salih Kaya|92|D|24|Türkiye|9|1|0||1617182
+Mete Yıldız|4|D|28|Türkiye|7|1|0||2019443
+Ekrem Terzi|8|D|20|Türkiye|3|3|0||2010002
+Cemal Kızılateş|14|M|32|Türkiye|13|3|1||2293365
+Veysel Sönmezsoy|10|M|23|Türkiye|12|0|7||1672248
+Burak Asan|58|M|29|Türkiye|11|1|0||1270781
+İlker Karakaş|9|M|27|Türkiye|11|2|2||1396139
+Ahmet Arda Tuzcu|7|M|24|Türkiye|11|5|3||1582881
+Mert Önal|45|M|22|Türkiye|11|6|0||1916753
+Eren Karaağaç|24|M|22|Türkiye|11|3|0||2419567
+Güneş Güventürk|19|M|21|Türkiye|9|9|1||1742515
+Talha Özcan|6|M|26|Türkiye|8|4|0||1505682
+Rıdvan Dönmez|20|M|23|Türkiye|6|1|0||1832121
+Eren Altıntaş|11|M|22|Türkiye|4|4|0||1697244
+Bulut Uysal|17|M|19|Türkiye|3|2|0||1976280
+Halit Emre Acun|15|M|20|Türkiye|2|0|0||1854588
+Yasin Dülger|61|F|31|Türkiye|13|0|9||1050374
+Harun Özcan|99|F|26|Türkiye|11|5|2||1507237
+Thierry Darnel Karadeniz|27|F|18|Türkiye|9|7|1||2898635
+Umut Uzun|77|F|22|Türkiye|1|1|0||1663861

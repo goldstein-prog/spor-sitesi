@@ -1,0 +1,25 @@
+Alp Arda|1|G|31|Türkiye|13|0|0||928942
+Abdullah Yılmaz|74|G|18|Türkiye|1|1|0||2399429
+Ramazan Kallıoğlu|5|D|32|Türkiye|13|0|0||1532133
+Cemal Şener|10|D|29|Türkiye|13|0|2||1151587
+Yasin Kargı|11|D|26|Türkiye|12|0|3||1473360
+Oğuz Han Aynaoğlu|7|D|34|Türkiye|10|2|3||1668998
+Ömer Alp Gülay|3|D|19|Türkiye|1|1|0||2001963
+Melih Altıkulaç|57|M|24|Türkiye|13|0|0||2294057
+Tugay Keleş|9|M|28|Türkiye|12|10|2||1383310
+Dağhan Erdoğan|17|M|20|Türkiye|11|11|1||1845396
+Yunus Azrak|19|M|18|Türkiye|11|7|2||2108434
+Eslem Öztürk|20|M|28|Türkiye|11|8|0||1153870
+Emre Turan|15|M|29|Türkiye|10|0|1||1151106
+Muhammed Ali Doğan|12|M|31|Türkiye|9|3|3||1626907
+Ömer Önder|33|M|27|Türkiye|8|1|0||1645144
+Serhat Mutlu|77|M|29|Türkiye|5|1|1||1179547
+Ertuğrul Yıldırım|13|M|18|Türkiye|4|4|0||2022696
+Oktay Balcı|99|F|29|Türkiye|13|1|6||1221304
+Yunus Emre Aydemir|61|F|30|Türkiye|10|4|0||1529478
+Oğulcan Enes Demiroğlu|70|F|31|Türkiye|10|0|0||937295
+Tolga Köksal|68|F|20|Türkiye|7|3|0||2066730
+Adar Aygür|30|F|22|Türkiye|2|2|0||1693156
+İsmail Hakkı Yılmaz|44|F|17|Türkiye|0|0|0||2296184
+Ali Emre Keklikçi|31|F|20|Türkiye|0|0|0||2178599
+Hüseyin Soymaz|88|F|22|Türkiye|0|0|0||1966280

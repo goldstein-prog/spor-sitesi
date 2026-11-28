@@ -1,0 +1,27 @@
+Halil Yeral|1|G|26|Türkiye|11|1|0||1453455
+Samet Karabatak|36|G|25|Türkiye|3|0|0||1587382
+Saim Sarp Bodur|12|G|18|Türkiye|0|0|0||2139714
+Ahmet Metin Arslan|6|D|32|Türkiye|13|0|9||2935236
+İzzet Furkan Malak|20|D|21|Türkiye|13|0|1||1770974
+Okan Derici|10|D|33|Türkiye|13|11|1||1164634
+Selim Ilgaz|7|D|31|Türkiye|9|2|1||1827056
+Hamza Gür|23|D|32|Türkiye|9|1|0||834690
+Sercan Demirkıran|14|D|20|Türkiye|9|2|0||1916420
+Muhammed Mustafa Yıldırım|17|D|24|Türkiye|7|3|0||1545575
+Harun Kaya|2|D|25|Türkiye|6|1|0||1572308
+Hasan Batuhan Artarslan|5|D|32|Türkiye|6|6|0||1040898
+Mehmet Uysal|9|D|27|Türkiye|6|6|0||1448897
+Altar Han Hidayetoğlu|11|D|25|Türkiye|5|5|0||1587163
+Eren Tunalı|22|D|22|Türkiye|5|3|0||1806873
+Adnan Aktaş|13|D|20|Türkiye|3|2|0||1916898
+Yiğit Bayındır|8|D|21|Türkiye|1|1|0||1897526
+Muammer Sarıkaya|24|M|28|Türkiye|13|0|6||1310641
+Birkan Yılmaz|29|M|23|Türkiye|13|0|0||1713079
+Sergen Piçinciol|35|F|31|Türkiye|13|0|0||1117385
+Emrehan Gedikli|90|F|23|Türkiye|11|6|1||2350608
+Caner Cavlun|39|F|34|Türkiye|10|0|1||1971079
+Yusuf Erdem Gümüş|77|F|23|Türkiye|8|0|1||1609429
+Mustafa Tahir Babaoğlu|99|F|34|Türkiye|8|2|4||883314
+Furkan Yöntem|66|F|21|Türkiye|6|6|0||1796444
+Berkay Topdemir|33|F|19|Türkiye|3|3|0||1930131
+Necati Özdemir|44|F|22|Türkiye|2|2|0||1680359

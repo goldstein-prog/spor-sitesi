@@ -1,0 +1,24 @@
+Mustafa Güngör|1|G|30|Türkiye|11|0|0||1164845
+Anıl Demir|23|G|30|Türkiye|3|1|0||937028
+Furkan Aktan|16|G|22|Türkiye|1|1|0||1852877
+Murat Fatih Türk|87|D|27|Türkiye|13|0|0||2878369
+Kerem Paykoç|45|D|23|Türkiye|13|0|1||1713567
+Hasan Bekil|6|D|22|Türkiye|13|0|3||1720604
+Poyraz Gelen|3|D|20|Türkiye|11|1|1||1886971
+Onur Taha Takır|22|D|26|Türkiye|4|1|0||1470884
+Doğukan İnci|11|M|27|Türkiye|12|5|4||1401332
+Serdar Güncü|25|M|27|Türkiye|11|5|0||1365955
+Ertuğrul Şenlikoğlu|78|M|27|Türkiye|11|1|1||1855287
+Taşkın Çalış|10|M|33|Türkiye|11|2|1||1431309
+Mansur Aykut Demirci|20|M|20|Türkiye|11|4|1||1858939
+Adnan Gülen|17|M|28|Türkiye|10|6|3||1937281
+Ahmet Sun|7|M|28|Türkiye|9|5|1||1345140
+Caner Cengiz|80|M|26|Türkiye|7|5|0||1485819
+Abdullah Tazgel|88|M|23|Türkiye|6|3|0||1709248
+Berkay Caymaz|8|M|25|Türkiye|3|2|0||1512397
+Yahya Yusuf Kaya|58|M|26|Türkiye|1|0|0||1497993
+Muhammed Arda Karataş|75|M|19|Türkiye|0|0|0||2063635
+Onur Toroman|21|F|19|Türkiye|13|2|3||2188799
+Batuhan Doğrukıran|9|F|25|Türkiye|13|0|6||1527964
+Onat Kutay Kurt|99|F|28|Türkiye|8|8|0||1311831
+Furkan Bacaklı|91|F|20|Türkiye|1|1|0||1920138

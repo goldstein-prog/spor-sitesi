@@ -117,7 +117,7 @@
    "num": 5,
    "pos": "DF",
    "age": 30,
-   "nat": "İsviçre",
+   "nat": "Türkiye",
    "apps": 10,
    "sub": 0,
    "goals": 0,
@@ -473,11 +473,11 @@
    "pos_src": "ESPN"
   },
   {
-   "name": "Adnan Ugur",
+   "name": "Adnan Uğur",
    "num": 77,
    "pos": "OS",
    "age": 25,
-   "nat": "Belçika",
+   "nat": "Türkiye",
    "apps": 1,
    "sub": 1,
    "goals": 0,

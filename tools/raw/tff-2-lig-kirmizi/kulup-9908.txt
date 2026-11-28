@@ -1,0 +1,24 @@
+Yavuz Aygün|1|G|30|Türkiye|13|0|0||1020028
+Muharrem Tunay Meral|13|G|31|Türkiye|1|1|0||1202696
+Enes Ali Oral|44|G|18|Türkiye|0|0|0||2188951
+Emir Kayacık|4|D|20|Türkiye|12|0|0||1943068
+Berk Taşkın|15|D|29|Türkiye|11|0|0||1267911
+Alpaslan Öztürk|33|D|33|Türkiye|7|4|0||1373599
+Alpay Çelebi|5|D|27|Türkiye|6|0|0||1355251
+Ramazan Kaplan|46|D|21|Türkiye|4|3|1||1772129
+Cenk Doğan|3|D|28|Türkiye|1|1|0||1332011
+Talha Yünkuş|74|M|28|Türkiye|13|0|0||1272867
+Görkem Bitin|12|M|28|Türkiye|13|3|6||1010603
+Yusuf İnci|14|M|21|Türkiye|12|8|1||1790022
+Taner Gümüş|7|M|25|Türkiye|12|0|4||1627404
+Muhammet İmre|49|M|21|Türkiye|12|3|0||1752149
+Ömer Kuşan|40|M|27|Türkiye|11|4|1||1398061
+Bünyamin Yürür|21|M|29|Türkiye|11|4|1||1446331
+Sefa Narin|41|M|32|Türkiye|11|1|0||790280
+Berkan Fırat|23|M|27|Türkiye|10|8|2||2292892
+Enes Yılmaz|77|M|31|Türkiye|9|3|0||961365
+Mert Miraç Altıntaş|10|M|25|Türkiye|8|4|0||1569760
+İbrahim Halil Talay|11|M|28|Türkiye|7|4|0||1344552
+Oğuzhan Yılmaz|66|M|20|Türkiye|7|6|0||1911094
+Yasin Abdioğlu|17|F|30|Türkiye|13|4|7||1088565
+Tümer Oruç|67|F|20|Türkiye|3|3|0||1914072

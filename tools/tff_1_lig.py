@@ -6,7 +6,7 @@ import collections, datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from tools_import import NAT as EN_NAT, P, num  # noqa: E402
-from tff_fetch import tr_title  # noqa: E402
+from tff_fetch import NAT as TFF_NAT, tr_title  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 LEAGUE = "tff-1-lig"
@@ -69,7 +69,7 @@ CLASSES = {
                          "Emmanouil Siopis": 5, "Aleksandar Pesic": 5, "Emre Akbaba": 4.5, "Ahmed Traore": 4.5,
                          "Tiago Süer Barbaros Çukur": 4.5, "Çağtay Kurukalıp": 4.5, "Muhammed Emin Sarıkaya": 4.5},
     "sivasspor": {"Charilaos Charisis": 5, "Aaron Appindangoyé": 4.5, "Uğur Çiftçi": 4.5,
-                  "Valon Ethemi": 4.5, "Yusuf Cihat Çelik": 4.5, "Mert Celik": 4.5},
+                  "Valon Ethemi": 4.5, "Yusuf Cihat Çelik": 4.5, "Mert Çelik": 4.5},
     "igdir-fk": {"Leandro Bacuna": 5, "Felix Afena-Gyan": 5, "Giovanni Crociata": 5, "Jakub Szumski": 4.5,
                  "Serdar Gürler": 4.5, "Alim Öztürk": 4.5, "Dino Hotic": 4.5, "Douglas": 4.5},
     "keciorengucu": {"Mame Biram Diouf": 4.5, "Odise Roshi": 4.5},
@@ -134,8 +134,10 @@ def run(league=LEAGUE, meta=META, classes=CLASSES, names=NAMES, label="Trendyol 
                     pos, src = ("D" if avg < 5 else "M" if avg < 7.6 else "F"), "TFF ilk 11"
                 else:
                     pos, src = "M", "tahmin"
+            nat = TFF_NAT.get(nat, nat)  # eski ham dosyalarda kalan kodlar
             if e:
-                if e.get("nat"):
+                # uyrukta TFF lisansı esas (yabancı sayısı buna göre); ESPN sadece belirsiz kodlarda
+                if e.get("nat") and nat in ("Birleşik Krallık", "Kore", ""):
                     nat = EN_NAT.get(e["nat"], e["nat"])
                 if nat != "Türkiye" and e.get("name"):
                     n = e["name"]

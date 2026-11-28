@@ -1,0 +1,28 @@
+Hasan Hüseyin Akınay|19|G|32|Türkiye|11|0|0||1097447
+Boğaçhan Kazmaz|1|G|25|Türkiye|2|0|0||1547246
+Emrehan Ceylan|34|G|19|Türkiye|0|0|0||1988547
+Semih Karadeniz|72|D|30|Türkiye|13|0|0||1020022
+Mehmet Yiğit|27|D|35|Türkiye|12|1|2||834874
+Şemsettin Ender Kılıç|43|D|34|Türkiye|9|4|0||860607
+Emir Can Çelik|3|D|22|Türkiye|8|1|0||1679514
+Tarkan Serbest|15|D|32|Türkiye|8|0|0||2111004
+Sedat Cengiz|16|D|34|Türkiye|8|5|1||979107
+Ercan Coşkun|5|D|31|Türkiye|6|0|0||935987
+İsmet Wıllıam Gürkan|70|D|21|Türkiye|1|1|0||1724483
+Yiğit Emir Ekiz|17|D|20|Türkiye|0|0|0||1881182
+Çınar Tarhan|23|M|29|Türkiye|12|3|1||1051697
+Berk Yıldız|7|M|30|Türkiye|11|4|1||1024258
+Fatih Somuncu|8|M|31|Türkiye|11|2|1||938394
+Mustafa Çeçenoğlu|10|M|32|Türkiye|11|3|0||953245
+Burak Evren|30|M|26|Türkiye|8|7|0||1497377
+Burak Altıparmak|36|M|36|Türkiye|7|2|0||1624225
+Abdurrahman Canlı|66|M|29|Türkiye|7|0|0||1118554
+Onur İnan|11|M|21|Türkiye|5|5|0||1815652
+Okan Erdik|22|M|24|Türkiye|4|3|0||1582417
+Latif Aklan|47|M|22|Türkiye|2|2|1||1652712
+Bora Yağız Aydın|4|M|19|Türkiye|1|1|0||1964574
+Serkan Köse|14|F|28|Türkiye|13|0|9||1435921
+Halil İbrahim Sönmez|61|F|36|Türkiye|13|2|1||860080
+Çağrı Fedai|20|F|20|Türkiye|12|7|1||1855811
+Aykut Çift|39|F|33|Türkiye|8|7|1||906654
+Adem Yeşilyurt|35|F|19|Türkiye|1|1|0||2091148

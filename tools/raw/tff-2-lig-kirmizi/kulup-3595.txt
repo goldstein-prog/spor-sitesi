@@ -1,0 +1,23 @@
+Görkem Cihan|1|G|20|Türkiye|11|0|0||1828903
+Fatih Demir|98|G|20|Türkiye|1|0|0||1928924
+Halil İbrahim Pehlivan|3|D|33|Türkiye|12|0|0||654984
+İsmail Çokçalış|16|D|26|Türkiye|12|0|0||1526519
+Mesut Emre Kesik|5|D|23|Türkiye|11|0|1||2421929
+Osman Çelik|88|D|35|Türkiye|11|0|0||112314
+Mert Can|22|D|21|Türkiye|10|4|0||1916195
+Muhammed Hüseyin Sevgili|23|D|20|Türkiye|4|1|0||2023122
+Yusuf Eren Göktaş|15|D|22|Türkiye|3|2|0||1953401
+Dıogo Aleksıs Özçakmak|33|D|33|Türkiye|3|0|0||2294111
+Fatih Arhan|6|M|20|Türkiye|12|4|0||2194095
+Arda Doğan|20|M|19|Türkiye|12|9|0||1987709
+Yusuf Emre Gültekin|10|M|33|Türkiye|10|5|1||654590
+Batuhan Gürsoy|55|M|18|Türkiye|10|9|0||2105233
+Mahmut Tekdemir|21|M|38|Türkiye|7|1|0||675384
+Mücahit Efe Poyraz|83|M|18|Türkiye|1|1|0||2021583
+Kadir Gürçocuk|45|M|19|Türkiye|0|0|0||2005951
+Atakan Güner|9|F|21|Türkiye|12|0|7||2685877
+Enes Tepecik|70|F|22|Türkiye|11|0|2||2560162
+Mervan Yusuf Yiğit|41|F|25|Türkiye|8|0|7||1583335
+Miraç Şimşek|90|F|19|Türkiye|8|1|1||1933289
+Furkan Perker|30|F|17|Türkiye|6|6|0||2249063
+Şükrü Kara|38|F|17|Türkiye|2|2|0||2184687

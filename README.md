@@ -2,7 +2,7 @@
 
 Futbolcu piyasa değerleri, kulüp kadro değerleri, transferler ve puan durumları.
 Şu an: Trendyol Süper Lig (18), Premier Lig (20), La Liga (20), Serie A (20), Bundesliga (18), Ligue 1 (18) ve Liga Portugal (18 kulüp).
-Alt ligler: Trendyol 1. Lig (20 kulüp). Alt ligler ana menüde değil, ana sayfadaki "Alt ligler" bölümünde (`leagues.json` içinde `tier: 2`).
+Alt ligler: Trendyol 1. Lig (20 kulüp), Nesine 2. Lig Beyaz (18) ve Kırmızı (17) grup. Alt ligler ana menüde değil, ana sayfadaki "Alt ligler" bölümünde (`leagues.json` içinde `tier: 2`).
 
 ## Yapı
 - `data/leagues.json` ligler (lig tabanı katsayısı dahil)
@@ -30,11 +30,13 @@ ESPN Türkiye alt liglerini kapsamaz; kaynak tff.org.
 python3 tools/tff_fetch.py fetch tff-1-lig      # maç raporları, kadrolar, oyuncu sayfaları (önbellekli) -> tools/raw/tff-1-lig/
 python3 tools/tff_fetch.py espn tff-1-lig       # mevki/uyruk için ESPN eşleşmesi (sadece doğum tarihi birebir tutarsa)
 python3 tools/tff_1_lig.py                      # kulüp dosyaları (seviyeler korunur)
+# 2. Lig: aynı komutlar tff-2-lig-beyaz / tff-2-lig-kirmizi ile, sonra python3 tools/tff_2_lig.py
 python3 tools/tff_fetch.py standings tff-1-lig  # puan durumu
 ```
 - Maç, yedek ve gol TFF maç raporlarından sayılır; TFF asist kaydetmez (formül bu liglerde performansı sadece gole göre ölçer, `no_assists`).
 - Mevki TFF'de yazmaz. Öncelik: ESPN (doğum tarihi eşleşmeli) > mevki sırasıyla yazılmış ilk 11'ler > orta saha varsayımı. Oyuncu kaydındaki `pos_src` alanı kaynağı gösterir.
-- Varsayılan seviye 4 (19 yaş ve altı 3,5); seviye ölçeği tüm liglerde ortak.
+- Varsayılan seviye 1. Lig'de 4 (19 yaş ve altı 3,5), 2. Lig'de 3,5 (3); seviye ölçeği tüm liglerde ortak.
+- Uyrukta TFF lisansı esas (yabancı sayısı buna göre); ESPN uyruğu sadece TFF kodu belirsizse (GBR, PRK) kullanılır.
 
 ## Derleme
 `python3 build.py` → `docs/` (GitHub Pages buradan yayınlar)

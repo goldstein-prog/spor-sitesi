@@ -1,0 +1,114 @@
+{
+ "updated": "2026-11-28",
+ "week": 13,
+ "rows": [
+  {
+   "team": "Muşspor",
+   "o": 13,
+   "av": 25,
+   "p": 32
+  },
+  {
+   "team": "Elazığspor",
+   "o": 13,
+   "av": 24,
+   "p": 30
+  },
+  {
+   "team": "Aliağa FK",
+   "o": 13,
+   "av": 9,
+   "p": 29
+  },
+  {
+   "team": "Şanlıurfaspor",
+   "o": 14,
+   "av": 15,
+   "p": 28
+  },
+  {
+   "team": "İnegöl Kafkasspor",
+   "o": 14,
+   "av": 11,
+   "p": 27
+  },
+  {
+   "team": "Gebzespor",
+   "o": 13,
+   "av": 7,
+   "p": 27
+  },
+  {
+   "team": "Çorluspor 1947",
+   "o": 14,
+   "av": 5,
+   "p": 24
+  },
+  {
+   "team": "Sebat Spor",
+   "o": 14,
+   "av": 11,
+   "p": 21
+  },
+  {
+   "team": "Erbaaspor",
+   "o": 13,
+   "av": 7,
+   "p": 20
+  },
+  {
+   "team": "68 Aksaray Belediyespor",
+   "o": 13,
+   "av": 5,
+   "p": 18
+  },
+  {
+   "team": "Ankaraspor",
+   "o": 14,
+   "av": -2,
+   "p": 16
+  },
+  {
+   "team": "Isparta 32 Spor",
+   "o": 14,
+   "av": -2,
+   "p": 16
+  },
+  {
+   "team": "Menemen FK",
+   "o": 13,
+   "av": -3,
+   "p": 16
+  },
+  {
+   "team": "Somaspor",
+   "o": 14,
+   "av": -12,
+   "p": 12
+  },
+  {
+   "team": "Kastamonuspor",
+   "o": 13,
+   "av": -33,
+   "p": 5
+  },
+  {
+   "team": "Arnavutköy Belediyesi",
+   "o": 13,
+   "av": -21,
+   "p": 1
+  },
+  {
+   "team": "Hatayspor",
+   "o": 14,
+   "av": -27,
+   "p": -5
+  },
+  {
+   "team": "Adana Demirspor",
+   "o": 13,
+   "av": -19,
+   "p": -55
+  }
+ ]
+}
