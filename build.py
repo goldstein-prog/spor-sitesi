@@ -82,6 +82,8 @@ for lg in leagues:
     lg["clubs"] = []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         c = load(f"clubs/{lg['id']}/{f}")
+        if not c["players"]:
+            continue  # kadrosu henüz alınmamış kulüp
         c["league"] = lg
         for p in c["players"]:
             p["value"], p["parts"], p["share"] = value(p, c, lg["base"])

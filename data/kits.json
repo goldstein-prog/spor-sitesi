@@ -1134,5 +1134,130 @@
   "#ff0000",
   "#000000",
   "duz"
+ ],
+ "birmingham-city": [
+  "#0000fa",
+  "#fe5442",
+  "duz"
+ ],
+ "blackburn-rovers": [
+  "#0000fa",
+  "#1a1a1a",
+  "duz"
+ ],
+ "bolton-wanderers": [
+  "#ffffff",
+  "#1a1a1a",
+  "duz"
+ ],
+ "bristol-city": [
+  "#f42727",
+  "#ffffff",
+  "duz"
+ ],
+ "burnley": [
+  "#6c1d45",
+  "#00ffff",
+  "duz"
+ ],
+ "cardiff-city": [
+  "#0000fa",
+  "#c6d4db",
+  "duz"
+ ],
+ "charlton-athletic": [
+  "#c8142f",
+  "#020202",
+  "duz"
+ ],
+ "derby-county": [
+  "#ffffff",
+  "#abebc5",
+  "duz"
+ ],
+ "lincoln-city": [
+  "#c8142f",
+  "#c6d4db",
+  "duz"
+ ],
+ "middlesbrough": [
+  "#f42727",
+  "#87cced",
+  "duz"
+ ],
+ "millwall": [
+  "#091453",
+  "#007066",
+  "duz"
+ ],
+ "norwich-city": [
+  "#ffff00",
+  "#1d428a",
+  "duz"
+ ],
+ "portsmouth": [
+  "#0000fa",
+  "#1a1a1a",
+  "duz"
+ ],
+ "preston-north-end": [
+  "#ffffff",
+  "#87cced",
+  "duz"
+ ],
+ "queens-park-rangers": [
+  "#0000d4",
+  "#1a1a1a",
+  "duz"
+ ],
+ "sheffield-united": [
+  "#f42727",
+  "#1d428a",
+  "duz"
+ ],
+ "southampton": [
+  "#ed1a3b",
+  "#f1ee13",
+  "duz"
+ ],
+ "stoke-city": [
+  "#f42727",
+  "#1a1a1a",
+  "duz"
+ ],
+ "swansea-city": [
+  "#ffffff",
+  "#1d428a",
+  "duz"
+ ],
+ "watford": [
+  "#ffff00",
+  "#1d428a",
+  "duz"
+ ],
+ "west-bromwich-albion": [
+  "#091453",
+  "#ffff00",
+  "duz"
+ ],
+ "west-ham-united": [
+  "#7c2c3b",
+  "#f1e7e0",
+  "duz"
+ ],
+ "wolverhampton-wanderers": [
+  "#fdb913",
+  "#32a8dd",
+  "duz"
+ ],
+ "wrexham": [
+  "#c8142f",
+  "#ffffff",
+  "duz"
+ ],
+ "wolves": [
+  "#fdb913",
+  "#32a8dd",
+  "duz"
  ]
 }

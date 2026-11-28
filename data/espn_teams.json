@@ -540,5 +540,103 @@
    "id": "5309",
    "espn": "Vitória de Guimaraes"
   }
+ },
+ "championship": {
+  "birmingham-city": {
+   "id": "392",
+   "espn": "Birmingham City"
+  },
+  "blackburn-rovers": {
+   "id": "365",
+   "espn": "Blackburn Rovers"
+  },
+  "bolton-wanderers": {
+   "id": "358",
+   "espn": "Bolton Wanderers"
+  },
+  "bristol-city": {
+   "id": "333",
+   "espn": "Bristol City"
+  },
+  "burnley": {
+   "id": "379",
+   "espn": "Burnley"
+  },
+  "cardiff-city": {
+   "id": "347",
+   "espn": "Cardiff City"
+  },
+  "charlton-athletic": {
+   "id": "372",
+   "espn": "Charlton Athletic"
+  },
+  "derby-county": {
+   "id": "374",
+   "espn": "Derby County"
+  },
+  "lincoln-city": {
+   "id": "314",
+   "espn": "Lincoln City"
+  },
+  "middlesbrough": {
+   "id": "369",
+   "espn": "Middlesbrough"
+  },
+  "millwall": {
+   "id": "391",
+   "espn": "Millwall"
+  },
+  "norwich-city": {
+   "id": "381",
+   "espn": "Norwich City"
+  },
+  "portsmouth": {
+   "id": "385",
+   "espn": "Portsmouth"
+  },
+  "preston-north-end": {
+   "id": "394",
+   "espn": "Preston North End"
+  },
+  "queens-park-rangers": {
+   "id": "334",
+   "espn": "Queens Park Rangers"
+  },
+  "sheffield-united": {
+   "id": "398",
+   "espn": "Sheffield United"
+  },
+  "southampton": {
+   "id": "376",
+   "espn": "Southampton"
+  },
+  "stoke-city": {
+   "id": "336",
+   "espn": "Stoke City"
+  },
+  "swansea-city": {
+   "id": "318",
+   "espn": "Swansea City"
+  },
+  "watford": {
+   "id": "395",
+   "espn": "Watford"
+  },
+  "west-bromwich-albion": {
+   "id": "383",
+   "espn": "West Bromwich Albion"
+  },
+  "west-ham-united": {
+   "id": "371",
+   "espn": "West Ham United"
+  },
+  "wolves": {
+   "id": "380",
+   "espn": "Wolverhampton Wanderers"
+  },
+  "wrexham": {
+   "id": "352",
+   "espn": "Wrexham"
+  }
  }
 }

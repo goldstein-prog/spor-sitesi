@@ -1,0 +1,37 @@
+George Evans|41|F|31|England|0|0|0|0
+Max Crocombe|15|G|33|New Zealand|10|1|0|0
+Joel Coleman|43|G|31|England|0|0|0|0
+Lukas Jensen|1|G|27|Denmark|4|0|0|0
+Filip Marschall|34|G|23|England|4|0|0|0
+Danny Batth|23|D|36|England|0|0|0|0
+Ryan Leonard|18|D|34|England|5|3|0|0
+Jake Cooper|5|D|31|England|17|0|2|2
+Jordi Osei-Tutu|2|D|28|England|11|3|0|0
+Elkan Baggott|12|D|24|Indonesia|7|6|0|0
+Caleb Taylor|6|D|23|England|17|0|2|2
+Zak Sturge|3|D|22|England|16|0|0|1
+Tristan Crama|4|D|25|France|5|2|0|0
+Archie Kirby|48|D||||||
+Tristan Parkes|55|D|||0|0|0|0
+Massimo Luongo|21|M|34|Australia||||
+Mark Sykes|17|M|29|Republic of Ireland|15|6|2|0
+Casper de Norre|24|M|29|Belgium|5|0|0|0
+Daniel Kelly|16|M|30|Scotland|12|11|0|0
+Alfie Doughty|45|M|26|England|5|4|0|0
+Luke Cundle|25|M|24|England|13|9|2|1
+Camiel Neghli|10|M|25|Algeria|17|1|3|3
+Mathis Servais|8|M|22|Belgium|1|1|0|0
+Derek Mazou-Sacko|49|M|22|France|13|1|0|0
+Jenson Metcalfe|14|M|22|England|16|0|1|2
+Romain Esse|11|M|21|England|7|5|0|0
+George Beaumont|37|M|20|England||||
+Sacha Natsuki Tsugita Vieira|51|M|||0|0|0|0
+Lyndon Dykes|13|F|31|Scotland|17|5|4|2
+Taïryk Arconte|7|F|23|Guadeloupe|11|1|3|0
+Josh Coburn|19|F|23|England|6|1|2|0
+Zak Lovelace|29|F|20|England|8|8|0|1
+Mihailo Ivanovic|9|F|21|Serbia|5|3|0|1
+Yanis Issoufou|35|F|20|France|5|5|0|0
+Kyrell Lisbie|22|F|22|England|13|3|3|0
+Jack Howland|47|F|20|England|0|0|0|0
+Regan Monty Anderson|57|F||||||

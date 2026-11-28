@@ -1,0 +1,28 @@
+Jamie Jones||G|37|England||||
+George Long|25|G|33|England|0|0|0|0
+Aaron Ramsdale|32|G|28|England||||
+Daniel Peretz|1|G|26|Israel|18|0|0|0
+Jack Stephens|5|G|29|England|14|2|0|0
+James Bree|14|D|28|England|17|2|2|2
+Mads Roerslev|2|D|27|Denmark|2|1|0|0
+Ryan Manning|3|D|30|Republic of Ireland|17|3|2|3
+Keven Schlotterbeck|13|D|29|Germany|14|0|2|0
+Nathan Wood|15|D|24|England|8|1|0|0
+Welington|34|D|25|Brazil|9|5|2|0
+Zach Abbott|6|D|20|England|4|1|0|0
+Joachim Sanda|39|D|19|France||||
+James Ward-Prowse|30|M|32|England|16|2|1|1
+Finn Azaz|10|M|26|Republic of Ireland|18|2|4|6
+Flynn Downes|4|M|27|England|16|1|0|2
+Samuel Edozie|23|M|23|England|14|11|1|1
+Tom Fellows|18|M|23|England|9|4|1|0
+Cameron Bragg|26|M|21|Scotland|11|3|1|1
+Kuryu Matsuki|27|M|23|Japan|18|5|4|1
+Léo Scienza|7|M|28|Brazil|13|0|2|2
+Caspar Jander|8|M|23|Germany|4|3|0|0
+Romeo Akachukwu|29|M|20||1|1|0|0
+Barnaby Williams|53|M|20|England|1|1|0|0
+Cyle Larin|9|F|31|Canada|14|2|8|0
+Lewis Dobbin|11|F|23|England|16|9|2|1
+Divin Mubama|28|F|22|England|15|13|2|1
+Princewill Ehibhatiomhan|40|F|21|England|0|0|0|0

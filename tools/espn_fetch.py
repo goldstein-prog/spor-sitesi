@@ -17,7 +17,11 @@ sys.path.insert(0, ROOT)
 from update_squad import key, match, update  # noqa: E402
 
 ESPN = {"super-lig": "tur.1", "premier-lig": "eng.1", "la-liga": "esp.1", "serie-a": "ita.1",
-        "bundesliga": "ger.1", "ligue-1": "fra.1", "liga-portugal": "por.1"}
+        "bundesliga": "ger.1", "ligue-1": "fra.1", "liga-portugal": "por.1",
+        "championship": "eng.2", "laliga-2": "esp.2", "serie-b": "ita.2", "2-bundesliga": "ger.2", "ligue-2": "fra.2"}
+# yeni oyuncuların varsayılan / genç (19 yaş ve altı) seviyesi; listede olmayan lig 5 / 4.5
+DEFAULTS = {"championship": (4.5, 4.0), "2-bundesliga": (4.5, 4.0), "laliga-2": (4.0, 3.5), "serie-b": (4.0, 3.5),
+            "ligue-2": (4.0, 3.5)}
 API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 STAND = "https://site.api.espn.com/apis/v2/sports/soccer"
 MAP_FILE = os.path.join(ROOT, "data", "espn_teams.json")
@@ -155,7 +159,7 @@ def do_apply(league):
     for slug in clubs(league):
         rp = raw_path(league, slug)
         if os.path.exists(rp):
-            update(league, slug, rp)
+            update(league, slug, rp, *DEFAULTS.get(league, (5.0, 4.5)))
 
 
 def do_standings(league):

@@ -1,0 +1,150 @@
+{
+ "updated": "2026-11-28",
+ "week": 18,
+ "rows": [
+  {
+   "team": "Middlesbrough",
+   "o": 18,
+   "av": 12,
+   "p": 35
+  },
+  {
+   "team": "Wolverhampton Wanderers",
+   "o": 18,
+   "av": 12,
+   "p": 35
+  },
+  {
+   "team": "West Bromwich Albion",
+   "o": 18,
+   "av": 11,
+   "p": 35
+  },
+  {
+   "team": "Stoke City",
+   "o": 18,
+   "av": 7,
+   "p": 35
+  },
+  {
+   "team": "Birmingham City",
+   "o": 18,
+   "av": 13,
+   "p": 32
+  },
+  {
+   "team": "Southampton",
+   "o": 18,
+   "av": 18,
+   "p": 31
+  },
+  {
+   "team": "Queens Park Rangers",
+   "o": 18,
+   "av": 7,
+   "p": 29
+  },
+  {
+   "team": "Blackburn Rovers",
+   "o": 18,
+   "av": 1,
+   "p": 28
+  },
+  {
+   "team": "West Ham United",
+   "o": 18,
+   "av": 14,
+   "p": 27
+  },
+  {
+   "team": "Sheffield United",
+   "o": 18,
+   "av": 6,
+   "p": 27
+  },
+  {
+   "team": "Swansea City",
+   "o": 17,
+   "av": 3,
+   "p": 27
+  },
+  {
+   "team": "Norwich City",
+   "o": 18,
+   "av": 9,
+   "p": 26
+  },
+  {
+   "team": "Portsmouth",
+   "o": 18,
+   "av": 2,
+   "p": 26
+  },
+  {
+   "team": "Wrexham",
+   "o": 18,
+   "av": 0,
+   "p": 25
+  },
+  {
+   "team": "Bolton Wanderers",
+   "o": 18,
+   "av": -9,
+   "p": 21
+  },
+  {
+   "team": "Charlton Athletic",
+   "o": 18,
+   "av": -8,
+   "p": 20
+  },
+  {
+   "team": "Bristol City",
+   "o": 18,
+   "av": -11,
+   "p": 19
+  },
+  {
+   "team": "Cardiff City",
+   "o": 17,
+   "av": -5,
+   "p": 18
+  },
+  {
+   "team": "Millwall",
+   "o": 18,
+   "av": -7,
+   "p": 18
+  },
+  {
+   "team": "Watford",
+   "o": 18,
+   "av": -15,
+   "p": 16
+  },
+  {
+   "team": "Lincoln City",
+   "o": 18,
+   "av": -16,
+   "p": 16
+  },
+  {
+   "team": "Burnley",
+   "o": 18,
+   "av": -10,
+   "p": 14
+  },
+  {
+   "team": "Preston North End",
+   "o": 18,
+   "av": -13,
+   "p": 13
+  },
+  {
+   "team": "Derby County",
+   "o": 18,
+   "av": -21,
+   "p": 11
+  }
+ ]
+}

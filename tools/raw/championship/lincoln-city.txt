@@ -1,0 +1,28 @@
+Joe Gauci|46|G|26|Australia|0|0|0|0
+George Wickens|1|G|25|England|17|0|0|0
+James Pardington|21|G|26|England||||
+Sonny Bradley|15|D|35|England|12|0|0|1
+Callum Elder|20|D|31|Australia|8|3|0|1
+Tendayi Darikwa|2|D|34|Zimbabwe|2|0|0|1
+Thomas Hamer|22|D|27|England|8|4|0|0
+Daniel Oyegoke|33|D|23|England|9|3|0|0
+Ryley Towler|6|D|24|England|12|4|0|0
+Ayodeji Elerewe|25|D|23|England|17|0|0|0
+Andrei Coubis|4|D|23|Romania|13|4|1|2
+Charlie Parks|39|D|19|England||||
+Joshua Honohan|23|D|25||1|1|0|0
+Adam Reach|3|M|33|England|16|1|1|0
+Conor McGrandles|14|M|31|Scotland|12|0|0|0
+Recco Hackett-Fairchild|7|M|28|St Lucia|15|6|2|1
+Tom Bayliss|8|M|27|England|15|9|1|0
+Dom Jefferies|16|M|24|Wales|14|4|2|0
+Yunus Konak|26|M|20|Türkiye|9|4|0|0
+Ivan Varfolomeev|24|M|22|Ukraine|12|3|0|0
+Chiedozie Ogbene|27|F|29|Republic of Ireland|11|8|0|0
+Ben House|18|F|27|Scotland|14|0|2|2
+Isaac Olaofe|19|F|27|England|6|6|0|0
+Freddie Draper|34|F|22|England|15|3|2|1
+Robert Street|17|F|25|England|17|10|1|0
+Mason Melia|10|F|19||2|2|0|0
+Ethan Wheatley|29|F|20|England|1|0|0|0
+Mikkel Ladefoged|11|F|23|Denmark|10|6|3|1
