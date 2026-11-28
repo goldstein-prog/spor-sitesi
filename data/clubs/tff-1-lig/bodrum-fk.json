@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1536888",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emre Kaplan",
@@ -110,7 +110,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1711872",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Arlind Ajeti",
@@ -160,7 +160,7 @@
   {
    "name": "Enes Koç",
    "num": 70,
-   "pos": "DF",
+   "pos": "OS",
    "age": 21,
    "nat": "Türkiye",
    "apps": 3,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935165",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yusuf Sertkaya",
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1833809",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Florian Loshaj",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2938150",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Boran Başkan",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1984911",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ege Bilsel",
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2213476",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Devrim Şahin",
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2292904",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Elvir Gashijan",

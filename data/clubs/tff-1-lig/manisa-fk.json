@@ -85,7 +85,7 @@
   {
    "name": "Kadir Kaan Yurdakul",
    "num": 22,
-   "pos": "DF",
+   "pos": "OS",
    "age": 25,
    "nat": "Türkiye",
    "apps": 14,
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1497610",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yasin Güreler",
@@ -145,7 +145,7 @@
   {
    "name": "Fırat İnal",
    "num": 4,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 5,
@@ -155,12 +155,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1661286",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yunus Emre Köse",
    "num": 2,
-   "pos": "OS",
+   "pos": "DF",
    "age": 18,
    "nat": "Türkiye",
    "apps": 0,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2027762",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Oğuzhan Yurtdaş",
@@ -220,7 +220,7 @@
   {
    "name": "Osman Kahraman",
    "num": 17,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Türkiye",
    "apps": 14,
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2033758",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yusuf Talum",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1827319",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Şen",
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2055231",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kerem Arık",
@@ -305,12 +305,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2288540",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bican Tibukoğlu",
    "num": 96,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 0,
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1888659",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yunus Emre Yüce",
@@ -350,12 +350,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2879646",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yassine Benrahou",
    "num": 20,
-   "pos": "FV",
+   "pos": "OS",
    "age": 27,
    "nat": "Fransa",
    "apps": 16,
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2824782",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Cheickne Sylla",
@@ -380,7 +380,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2760617",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Noha Lemina",
@@ -395,7 +395,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935060",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emre Akboğa",
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2005877",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

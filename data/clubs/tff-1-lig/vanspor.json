@@ -70,7 +70,7 @@
   {
    "name": "Mehmet Manış",
    "num": 11,
-   "pos": "DF",
+   "pos": "FV",
    "age": 25,
    "nat": "Türkiye",
    "apps": 15,
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2222330",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Naby Oularé",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1294038",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kadir Seven",
@@ -170,12 +170,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "981308",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Medeni Bingöl",
    "num": 65,
-   "pos": "OS",
+   "pos": "DF",
    "age": 34,
    "nat": "Türkiye",
    "apps": 4,
@@ -185,12 +185,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1074390",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Boran Yağızer",
    "num": 91,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 1,
@@ -200,7 +200,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2177586",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Çınar Tuna Benzer",
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2294052",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Molik Khan",
@@ -305,12 +305,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2263203",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emre Aytun",
    "num": 26,
-   "pos": "OS",
+   "pos": "DF",
    "age": 26,
    "nat": "Türkiye",
    "apps": 0,
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2061289",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ozan Kökcü",
@@ -395,7 +395,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2489707",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Richairo Zivkovic",
@@ -415,7 +415,7 @@
   {
    "name": "Mehmet Can Davarcıoğlu",
    "num": 46,
-   "pos": "OS",
+   "pos": "FV",
    "age": 23,
    "nat": "Türkiye",
    "apps": 4,
@@ -425,7 +425,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1703521",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Güvenç Usta",
@@ -455,7 +455,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1998131",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

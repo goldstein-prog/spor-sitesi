@@ -7,6 +7,25 @@ sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from tools_import import NAT as EN_NAT, P, num  # noqa: E402
 from tff_fetch import NAT as TFF_NAT, tr_title  # noqa: E402
+from update_squad import key  # noqa: E402
+
+
+def wiki_pos(slug):
+    """Vikipedi kadrosu (tools/raw/wiki/<slug>.json) -> eşleştirme fonksiyonu (ad, forma no) -> mevki"""
+    p = os.path.join(ROOT, "tools", "raw", "wiki", f"{slug}.json")
+    sq = json.load(open(p, encoding="utf-8")).get("squad", []) if os.path.exists(p) else []
+    rows = [(no, pos, key(n)) for no, pos, n in sq]
+
+    def find(name, no):
+        k = key(name)
+        hit = [pos for _, pos, n in rows if n == k]
+        if not hit:
+            ks = set(k.split())
+            hit = [pos for wno, pos, n in rows if wno == str(no) and (set(n.split()) & ks)]
+        if not hit:
+            hit = [pos for _, pos, n in rows if len(n.split()) > 1 and set(n.split()) <= ks]
+        return hit[0] if len(set(hit)) == 1 else None
+    return find
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 LEAGUE = "tff-1-lig"
@@ -119,6 +138,7 @@ def run(league=LEAGUE, meta=META, classes=CLASSES, names=NAMES, label="Trendyol 
         if os.path.exists(path):
             old = {p.get("tff"): p for p in json.load(open(path, encoding="utf-8"))["players"]}
         players = []
+        wpos = wiki_pos(slug)
         for line in open(os.path.join(raw, f"kulup-{kid}.txt"), encoding="utf-8"):
             if not line.strip():
                 continue
@@ -127,8 +147,11 @@ def run(league=LEAGUE, meta=META, classes=CLASSES, names=NAMES, label="Trendyol 
             e = espn.get(tid)
             src = "TFF"
             if pos != "G":
+                w = wpos(n, no) or wpos(NAMES.get(n, n), no) or (wpos(e["name"], no) if e and e.get("name") else None)
                 if e and e.get("pos") in ("G", "D", "M", "F"):
                     pos, src = e["pos"], "ESPN"
+                elif w and w != "G":
+                    pos, src = w, "Vikipedi"
                 elif len(slots[tid]) >= 2:
                     avg = sum(slots[tid]) / len(slots[tid])
                     pos, src = ("D" if avg < 5 else "M" if avg < 7.6 else "F"), "TFF ilk 11"

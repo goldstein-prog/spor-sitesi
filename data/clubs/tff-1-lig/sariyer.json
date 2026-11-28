@@ -55,7 +55,7 @@
   {
    "name": "Eşref Korkmazoğlu",
    "num": 5,
-   "pos": "OS",
+   "pos": "DF",
    "age": 32,
    "nat": "Türkiye",
    "apps": 16,
@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1113593",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Efecan Karaca",
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2227039",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Caner Osmanpaşa",
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "1924293",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Cebrail Karayel",
@@ -370,7 +370,7 @@
   {
    "name": "Stann Elysee Dalo",
    "num": 99,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Fildişi Sahili",
    "apps": 3,
@@ -380,7 +380,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2931403",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Hasan Berat Kayalı",
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2298058",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1754543",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Serkan Asan",
@@ -130,7 +130,7 @@
   {
    "name": "Devran Şenyurt",
    "num": 6,
-   "pos": "OS",
+   "pos": "DF",
    "age": 22,
    "nat": "Türkiye",
    "apps": 5,
@@ -140,12 +140,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2343409",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Alperen Selvi",
    "num": 22,
-   "pos": "OS",
+   "pos": "DF",
    "age": 25,
    "nat": "Türkiye",
    "apps": 3,
@@ -155,12 +155,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1585767",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Köse",
    "num": 77,
-   "pos": "OS",
+   "pos": "DF",
    "age": 18,
    "nat": "Türkiye",
    "apps": 0,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2067938",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Gökcan Kaya",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2821584",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Efe Kaan Şıhlaroğlu",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2751168",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Baran Moğultay",
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1711848",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Felix Afena-Gyan",
@@ -335,12 +335,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2294157",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Özder Özcan",
    "num": 19,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 11,
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2554022",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Leandro Bacuna",
@@ -395,7 +395,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2419981",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   }
  ]
 }

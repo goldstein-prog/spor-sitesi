@@ -131,5 +131,47 @@
    "el": 5,
    "rel": 3
   }
+ },
+ {
+  "id": "tff-3-lig-1",
+  "name": "Nesine 3. Lig 1. Grup",
+  "short": "3. Lig 1. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.1,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  }
+ },
+ {
+  "id": "tff-3-lig-2",
+  "name": "Nesine 3. Lig 2. Grup",
+  "short": "3. Lig 2. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.1,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  }
+ },
+ {
+  "id": "tff-3-lig-3",
+  "name": "Nesine 3. Lig 3. Grup",
+  "short": "3. Lig 3. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.1,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  }
  }
 ]

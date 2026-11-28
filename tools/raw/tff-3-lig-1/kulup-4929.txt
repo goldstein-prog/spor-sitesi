@@ -1,0 +1,15 @@
+Onur Güney|52|G|26|Türkiye|12|0|0||1508409
+Mehmet Yağmur|1|G|22|Türkiye|1|0|0||1844654
+Fatih Ergen|8|D|32|Türkiye|13|3|0||972882
+Berat Kalkan|7|D|23|Türkiye|13|5|0||1609417
+Mustafa Emre Can|5|D|32|Türkiye|12|0|0||1017733
+Oğulcan İnanç|6|D|23|Türkiye|12|0|0||1939808
+Recep Metin|4|D|31|Türkiye|10|7|0||959616
+Yiğit Utku Gök|3|D|23|Türkiye|5|0|1||1663343
+Gökberk Efe|9|M|25|Türkiye|13|4|2||1521329
+Hasan Gündoğdu|21|M|31|Türkiye|13|0|9||1214605
+Servet Berat Fidan|29|M|19|Türkiye|6|4|0||2037164
+Doğancan Aynacı|10|M|31|Türkiye|5|0|1||938476
+Mustafa Efe Berber|20|M|17|Türkiye|3|1|0||2206878
+Abdullah Soğucak|97|F|23|Türkiye|13|0|4||1714037
+Taha Ahmet Balsu|94|F|24|Türkiye|9|5|1||2042156

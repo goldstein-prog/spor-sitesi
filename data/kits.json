@@ -774,5 +774,50 @@
   "#7a1f2b",
   "#6cace4",
   "duz"
+ ],
+ "eskisehirspor": [
+  "#d71920",
+  "#111111",
+  "cizgili"
+ ],
+ "karsiyaka": [
+  "#0a7a3c",
+  "#d71920",
+  "duz"
+ ],
+ "altay": [
+  "#111111",
+  "#ffffff",
+  "cizgili"
+ ],
+ "balikesirspor": [
+  "#d71920",
+  "#ffffff",
+  "duz"
+ ],
+ "zonguldakspor": [
+  "#1b2a5c",
+  "#d71920",
+  "duz"
+ ],
+ "yeni-malatyaspor": [
+  "#ffd200",
+  "#111111",
+  "duz"
+ ],
+ "adanaspor": [
+  "#f47b20",
+  "#ffffff",
+  "duz"
+ ],
+ "bucaspor-1928": [
+  "#ffd200",
+  "#1b2a5c",
+  "duz"
+ ],
+ "diyarbekirspor": [
+  "#0a7a3c",
+  "#d71920",
+  "duz"
  ]
 }

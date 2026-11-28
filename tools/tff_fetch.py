@@ -24,7 +24,10 @@ SEASON_VALUE = "26"  # TFF sezon kodu: 26 = 2026-2027
 # lig id -> (TFF sayfası, organizasyon adı parçası, maç önbelleği klasörü: aynı sayfadaki gruplar paylaşır)
 LEAGUES = {"tff-1-lig": ("142", "1. Lig", "tff-1-lig"),
            "tff-2-lig-beyaz": ("976&grupID=3541", "2. Lig", "tff-2-lig"),
-           "tff-2-lig-kirmizi": ("976&grupID=3542", "2. Lig", "tff-2-lig")}
+           "tff-2-lig-kirmizi": ("976&grupID=3542", "2. Lig", "tff-2-lig"),
+           "tff-3-lig-1": ("971&grupID=3543", "3. Lig", "tff-3-lig"),
+           "tff-3-lig-2": ("971&grupID=3544", "3. Lig", "tff-3-lig"),
+           "tff-3-lig-3": ("971&grupID=3545", "3. Lig", "tff-3-lig")}
 
 MONTHS = {"Ocak": 1, "Şubat": 2, "Mart": 3, "Nisan": 4, "Mayıs": 5, "Haziran": 6, "Temmuz": 7,
           "Ağustos": 8, "Eylül": 9, "Ekim": 10, "Kasım": 11, "Aralık": 12}
@@ -353,6 +356,6 @@ if __name__ == "__main__":
     elif cmd == "standings":
         sys.path.insert(0, os.path.dirname(__file__))
         import importlib
-        mod = importlib.import_module({"tff-1-lig": "tff_1_lig"}.get(lg, "tff_2_lig"))
+        mod = importlib.import_module("tff_1_lig" if lg == "tff-1-lig" else "tff_2_lig" if lg.startswith("tff-2") else "tff_3_lig")
         meta = getattr(mod, "META", None) or getattr(mod, "GROUPS")[lg]
         do_standings(lg, {k: v[1] for k, v in meta.items()})

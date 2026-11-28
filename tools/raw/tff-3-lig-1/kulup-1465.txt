@@ -1,0 +1,28 @@
+Ali Kubilay Altunay|35|G|25|Türkiye|13|0|0||1515148
+Çağan Yılmazer|1|G|22|Türkiye|0|0|0||1808732
+Emrah Taysı|5|D|32|Türkiye|13|0|1||1024092
+Berke Açan|6|D|23|Türkiye|13|2|0||1693802
+Süleyman Emre Atalı|4|D|20|Türkiye|10|2|0||1889633
+Ahmet Durmuşoğlu|3|D|30|Türkiye|8|4|0||1146189
+Rüstem Yiğit Yıkılmaz|20|D|24|Türkiye|8|2|0||1836817
+Batuhan Recep Atay|7|M|23|Türkiye|12|7|1||1913846
+Berkay Arslan|24|M|26|Türkiye|12|6|0||1446515
+Berkay Özdeniz|77|M|22|Türkiye|12|1|1||1687315
+Tugay Gündem|66|M|23|Türkiye|10|2|2||1512805
+Ahmet Hakan Demirli|23|M|26|Türkiye|9|7|0||1455436
+Hasan Şen|26|M|21|Türkiye|8|5|0||1899625
+Muhammed Enes Doğan|27|M|26|Türkiye|8|1|0||1725236
+Doğukan Saral|11|M|23|Türkiye|5|3|0||1693057
+Efe Tecimer|53|M|23|Türkiye|5|5|0||1693047
+Yunus Daş|17|M|19|Türkiye|5|1|1||1943722
+Muhammet Berkay Tekke|9|M|23|Türkiye|4|2|1||2081189
+Mustafa Sezai Gülmez|8|M|19|Türkiye|3|1|0||2004156
+Ertuğrul Gazi Demirel|47|M|19|Türkiye|1|0|0||1983701
+Tunahan Güngör|80|M|24|Türkiye|1|1|0||1682148
+Baran Zan|15|M|20|Türkiye|0|0|0||1946949
+Sarp Ekinci|29|F|24|Türkiye|13|3|8||1785098
+Ömer Bozan|10|F|39|Türkiye|11|1|1||78218
+Mutlu Aksu Doğan|94|F|26|Türkiye|10|2|2||1136744
+Furkan Tütüncü|61|F|28|Türkiye|4|0|0||1396160
+Aliasker Toprak|75|F|24|Türkiye|1|1|0||1592964
+Menderes Aybaba|97|F|18|Türkiye|0|0|0||2495410

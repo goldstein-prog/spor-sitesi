@@ -145,7 +145,7 @@
   {
    "name": "Taha Emre İnce",
    "num": 2,
-   "pos": "OS",
+   "pos": "DF",
    "age": 19,
    "nat": "Türkiye",
    "apps": 6,
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2015533",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Özkaya",
@@ -205,7 +205,7 @@
   {
    "name": "Favour Agingy Fomujang",
    "num": 25,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Kamerun",
    "apps": 0,
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935172",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Thuram",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1515022",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kerem Kalafat",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1946047",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ismaila Manga",
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935135",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bekir Karadeniz",
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1404780",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mesut Özdemir",
@@ -425,7 +425,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935787",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammed Enes Kiprit",
@@ -490,7 +490,7 @@
   {
    "name": "Oğulcan Aşıkcı",
    "num": 87,
-   "pos": "OS",
+   "pos": "FV",
    "age": 17,
    "nat": "Türkiye",
    "apps": 1,
@@ -500,7 +500,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2223657",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ömer Neşat Çakıroğlu",

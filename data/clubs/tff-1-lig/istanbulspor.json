@@ -85,7 +85,7 @@
   {
    "name": "Duran Şahin",
    "num": 4,
-   "pos": "OS",
+   "pos": "DF",
    "age": 21,
    "nat": "Türkiye",
    "apps": 11,
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1761262",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Michael Ologo",
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2765733",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Fatih Tultak",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2885981",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mamadou Fall",
@@ -295,7 +295,7 @@
   {
    "name": "Essap Njie",
    "num": 17,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Gambiya",
    "apps": 4,
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2935011",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Saviour Mcclintock Kagbetor",
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2827328",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Batuhan Yavuz",
@@ -340,7 +340,7 @@
   {
    "name": "Alieu Cham",
    "num": 30,
-   "pos": "OS",
+   "pos": "FV",
    "age": 20,
    "nat": "Gambiya",
    "apps": 16,
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2691040",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ömer Faruk Duymaz",
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1995834",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emrecan Uzunhan",
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "881671",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhlis Dağaşan",
@@ -430,7 +430,7 @@
   {
    "name": "Umut İslamoğlu",
    "num": 37,
-   "pos": "OS",
+   "pos": "DF",
    "age": 19,
    "nat": "Türkiye",
    "apps": 6,
@@ -440,7 +440,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2011866",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erdem Seçgin",
@@ -490,7 +490,7 @@
   {
    "name": "Ertuğrul Sandıkcı",
    "num": 31,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 0,
@@ -500,7 +500,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2085463",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

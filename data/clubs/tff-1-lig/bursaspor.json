@@ -40,7 +40,7 @@
   {
    "name": "Juergen Elitim",
    "num": 6,
-   "pos": "DF",
+   "pos": "OS",
    "age": 27,
    "nat": "Kolombiya",
    "apps": 14,
@@ -50,7 +50,7 @@
    "minutes": null,
    "class": 5,
    "tff": "2935065",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Halil Akbunar",
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 5,
    "tff": "2021493",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Soner Aydoğdu",
@@ -235,7 +235,7 @@
   {
    "name": "Taha Batuhan Yayıkcı",
    "num": 57,
-   "pos": "OS",
+   "pos": "DF",
    "age": 30,
    "nat": "Türkiye",
    "apps": 9,
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1027068",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Baran Başyiğit",
@@ -280,7 +280,7 @@
   {
    "name": "Barış Gök",
    "num": 93,
-   "pos": "FV",
+   "pos": "DF",
    "age": 33,
    "nat": "Türkiye",
    "apps": 14,
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "899713",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Hüseyin Maldar",

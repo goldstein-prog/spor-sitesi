@@ -55,7 +55,7 @@
   {
    "name": "Engin Poyraz Efe Yıldırım",
    "num": 9,
-   "pos": "DF",
+   "pos": "FV",
    "age": 21,
    "nat": "Türkiye",
    "apps": 15,
@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2038087",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Daniel Avramovski",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1499627",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Oğuzhan Matur",
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1977285",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mamady Diarra",
@@ -235,7 +235,7 @@
   {
    "name": "Ahmet Emin Engin",
    "num": 28,
-   "pos": "DF",
+   "pos": "FV",
    "age": 30,
    "nat": "Türkiye",
    "apps": 12,
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2293983",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Luis Mago",
@@ -280,7 +280,7 @@
   {
    "name": "David Osundina",
    "num": 13,
-   "pos": "OS",
+   "pos": "FV",
    "age": 22,
    "nat": "ABD",
    "apps": 9,
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2938717",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Selim Dilli",
@@ -325,7 +325,7 @@
   {
    "name": "Alihan Kazmaz",
    "num": 53,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 3,
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1747158",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yasin Uzunoğlu",
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1545119",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ibrahim Sissoko",
@@ -365,12 +365,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2936097",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ertuğrul İdris Furat",
    "num": 91,
-   "pos": "FV",
+   "pos": "OS",
    "age": 25,
    "nat": "Türkiye",
    "apps": 6,
@@ -380,12 +380,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1591623",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ozan Sol",
    "num": 48,
-   "pos": "OS",
+   "pos": "FV",
    "age": 33,
    "nat": "Türkiye",
    "apps": 2,
@@ -395,12 +395,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "884900",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Batuhan Yılmaz",
    "num": 33,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 1,
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1753865",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

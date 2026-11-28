@@ -50,7 +50,7 @@
    "minutes": null,
    "class": 4.5,
    "tff": "2071594",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Metehan Mert",
@@ -70,7 +70,7 @@
   {
    "name": "Jinho Jo",
    "num": 6,
-   "pos": "DF",
+   "pos": "OS",
    "age": 23,
    "nat": "Kore",
    "apps": 15,
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2372595",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Karahan Yasir Subaşı",
@@ -110,12 +110,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2292609",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Devran Bozardıç",
    "num": 46,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 2,
@@ -125,7 +125,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2779861",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mickaël Biron",
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2457569",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mücahit Albayrak",
@@ -310,7 +310,7 @@
   {
    "name": "Turgut Arda Görmüş",
    "num": 84,
-   "pos": "OS",
+   "pos": "DF",
    "age": 21,
    "nat": "Türkiye",
    "apps": 0,
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1780390",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bernardo Sousa",
@@ -365,12 +365,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2561900",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Karan Topdemir",
    "num": 18,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 1,
@@ -380,7 +380,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2074512",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

@@ -50,12 +50,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "901148",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Dorde Denic",
    "num": 8,
-   "pos": "DF",
+   "pos": "OS",
    "age": 30,
    "nat": "Sırbistan",
    "apps": 15,
@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2762227",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Zdravko Dimitrov",
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1784892",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kerim Alıcı",
@@ -325,7 +325,7 @@
   {
    "name": "Osman Yıldırım",
    "num": 45,
-   "pos": "OS",
+   "pos": "FV",
    "age": 25,
    "nat": "Türkiye",
    "apps": 10,
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1713651",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Enes Erol",
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1743666",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

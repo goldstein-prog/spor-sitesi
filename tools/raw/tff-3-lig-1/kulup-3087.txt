@@ -1,0 +1,25 @@
+Enes Kalyoncu|18|G|25|Türkiye|5|1|0||1566472
+Serkan Kaan Sarman|34|G|20|Türkiye|1|0|0||1829109
+Bünyamin Dalkılıç|17|D|20|Türkiye|13|6|1||1997060
+Umut Can Aslan|21|D|20|Türkiye|12|1|0||1930827
+Kubilay Türk Yılmaz|9|D|30|Türkiye|11|2|5||2269531
+Muhammed Rıdvan Özdemir|6|D|30|Türkiye|10|0|1||1022778
+Oğuzhan Sivrikaya|7|D|24|Türkiye|10|2|3||2552633
+Altuğ Tınaz|2|D|19|Türkiye|7|6|0||1944668
+Mehmet Emir Danış|8|D|21|Türkiye|5|5|0||1819566
+Ömer Efe Ecin|3|D|18|Türkiye|4|1|0||2144141
+Yusuf Yucer|49|M|19|Türkiye|13|3|0||2197891
+Cuma Menize|35|M|26|Türkiye|12|0|2||1458939
+İsmail Kayalı|87|M|28|Türkiye|12|0|0||1367345
+Gençer Cansev|66|M|37|Türkiye|11|0|1||707095
+Çağatay Furkan Kafkas|70|M|18|Türkiye|11|1|0||2038364
+Yusuf Can Karademir|38|M|18|Türkiye|9|3|1||2169509
+Metehan Kurt|20|M|19|Türkiye|7|6|0||1930128
+Muhammed Efe Küçük|41|M|19|Türkiye|5|1|0||1985680
+Güney Diyar Kılıççeken|11|M|20|Türkiye|4|4|0||1854554
+Osman Katipoğlu|10|M|20|Türkiye|1|1|0||2014770
+Halim Ayaz Yükseloğlu|27|M|20|Türkiye|0|0|0||1847560
+Esat Yusuf Narin|94|F|19|Türkiye|13|0|3||1947884
+Kuzey Biçer|52|F|18|Türkiye|4|4|0||2043131
+Efe Pekdemir|22|F|17|Türkiye|3|3|0||2199149
+Bora Alp Yüksel|77|F|18|Türkiye|0|0|0||2111443

@@ -160,7 +160,7 @@
   {
    "name": "Daniel Moreno Mosquera",
    "num": 27,
-   "pos": "OS",
+   "pos": "FV",
    "age": 31,
    "nat": "Kolombiya",
    "apps": 15,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 5,
    "tff": "2758601",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mamadi Camara",
@@ -250,7 +250,7 @@
   {
    "name": "Mert Göçkan",
    "num": 17,
-   "pos": "OS",
+   "pos": "DF",
    "age": 25,
    "nat": "Türkiye",
    "apps": 3,
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2058961",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Malik Kadir Hayvalı",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935171",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Joshua Brenet",
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 5,
    "tff": "2935114",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ensar Kemaloğlu",
@@ -410,7 +410,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2111541",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

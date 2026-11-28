@@ -1,0 +1,25 @@
+Berat Çelebi|1|G|29|Türkiye|12|1|0||1224346
+Furkan Yasin Çevik|33|G|24|Türkiye|2|0|0||1565746
+Mustafa Kırkıkoğlu|45|G|19|Türkiye|0|0|0||2102383
+Tolga Mert Aslan|16|D|26|Türkiye|13|0|1||1475605
+Mustafa Yorulmaz|5|D|24|Türkiye|12|0|0||1651464
+Osman Boz|6|D|27|Türkiye|12|0|0||1482200
+Muhammed Semih Kocatürk|23|D|21|Türkiye|12|0|1||2149339
+Melik Ahmet İpek|25|D|24|Türkiye|11|3|0||1809790
+Berat Can Sebat|2|D|23|Türkiye|10|7|0||1714098
+Emirhan Tavukçu|19|D|19|Türkiye|0|0|0||2003593
+Muhammed Eren Erdinç|4|D|18|Türkiye|0|0|0||2347012
+Halil İbrahim Kaya|11|M|25|Türkiye|11|3|0||1597529
+Berkcan Cengiz|9|M|24|Türkiye|9|5|1||1520104
+Mevlüt Han Ekelik|8|M|21|Türkiye|8|3|1||1674238
+Mehmet Ali Kılınç|22|M|20|Türkiye|7|7|0||1748415
+İlker Akar|41|M|22|Türkiye|6|1|0||1656899
+Emirhan Korkmaz|17|M|26|Türkiye|2|1|0||1442871
+Mustafa Arda Akkaş|28|M|19|Türkiye|0|0|0||2031581
+Mücahit Emre Sivri|26|F|23|Türkiye|13|10|1||1885322
+Hasan Türkyılmaz|97|F|28|Türkiye|13|3|8||1387065
+Kaan Erdoğan|99|F|27|Türkiye|11|4|2||1566352
+Mert Mehmet Çakmak|60|F|19|Türkiye|0|0|0||2011761
+Furkan Kılık|43|F|21|Türkiye|0|0|0||2826304
+Mehmet Umutlu|46|F|19|Türkiye|0|0|0||2273155
+Muhammet Gökmen Öztürk|27|F|21|Türkiye|0|0|0||1808908

@@ -1,0 +1,29 @@
+Kaan Ün|57|G|23|Türkiye|10|0|0||2075328
+Kaan Atakan|13|G|24|Türkiye|4|0|0||1531165
+Kıvanç Koral|16|G|22|Türkiye|0|0|0||1980128
+Tugay Yıldırım|8|D|31|Türkiye|14|1|1||1134379
+Kerem Yorulmaz|24|D|22|Türkiye|13|0|0||1750726
+Alişan Durmuş|7|D|24|Türkiye|11|2|0||1575680
+Oğuz Aksoy|4|D|30|Türkiye|9|0|1||1046805
+Bora Çuha|5|D|23|Türkiye|9|2|0||1576796
+Efe Can Baran|22|D|20|Türkiye|5|3|0||1871334
+Emir Aydın|3|D|22|Türkiye|3|3|0||1712574
+Doğanay Avcı|15|D|20|Türkiye|2|2|0||2024592
+Atalay Yıldırım|10|M|25|Türkiye|14|0|10||1568965
+Buğrahan Karslı|28|M|28|Türkiye|13|0|1||1291890
+Emre Oymak|19|M|25|Türkiye|13|4|1||1586514
+Hazarhan Karaca|77|M|27|Türkiye|12|0|1||1427151
+Mehmet Can Kocabaş|35|M|25|Türkiye|12|0|0||1542948
+Hakan Erçelik|20|M|26|Türkiye|10|2|1||1474052
+Enes Artun Azak|6|M|19|Türkiye|7|3|0||2774073
+Fatih Mert Çırtlık|14|M|24|Türkiye|6|3|0||1555430
+Ahmet Gökbayrak|23|M|27|Türkiye|6|5|1||1425361
+Hüseyin Afkan|18|M|29|Türkiye|5|4|1||1158549
+Burak Can Alakuş|70|M|25|Türkiye|4|4|0||1665192
+Doruk Çavuş|11|M|18|Türkiye|0|0|0||2141264
+Yusuf Ensar Kaya|91|F|18|Türkiye|10|6|1||2151793
+Enes İlhan|61|F|19|Türkiye|6|5|0||1975099
+Önder Selimoğlu|9|F|28|Türkiye|5|0|4||1342611
+Ömer Gücel|88|F|19|Türkiye|4|4|0||2131620
+Emir Can Aksu|94|F|21|Türkiye|3|3|0||2087009
+Emir Mustafa Vuruşaner|34|F|21|Türkiye|0|0|0||1747298
