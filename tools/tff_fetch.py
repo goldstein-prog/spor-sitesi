@@ -21,7 +21,10 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TFF = "https://www.tff.org/Default.aspx"
 SEASON_VALUE = "26"  # TFF sezon kodu: 26 = 2026-2027
 # lig id -> (TFF lig sayfası, maç raporundaki organizasyon adı parçası)
-LEAGUES = {"tff-1-lig": ("142", "1. Lig")}
+# lig id -> (TFF sayfası, organizasyon adı parçası, maç önbelleği klasörü: aynı sayfadaki gruplar paylaşır)
+LEAGUES = {"tff-1-lig": ("142", "1. Lig", "tff-1-lig"),
+           "tff-2-lig-beyaz": ("976&grupID=3541", "2. Lig", "tff-2-lig"),
+           "tff-2-lig-kirmizi": ("976&grupID=3542", "2. Lig", "tff-2-lig")}
 
 MONTHS = {"Ocak": 1, "Şubat": 2, "Mart": 3, "Nisan": 4, "Mayıs": 5, "Haziran": 6, "Temmuz": 7,
           "Ağustos": 8, "Eylül": 9, "Ekim": 10, "Kasım": 11, "Aralık": 12}
@@ -184,16 +187,23 @@ def do_fetch(league):
     page = league_page(league)
     table = parse_table(page)
     ids = sorted(set(re.findall(r"pageI[dD]=29&(?:amp;)?mac[Ii][dD]=(\d+)", page)), key=int)
-    matches, mp = cache(league, "matches.json", {})
-    todo = [mid for mid in ids if mid not in matches]
+    matches, mp = cache(LEAGUES[league][2], "matches.json", {})
+    today = datetime.date.today().isoformat()
+    checked = matches.pop("_bugun_oynanmamis", {})  # bugün kontrol edilip oynanmamış çıkan maçlar
+    if checked.get("tarih") != today:
+        checked = {"tarih": today, "ids": []}
+    todo = [mid for mid in ids if mid not in matches and mid not in checked["ids"]]
     with concurrent.futures.ThreadPoolExecutor(6) as ex:
         for i, (mid, m) in enumerate(zip(todo, ex.map(lambda x: parse_match(get(f"{TFF}?pageID=29&macId={x}")), todo))):
             if m["played"] and m["teams"][0]["xi"]:
                 matches[mid] = m
+            else:
+                checked["ids"].append(mid)
             if i % 25 == 0:
                 json.dump(matches, open(mp, "w", encoding="utf-8"), ensure_ascii=False)
-    matches = {k: v for k, v in matches.items() if LEAGUES[league][1] in v["org"]}
-    json.dump(matches, open(mp, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({**matches, "_bugun_oynanmamis": checked}, open(mp, "w", encoding="utf-8"), ensure_ascii=False)
+    mine = {r["kulup"] for r in table}
+    matches = {k: v for k, v in matches.items() if LEAGUES[league][1] in v["org"] and v["teams"][0]["kulup"] in mine}
     print(f"{league}: {len(matches)} oynanmış maç")
 
     clubs = {}
@@ -342,5 +352,7 @@ if __name__ == "__main__":
         do_espn(lg)
     elif cmd == "standings":
         sys.path.insert(0, os.path.dirname(__file__))
-        from tff_1_lig import META
-        do_standings(lg, {k: v[1] for k, v in META.items()})
+        import importlib
+        mod = importlib.import_module({"tff-1-lig": "tff_1_lig"}.get(lg, "tff_2_lig"))
+        meta = getattr(mod, "META", None) or getattr(mod, "GROUPS")[lg]
+        do_standings(lg, {k: v[1] for k, v in meta.items()})

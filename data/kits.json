@@ -729,5 +729,50 @@
   "#e30613",
   "#ffffff",
   "duz"
+ ],
+ "sakaryaspor": [
+  "#00843d",
+  "#111111",
+  "cizgili"
+ ],
+ "ankaragucu": [
+  "#ffd200",
+  "#1b2a5c",
+  "duz"
+ ],
+ "hatayspor": [
+  "#7a1f2b",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-demirspor": [
+  "#1b2a5c",
+  "#6cace4",
+  "cizgili"
+ ],
+ "elazigspor": [
+  "#7a1f2b",
+  "#ffffff",
+  "duz"
+ ],
+ "sanliurfaspor": [
+  "#0a7a3c",
+  "#ffd200",
+  "duz"
+ ],
+ "52-orduspor": [
+  "#7a1f2b",
+  "#2b6cb0",
+  "duz"
+ ],
+ "erzincanspor": [
+  "#d71920",
+  "#111111",
+  "duz"
+ ],
+ "1461-trabzon-fk": [
+  "#7a1f2b",
+  "#6cace4",
+  "duz"
  ]
 }

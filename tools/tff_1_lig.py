@@ -91,9 +91,12 @@ CLASSES = {
 }
 
 
-def run():
-    raw = os.path.join(ROOT, "tools", "raw", LEAGUE)
-    matches = json.load(open(os.path.join(raw, "matches.json"), encoding="utf-8"))
+def run(league=LEAGUE, meta=META, classes=CLASSES, names=NAMES, label="Trendyol 1. Lig", default=DEFAULT, youth=YOUTH):
+    """Ortak TFF içe aktarma (diğer TFF ligleri de bunu kullanır)."""
+    from tff_fetch import LEAGUES
+    raw = os.path.join(ROOT, "tools", "raw", league)
+    mraw = os.path.join(ROOT, "tools", "raw", LEAGUES[league][2])
+    matches = {k: v for k, v in json.load(open(os.path.join(mraw, "matches.json"), encoding="utf-8")).items() if not k.startswith("_")}
     espn = json.load(open(os.path.join(raw, "espn.json"), encoding="utf-8"))
     # mevki sırasıyla yazılmış ilk 11'ler (kaleciden sonra forma numarasına göre sıralı olanlar hariç)
     slots = collections.defaultdict(list)
@@ -107,10 +110,10 @@ def run():
     for m in matches.values():
         if m.get("stadium") and m["teams"][0]["kulup"]:
             stad[m["teams"][0]["kulup"]][m["stadium"]] += 1
-    out = os.path.join(ROOT, "data", "clubs", LEAGUE)
+    out = os.path.join(ROOT, "data", "clubs", league)
     os.makedirs(out, exist_ok=True)
     today = datetime.date.today().isoformat()
-    for kid, (slug, name, city) in META.items():
+    for kid, (slug, name, city) in meta.items():
         path = os.path.join(out, f"{slug}.json")
         old = {}
         if os.path.exists(path):
@@ -136,15 +139,15 @@ def run():
                     nat = EN_NAT.get(e["nat"], e["nat"])
                 if nat != "Türkiye" and e.get("name"):
                     n = e["name"]
-            n = NAMES.get(n, n)
+            n = names.get(n, n)
             prev = old.get(tid, {})
-            cls = CLASSES.get(slug, {}).get(n, prev.get("class", YOUTH if age <= 19 else DEFAULT))
+            cls = classes.get(slug, {}).get(n, prev.get("class", youth if age <= 19 else default))
             players.append({"name": prev.get("name", n), "num": num(no), "pos": P[pos], "age": age, "nat": nat,
                             "apps": num(apps), "sub": num(sub), "goals": num(g) if pos != "G" else None,
                             "assists": None, "minutes": None, "class": cls, "tff": tid, "pos_src": src})
         st = tr_title(stad[kid].most_common(1)[0][0].rstrip(" -"), True) if stad[kid] else ""
         club = {"slug": slug, "name": name, "city": city, "stadium": st,
-                "source": "TFF maç raporları (Trendyol 1. Lig): maç, yedek, gol; TFF asist kaydetmez",
+                "source": f"TFF maç raporları ({label}): maç, yedek, gol; TFF asist kaydetmez",
                 "no_assists": True, "updated": today, "players": players}
         json.dump(club, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         src = collections.Counter(p["pos_src"] for p in players)

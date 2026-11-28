@@ -103,5 +103,33 @@
    "el": 6,
    "rel": 4
   }
+ },
+ {
+  "id": "tff-2-lig-beyaz",
+  "name": "Nesine 2. Lig Beyaz Grup",
+  "short": "2. Lig Beyaz",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.2,
+  "tier": 3,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  }
+ },
+ {
+  "id": "tff-2-lig-kirmizi",
+  "name": "Nesine 2. Lig Kırmızı Grup",
+  "short": "2. Lig Kırmızı",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.2,
+  "tier": 3,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  }
  }
 ]
