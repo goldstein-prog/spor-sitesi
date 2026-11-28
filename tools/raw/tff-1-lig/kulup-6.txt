@@ -1,0 +1,26 @@
+Mehmet Erdoğan|1|G|22|Türkiye|11|0|0||1750532
+Emre Satılmış|18|G|30|Türkiye|4|0|0||1055579
+Abdullah Çelik|4|D|29|Türkiye|14|2|0||1847866
+Wellington Ferreira Nascimento|3|D|31|Brezilya|14|0|0||2017809
+Berkan Mahmut Keskin|12|D|24|Türkiye|13|2|0||1594454
+Süleyman Luş|33|D|25|Türkiye|10|2|1||1513838
+Erkam Develi|6|D|27|Türkiye|10|3|0||1152129
+Oğuzcan Çalışkan|5|D|24|Türkiye|7|1|2||1566428
+Yunus Bahadır|2|D|24|Türkiye|4|0|0||2419654
+Yunus Emre Metin|15|D|23|Türkiye|0|0|0||1671322
+Odise Roshi|7|M|35|Arnavutluk|15|1|1||2294079
+İshak Karaoğul|8|M|24|Türkiye|14|1|2||2619875
+Alcidio Davide Edmundo Raice|20|M|21|Mozambik|13|8|1||2935392
+İbrahim Akdağ|14|M|35|Türkiye|12|0|4||719965
+Halil Can Ayan|22|M|24|Türkiye|12|8|2||1586755
+Jefferson Nogueira Junior|10|M|32|Brezilya|11|7|0||2066441
+Enes Yılmaz|19|M|21|Türkiye|8|8|1||2885241
+Tuncer Duhan Aksu|37|M|29|Türkiye|7|2|0||1118562
+Oğuzhan Ayaydın|16|M|25|Türkiye|6|6|0||1657776
+Recep Berat Taşbakır|17|M|23|Türkiye|0|0|0||1607605
+Okwuchukwu Francis Ezeh|21|F|29|NGR|14|2|3||2217530
+Moryke Fofana|77|F|35|Fildişi Sahili|13|9|0||1969934
+Mame Biram Diouf|55|F|38|Senegal|13|1|8||2292566
+Herculano Bucancil Nabian|45|F|22|Portekiz|10|10|0||2935164
+Ömer Faruk Demirel|9|F|23|Türkiye|2|0|1||1696259
+Marega Pape Cheikhou|11|F|20|Senegal|0|0|0||2935270

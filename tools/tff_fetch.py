@@ -50,7 +50,8 @@ NAT = {"TC": "Türkiye", "POL": "Polonya", "ITA": "İtalya", "FRA": "Fransa", "G
        "KSA": "Suudi Arabistan", "QAT": "Katar", "UAE": "BAE", "IDN": "Endonezya", "PHI": "Filipinler",
        "LUX": "Lüksemburg", "MLT": "Malta", "AND": "Andorra", "FRO": "Faroe Adaları", "GLP": "Guadeloupe",
        "MTQ": "Martinik", "GUF": "Fransız Guyanası", "NZL": "Yeni Zelanda", "AFG": "Afganistan", "TJK": "Tacikistan",
-       "KKTC": "KKTC"}
+       "KKTC": "KKTC", "GBR": "Birleşik Krallık", "MAK": "Kuzey Makedonya", "NGR": "Nijerya",
+       "RKS": "Kosova", "ROM": "Romanya", "SLO": "Slovenya", "PRK": "Kore"}
 
 
 def get(url, data=None, tries=4):
@@ -255,6 +256,62 @@ def do_fetch(league):
         print("bilinmeyen uyruk kodları:", unknown)
 
 
+ESPN_SEARCH = "https://site.web.api.espn.com/apis/search/v2?limit=5&type=player&query="
+ESPN_ATHLETE = "https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes/"
+
+
+def espn_json(url):
+    r = subprocess.run(["curl", "-sL", "-m", "30", "--fail", url], capture_output=True)
+    try:
+        return json.loads(r.stdout) if r.returncode == 0 else {}
+    except ValueError:
+        return {}
+
+
+def espn_match(name, dob):
+    """TFF adı + doğum tarihi -> ESPN kaydı (sadece doğum tarihi birebir tutarsa)."""
+    w = name.split()
+    tries = [name] + ([f"{w[0]} {w[-1]}"] if len(w) > 2 else []) + ([" ".join(w[:2])] if len(w) > 2 else [])
+    seen = set()
+    for q in tries:
+        j = espn_json(ESPN_SEARCH + urllib.parse.quote(q))
+        for r in j.get("results", []):
+            if r.get("type") != "player":
+                continue
+            for c in r.get("contents", []):
+                aid = c.get("uid", "").split("a:")[-1]
+                if not aid or aid in seen:
+                    continue
+                seen.add(aid)
+                a = espn_json(ESPN_ATHLETE + aid).get("athlete", {})
+                d = (a.get("displayDOB") or "").split("/")
+                if len(d) == 3 and f"{int(d[2]):04d}-{int(d[1]):02d}-{int(d[0]):02d}" == dob:
+                    return {"id": aid, "name": a.get("displayName"), "pos": (a.get("position") or {}).get("abbreviation", ""),
+                            "nat": a.get("citizenship", "")}
+    return None
+
+
+def do_espn(league):
+    """Saha oyuncularının mevki ve uyruğunu ESPN'den doğum tarihi eşleşmesiyle doğrular -> espn.json"""
+    people = json.load(open(os.path.join(raw_dir(league), "players.json"), encoding="utf-8"))
+    names = {}
+    for f in os.listdir(raw_dir(league)):
+        if f.startswith("kulup-"):
+            for l in open(os.path.join(raw_dir(league), f), encoding="utf-8"):
+                x = l.rstrip("\n").split("|")
+                if len(x) >= 10:
+                    names[x[9]] = x[0]
+    found, fp = cache(league, "espn.json", {})
+    todo = [k for k in names if k not in found and people.get(k, {}).get("dob")]
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        for i, (k, r) in enumerate(zip(todo, ex.map(lambda k: espn_match(names[k], people[k]["dob"]), todo))):
+            found[k] = r
+            if i % 25 == 0:
+                json.dump(found, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(found, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(f"{league}: ESPN eşleşmesi {sum(1 for v in found.values() if v)}/{len(found)}")
+
+
 def position(p):
     if p["slots"]:
         if p["slots"].count(0) * 2 >= len(p["slots"]):
@@ -281,6 +338,8 @@ if __name__ == "__main__":
     cmd, lg = sys.argv[1], sys.argv[2]
     if cmd == "fetch":
         do_fetch(lg)
+    elif cmd == "espn":
+        do_espn(lg)
     elif cmd == "standings":
         sys.path.insert(0, os.path.dirname(__file__))
         from tff_1_lig import META

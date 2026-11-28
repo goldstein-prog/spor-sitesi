@@ -12,3 +12,8 @@ Ham kadro dosyaları ESPN API'den `tools/espn_fetch.py fetch` ile alınır (Ad|N
 Eksik kulüp yok. Yeni lig açmak kullanıcı onayı gerektirir (bkz. data/expansion_queue.json).
 
 Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.
+
+## Türkiye alt ligleri
+- **Trendyol 1. Lig**: 28 Kasım 2026'da yayınlandı (20/20 kulüp, 561 oyuncu). 111 oyuncunun mevkisi doğrulanamadı (`pos_src: tahmin`, orta saha varsayıldı); en çok Pendikspor, İstanbulspor ve Manisa FK'da.
+- Puan durumu bölgeleri (2 direkt yükselme, 3-6 play-off, son 4 düşme) 2025-26 düzenine göre; 2026-27 statüsü doğrulanmalı.
+- Sıradaki: Nesine 2. Lig (Beyaz ve Kırmızı grup), sonra Nesine 3. Lig grupları.
