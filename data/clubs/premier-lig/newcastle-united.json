@@ -4,8 +4,21 @@
  "city": "Newcastle",
  "stadium": "St James' Park",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
+  {
+   "name": "Mark Gillespie",
+   "num": 29,
+   "pos": "KL",
+   "age": 34,
+   "nat": "İngiltere",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.5
+  },
   {
    "name": "Nick Pope",
    "num": 1,
@@ -46,32 +59,6 @@
    "class": 5.5
   },
   {
-   "name": "Mark Gillespie",
-   "num": 29,
-   "pos": "KL",
-   "age": 34,
-   "nat": "İngiltere",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Tino Livramento",
-   "num": 2,
-   "pos": "DF",
-   "age": 24,
-   "nat": "İngiltere",
-   "apps": 3,
-   "sub": 3,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Lewis Hall",
    "num": 3,
    "pos": "DF",
@@ -81,19 +68,6 @@
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
-   "name": "Sven Botman",
-   "num": 4,
-   "pos": "DF",
-   "age": 26,
-   "nat": "Hollanda",
-   "apps": 8,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
    "minutes": null,
    "class": 7.0
   },
@@ -111,19 +85,6 @@
    "class": 4.5
   },
   {
-   "name": "Malick Thiaw",
-   "num": 12,
-   "pos": "DF",
-   "age": 25,
-   "nat": "Almanya",
-   "apps": 10,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Dan Burn",
    "num": 33,
    "pos": "DF",
@@ -135,6 +96,45 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
+  },
+  {
+   "name": "Sven Botman",
+   "num": 4,
+   "pos": "DF",
+   "age": 26,
+   "nat": "Hollanda",
+   "apps": 8,
+   "sub": 1,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Tino Livramento",
+   "num": 2,
+   "pos": "DF",
+   "age": 24,
+   "nat": "İngiltere",
+   "apps": 3,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Malick Thiaw",
+   "num": 12,
+   "pos": "DF",
+   "age": 25,
+   "nat": "Almanya",
+   "apps": 10,
+   "sub": 1,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
   },
   {
    "name": "Amar Dedic",
@@ -163,17 +163,17 @@
    "class": 5.5
   },
   {
-   "name": "Nico González",
-   "num": 6,
+   "name": "Jacob Murphy",
+   "num": 23,
    "pos": "OS",
-   "age": 24,
-   "nat": "İspanya",
-   "apps": 8,
-   "sub": 0,
-   "goals": 0,
+   "age": 31,
+   "nat": "İngiltere",
+   "apps": 10,
+   "sub": 4,
+   "goals": 1,
    "assists": 1,
    "minutes": null,
-   "class": 7.0
+   "class": 5.5
   },
   {
    "name": "Joelinton",
@@ -189,19 +189,6 @@
    "class": 6.5
   },
   {
-   "name": "Aladji Bamba",
-   "num": 8,
-   "pos": "OS",
-   "age": 20,
-   "nat": "Fransa",
-   "apps": 3,
-   "sub": 3,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
    "name": "Harvey Barnes",
    "num": 11,
    "pos": "OS",
@@ -213,32 +200,6 @@
    "assists": 2,
    "minutes": null,
    "class": 6.5
-  },
-  {
-   "name": "Sean Steur",
-   "num": 14,
-   "pos": "OS",
-   "age": 18,
-   "nat": "Hollanda",
-   "apps": 9,
-   "sub": 5,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Jacob Murphy",
-   "num": 23,
-   "pos": "OS",
-   "age": 31,
-   "nat": "İngiltere",
-   "apps": 10,
-   "sub": 4,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Joe Willock",
@@ -267,6 +228,19 @@
    "class": 6.0
   },
   {
+   "name": "Nico González",
+   "num": 6,
+   "pos": "OS",
+   "age": 24,
+   "nat": "İspanya",
+   "apps": 8,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Lewis Miley",
    "num": 67,
    "pos": "OS",
@@ -278,6 +252,32 @@
    "assists": 0,
    "minutes": null,
    "class": 7.0
+  },
+  {
+   "name": "Sean Steur",
+   "num": 14,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Hollanda",
+   "apps": 9,
+   "sub": 5,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Aladji Bamba",
+   "num": 8,
+   "pos": "OS",
+   "age": 20,
+   "nat": "Fransa",
+   "apps": 3,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
   },
   {
    "name": "Mason Miley",
@@ -306,6 +306,19 @@
    "class": 6.5
   },
   {
+   "name": "Anthony Elanga",
+   "num": 19,
+   "pos": "FV",
+   "age": 24,
+   "nat": "İsveç",
+   "apps": 7,
+   "sub": 3,
+   "goals": 2,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "William Osula",
    "num": 10,
    "pos": "FV",
@@ -332,19 +345,6 @@
    "class": 6.0
   },
   {
-   "name": "Anthony Elanga",
-   "num": 19,
-   "pos": "FV",
-   "age": 24,
-   "nat": "İsveç",
-   "apps": 7,
-   "sub": 3,
-   "goals": 2,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Matias Fernandez-Pardo",
    "num": 20,
    "pos": "FV",
@@ -358,11 +358,11 @@
    "class": 6.0
   },
   {
-   "name": "Kyran Thompson",
-   "num": 44,
+   "name": "Vakho Salia",
+   "num": 49,
    "pos": "FV",
-   "age": 17,
-   "nat": "İngiltere",
+   "age": 19,
+   "nat": "Gürcistan",
    "apps": 0,
    "sub": 0,
    "goals": 0,
@@ -371,11 +371,11 @@
    "class": 4.5
   },
   {
-   "name": "Vakho Salia",
-   "num": 49,
+   "name": "Kyran Thompson",
+   "num": 44,
    "pos": "FV",
-   "age": 19,
-   "nat": "Gürcistan",
+   "age": 17,
+   "nat": "İngiltere",
    "apps": 0,
    "sub": 0,
    "goals": 0,

@@ -4,20 +4,20 @@
  "city": "Manchester",
  "stadium": "Etihad Stadium",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
-   "name": "Gianluigi Donnarumma",
-   "num": 1,
+   "name": "Gerónimo Rulli",
+   "num": 28,
    "pos": "KL",
-   "age": 27,
-   "nat": "İtalya",
-   "apps": 11,
+   "age": 34,
+   "nat": "Arjantin",
+   "apps": 0,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 8.0
+   "class": 5.0
   },
   {
    "name": "Marcus Bettinelli",
@@ -33,17 +33,17 @@
    "class": 5.5
   },
   {
-   "name": "Gerónimo Rulli",
-   "num": 28,
+   "name": "Gianluigi Donnarumma",
+   "num": 1,
    "pos": "KL",
-   "age": 34,
-   "nat": "Arjantin",
-   "apps": 0,
+   "age": 27,
+   "nat": "İtalya",
+   "apps": 11,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 5.0
+   "class": 8.0
   },
   {
    "name": "Max-Edgar Chabot",
@@ -98,19 +98,6 @@
    "class": 7.0
   },
   {
-   "name": "Vitor Reis",
-   "num": 22,
-   "pos": "DF",
-   "age": 20,
-   "nat": "Brezilya",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Josko Gvardiol",
    "num": 24,
    "pos": "DF",
@@ -124,6 +111,19 @@
    "class": 8.0
   },
   {
+   "name": "Rico Lewis",
+   "num": 82,
+   "pos": "DF",
+   "age": 22,
+   "nat": "İngiltere",
+   "apps": 2,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Nico O'Reilly",
    "num": 33,
    "pos": "DF",
@@ -135,6 +135,19 @@
    "assists": 0,
    "minutes": null,
    "class": 7.5
+  },
+  {
+   "name": "Vitor Reis",
+   "num": 22,
+   "pos": "DF",
+   "age": 20,
+   "nat": "Brezilya",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Abdukodir Khusanov",
@@ -163,15 +176,15 @@
    "class": 4.5
   },
   {
-   "name": "Rico Lewis",
-   "num": 82,
-   "pos": "DF",
-   "age": 22,
-   "nat": "İngiltere",
-   "apps": 2,
-   "sub": 1,
+   "name": "Mateo Kovacic",
+   "num": 8,
+   "pos": "OS",
+   "age": 32,
+   "nat": "Hırvatistan",
+   "apps": 3,
+   "sub": 2,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
    "class": 6.5
   },
@@ -189,30 +202,17 @@
    "class": 8.0
   },
   {
-   "name": "Mateo Kovacic",
-   "num": 8,
+   "name": "Phil Foden",
+   "num": 47,
    "pos": "OS",
-   "age": 32,
-   "nat": "Hırvatistan",
-   "apps": 3,
-   "sub": 2,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Rayan Cherki",
-   "num": 10,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Fransa",
-   "apps": 10,
-   "sub": 3,
-   "goals": 5,
+   "age": 26,
+   "nat": "İngiltere",
+   "apps": 9,
+   "sub": 4,
+   "goals": 1,
    "assists": 2,
    "minutes": null,
-   "class": 8.5
+   "class": 8.0
   },
   {
    "name": "Enzo Fernández",
@@ -224,6 +224,19 @@
    "sub": 2,
    "goals": 1,
    "assists": 0,
+   "minutes": null,
+   "class": 8.5
+  },
+  {
+   "name": "Rayan Cherki",
+   "num": 10,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Fransa",
+   "apps": 10,
+   "sub": 3,
+   "goals": 5,
+   "assists": 2,
    "minutes": null,
    "class": 8.5
   },
@@ -254,19 +267,6 @@
    "class": 7.0
   },
   {
-   "name": "Phil Foden",
-   "num": 47,
-   "pos": "OS",
-   "age": 26,
-   "nat": "İngiltere",
-   "apps": 9,
-   "sub": 4,
-   "goals": 1,
-   "assists": 2,
-   "minutes": null,
-   "class": 8.0
-  },
-  {
    "name": "Floyd Samba",
    "num": 75,
    "pos": "OS",
@@ -278,6 +278,19 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
+  },
+  {
+   "name": "Erling Haaland",
+   "num": 9,
+   "pos": "FV",
+   "age": 26,
+   "nat": "Norveç",
+   "apps": 11,
+   "sub": 0,
+   "goals": 9,
+   "assists": 0,
+   "minutes": null,
+   "class": 9.5
   },
   {
    "name": "Iliman Ndiaye",
@@ -293,17 +306,17 @@
    "class": 7.0
   },
   {
-   "name": "Erling Haaland",
-   "num": 9,
+   "name": "Antoine Semenyo",
+   "num": 42,
    "pos": "FV",
    "age": 26,
-   "nat": "Norveç",
-   "apps": 11,
-   "sub": 0,
-   "goals": 9,
-   "assists": 0,
+   "nat": "Gana",
+   "apps": 7,
+   "sub": 1,
+   "goals": 2,
+   "assists": 3,
    "minutes": null,
-   "class": 9.5
+   "class": 7.5
   },
   {
    "name": "Jérémy Doku",
@@ -330,19 +343,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
-  },
-  {
-   "name": "Antoine Semenyo",
-   "num": 42,
-   "pos": "FV",
-   "age": 26,
-   "nat": "Gana",
-   "apps": 7,
-   "sub": 1,
-   "goals": 2,
-   "assists": 3,
-   "minutes": null,
-   "class": 7.5
   },
   {
    "name": "Ryan McAidoo",

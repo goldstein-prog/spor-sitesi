@@ -4,7 +4,7 @@
  "city": "Elche",
  "stadium": "Martínez Valero",
  "source": "ESPN kadro istatistikleri (La Liga)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
    "name": "Matías Dituro",
@@ -33,28 +33,28 @@
    "class": 5.0
   },
   {
-   "name": "Buba Sangaré",
-   "num": 2,
+   "name": "Pedro Bigas",
+   "num": 6,
    "pos": "DF",
-   "age": 19,
+   "age": 36,
    "nat": "İspanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
+   "apps": 6,
+   "sub": 4,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 4.0
   },
   {
-   "name": "Roy Revivo",
-   "num": 3,
+   "name": "Víctor Chust",
+   "num": 23,
    "pos": "DF",
-   "age": 23,
-   "nat": "İsrail",
-   "apps": 10,
-   "sub": 1,
-   "goals": 1,
-   "assists": 2,
+   "age": 26,
+   "nat": "İspanya",
+   "apps": 13,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
    "minutes": null,
    "class": 6.0
   },
@@ -70,19 +70,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Pedro Bigas",
-   "num": 6,
-   "pos": "DF",
-   "age": 36,
-   "nat": "İspanya",
-   "apps": 6,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
   },
   {
    "name": "Kevin Lomónaco",
@@ -111,15 +98,28 @@
    "class": 5.0
   },
   {
-   "name": "Víctor Chust",
-   "num": 23,
+   "name": "Roy Revivo",
+   "num": 3,
    "pos": "DF",
-   "age": 26,
+   "age": 23,
+   "nat": "İsrail",
+   "apps": 10,
+   "sub": 1,
+   "goals": 1,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
+   "name": "Buba Sangaré",
+   "num": 2,
+   "pos": "DF",
+   "age": 19,
    "nat": "İspanya",
-   "apps": 13,
+   "apps": 11,
    "sub": 0,
-   "goals": 0,
-   "assists": 1,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
    "class": 6.0
   },
@@ -137,69 +137,17 @@
    "class": 5.5
   },
   {
-   "name": "Federico Redondo",
-   "num": 5,
+   "name": "Thomas Lemar",
+   "num": 18,
    "pos": "OS",
-   "age": 23,
-   "nat": "Arjantin",
-   "apps": 10,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Marc Aguado",
-   "num": 8,
-   "pos": "OS",
-   "age": 26,
-   "nat": "İspanya",
-   "apps": 6,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Facundo Buonanotte",
-   "num": 10,
-   "pos": "OS",
-   "age": 21,
-   "nat": "Arjantin",
-   "apps": 8,
-   "sub": 5,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Gonzalo Villar",
-   "num": 12,
-   "pos": "OS",
-   "age": 28,
-   "nat": "İspanya",
-   "apps": 12,
-   "sub": 0,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Martim Neto",
-   "num": 16,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Portekiz",
+   "age": 31,
+   "nat": "Fransa",
    "apps": 9,
-   "sub": 6,
-   "goals": 0,
+   "sub": 4,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 5.0
   },
   {
    "name": "Josan",
@@ -215,17 +163,69 @@
    "class": 5.0
   },
   {
-   "name": "Thomas Lemar",
-   "num": 18,
+   "name": "Gonzalo Villar",
+   "num": 12,
    "pos": "OS",
-   "age": 31,
-   "nat": "Fransa",
-   "apps": 9,
-   "sub": 4,
+   "age": 28,
+   "nat": "İspanya",
+   "apps": 12,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Marc Aguado",
+   "num": 8,
+   "pos": "OS",
+   "age": 26,
+   "nat": "İspanya",
+   "apps": 6,
+   "sub": 0,
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 5.0
+   "class": 6.0
+  },
+  {
+   "name": "Federico Redondo",
+   "num": 5,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Arjantin",
+   "apps": 10,
+   "sub": 1,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Facundo Buonanotte",
+   "num": 10,
+   "pos": "OS",
+   "age": 21,
+   "nat": "Arjantin",
+   "apps": 8,
+   "sub": 5,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Martim Neto",
+   "num": 16,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Portekiz",
+   "apps": 9,
+   "sub": 6,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
   },
   {
    "name": "Javier Morcillo",
@@ -241,19 +241,6 @@
    "class": 5.5
   },
   {
-   "name": "Yago Alonso",
-   "num": 7,
-   "pos": "FV",
-   "age": 23,
-   "nat": "İspanya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Ezequiel Ponce",
    "num": 9,
    "pos": "FV",
@@ -265,32 +252,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Germán Valera",
-   "num": 11,
-   "pos": "FV",
-   "age": 24,
-   "nat": "İspanya",
-   "apps": 13,
-   "sub": 0,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Fer Niño",
-   "num": 14,
-   "pos": "FV",
-   "age": 26,
-   "nat": "İspanya",
-   "apps": 13,
-   "sub": 2,
-   "goals": 6,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
   },
   {
    "name": "Grady Diangana",
@@ -319,6 +280,32 @@
    "class": 5.5
   },
   {
+   "name": "Germán Valera",
+   "num": 11,
+   "pos": "FV",
+   "age": 24,
+   "nat": "İspanya",
+   "apps": 13,
+   "sub": 0,
+   "goals": 2,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
+   "name": "Fer Niño",
+   "num": 14,
+   "pos": "FV",
+   "age": 26,
+   "nat": "İspanya",
+   "apps": 13,
+   "sub": 2,
+   "goals": 6,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
    "name": "Lucas Cepeda",
    "num": 21,
    "pos": "FV",
@@ -332,6 +319,19 @@
    "class": 6.0
   },
   {
+   "name": "Yago Alonso",
+   "num": 7,
+   "pos": "FV",
+   "age": 23,
+   "nat": "İspanya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
    "name": "Abiel Osorio",
    "num": 24,
    "pos": "FV",
@@ -340,19 +340,6 @@
    "apps": 10,
    "sub": 7,
    "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Ali Houary",
-   "num": 29,
-   "pos": "FV",
-   "age": 21,
-   "nat": "Fas",
-   "apps": 4,
-   "sub": 0,
-   "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 5.5
@@ -369,6 +356,19 @@
    "assists": null,
    "minutes": null,
    "class": 5.0
+  },
+  {
+   "name": "Ali Houary",
+   "num": 29,
+   "pos": "FV",
+   "age": 21,
+   "nat": "Fas",
+   "apps": 4,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
   }
  ]
 }

@@ -4,7 +4,7 @@
  "city": "Augsburg",
  "stadium": "WWK Arena",
  "source": "ESPN kadro istatistikleri (Bundesliga)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
    "name": "Finn Dahmen",
@@ -46,17 +46,30 @@
    "class": 4.5
   },
   {
-   "name": "Calvin Brackelmann",
-   "num": 2,
+   "name": "Jeffrey Gouweleeuw",
+   "num": 6,
    "pos": "DF",
-   "age": 27,
-   "nat": "Almanya",
-   "apps": 7,
-   "sub": 0,
-   "goals": 1,
+   "age": 35,
+   "nat": "Hollanda",
+   "apps": 8,
+   "sub": 6,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5.5
+   "class": 4.5
+  },
+  {
+   "name": "Marius Wolf",
+   "num": 27,
+   "pos": "DF",
+   "age": 31,
+   "nat": "Almanya",
+   "apps": 8,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
   },
   {
    "name": "Chrislain Matsima",
@@ -72,19 +85,6 @@
    "class": 6.0
   },
   {
-   "name": "Jeffrey Gouweleeuw",
-   "num": 6,
-   "pos": "DF",
-   "age": 35,
-   "nat": "Hollanda",
-   "apps": 8,
-   "sub": 6,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
    "name": "Seol Young-Woo",
    "num": 7,
    "pos": "DF",
@@ -98,30 +98,17 @@
    "class": 6.0
   },
   {
-   "name": "Hennes Behrens",
-   "num": 16,
+   "name": "Calvin Brackelmann",
+   "num": 2,
    "pos": "DF",
-   "age": 21,
+   "age": 27,
    "nat": "Almanya",
-   "apps": 10,
+   "apps": 7,
    "sub": 0,
-   "goals": 0,
-   "assists": 2,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Marius Wolf",
-   "num": 27,
-   "pos": "DF",
-   "age": 31,
-   "nat": "Almanya",
-   "apps": 8,
-   "sub": 1,
-   "goals": 0,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 5.0
+   "class": 5.5
   },
   {
    "name": "Juma Bah",
@@ -150,80 +137,15 @@
    "class": 5.5
   },
   {
-   "name": "Han-Noah Massengo",
-   "num": 4,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Fransa",
-   "apps": 9,
-   "sub": 0,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Klaus Suso",
-   "num": 8,
-   "pos": "OS",
-   "age": 21,
-   "nat": "Almanya",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Mert Kömür",
-   "num": 10,
-   "pos": "OS",
+   "name": "Hennes Behrens",
+   "num": 16,
+   "pos": "DF",
    "age": 21,
    "nat": "Almanya",
    "apps": 10,
-   "sub": 9,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Yannik Keitel",
-   "num": 14,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Almanya",
-   "apps": 6,
-   "sub": 3,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Tim Breithaupt",
-   "num": 18,
-   "pos": "OS",
-   "age": 24,
-   "nat": "Almanya",
-   "apps": 0,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Robin Fellhauer",
-   "num": 19,
-   "pos": "OS",
-   "age": 28,
-   "nat": "Almanya",
-   "apps": 10,
-   "sub": 1,
-   "goals": 3,
-   "assists": 0,
+   "assists": 2,
    "minutes": null,
    "class": 5.5
   },
@@ -239,6 +161,71 @@
    "assists": 1,
    "minutes": null,
    "class": 6.0
+  },
+  {
+   "name": "Yannik Keitel",
+   "num": 14,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Almanya",
+   "apps": 6,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Han-Noah Massengo",
+   "num": 4,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Fransa",
+   "apps": 9,
+   "sub": 0,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
+   "name": "Robin Fellhauer",
+   "num": 19,
+   "pos": "OS",
+   "age": 28,
+   "nat": "Almanya",
+   "apps": 10,
+   "sub": 1,
+   "goals": 3,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Fabian Rieder",
+   "num": 32,
+   "pos": "OS",
+   "age": 24,
+   "nat": "İsviçre",
+   "apps": 10,
+   "sub": 0,
+   "goals": 2,
+   "assists": 5,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Tim Breithaupt",
+   "num": 18,
+   "pos": "OS",
+   "age": 24,
+   "nat": "Almanya",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
   },
   {
    "name": "Arijon Ibrahimovic",
@@ -267,30 +254,30 @@
    "class": 6.0
   },
   {
-   "name": "Fabian Rieder",
-   "num": 32,
+   "name": "Mert Kömür",
+   "num": 10,
    "pos": "OS",
-   "age": 24,
-   "nat": "İsviçre",
+   "age": 21,
+   "nat": "Almanya",
    "apps": 10,
-   "sub": 0,
-   "goals": 2,
-   "assists": 5,
+   "sub": 9,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
    "class": 6.5
   },
   {
-   "name": "Tim Schnitzer",
-   "num": 37,
+   "name": "Klaus Suso",
+   "num": 8,
    "pos": "OS",
-   "age": 18,
+   "age": 21,
    "nat": "Almanya",
-   "apps": 2,
-   "sub": 1,
+   "apps": 0,
+   "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 5.0
   },
   {
    "name": "Loris Husic",
@@ -306,17 +293,17 @@
    "class": 4.5
   },
   {
-   "name": "Rodrigo Ribeiro",
-   "num": 9,
-   "pos": "FV",
-   "age": 21,
-   "nat": "Portekiz",
-   "apps": 9,
-   "sub": 6,
-   "goals": 2,
+   "name": "Tim Schnitzer",
+   "num": 37,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Almanya",
+   "apps": 2,
+   "sub": 1,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 4.5
   },
   {
    "name": "Michael Gregoritsch",
@@ -343,6 +330,19 @@
    "assists": null,
    "minutes": null,
    "class": 5.0
+  },
+  {
+   "name": "Rodrigo Ribeiro",
+   "num": 9,
+   "pos": "FV",
+   "age": 21,
+   "nat": "Portekiz",
+   "apps": 9,
+   "sub": 6,
+   "goals": 2,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
   },
   {
    "name": "Faik Sakar",

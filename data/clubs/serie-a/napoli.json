@@ -7,19 +7,6 @@
  "updated": "2026-11-28",
  "players": [
   {
-   "name": "Alex Meret",
-   "num": 1,
-   "pos": "KL",
-   "age": 29,
-   "nat": "İtalya",
-   "apps": 7,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Nikita Contini",
    "num": 14,
    "pos": "KL",
@@ -31,6 +18,19 @@
    "assists": null,
    "minutes": null,
    "class": 5
+  },
+  {
+   "name": "Alex Meret",
+   "num": 1,
+   "pos": "KL",
+   "age": 29,
+   "nat": "İtalya",
+   "apps": 7,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Vanja Milinković-Savić",
@@ -59,43 +59,30 @@
    "class": 4.5
   },
   {
-   "name": "Costantino Favasuli",
-   "num": 2,
+   "name": "Leonardo Spinazzola",
+   "num": 37,
    "pos": "DF",
-   "age": 22,
+   "age": 33,
    "nat": "İtalya",
-   "apps": 3,
-   "sub": 3,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Alessandro Buongiorno",
-   "num": 4,
-   "pos": "DF",
-   "age": 27,
-   "nat": "İtalya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
-   "name": "Benoît Badiashile",
-   "num": 5,
-   "pos": "DF",
-   "age": 25,
-   "nat": "Fransa",
-   "apps": 4,
-   "sub": 1,
+   "apps": 8,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5
+   "class": 5.5
+  },
+  {
+   "name": "Giovanni Di Lorenzo",
+   "num": 22,
+   "pos": "DF",
+   "age": 33,
+   "nat": "İtalya",
+   "apps": 10,
+   "sub": 0,
+   "goals": 0,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Amir Rrahmani",
@@ -107,19 +94,6 @@
    "sub": 1,
    "goals": 0,
    "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Rafa Marín",
-   "num": 16,
-   "pos": "DF",
-   "age": 24,
-   "nat": "İspanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
    "minutes": null,
    "class": 6.5
   },
@@ -137,17 +111,17 @@
    "class": 6.5
   },
   {
-   "name": "Giovanni Di Lorenzo",
-   "num": 22,
+   "name": "Alessandro Buongiorno",
+   "num": 4,
    "pos": "DF",
-   "age": 33,
+   "age": 27,
    "nat": "İtalya",
-   "apps": 10,
-   "sub": 0,
-   "goals": 0,
-   "assists": 2,
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 6.5
+   "class": 7.5
   },
   {
    "name": "Sam Beukema",
@@ -163,6 +137,45 @@
    "class": 7
   },
   {
+   "name": "Benoît Badiashile",
+   "num": 5,
+   "pos": "DF",
+   "age": 25,
+   "nat": "Fransa",
+   "apps": 4,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Rafa Marín",
+   "num": 16,
+   "pos": "DF",
+   "age": 24,
+   "nat": "İspanya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Costantino Favasuli",
+   "num": 2,
+   "pos": "DF",
+   "age": 22,
+   "nat": "İtalya",
+   "apps": 3,
+   "sub": 3,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Luca Marianucci",
    "num": 35,
    "pos": "DF",
@@ -176,45 +189,6 @@
    "class": 5
   },
   {
-   "name": "Leonardo Spinazzola",
-   "num": 37,
-   "pos": "DF",
-   "age": 33,
-   "nat": "İtalya",
-   "apps": 8,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Billy Gilmour",
-   "num": 6,
-   "pos": "OS",
-   "age": 25,
-   "nat": "İskoçya",
-   "apps": 9,
-   "sub": 4,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Scott McTominay",
-   "num": 8,
-   "pos": "OS",
-   "age": 29,
-   "nat": "İskoçya",
-   "apps": 9,
-   "sub": 1,
-   "goals": 3,
-   "assists": 0,
-   "minutes": null,
-   "class": 8.5
-  },
-  {
    "name": "Kevin De Bruyne",
    "num": 11,
    "pos": "OS",
@@ -226,32 +200,6 @@
    "assists": 1,
    "minutes": null,
    "class": 8
-  },
-  {
-   "name": "Francisco Baridó",
-   "num": 18,
-   "pos": "OS",
-   "age": 18,
-   "nat": "Arjantin",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Antonio Vergara",
-   "num": 26,
-   "pos": "OS",
-   "age": 23,
-   "nat": "İtalya",
-   "apps": 8,
-   "sub": 4,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 6
   },
   {
    "name": "Stanislav Lobotka",
@@ -280,6 +228,71 @@
    "class": 7
   },
   {
+   "name": "Scott McTominay",
+   "num": 8,
+   "pos": "OS",
+   "age": 29,
+   "nat": "İskoçya",
+   "apps": 9,
+   "sub": 1,
+   "goals": 3,
+   "assists": 0,
+   "minutes": null,
+   "class": 8.5
+  },
+  {
+   "name": "Billy Gilmour",
+   "num": 6,
+   "pos": "OS",
+   "age": 25,
+   "nat": "İskoçya",
+   "apps": 9,
+   "sub": 4,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Antonio Vergara",
+   "num": 26,
+   "pos": "OS",
+   "age": 23,
+   "nat": "İtalya",
+   "apps": 8,
+   "sub": 4,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Francisco Baridó",
+   "num": 18,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Arjantin",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Matteo Politano",
+   "num": 21,
+   "pos": "FV",
+   "age": 33,
+   "nat": "İtalya",
+   "apps": 12,
+   "sub": 3,
+   "goals": 2,
+   "assists": 3,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "David Neres",
    "num": 7,
    "pos": "FV",
@@ -287,6 +300,32 @@
    "nat": "Brezilya",
    "apps": 4,
    "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Noa Lang",
+   "num": 70,
+   "pos": "FV",
+   "age": 27,
+   "nat": "Hollanda",
+   "apps": 10,
+   "sub": 3,
+   "goals": 1,
+   "assists": 2,
+   "minutes": null,
+   "class": 7
+  },
+  {
+   "name": "Lorenzo Lucca",
+   "num": 20,
+   "pos": "FV",
+   "age": 26,
+   "nat": "İtalya",
+   "apps": 10,
+   "sub": 8,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -306,45 +345,6 @@
    "class": 8
   },
   {
-   "name": "Lorenzo Lucca",
-   "num": 20,
-   "pos": "FV",
-   "age": 26,
-   "nat": "İtalya",
-   "apps": 10,
-   "sub": 8,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Matteo Politano",
-   "num": 21,
-   "pos": "FV",
-   "age": 33,
-   "nat": "İtalya",
-   "apps": 12,
-   "sub": 3,
-   "goals": 2,
-   "assists": 3,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Giovane",
-   "num": 23,
-   "pos": "FV",
-   "age": 23,
-   "nat": "Brezilya",
-   "apps": 6,
-   "sub": 5,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Alisson Santos",
    "num": 27,
    "pos": "FV",
@@ -358,17 +358,17 @@
    "class": 6
   },
   {
-   "name": "Noa Lang",
-   "num": 70,
+   "name": "Giovane",
+   "num": 23,
    "pos": "FV",
-   "age": 27,
-   "nat": "Hollanda",
-   "apps": 10,
-   "sub": 3,
-   "goals": 1,
-   "assists": 2,
+   "age": 23,
+   "nat": "Brezilya",
+   "apps": 6,
+   "sub": 5,
+   "goals": 0,
+   "assists": 1,
    "minutes": null,
-   "class": 7
+   "class": 6.5
   }
  ]
 }

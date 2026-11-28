@@ -7,17 +7,17 @@
  "updated": "2026-11-28",
  "players": [
   {
-   "name": "Maduka Okoye",
-   "num": 40,
+   "name": "Daniele Padelli",
+   "num": 93,
    "pos": "KL",
-   "age": 27,
-   "nat": "Nijerya",
-   "apps": 12,
+   "age": 41,
+   "nat": "İtalya",
+   "apps": 0,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 6
+   "class": 5
   },
   {
    "name": "Bartosz Mrozek",
@@ -33,17 +33,17 @@
    "class": 5
   },
   {
-   "name": "Daniele Padelli",
-   "num": 93,
+   "name": "Maduka Okoye",
+   "num": 40,
    "pos": "KL",
-   "age": 41,
-   "nat": "İtalya",
-   "apps": 0,
+   "age": 27,
+   "nat": "Nijerya",
+   "apps": 12,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 5
+   "class": 6
   },
   {
    "name": "David Alaba",
@@ -59,6 +59,19 @@
    "class": 5.5
   },
   {
+   "name": "Christian Kabasele",
+   "num": 27,
+   "pos": "DF",
+   "age": 35,
+   "nat": "Belçika",
+   "apps": 8,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Hassane Kamara",
    "num": 11,
    "pos": "DF",
@@ -70,45 +83,6 @@
    "assists": 2,
    "minutes": null,
    "class": 5
-  },
-  {
-   "name": "Nicolò Bertola",
-   "num": 13,
-   "pos": "DF",
-   "age": 23,
-   "nat": "İtalya",
-   "apps": 5,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "James Abankwah",
-   "num": 14,
-   "pos": "DF",
-   "age": 22,
-   "nat": "--",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Matteo Palma",
-   "num": 16,
-   "pos": "DF",
-   "age": 18,
-   "nat": "Almanya",
-   "apps": 7,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
   },
   {
    "name": "Mërgim Vojvoda",
@@ -124,11 +98,11 @@
    "class": 5
   },
   {
-   "name": "Christian Kabasele",
-   "num": 27,
+   "name": "Enzo Ebosse",
+   "num": 77,
    "pos": "DF",
-   "age": 35,
-   "nat": "Belçika",
+   "age": 27,
+   "nat": "Kamerun",
    "apps": 8,
    "sub": 2,
    "goals": 0,
@@ -163,17 +137,43 @@
    "class": 5
   },
   {
-   "name": "Enzo Ebosse",
-   "num": 77,
+   "name": "Nicolò Bertola",
+   "num": 13,
    "pos": "DF",
-   "age": 27,
-   "nat": "Kamerun",
-   "apps": 8,
-   "sub": 2,
+   "age": 23,
+   "nat": "İtalya",
+   "apps": 5,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 5
+  },
+  {
+   "name": "James Abankwah",
+   "num": 14,
+   "pos": "DF",
+   "age": 22,
+   "nat": "-",
+   "apps": 11,
+   "sub": 0,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Matteo Palma",
+   "num": 16,
+   "pos": "DF",
+   "age": 18,
+   "nat": "Almanya",
+   "apps": 7,
+   "sub": 1,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
   },
   {
    "name": "Sandi Lovrić",
@@ -187,19 +187,6 @@
    "assists": 0,
    "minutes": null,
    "class": 6
-  },
-  {
-   "name": "Oier Zarraga",
-   "num": 6,
-   "pos": "OS",
-   "age": 27,
-   "nat": "İspanya",
-   "apps": 6,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   },
   {
    "name": "Jesper Karlström",
@@ -228,32 +215,6 @@
    "class": 6.5
   },
   {
-   "name": "Juan David Arizala",
-   "num": 20,
-   "pos": "OS",
-   "age": 21,
-   "nat": "Kolombiya",
-   "apps": 5,
-   "sub": 5,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Jakub Piotrowski",
-   "num": 24,
-   "pos": "OS",
-   "age": 29,
-   "nat": "Polonya",
-   "apps": 9,
-   "sub": 3,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
    "name": "Giorgi Chakvetadze",
    "num": 30,
    "pos": "OS",
@@ -280,6 +241,32 @@
    "class": 6
   },
   {
+   "name": "Jakub Piotrowski",
+   "num": 24,
+   "pos": "OS",
+   "age": 29,
+   "nat": "Polonya",
+   "apps": 9,
+   "sub": 3,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Oier Zarraga",
+   "num": 6,
+   "pos": "OS",
+   "age": 27,
+   "nat": "İspanya",
+   "apps": 6,
+   "sub": 4,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Lennon Miller",
    "num": 38,
    "pos": "OS",
@@ -291,6 +278,19 @@
    "assists": 0,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Juan David Arizala",
+   "num": 20,
+   "pos": "OS",
+   "age": 21,
+   "nat": "Kolombiya",
+   "apps": 5,
+   "sub": 5,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
   },
   {
    "name": "Unai Gómez",
@@ -306,19 +306,6 @@
    "class": 6
   },
   {
-   "name": "Idrissa Gueye",
-   "num": 7,
-   "pos": "FV",
-   "age": 20,
-   "nat": "Senegal",
-   "apps": 4,
-   "sub": 3,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
    "name": "Keinan Davis",
    "num": 9,
    "pos": "FV",
@@ -330,6 +317,19 @@
    "assists": 2,
    "minutes": null,
    "class": 6
+  },
+  {
+   "name": "Lazar Jovanović",
+   "num": 91,
+   "pos": "FV",
+   "age": 19,
+   "nat": "Sırbistan",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
   },
   {
    "name": "Bayo Youssouf",
@@ -345,6 +345,19 @@
    "class": 5
   },
   {
+   "name": "Idrissa Gueye",
+   "num": 7,
+   "pos": "FV",
+   "age": 20,
+   "nat": "Senegal",
+   "apps": 4,
+   "sub": 3,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Giulio Vinciati",
    "num": 45,
    "pos": "FV",
@@ -352,19 +365,6 @@
    "nat": "İtalya",
    "apps": 1,
    "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Lazar Jovanović",
-   "num": 91,
-   "pos": "FV",
-   "age": 19,
-   "nat": "Sırbistan",
-   "apps": 2,
-   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,

@@ -5,161 +5,121 @@
   {
    "team": "Arsenal",
    "o": 11,
-   "w": 9,
-   "d": 1,
-   "l": 1,
+   "av": 10,
    "p": 28
   },
   {
    "team": "Brighton",
    "o": 11,
-   "w": 7,
-   "d": 1,
-   "l": 3,
+   "av": 17,
    "p": 22
   },
   {
    "team": "Manchester City",
    "o": 11,
-   "w": 7,
-   "d": 1,
-   "l": 3,
+   "av": 8,
    "p": 22
   },
   {
    "team": "Liverpool",
    "o": 11,
-   "w": 6,
-   "d": 3,
-   "l": 2,
+   "av": 8,
    "p": 21
   },
   {
    "team": "Bournemouth",
    "o": 11,
-   "w": 5,
-   "d": 3,
-   "l": 3,
+   "av": 4,
    "p": 18
   },
   {
    "team": "Brentford",
    "o": 11,
-   "w": 4,
-   "d": 5,
-   "l": 2,
+   "av": 9,
    "p": 17
   },
   {
    "team": "Leeds United",
    "o": 11,
-   "w": 4,
-   "d": 5,
-   "l": 2,
+   "av": 5,
    "p": 17
   },
   {
    "team": "Chelsea",
    "o": 12,
-   "w": 5,
-   "d": 1,
-   "l": 6,
+   "av": -1,
    "p": 16
   },
   {
    "team": "Everton",
    "o": 11,
-   "w": 4,
-   "d": 4,
-   "l": 3,
+   "av": -2,
    "p": 16
   },
   {
    "team": "Tottenham Hotspur",
    "o": 11,
-   "w": 4,
-   "d": 3,
-   "l": 4,
+   "av": 1,
    "p": 15
   },
   {
    "team": "Hull City",
    "o": 11,
-   "w": 3,
-   "d": 5,
-   "l": 3,
+   "av": 2,
    "p": 14
   },
   {
    "team": "Aston Villa",
    "o": 11,
-   "w": 3,
-   "d": 5,
-   "l": 3,
+   "av": -3,
    "p": 14
   },
   {
    "team": "Newcastle United",
    "o": 11,
-   "w": 3,
-   "d": 4,
-   "l": 4,
+   "av": -3,
    "p": 13
   },
   {
    "team": "Nottingham Forest",
    "o": 12,
-   "w": 3,
-   "d": 3,
-   "l": 6,
+   "av": -5,
    "p": 12
   },
   {
    "team": "Coventry City",
    "o": 11,
-   "w": 4,
-   "d": 0,
-   "l": 7,
+   "av": -8,
    "p": 12
   },
   {
    "team": "Fulham",
    "o": 11,
-   "w": 2,
-   "d": 5,
-   "l": 4,
+   "av": -2,
    "p": 11
   },
   {
    "team": "Ipswich Town",
    "o": 11,
-   "w": 3,
-   "d": 2,
-   "l": 6,
+   "av": -7,
    "p": 11
   },
   {
    "team": "Sunderland",
    "o": 11,
-   "w": 2,
-   "d": 3,
-   "l": 6,
+   "av": -9,
    "p": 9
   },
   {
    "team": "Manchester United",
    "o": 11,
-   "w": 1,
-   "d": 5,
-   "l": 5,
+   "av": -9,
    "p": 8
   },
   {
    "team": "Crystal Palace",
    "o": 11,
-   "w": 2,
-   "d": 1,
-   "l": 8,
+   "av": -15,
    "p": 7
   }
  ]

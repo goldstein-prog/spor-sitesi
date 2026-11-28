@@ -46,19 +46,6 @@
    "class": 4.5
   },
   {
-   "name": "João Fonseca",
-   "num": null,
-   "pos": "DF",
-   "age": 20,
-   "nat": "Portekiz",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Clément Lenglet",
    "num": 2,
    "pos": "DF",
@@ -70,19 +57,6 @@
    "assists": 0,
    "minutes": null,
    "class": 6.0
-  },
-  {
-   "name": "Alessandro Circati",
-   "num": 3,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Avustralya",
-   "apps": 5,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
   },
   {
    "name": "Alexander Bah",
@@ -98,6 +72,19 @@
    "class": 6.0
   },
   {
+   "name": "Souffian El Karouani",
+   "num": 34,
+   "pos": "DF",
+   "age": 26,
+   "nat": "Fas",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
    "name": "Samuel Dahl",
    "num": 26,
    "pos": "DF",
@@ -106,6 +93,32 @@
    "apps": 11,
    "sub": 0,
    "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Tomás Araújo",
+   "num": 44,
+   "pos": "DF",
+   "age": 24,
+   "nat": "Portekiz",
+   "apps": 11,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Alessandro Circati",
+   "num": 3,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Avustralya",
+   "apps": 5,
+   "sub": 4,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 6.5
@@ -124,30 +137,17 @@
    "class": 4.5
   },
   {
-   "name": "Souffian El Karouani",
-   "num": 34,
+   "name": "João Fonseca",
+   "num": null,
    "pos": "DF",
-   "age": 26,
-   "nat": "Fas",
-   "apps": 2,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
+   "age": 20,
+   "nat": "Portekiz",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Tomás Araújo",
-   "num": 44,
-   "pos": "DF",
-   "age": 24,
-   "nat": "Portekiz",
-   "apps": 11,
-   "sub": 0,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 7.0
   },
   {
    "name": "Daniel Banjaqui",
@@ -189,17 +189,17 @@
    "class": 4.5
   },
   {
-   "name": "Enzo Barrenechea",
-   "num": 5,
+   "name": "Rafa Silva",
+   "num": 27,
    "pos": "OS",
-   "age": 25,
-   "nat": "Arjantin",
-   "apps": 5,
+   "age": 33,
+   "nat": "Portekiz",
+   "apps": 11,
    "sub": 1,
-   "goals": 0,
-   "assists": 1,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 6.0
   },
   {
    "name": "Fredrik Aursnes",
@@ -211,6 +211,45 @@
    "sub": 3,
    "goals": 1,
    "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "João Palhinha",
+   "num": 36,
+   "pos": "OS",
+   "age": 31,
+   "nat": "Portekiz",
+   "apps": 9,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Leandro Barreiro",
+   "num": 18,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Lüksemburg",
+   "apps": 8,
+   "sub": 1,
+   "goals": 2,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Enzo Barrenechea",
+   "num": 5,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Arjantin",
+   "apps": 5,
+   "sub": 1,
+   "goals": 0,
+   "assists": 1,
    "minutes": null,
    "class": 6.5
   },
@@ -241,32 +280,6 @@
    "class": 5.0
   },
   {
-   "name": "Leandro Barreiro",
-   "num": 18,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Lüksemburg",
-   "apps": 8,
-   "sub": 1,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Rafa Silva",
-   "num": 27,
-   "pos": "OS",
-   "age": 33,
-   "nat": "Portekiz",
-   "apps": 11,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
    "name": "Claudio Echeverri",
    "num": 30,
    "pos": "OS",
@@ -278,45 +291,6 @@
    "assists": 3,
    "minutes": null,
    "class": 6.5
-  },
-  {
-   "name": "João Palhinha",
-   "num": 36,
-   "pos": "OS",
-   "age": 31,
-   "nat": "Portekiz",
-   "apps": 9,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Miguel Figueiredo",
-   "num": 73,
-   "pos": "OS",
-   "age": 18,
-   "nat": "Portekiz",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Gonçalo Moreira",
-   "num": 77,
-   "pos": "OS",
-   "age": 20,
-   "nat": "Portekiz",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
   },
   {
    "name": "Tiago Dias Freitas",
@@ -332,6 +306,45 @@
    "class": 5.0
   },
   {
+   "name": "Gonçalo Moreira",
+   "num": 77,
+   "pos": "OS",
+   "age": 20,
+   "nat": "Portekiz",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
+   "name": "Miguel Figueiredo",
+   "num": 73,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Portekiz",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Vangelis Pavlidis",
+   "num": 14,
+   "pos": "FV",
+   "age": 28,
+   "nat": "Yunanistan",
+   "apps": 11,
+   "sub": 0,
+   "goals": 11,
+   "assists": 3,
+   "minutes": null,
+   "class": 7.5
+  },
+  {
    "name": "Dodi Lukébakio",
    "num": 11,
    "pos": "FV",
@@ -340,6 +353,19 @@
    "apps": 10,
    "sub": 9,
    "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Jhon Durán",
+   "num": 22,
+   "pos": "FV",
+   "age": 22,
+   "nat": "Kolombiya",
+   "apps": 10,
+   "sub": 10,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
    "class": 7.0
@@ -358,19 +384,6 @@
    "class": 6.5
   },
   {
-   "name": "Vangelis Pavlidis",
-   "num": 14,
-   "pos": "FV",
-   "age": 28,
-   "nat": "Yunanistan",
-   "apps": 11,
-   "sub": 0,
-   "goals": 11,
-   "assists": 3,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
    "name": "Andreas Schjelderup",
    "num": 21,
    "pos": "FV",
@@ -380,19 +393,6 @@
    "sub": 7,
    "goals": 1,
    "assists": 3,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
-   "name": "Jhon Durán",
-   "num": 22,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Kolombiya",
-   "apps": 10,
-   "sub": 10,
-   "goals": 1,
-   "assists": 0,
    "minutes": null,
    "class": 7.0
   },

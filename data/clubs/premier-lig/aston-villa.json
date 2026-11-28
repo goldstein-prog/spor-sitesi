@@ -4,21 +4,8 @@
  "city": "Birmingham",
  "stadium": "Villa Park",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
-  {
-   "name": "Zion Suzuki",
-   "num": 1,
-   "pos": "KL",
-   "age": 24,
-   "nat": "Japonya",
-   "apps": 10,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 6.5
-  },
   {
    "name": "Marco Bizot",
    "num": 40,
@@ -46,6 +33,19 @@
    "class": 5.5
   },
   {
+   "name": "Zion Suzuki",
+   "num": 1,
+   "pos": "KL",
+   "age": 24,
+   "nat": "Japonya",
+   "apps": 10,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Owen Asemota",
    "num": 60,
    "pos": "KL",
@@ -57,45 +57,6 @@
    "assists": null,
    "minutes": null,
    "class": 4.5
-  },
-  {
-   "name": "Matty Cash",
-   "num": 2,
-   "pos": "DF",
-   "age": 29,
-   "nat": "Polonya",
-   "apps": 8,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Victor Lindelöf",
-   "num": 3,
-   "pos": "DF",
-   "age": 32,
-   "nat": "İsveç",
-   "apps": 10,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Taylor Harwood-Bellis",
-   "num": 4,
-   "pos": "DF",
-   "age": 24,
-   "nat": "İngiltere",
-   "apps": 2,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
   },
   {
    "name": "Tyrone Mings",
@@ -111,13 +72,39 @@
    "class": 5.0
   },
   {
-   "name": "Matteo Ruggeri",
-   "num": 13,
+   "name": "Victor Lindelöf",
+   "num": 3,
    "pos": "DF",
-   "age": 24,
-   "nat": "İtalya",
-   "apps": 4,
-   "sub": 2,
+   "age": 32,
+   "nat": "İsveç",
+   "apps": 10,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Matty Cash",
+   "num": 2,
+   "pos": "DF",
+   "age": 29,
+   "nat": "Polonya",
+   "apps": 8,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
+   "name": "Aaron Wan-Bissaka",
+   "num": 29,
+   "pos": "DF",
+   "age": 29,
+   "nat": "Kongo DC",
+   "apps": 7,
+   "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -137,6 +124,19 @@
    "class": 6.5
   },
   {
+   "name": "Taylor Harwood-Bellis",
+   "num": 4,
+   "pos": "DF",
+   "age": 24,
+   "nat": "İngiltere",
+   "apps": 2,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
    "name": "Ian Maatsen",
    "num": 22,
    "pos": "DF",
@@ -150,13 +150,13 @@
    "class": 6.5
   },
   {
-   "name": "Aaron Wan-Bissaka",
-   "num": 29,
+   "name": "Matteo Ruggeri",
+   "num": 13,
    "pos": "DF",
-   "age": 28,
-   "nat": "Kongo DC",
-   "apps": 7,
-   "sub": 3,
+   "age": 24,
+   "nat": "İtalya",
+   "apps": 4,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -202,17 +202,17 @@
    "class": 6.0
   },
   {
-   "name": "Boubacar Kamara",
-   "num": 8,
+   "name": "Leon Goretzka",
+   "num": 27,
    "pos": "OS",
-   "age": 27,
-   "nat": "Fransa",
-   "apps": 11,
-   "sub": 0,
-   "goals": 0,
-   "assists": 1,
+   "age": 31,
+   "nat": "Almanya",
+   "apps": 5,
+   "sub": 2,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 7.0
+   "class": 6.0
   },
   {
    "name": "Emiliano Buendía",
@@ -226,6 +226,32 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
+  },
+  {
+   "name": "Boubacar Kamara",
+   "num": 8,
+   "pos": "OS",
+   "age": 27,
+   "nat": "Fransa",
+   "apps": 11,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "João Gomes",
+   "num": 35,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Brezilya",
+   "apps": 7,
+   "sub": 2,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
   },
   {
    "name": "Amadou Onana",
@@ -254,30 +280,17 @@
    "class": 6.0
   },
   {
-   "name": "Leon Goretzka",
-   "num": 27,
+   "name": "George Hemmings",
+   "num": 53,
    "pos": "OS",
-   "age": 31,
-   "nat": "Almanya",
-   "apps": 5,
-   "sub": 2,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "João Gomes",
-   "num": 35,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Brezilya",
-   "apps": 7,
+   "age": 19,
+   "nat": "İngiltere",
+   "apps": 6,
    "sub": 2,
    "goals": 0,
-   "assists": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 7.0
+   "class": 4.5
   },
   {
    "name": "Johan Manzambi",
@@ -293,17 +306,17 @@
    "class": 7.0
   },
   {
-   "name": "George Hemmings",
-   "num": 53,
-   "pos": "OS",
-   "age": 19,
+   "name": "Tammy Abraham",
+   "num": 18,
+   "pos": "FV",
+   "age": 29,
    "nat": "İngiltere",
-   "apps": 6,
-   "sub": 2,
+   "apps": 4,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 6.0
   },
   {
    "name": "Nicolas Jackson",
@@ -332,17 +345,17 @@
    "class": 7.0
   },
   {
-   "name": "Tammy Abraham",
-   "num": 18,
+   "name": "Alysson",
+   "num": 47,
    "pos": "FV",
-   "age": 29,
-   "nat": "İngiltere",
-   "apps": 4,
-   "sub": 4,
-   "goals": 0,
+   "age": 20,
+   "nat": "Brezilya",
+   "apps": 10,
+   "sub": 5,
+   "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 6.5
   },
   {
    "name": "Ibrahim Mbaye",
@@ -369,19 +382,6 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
-  },
-  {
-   "name": "Alysson",
-   "num": 47,
-   "pos": "FV",
-   "age": 20,
-   "nat": "Brezilya",
-   "apps": 10,
-   "sub": 5,
-   "goals": 2,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
   }
  ]
 }

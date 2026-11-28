@@ -4,7 +4,7 @@
  "city": "Nice",
  "stadium": "Allianz Riviera",
  "source": "ESPN kadro istatistikleri (Ligue 1)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
    "name": "Yehvann Diouf",
@@ -33,17 +33,17 @@
    "class": 5.0
   },
   {
-   "name": "Ali Abdi",
-   "num": 2,
+   "name": "Jonathan Clauss",
+   "num": 92,
    "pos": "DF",
-   "age": 32,
-   "nat": "Tunus",
-   "apps": 4,
-   "sub": 4,
-   "goals": 1,
-   "assists": 0,
+   "age": 34,
+   "nat": "Fransa",
+   "apps": 11,
+   "sub": 0,
+   "goals": 3,
+   "assists": 3,
    "minutes": null,
-   "class": 5.0
+   "class": 5.5
   },
   {
    "name": "Mohamed Abdelmoneim",
@@ -59,6 +59,19 @@
    "class": 6.0
   },
   {
+   "name": "Ali Abdi",
+   "num": 2,
+   "pos": "DF",
+   "age": 32,
+   "nat": "Tunus",
+   "apps": 4,
+   "sub": 4,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
    "name": "Niels Nkounkou",
    "num": 27,
    "pos": "DF",
@@ -66,6 +79,19 @@
    "nat": "Fransa",
    "apps": 9,
    "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Alidu Seidu",
+   "num": 36,
+   "pos": "DF",
+   "age": 26,
+   "nat": "Gana",
+   "apps": 5,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -83,19 +109,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Alidu Seidu",
-   "num": 36,
-   "pos": "DF",
-   "age": 26,
-   "nat": "Gana",
-   "apps": 5,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Moïse Bombito",
@@ -124,43 +137,17 @@
    "class": 5.0
   },
   {
-   "name": "Jonathan Clauss",
-   "num": 92,
-   "pos": "DF",
-   "age": 34,
-   "nat": "Fransa",
-   "apps": 11,
-   "sub": 0,
-   "goals": 3,
-   "assists": 3,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Hicham Boudaoui",
-   "num": 6,
+   "name": "Axel Witsel",
+   "num": 28,
    "pos": "OS",
-   "age": 27,
-   "nat": "Cezayir",
-   "apps": 7,
-   "sub": 2,
+   "age": 37,
+   "nat": "Belçika",
+   "apps": 9,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Gauthier Hein",
-   "num": 7,
-   "pos": "OS",
-   "age": 30,
-   "nat": "Fransa",
-   "apps": 11,
-   "sub": 4,
-   "goals": 0,
-   "assists": 3,
-   "minutes": null,
-   "class": 5.5
+   "class": 4.5
   },
   {
    "name": "Morgan Sanson",
@@ -174,19 +161,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
-  },
-  {
-   "name": "Sofiane Diop",
-   "num": 10,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Fas",
-   "apps": 11,
-   "sub": 5,
-   "goals": 2,
-   "assists": 3,
-   "minutes": null,
-   "class": 6.5
   },
   {
    "name": "Laurent Abergel",
@@ -215,30 +189,17 @@
    "class": 5.0
   },
   {
-   "name": "Axel Witsel",
-   "num": 28,
+   "name": "Gauthier Hein",
+   "num": 7,
    "pos": "OS",
-   "age": 37,
-   "nat": "Belçika",
-   "apps": 9,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Djibril Coulibaly",
-   "num": 39,
-   "pos": "OS",
-   "age": 18,
+   "age": 30,
    "nat": "Fransa",
-   "apps": 10,
-   "sub": 2,
+   "apps": 11,
+   "sub": 4,
    "goals": 0,
-   "assists": 0,
+   "assists": 3,
    "minutes": null,
-   "class": 4.5
+   "class": 5.5
   },
   {
    "name": "Youssouf Ndayishimiye",
@@ -254,17 +215,30 @@
    "class": 6.5
   },
   {
-   "name": "Everton Pereira",
-   "num": 87,
+   "name": "Sofiane Diop",
+   "num": 10,
    "pos": "OS",
-   "age": 19,
-   "nat": "Fransa",
-   "apps": 3,
+   "age": 26,
+   "nat": "Fas",
+   "apps": 11,
+   "sub": 5,
+   "goals": 2,
+   "assists": 3,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Hicham Boudaoui",
+   "num": 6,
+   "pos": "OS",
+   "age": 27,
+   "nat": "Cezayir",
+   "apps": 7,
    "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 6.0
   },
   {
    "name": "Salis Abdul Samed",
@@ -280,30 +254,30 @@
    "class": 6.0
   },
   {
-   "name": "Mohamed Amoura",
-   "num": 9,
-   "pos": "FV",
-   "age": 26,
-   "nat": "Cezayir",
-   "apps": 9,
-   "sub": 1,
-   "goals": 3,
-   "assists": 2,
+   "name": "Djibril Coulibaly",
+   "num": 39,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Fransa",
+   "apps": 10,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 4.5
   },
   {
-   "name": "Elye Wahi",
-   "num": 11,
-   "pos": "FV",
-   "age": 23,
-   "nat": "Fildişi Sahili",
-   "apps": 10,
-   "sub": 1,
-   "goals": 6,
-   "assists": 2,
+   "name": "Everton Pereira",
+   "num": 87,
+   "pos": "OS",
+   "age": 19,
+   "nat": "Fransa",
+   "apps": 3,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 4.5
   },
   {
    "name": "Isak Jansson",
@@ -330,6 +304,32 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
+  },
+  {
+   "name": "Elye Wahi",
+   "num": 11,
+   "pos": "FV",
+   "age": 23,
+   "nat": "Fildişi Sahili",
+   "apps": 10,
+   "sub": 1,
+   "goals": 6,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Mohamed Amoura",
+   "num": 9,
+   "pos": "FV",
+   "age": 26,
+   "nat": "Cezayir",
+   "apps": 9,
+   "sub": 1,
+   "goals": 3,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Zoumana Diallo",

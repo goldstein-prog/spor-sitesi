@@ -1,6 +1,8 @@
 # Henüz yayınlanmayan / eksik kulüpler (28 Kasım 2026)
 
-Ham kadro dosyaları ESPN'den alındı (Ad|No|Mevki|Yaş|Uyruk|Maç|Yedek|Gol|Asist).
+Ham kadro dosyaları ESPN API'den `tools/espn_fetch.py fetch` ile alınır (Ad|No|Mevki|Yaş|Uyruk|Maç|Yedek|Gol|Asist). Süper Lig'in eski elle alınmış dosyaları kökte, güncel olanlar `super-lig/` klasöründe.
+
+- **Aralık değerlemesi notu**: Sevilla'daki Pepe Carmona (José Ángel Carmona) kaydı yanlıştı (31 yaş, forvet). 28 Kasım'da düzeltildi (24 yaş, defans), değeri Aralık sonu toplu değerlemede düzelecek.
 
 - **Ligue 1**: 27 Kasım 2026'da yayınlandı (18/18 kulüp, PSG dahil).
 - **Bundesliga**: tamamlandı (18/18).

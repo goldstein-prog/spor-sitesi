@@ -4,20 +4,20 @@
  "city": "Manchester",
  "stadium": "Old Trafford",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
-   "name": "Senne Lammens",
-   "num": 1,
+   "name": "Tom Heaton",
+   "num": 22,
    "pos": "KL",
-   "age": 24,
-   "nat": "Belçika",
-   "apps": 11,
+   "age": 40,
+   "nat": "İngiltere",
+   "apps": 0,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 6.5
+   "class": 3.5
   },
   {
    "name": "Karl Darlow",
@@ -33,17 +33,17 @@
    "class": 4.0
   },
   {
-   "name": "Tom Heaton",
-   "num": 22,
+   "name": "Senne Lammens",
+   "num": 1,
    "pos": "KL",
-   "age": 40,
-   "nat": "İngiltere",
-   "apps": 0,
+   "age": 24,
+   "nat": "Belçika",
+   "apps": 11,
    "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 3.5
+   "class": 6.5
   },
   {
    "name": "Dermot Mee",
@@ -59,45 +59,6 @@
    "class": 5.5
   },
   {
-   "name": "Diogo Dalot",
-   "num": 2,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Portekiz",
-   "apps": 11,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Noussair Mazraoui",
-   "num": 3,
-   "pos": "DF",
-   "age": 29,
-   "nat": "Fas",
-   "apps": 6,
-   "sub": 4,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Matthijs de Ligt",
-   "num": 4,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Hollanda",
-   "apps": 1,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Harry Maguire",
    "num": 5,
    "pos": "DF",
@@ -109,6 +70,19 @@
    "assists": 0,
    "minutes": null,
    "class": 5.0
+  },
+  {
+   "name": "Luke Shaw",
+   "num": 23,
+   "pos": "DF",
+   "age": 31,
+   "nat": "İngiltere",
+   "apps": 5,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.5
   },
   {
    "name": "Lisandro Martínez",
@@ -124,17 +98,43 @@
    "class": 7.0
   },
   {
-   "name": "Patrick Dorgu",
-   "num": 13,
+   "name": "Diogo Dalot",
+   "num": 2,
    "pos": "DF",
-   "age": 22,
-   "nat": "Danimarka",
-   "apps": 7,
-   "sub": 4,
-   "goals": 1,
-   "assists": 2,
+   "age": 27,
+   "nat": "Portekiz",
+   "apps": 11,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Matthijs de Ligt",
+   "num": 4,
+   "pos": "DF",
+   "age": 27,
+   "nat": "Hollanda",
+   "apps": 1,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Noussair Mazraoui",
+   "num": 3,
+   "pos": "DF",
+   "age": 29,
+   "nat": "Fas",
+   "apps": 6,
+   "sub": 4,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.0
   },
   {
    "name": "Leny Yoro",
@@ -148,19 +148,6 @@
    "assists": 0,
    "minutes": null,
    "class": 7.5
-  },
-  {
-   "name": "Luke Shaw",
-   "num": 23,
-   "pos": "DF",
-   "age": 31,
-   "nat": "İngiltere",
-   "apps": 5,
-   "sub": 0,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Ayden Heaven",
@@ -189,6 +176,32 @@
    "class": 6.0
   },
   {
+   "name": "Patrick Dorgu",
+   "num": 13,
+   "pos": "DF",
+   "age": 22,
+   "nat": "Danimarka",
+   "apps": 7,
+   "sub": 4,
+   "goals": 1,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Daniel Armer",
+   "num": 57,
+   "pos": "DF",
+   "age": 19,
+   "nat": "İskoçya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
    "name": "Jaydan Kamason",
    "num": 56,
    "pos": "DF",
@@ -202,15 +215,41 @@
    "class": 4.5
   },
   {
-   "name": "Daniel Armer",
-   "num": 57,
-   "pos": "DF",
+   "name": "Bruno Fernandes",
+   "num": 8,
+   "pos": "OS",
+   "age": 32,
+   "nat": "Portekiz",
+   "apps": 10,
+   "sub": 0,
+   "goals": 4,
+   "assists": 2,
+   "minutes": null,
+   "class": 7.5
+  },
+  {
+   "name": "Youri Tielemans",
+   "num": 18,
+   "pos": "OS",
+   "age": 29,
+   "nat": "Belçika",
+   "apps": 10,
+   "sub": 0,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Jack Fletcher",
+   "num": 38,
+   "pos": "OS",
    "age": 19,
-   "nat": "İskoçya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
+   "nat": "İngiltere",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.5
   },
@@ -228,17 +267,17 @@
    "class": 6.0
   },
   {
-   "name": "Bruno Fernandes",
-   "num": 8,
+   "name": "Manuel Ugarte",
+   "num": 25,
    "pos": "OS",
-   "age": 32,
-   "nat": "Portekiz",
-   "apps": 10,
-   "sub": 0,
-   "goals": 4,
-   "assists": 2,
+   "age": 25,
+   "nat": "Uruguay",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 7.5
+   "class": 6.5
   },
   {
    "name": "Andrey Santos",
@@ -254,45 +293,6 @@
    "class": 7.0
   },
   {
-   "name": "Youri Tielemans",
-   "num": 18,
-   "pos": "OS",
-   "age": 29,
-   "nat": "Belçika",
-   "apps": 10,
-   "sub": 0,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Carlos Baleba",
-   "num": 20,
-   "pos": "OS",
-   "age": 22,
-   "nat": "Kamerun",
-   "apps": 4,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
-   "name": "Manuel Ugarte",
-   "num": 25,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Uruguay",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Kobbie Mainoo",
    "num": 37,
    "pos": "OS",
@@ -306,17 +306,17 @@
    "class": 7.0
   },
   {
-   "name": "Jack Fletcher",
-   "num": 38,
+   "name": "Carlos Baleba",
+   "num": 20,
    "pos": "OS",
-   "age": 19,
-   "nat": "İngiltere",
-   "apps": 0,
-   "sub": 0,
+   "age": 22,
+   "nat": "Kamerun",
+   "apps": 4,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 7.5
   },
   {
    "name": "Tyler Fletcher",
@@ -358,32 +358,6 @@
    "class": 7.5
   },
   {
-   "name": "Joshua Zirkzee",
-   "num": 11,
-   "pos": "FV",
-   "age": 25,
-   "nat": "Hollanda",
-   "apps": 7,
-   "sub": 7,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Amad Diallo",
-   "num": 16,
-   "pos": "FV",
-   "age": 24,
-   "nat": "Fildişi Sahili",
-   "apps": 5,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Bryan Mbeumo",
    "num": 19,
    "pos": "FV",
@@ -397,17 +371,17 @@
    "class": 7.5
   },
   {
-   "name": "Tynan Thompson",
-   "num": 27,
+   "name": "Joshua Zirkzee",
+   "num": 11,
    "pos": "FV",
-   "age": 18,
-   "nat": "İngiltere",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
+   "age": 25,
+   "nat": "Hollanda",
+   "apps": 7,
+   "sub": 7,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 6.5
   },
   {
    "name": "Benjamin Sesko",
@@ -423,6 +397,19 @@
    "class": 7.5
   },
   {
+   "name": "Amad Diallo",
+   "num": 16,
+   "pos": "FV",
+   "age": 24,
+   "nat": "Fildişi Sahili",
+   "apps": 5,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Shea Lacey",
    "num": 31,
    "pos": "FV",
@@ -434,6 +421,19 @@
    "assists": 0,
    "minutes": null,
    "class": 6.0
+  },
+  {
+   "name": "Tynan Thompson",
+   "num": 27,
+   "pos": "FV",
+   "age": 18,
+   "nat": "İngiltere",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 4.5
   }
  ]
 }
