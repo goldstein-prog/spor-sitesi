@@ -2,7 +2,8 @@
 
 Futbolcu piyasa değerleri, kulüp kadro değerleri, transferler ve puan durumları.
 Şu an: Trendyol Süper Lig (18), Premier Lig (20), La Liga (20), Serie A (20), Bundesliga (18), Ligue 1 (18) ve Liga Portugal (18 kulüp).
-Alt ligler: Trendyol 1. Lig (20 kulüp), Nesine 2. Lig Beyaz (18) ve Kırmızı (17) grup, Nesine 3. Lig 1., 2. ve 3. grup (53 kulüp). Alt ligler ana menüde değil, ana sayfadaki "Alt ligler" bölümünde (`leagues.json` içinde `tier: 2`).
+Avrupa ikinci ligleri (ESPN): Championship (24), LaLiga 2 (22), Serie B (20), 2. Bundesliga (18), Ligue 2 (18). Yeni ESPN ligi: `python3 tools/espn_new_league.py <lig>` (kulüp dosyaları, ESPN renkleri, Vikipedi stat/şehir), sonra `espn_fetch.py map/fetch/apply/standings`, seviyeler `tools/second_tiers.py`.
+Türkiye alt ligleri: Trendyol 1. Lig (20 kulüp), Nesine 2. Lig Beyaz (18) ve Kırmızı (17) grup, Nesine 3. Lig 1., 2. ve 3. grup (53 kulüp). Alt ligler ana menüde değil, ana sayfadaki "Alt ligler" bölümünde (`leagues.json` içinde `tier: 2`).
 
 ## Yapı
 - `data/leagues.json` ligler (lig tabanı katsayısı dahil)

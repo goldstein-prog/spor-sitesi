@@ -395,8 +395,10 @@ def build():
     tile = lambda lg: f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>"
     lcards = "".join(tile(lg) for lg in leagues if lg.get("tier", 1) == 1)
     lower = [lg for lg in leagues if lg.get("tier", 1) > 1]
-    if lower:
-        lcards += "</div><h2>Alt ligler</h2><div class='tiles'>" + "".join(tile(lg) for lg in lower)
+    for title, grp in (("Türkiye alt ligleri", [lg for lg in lower if lg["country"] == "Türkiye"]),
+                       ("Avrupa ikinci ligleri", [lg for lg in lower if lg["country"] != "Türkiye"])):
+        if grp:
+            lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>

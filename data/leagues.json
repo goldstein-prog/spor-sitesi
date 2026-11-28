@@ -173,5 +173,75 @@
    "el": 5,
    "rel": 3
   }
+ },
+ {
+  "id": "championship",
+  "name": "Championship",
+  "short": "Championship",
+  "country": "İngiltere",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "base": 3.5,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 3
+  }
+ },
+ {
+  "id": "laliga-2",
+  "name": "LaLiga 2",
+  "short": "LaLiga 2",
+  "country": "İspanya",
+  "flag": "🇪🇸",
+  "base": 2.0,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 4
+  }
+ },
+ {
+  "id": "serie-b",
+  "name": "Serie B",
+  "short": "Serie B",
+  "country": "İtalya",
+  "flag": "🇮🇹",
+  "base": 2.0,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 8,
+   "rel": 3
+  }
+ },
+ {
+  "id": "2-bundesliga",
+  "name": "2. Bundesliga",
+  "short": "2. Bundesliga",
+  "country": "Almanya",
+  "flag": "🇩🇪",
+  "base": 2.5,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 3,
+   "rel": 2
+  }
+ },
+ {
+  "id": "ligue-2",
+  "name": "Ligue 2",
+  "short": "Ligue 2",
+  "country": "Fransa",
+  "flag": "🇫🇷",
+  "base": 1.8,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 5,
+   "rel": 2
+  }
  }
 ]

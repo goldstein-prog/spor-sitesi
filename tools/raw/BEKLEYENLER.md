@@ -23,3 +23,8 @@ Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.
 - Tahmini mevki kalanlar: 1. Lig 15, 2. Lig 191, 3. Lig 396.
 - 3. Lig'de editör seviyesi verilmedi (hepsi varsayılan 3 / genç 2,5).
 - Türkiye alt ligleri profesyonel kademede tamam. Sonraki adaylar: Bölgesel Amatör Lig (onay gerekir) veya diğer ülkelerin alt ligleri (onay gerekir).
+
+## Avrupa ikinci ligleri (28 Kasım 2026)
+- Championship, LaLiga 2, Serie B, 2. Bundesliga, Ligue 2 yayında (102 kulüp, 2621 oyuncu, kaynak ESPN).
+- Portekiz Liga 2 ESPN'de yok: kaynak araştırılacak (ligaportugal.pt erişilebilir).
+- Puan durumu bölgeleri (direkt/play-off/düşme): Championship 2/3-6/3, LaLiga 2 2/3-6/4, Serie B 2/3-8/3, 2. Bundesliga 2/3 (baraj)/2, Ligue 2 2/3-5/2.

@@ -28,7 +28,42 @@ CLASSES = {
         "swansea-city": {"Adam Idah": 5},
         "blackburn-rovers": {"Todd Cantwell": 5},
     },
+    "2-bundesliga": {
+        "vfl-wolfsburg": {"Joakim Maehle": 5.5, "Maximilian Arnold": 5.5, "Fabian Reese": 5.5, "Vinicius Souza": 5.5,
+                          "Robert Glatzel": 5, "Hauke Wahl": 5, "Yannick Gerhardt": 5, "Saël Kumbedi": 5, "Alexander Bernhardsson": 5},
+        "st-pauli": {"Eric Smith": 5.5, "Connor Metcalfe": 5, "Branimir Hrgota": 5, "Joel Chima Fujita": 5, "Martijn Kaars": 5, "Ben Voll": 5},
+        "fc-heidenheim": {"Patrick Mainka": 5, "Jan Schöppner": 5, "Mathias Honsak": 5},
+        "vfl-bochum": {"Timo Horn": 5, "Philipp Hofmann": 5, "Koji Miyoshi": 5, "Gerrit Holtmann": 5},
+        "hertha-berlin": {"Josip Brekalo": 5.5, "Jon Dagur Thorsteinsson": 5, "Paul Seguin": 5},
+        "hannover": {"Marcel Hartel": 5.5, "Boris Tomiak": 5},
+        "kaiserslautern": {"Marlon Ritter": 5, "Semih Sahin": 5},
+    },
+    "laliga-2": {
+        "girona": {"Yáser Asprilla": 5.5, "Abel Ruiz": 5.5, "Vladyslav Vanat": 5.5, "Paulo Gazzaniga": 5, "Alejandro Francés": 5,
+                   "Álex Moreno": 5, "Fran Beltrán": 5, "Carles Pérez": 5},
+        "mallorca": {"Sergi Darder": 5.5, "Pablo Torre": 5.5, "Antonio Raíllo": 5, "Martin Valjent": 5, "Zito Luvumbo": 5,
+                     "Antonio Sánchez": 5, "Adrián Liso": 5, "Arnau Tenas": 5},
+        "las-palmas": {"Kirian Rodríguez": 5, "Manu Fuster": 5, "Iván Jaime": 5, "Enzo Loiodice": 5, "Taisei Miyashiro": 5, "Jesé": 4.5},
+        "leganes": {"Álvaro Morata": 5.5, "Luca Zidane": 4.5, "Dani Rodríguez": 4.5},
+        "almeria": {"Sergio Arribas": 5.5, "Léo Baptistão": 5},
+        "real-valladolid": {"Julien Ponceau": 4.5},
+        "real-oviedo": {"Aarón Escandell": 4.5, "David Costas": 4.5},
+    },
+    "serie-b": {
+        "sampdoria": {"Gennaro Tutino": 5, "Tjas Begic": 5, "Yari Verschaeren": 5},
+        "pisa": {"Andrea Petagna": 5, "Matteo Tramoni": 5},
+        "hellas-verona": {"Abdou Harroui": 5, "Antoine Bernede": 5, "Daniel Mosquera": 5, "Dailon Livramento": 5},
+        "cremonese": {"Jari Vandeputte": 5, "Morten Thorsby": 5, "Federico Bonazzoli": 5, "Federico Baschirotto": 5},
+        "palermo": {"Joel Pohjanpalo": 5.5, "Mattia Perin": 5, "Filippo Ranocchia": 5, "Tommaso Augello": 5},
+    },
+    "ligue-2": {
+        "nantes": {"Mathieu Cafaro": 5, "Ignatius Ganago": 5, "Johann Lepenant": 5, "Kelvin Amian": 5},
+        "saint-etienne": {"Zuriko Davitashvili": 5.5, "Irvin Cardona": 5},
+        "metz": {"Téji Savanier": 5, "Bouna Sarr": 4.5},
+        "stade-de-reims": {"Mohamed Daramy": 5},
+    },
 }
+
 
 
 def apply():
