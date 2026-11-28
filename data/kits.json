@@ -1359,5 +1359,55 @@
   "#008bc4",
   "#1a1a1a",
   "duz"
+ ],
+ "benevento": [
+  "#c60000",
+  "#ffff00",
+  "duz"
+ ],
+ "cesena": [
+  "#1a1a1a",
+  "#000099",
+  "duz"
+ ],
+ "cremonese": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "empoli": [
+  "#005bdd",
+  "#ffffff",
+  "duz"
+ ],
+ "hellas-verona": [
+  "#00239c",
+  "#ffffff",
+  "duz"
+ ],
+ "padova": [
+  "#aa0001",
+  "#1a1a1a",
+  "duz"
+ ],
+ "palermo": [
+  "#f9bed4",
+  "#fafafc",
+  "duz"
+ ],
+ "sampdoria": [
+  "#2234a4",
+  "#ffffff",
+  "duz"
+ ],
+ "sudtirol": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "virtus-entella": [
+  "#000000",
+  "#c60000",
+  "duz"
  ]
 }
