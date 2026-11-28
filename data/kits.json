@@ -1259,5 +1259,105 @@
   "#fdb913",
   "#32a8dd",
   "duz"
+ ],
+ "albacete": [
+  "#bc0814",
+  "#c60000",
+  "duz"
+ ],
+ "almeria": [
+  "#c8142f",
+  "#1a1a1a",
+  "duz"
+ ],
+ "burgos": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "cd-sabadell": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "cadiz": [
+  "#ffff00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "cordoba": [
+  "#288a00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "eibar": [
+  "#c00000",
+  "#000099",
+  "duz"
+ ],
+ "eldense": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-andorra": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "girona": [
+  "#c60000",
+  "#004996",
+  "duz"
+ ],
+ "granada": [
+  "#c8142f",
+  "#3366cc",
+  "duz"
+ ],
+ "las-palmas": [
+  "#ffff00",
+  "#3366cc",
+  "duz"
+ ],
+ "leganes": [
+  "#6cace4",
+  "#32cd32",
+  "duz"
+ ],
+ "mallorca": [
+  "#c8142f",
+  "#ccff00",
+  "duz"
+ ],
+ "rc-celta-fortuna": [
+  "#6cace4",
+  "#004996",
+  "duz"
+ ],
+ "real-oviedo": [
+  "#e23627",
+  "#ffd200",
+  "duz"
+ ],
+ "real-sociedad-ii": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "real-valladolid": [
+  "#7a2d9d",
+  "#ffffff",
+  "duz"
+ ],
+ "sporting-gijon": [
+  "#c8142f",
+  "#1a1a1a",
+  "duz"
+ ],
+ "tenerife": [
+  "#008bc4",
+  "#1a1a1a",
+  "duz"
  ]
 }
