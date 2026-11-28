@@ -1,0 +1,23 @@
+Sertaç Güzel|33|G|36|Türkiye|11|0|0||824595
+Emrehan Özçelik|1|G|26|Türkiye|0|0|0||1462992
+Okan Ağrap|5|D|23|Türkiye|11|0|1||1671463
+Burak Bilgen|3|D|28|Türkiye|10|0|0||1386414
+Berkant Alpşanlı|21|D|21|Türkiye|6|3|0||1810944
+Ahmet Tırpancı|42|D|19|Türkiye|2|1|0||2089921
+İbrahim Kıraç Gündüz|6|D|21|Türkiye|0|0|0||2029585
+Oğuzhan Erdoğan|10|M|30|Türkiye|11|4|1||975440
+Ethem Balcı|11|M|23|Türkiye|11|9|0||1599436
+Kerem Yaşa|9|M|26|Türkiye|11|1|7||1550206
+Ali Yahya Bilgin|61|M|21|Türkiye|10|0|1||1911529
+Rohat Ulaş Ağca|8|M|25|Türkiye|10|5|0||2561663
+Ahmet Kusay Dağdevir|34|M|19|Türkiye|10|1|0||1954592
+Arda Işık|14|M|19|Türkiye|10|3|3||2071324
+Hüseyin Ekici|80|M|26|Türkiye|9|9|0||1467514
+Mesih Kayabaş|7|M|23|Türkiye|8|1|0||1643889
+Semih Emir Erdoğan|98|M|24|Türkiye|8|1|1||1526705
+Özgür Ortaç|77|M|25|Türkiye|7|2|0||1570243
+Arda Bitirgiç|20|M|19|Türkiye|0|0|0||2002830
+Efe Binici|90|F|25|Türkiye|11|5|0||1516792
+Ege Okka|88|F|22|Türkiye|10|0|1||1764294
+Mehmet Güneş|99|F|20|Türkiye|6|6|0||2121134
+Yusuf Zahit Kahveci|74|F|19|Türkiye|0|0|0||2111475

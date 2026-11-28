@@ -1,0 +1,31 @@
+Oğuzhan Yeşilyurt|23|G|26|Türkiye|9|0|0||1520000
+Yavuz Ulaş Genç|25|G|25|Türkiye|2|0|0||1655000
+Orhan İbrahim Güven|31|G|18|Türkiye|0|0|0||2240065
+Mehmet Kaan Gündüz|8|D|23|Türkiye|11|4|0||1563527
+Berat Askan|4|D|23|Türkiye|10|0|2||1770303
+Yasin Cengiz|3|D|20|Türkiye|9|1|0||2008974
+Azad Filiz|5|D|35|Türkiye|8|0|0||728921
+Cem Aktaş|7|D|30|Türkiye|6|0|0||1020996
+Yasin Küçük|42|D|22|Türkiye|3|2|0||2883281
+Harun Yerlikaya|14|M|20|Türkiye|10|0|0||1892070
+Bedirhan Akbaba|17|M|22|Türkiye|10|2|0||1675029
+Mertcan Aşcı|67|M|26|Türkiye|10|2|0||1492504
+Mehmet Talha Şeker|61|M|20|Türkiye|10|4|0||1829174
+Arda Ertekin|12|M|21|Türkiye|8|0|0||1768519
+Mustafa Emir Meşe|6|M|19|Türkiye|7|6|0||2003587
+Resul Türkkalesi|10|M|28|Türkiye|4|1|0||1550310
+Emir Çeşme|20|M|20|Türkiye|4|3|1||1997614
+Ömer Tuğ|41|M|23|Türkiye|4|4|0||1619185
+Yağız Eren Dalkılıç|79|M|19|Türkiye|3|3|0||2047003
+Erdem Güleç|28|M|19|Türkiye|2|0|0||2006287
+Gökdeniz İpek|19|M|19|Türkiye|2|2|0||2825947
+Kaan Cinkara|11|M|21|Türkiye|2|2|0||2697701
+Hasan Berke Kayacan|35|M|21|Türkiye|2|2|0||1874998
+Cihan Arda Soylu|33|M|20|Türkiye|1|1|0||1953811
+Enes Rıza Asarkaya|77|M|19|Türkiye|1|1|0||1952059
+Melih Eren Uluer|70|M|17|Türkiye|0|0|0||2132862
+Yağız Uysal|88|M|17|Türkiye|0|0|0||2204968
+Hasan Akpınar|9|F|20|Türkiye|11|0|2||2061355
+Batuhan Nizam|97|F|24|Türkiye|11|2|0||1516718
+Fahri Yağız Parlak|22|F|22|Türkiye|10|7|0||1898760
+Ahmet Can Gümüş|55|F|23|Türkiye|2|2|0||2883390

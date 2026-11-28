@@ -1,0 +1,30 @@
+Mehmet Salih Demircan|69|G|26|Türkiye|7|0|0||1474375
+Cengiz Alp Köseer|1|G|23|Türkiye|5|0|0||1539856
+Emre Demiroğlu|13|G|22|Türkiye|0|0|0||1702356
+Ali Fırat Horasan|26|D|37|Türkiye|12|1|0||427028
+Adnan Emir Koldere|3|D|26|Türkiye|11|0|0||1429630
+Yunus Tarhan|30|D|24|Türkiye|10|1|0||1544077
+Şerif Doğan|33|D|31|Türkiye|10|2|0||1150803
+Tarık Furkan Çalışır|55|D|22|Türkiye|8|3|0||1890441
+Mevlüt Çelik|44|D|29|Türkiye|8|0|0||1165119
+Bilal Ceylan|58|D|22|Türkiye|3|1|0||1741292
+Yunus Emre Özbilek|5|D|18|Türkiye|1|1|0||2122010
+Ozan Resuloğlu|83|M|23|Türkiye|12|3|0||1913116
+Seymen Yağmur|21|M|23|Türkiye|12|0|0||1678815
+Yusuf Yağmur|10|M|39|Türkiye|11|7|0||838836
+Boran Tütünci|17|M|22|Türkiye|5|4|0||1766231
+Sefa Karan|34|M|20|Türkiye|3|3|0||1861225
+Oktay Aydin|65|M|29|Türkiye|3|0|0||1011677
+Efe Gür|18|M|20|Türkiye|1|1|0||1841097
+Muhammed Umut Özdemir|40|M|17|Türkiye|0|0|0||2212128
+Emrullah Sayar|99|F|25|Türkiye|12|1|5||1929744
+Halit Çokyaşar|81|F|24|Türkiye|11|0|4||1768528
+Yunus Emre Atsız|9|F|22|Türkiye|11|5|2||1856711
+Osman Tukul|35|F|24|Türkiye|10|4|1||1935213
+Alper Konuk|7|F|21|Türkiye|7|5|0||2026620
+Fatih Dinç|91|F|22|Türkiye|4|4|0||1770450
+Umut Taniş|73|F|22|Türkiye|3|3|0||1952030
+Amed İnal|62|F|17|Türkiye|0|0|0||2237427
+Muhammed Kaplan|87|F|19|Türkiye|0|0|0||2709274
+Behiç Baran Ölmezer|77|F|21|Türkiye|0|0|0||2000994
+Ensar Efe Güzelgün|38|F|17|Türkiye|0|0|0||2385122

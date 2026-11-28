@@ -21,7 +21,7 @@ Musah Mohammed|20|M|24|Gana|12|1|0||2293370
 Oğuzhan Aksoy|66|M|20|Türkiye|11|5|0||1911913
 Kamil Fidan|6|M|23|Türkiye|9|0|1||1689262
 Eymen Yurdcu|43|M|17|Türkiye|0|0|0||2168531
-Valon Ethemi|27|F|29|MAK|16|2|2||2293191
+Valon Ethemi|27|F|29|Kuzey Makedonya|16|2|2||2293191
 Ebrima Ceesay|30|F|20|Gambiya|10|4|0||2820667
 Amilton Minervino da Silva|89|F|37|Brezilya|8|1|0||2169024
 Yılmaz Cin|99|F|18|Türkiye|8|8|0||2208133

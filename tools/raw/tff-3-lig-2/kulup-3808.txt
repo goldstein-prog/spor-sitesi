@@ -1,0 +1,20 @@
+Musa Koç|1|G|22|Türkiye|2|0|0||1942792
+Uğurcan İkikardeş|11|D|28|Türkiye|14|0|0||1661069
+Şükrü Mert Şanlı|17|D|19|Türkiye|12|0|0||2080349
+Alper Demir|4|D|22|Türkiye|11|1|0||1841303
+Kubilay Köylü|9|D|27|Türkiye|11|1|4||2073178
+Samet Çolak|8|D|21|Türkiye|9|1|0||1738951
+Mikdat Çil|5|D|20|Türkiye|6|2|0||2015877
+Yaşar Kavas|42|M|22|Türkiye|14|0|1||1809239
+Ferhat Canlı|44|M|29|Türkiye|13|2|0||1148832
+Emre Koskor|21|M|23|Türkiye|11|3|0||1526789
+Süleyman Cebeci|7|M|23|Türkiye|7|5|0||1592407
+Ediz Gürol|40|M|19|Türkiye|7|4|1||1960611
+Doğukan Delimehmet|14|M|24|Türkiye|5|3|0||1581810
+Nejdet Nezir Bilin|16|M|19|Türkiye|0|0|0||2038836
+Emirhan Gücenoğlu|54|F|22|Türkiye|13|1|1||2882261
+Alaattin Mumci|80|F|23|Türkiye|12|4|1||1696873
+Yusuf Kadir Ölmez|61|F|19|Türkiye|11|7|1||1947443
+Salih Polatdemir|23|F|28|Türkiye|8|6|0||1404203
+Seyfullah Çamkerten|53|F|21|Türkiye|2|2|0||1903718
+Sedat Komi|77|F|28|Türkiye|2|1|0||1353450

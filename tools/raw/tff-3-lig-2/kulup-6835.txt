@@ -1,0 +1,27 @@
+Yusuf Yılmaz|13|G|20|Türkiye|12|0|0||1912650
+Ege Can Taşyurt|35|G|18|Türkiye|0|0|0||2130318
+Furkan Şimşek|1|G|24|Türkiye|0|0|0||1548986
+Yasin Akyol|42|D|31|Türkiye|12|6|0||967309
+Osman Tokay|6|D|21|Türkiye|12|0|0||1809616
+Mustafa Eraslan|45|D|26|Türkiye|11|2|0||1560166
+Taha Erdem Cevahiroğlu|2|D|24|Türkiye|9|1|0||1598837
+Furkan Mehmet Tuncer|47|D|32|Türkiye|9|0|0||901124
+Ali Can Özer|5|D|25|Türkiye|9|4|0||1585039
+Samet Dağlı|10|D|33|Türkiye|6|1|0||658439
+Mahmut Efe Korkmaz|18|D|16|Türkiye|0|0|0||2255463
+Ömer Faruk Halaç|72|M|21|Türkiye|13|0|0||1799782
+Ali Karakaya|33|M|24|Türkiye|12|1|0||1577348
+Uğur Ahmet Özder|26|M|26|Türkiye|11|0|3||1459140
+Semih Berk Çakır|22|M|23|Türkiye|10|8|1||1874264
+Can Demir|32|M|29|Türkiye|9|3|0||1026502
+Furkan Koyuncu|7|M|20|Türkiye|8|4|2||2043548
+Mevlana Halis Erdoğdu|99|M|21|Türkiye|6|4|0||1734158
+Ramazan Küçükkoyuncu|3|M|19|Türkiye|3|3|0||2015289
+Berat Karaboyacı|19|M|20|Türkiye|3|3|0||2306242
+Osman Gümüş|94|F|23|Türkiye|12|3|2||1662644
+Arif Asaf Gültekin|11|F|19|Türkiye|11|5|0||2001678
+Emirhan Adak|80|F|22|Türkiye|10|7|0||1642802
+Akın Arıcan|9|F|32|Türkiye|10|2|2||914768
+Kemal Şener|77|F|18|Türkiye|2|1|0||2284353
+Berat Bakırcı|25|F|19|Türkiye|0|0|0||2105127
+Ömer Sağlam|18|F|20|Türkiye|0|0|0||1864671

@@ -12,7 +12,7 @@ Ahmet Köse|77|D|18|Türkiye|0|0|0||2067938
 Gökcan Kaya|58|M|31|Türkiye|15|0|1||1928731
 Doğan Erdoğan|21|M|30|Türkiye|14|0|0||971919
 Giovanni Crociata|24|M|29|İtalya|14|0|4||2685723
-Dino Hotic|23|M|31|SLO|9|6|1||2886331
+Dino Hotic|23|M|31|Slovenya|9|6|1||2886331
 Leon Madi Eckhard Çalışkan|44|M|20|Türkiye|8|4|1||2821584
 Efe Kaan Şıhlaroğlu|8|M|21|Türkiye|7|7|0||2935062
 Abdul Malik Yılmaz|11|M|20|Türkiye|2|2|0||2751168

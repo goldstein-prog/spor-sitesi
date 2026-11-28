@@ -1,0 +1,27 @@
+Ege Baran Sahillioğlu|1|G|24|Türkiye|12|0|0||1607963
+Abdullah Kaan Karaca|26|G|22|Türkiye|2|1|0||1827358
+Deva Ertürk|58|G|19|Türkiye|0|0|0||1971248
+Anıl Özçelik|15|D|24|Türkiye|13|1|1||1526287
+Rıdvan Coşkun|5|D|28|Türkiye|12|0|1||1154492
+Enescan Özdemir|7|D|29|Türkiye|12|2|0||1538645
+Muhammet Enes Alphan|24|D|22|Türkiye|9|5|0||1702178
+Enes Yiğit|88|D|23|Türkiye|8|2|0||1762735
+Ertuğrul Kıraç|3|D|24|Türkiye|7|5|0||1652211
+Arda İbrahim Akgün|22|D|19|Türkiye|5|4|0||1934117
+Ayhan İmir|13|D|20|Türkiye|2|1|0||1886000
+Hasan Ekici|23|M|23|Türkiye|13|1|1||2019531
+Bedirhan Akçay|25|M|23|Türkiye|12|6|0||1878721
+Berkay Güntay|11|M|23|Türkiye|11|7|1||1576803
+İsmail Can Fidan|17|M|23|Türkiye|10|5|1||1712681
+Muhammed Burak Çelik|47|M|31|Türkiye|9|1|0||1372899
+Mehmet Sıddık İstemi|21|M|35|Türkiye|9|0|2||838239
+Şükrü Kaan Kılıçaslan|9|M|30|Türkiye|9|0|8||1344608
+Yunus Emre Özdemir|10|M|21|Türkiye|9|7|1||1731171
+Osman Burak Destan|99|M|23|Türkiye|9|6|1||1548600
+Taha Necati Atay|53|M|20|Türkiye|8|3|0||2022690
+Berkan Güner|54|M|24|Türkiye|7|1|0||1673758
+Muhammed Düzgüner|94|F|24|Türkiye|10|3|1||1655759
+Mert Yusuf Torlak|61|F|24|Türkiye|10|4|1||2419676
+Hakan Özden|97|F|17|Türkiye|1|1|0||2125097
+Mustafa Acar|74|F|24|Türkiye|1|1|0||1510923
+Halit Hamza Kök|19|F|18|Türkiye|0|0|0||2189609

@@ -1,0 +1,28 @@
+Efehan Kaptan|35|G|24|Türkiye|12|0|0||1724738
+Evra Saner Gülal|24|G|24|Türkiye|1|0|0||1600935
+Yiğit Yıldız|1|G|22|Türkiye|0|0|0||1763831
+Metin Esmer|19|D|26|Türkiye|12|0|1||1506212
+Tayfun Çulha|8|D|27|Türkiye|12|0|2||1437063
+Muhammed Mustafa Pınarcı|11|D|22|Türkiye|12|0|7||1902291
+Harun Atalay|10|D|30|Türkiye|9|9|0||991509
+Mikdat Can Türkmen|6|D|21|Türkiye|8|0|1||2007122
+Yusuf Ali Çakır|16|D|24|Türkiye|6|1|0||1582356
+Güney Yılmaz|7|D|23|Türkiye|2|1|0||1727736
+Caner Uzun|20|M|22|Türkiye|12|0|0||1808895
+Muhammet Özkal|41|M|26|Türkiye|12|0|1||1376342
+Alihan Bel|70|M|26|Türkiye|11|1|4||1509271
+Alperen Akar|17|M|21|Türkiye|11|9|0||1902635
+Muhammed Emin Ergin|93|M|25|Türkiye|10|3|0||1521952
+Efe Can Saçıkara|30|M|22|Türkiye|8|5|0||1707918
+Furkan Güneş|9|M|28|Türkiye|7|6|1||1400996
+Musa Bulut|27|M|25|Türkiye|5|5|0||1570235
+Alper Aşkın|33|M|25|Türkiye|2|2|0||1557142
+Mustafa Haydar Kaya|49|M|19|Türkiye|1|0|0||2430903
+Ömer Faruk Karahan|55|M|20|Türkiye|1|0|0||1939833
+Yunus Emre Köse|32|M|21|Türkiye|0|0|0||1778966
+Çağdaş Şendur|88|F|22|Türkiye|12|1|2||1720232
+Ozan Can Dursun|99|F|27|Türkiye|12|0|9||1404454
+Arda Furkan Abbak|48|F|25|Türkiye|7|4|0||1552792
+Sadık Arda Yılmaztürk|77|F|28|Türkiye|2|2|1||1024824
+Denizhan Berber|61|F|20|Türkiye|1|0|0||1917832
+İbrahim Yüksel|83|F|17|Türkiye|1|0|0||2251291

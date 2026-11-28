@@ -15,11 +15,11 @@ Andrej Dokanovic|10|M|25|Bosna-Hersek|15|0|0||2500807
 Serkan Göksu|8|M|33|Türkiye|15|1|0||953736
 Berat Yılmaz|17|M|20|Türkiye|14|5|5||1844020
 Atalay Babacan|20|M|26|Türkiye|9|8|0||1459827
-Toheeb Adeola Kosoko|12|M|21|NGR|9|8|0||2630148
+Toheeb Adeola Kosoko|12|M|21|Nijerya|9|8|0||2630148
 Kerem Şen|16|M|24|Türkiye|8|4|0||1559838
 Yusuf Deniz Şaş|30|M|21|Türkiye|3|2|0||1957757
 Oğuzhan Aydoğan|28|M|29|Türkiye|2|2|0||1924284
-David Chisom Otugo|6|M|19|NGR|0|0|0||2936801
+David Chisom Otugo|6|M|19|Nijerya|0|0|0||2936801
 Santeri Wainö Emil Hostikka|7|F|29|Finlandiya|15|3|1||2877490
 Alejandro Blanco Sanchez|11|F|27|İspanya|15|4|3||2935140
 Melih Bostan|9|F|22|Türkiye|13|6|2||1665108

@@ -1,0 +1,24 @@
+Siraç Tüfekçi|34|G|25|Türkiye|13|0|0||1645164
+Muhammed Halit Birçerpanlı|1|G|22|Türkiye|0|0|0||1673350
+Hüseyin Genç|35|G|24|Türkiye|0|0|0||1586126
+Efecan Mızrakcı|77|D|22|Türkiye|13|0|0||1743671
+Yusuf Tekin|88|D|24|Türkiye|13|0|0||1620442
+Ümit Bayraktar|15|D|24|Türkiye|12|0|1||1592406
+Muhammet Yeşil|14|D|26|Türkiye|12|0|1||1727771
+Bora Ulu|4|D|25|Türkiye|8|6|0||1598084
+Hasan Kılıç|6|D|34|Türkiye|8|3|2||1726904
+İbrahim Baran Kayikci|2|D|21|Türkiye|5|5|0||2069306
+Furkan Eliaçık|21|D|24|Türkiye|0|0|0||1511638
+Güney Tutcuoğlu|66|M|34|Türkiye|13|0|11||782816
+Eren Emre Aydın|53|M|22|Türkiye|12|0|0||2001861
+Batuhan Yılmaz|90|M|25|Türkiye|12|10|0||1561068
+Oktay Kısaoğlu|8|M|22|Türkiye|10|4|0||1875935
+Ahmet Şahin|16|M|21|Türkiye|1|1|0||1829557
+Mertcan Albayrak|24|M|20|Türkiye|0|0|0||1837995
+Muhammed Enes Durmuş|17|F|29|Türkiye|13|0|3||1048411
+Hayrullah Erkip|22|F|23|Türkiye|13|8|1||1640217
+Zekeriya Berk Bulut|61|F|21|Türkiye|11|5|1||1778974
+Furkan Ceylan|7|F|23|Türkiye|10|8|0||1800885
+Yasin Ozan|9|F|35|Türkiye|9|3|5||1727490
+Sedat Şahintürk|10|F|30|Türkiye|7|0|2||951516
+Orkun Ahmet Dedeoğlu|19|F|24|Türkiye|4|4|0||1609659

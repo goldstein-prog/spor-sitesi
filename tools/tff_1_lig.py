@@ -170,6 +170,11 @@ def run(league=LEAGUE, meta=META, classes=CLASSES, names=NAMES, label="Trendyol 
             players.append({"name": prev.get("name", n), "num": num(no), "pos": P[pos], "age": age, "nat": nat,
                             "apps": num(apps), "sub": num(sub), "goals": num(g) if pos != "G" else None,
                             "assists": None, "minutes": None, "class": cls, "tff": tid, "pos_src": src})
+        if not players:  # kadrosu olmayan kulüp (ör. ligden çekilmiş): sadece puan durumunda görünür
+            if os.path.exists(path):
+                os.remove(path)
+            print(f"{slug}: kadro yok, atlandı")
+            continue
         st = tr_title(stad[kid].most_common(1)[0][0].rstrip(" -"), True) if stad[kid] else ""
         club = {"slug": slug, "name": name, "city": city, "stadium": st,
                 "source": f"TFF maç raporları ({label}): maç, yedek, gol; TFF asist kaydetmez",

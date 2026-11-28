@@ -214,7 +214,10 @@ def do_fetch(league):
         clubs[r["kulup"]] = squad(r["kulup"])
     json.dump({"table": table, "squads": clubs}, open(os.path.join(raw_dir(league), "squads.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=0)
+    build_raw(league, table, clubs, matches)
 
+
+def build_raw(league, table, clubs, matches):
     # oyuncu istatistikleri (kulübe göre: devre arası transferinde iki kulüpte ayrı sayılır)
     st = collections.defaultdict(lambda: {"apps": 0, "sub": 0, "goals": 0, "slots": [], "bench": [], "nos": collections.Counter(), "name": ""})
     for m in matches.values():
@@ -248,9 +251,14 @@ def do_fetch(league):
 
     for r in table:
         lines = []
-        sq = clubs.get(r["kulup"], {})
+        sq = set(clubs.get(r["kulup"], {}))
+        used = {kid for (k, kid) in st if k == r["kulup"]}
+        if not used or len(sq & used) < .6 * len(used):
+            # TFF kadro listesi eksik geliyor: kulübün son 6 maçının kadrosundakiler güncel kadro sayılır
+            mine = sorted((int(mid), t) for mid, m in matches.items() for t in m["teams"] if t["kulup"] == r["kulup"])
+            sq = {x[0] for _, t in mine[-6:] for x in t["xi"] + t["bench"]}
         for (kulup, kid), p in st.items():
-            if kulup != r["kulup"] or (sq and kid not in sq):
+            if kulup != r["kulup"] or kid not in sq:
                 continue  # kulüpten ayrılmış oyuncu (güncel kadroda yok)
             info = people.get(kid, {})
             a = age(info.get("dob"))
@@ -353,6 +361,12 @@ if __name__ == "__main__":
         do_fetch(lg)
     elif cmd == "espn":
         do_espn(lg)
+    elif cmd == "raw":  # önbellekten ham dosyaları yeniden üretir (indirme yok, oyuncu sayfaları hariç)
+        sq = json.load(open(os.path.join(raw_dir(lg), "squads.json"), encoding="utf-8"))
+        m = json.load(open(os.path.join(raw_dir(LEAGUES[lg][2]), "matches.json"), encoding="utf-8"))
+        mine = {r["kulup"] for r in sq["table"]}
+        m = {k: v for k, v in m.items() if not k.startswith("_") and LEAGUES[lg][1] in v["org"] and v["teams"][0]["kulup"] in mine}
+        build_raw(lg, sq["table"], sq["squads"], m)
     elif cmd == "standings":
         sys.path.insert(0, os.path.dirname(__file__))
         import importlib

@@ -1,0 +1,24 @@
+Mustafa Erdem Uysal|77|G|22|Türkiye|12|0|0||1907115
+Seyhan Karadaş|1|G|20|Türkiye|0|0|0||1849561
+Musa Gürel|42|G|20|Türkiye|0|0|0||1932255
+Ali Alperen Erdoğan|4|D|25|Türkiye|12|0|0||1730808
+Hasan Yurtseven|7|D|25|Türkiye|12|0|0||1552003
+Muhammed Emin Yavaş|8|D|26|Türkiye|12|0|4||1605937
+Süleyman Enes Yıldırım|23|D|19|Türkiye|10|9|0||2096265
+Ahmet Enes Akkan|2|D|22|Türkiye|7|0|0||1724189
+İbrahim Başer|6|D|26|Türkiye|3|3|0||1447304
+Metin Peker|22|M|33|Türkiye|12|0|1||988924
+Yusuf Şengüler|17|M|22|Türkiye|12|0|0||1912775
+Mehmet Ali Bakar|9|M|27|Türkiye|12|8|1||1363157
+Yavuz Koç|10|M|31|Türkiye|12|0|5||951201
+Yavuz Alemdar|11|M|27|Türkiye|12|4|2||1345116
+Tugay Güner|20|M|22|Türkiye|10|8|1||1706447
+Tahsin Yılmaz|72|M|23|Türkiye|10|9|2||1720426
+Furkan Yaşa|53|M|23|Türkiye|7|4|0||1690319
+Turhan Orhan|48|M|20|Türkiye|2|2|0||1978052
+Muhammet Furkan Kılıç|61|F|27|Türkiye|12|0|5||1472544
+Osman Emirkan Demir|21|F|23|Türkiye|11|2|4||1714103
+Enes Karadeniz|19|F|17|Türkiye|5|4|1||2242910
+Rüstem Patlar|27|F|19|Türkiye|0|0|0||1939859
+Mehmet Sarpkaya|60|F|17|Türkiye|0|0|0||2491680
+Hulusi Mert Atlı|70|F|20|Türkiye|0|0|0||1901795
