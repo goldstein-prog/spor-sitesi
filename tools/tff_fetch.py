@@ -15,7 +15,7 @@ TFF asist kaydetmez (asist boş). Mevki TFF'de yazmaz: ilk 11'deki sıradan (kal
 forvet sırasıyla yazılır), hiç ilk 11'e çıkmayanlarda yedek listesindeki sıradan tahmin edilir.
 Sadece bu sezon en az bir maç kadrosuna (ilk 11 veya yedek) girmiş oyuncular alınır.
 """
-import collections, datetime, html, json, os, re, subprocess, sys, time, urllib.parse
+import collections, concurrent.futures, datetime, html, json, os, re, subprocess, sys, time, urllib.parse
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TFF = "https://www.tff.org/Default.aspx"
@@ -184,13 +184,13 @@ def do_fetch(league):
     table = parse_table(page)
     ids = sorted(set(re.findall(r"pageI[dD]=29&(?:amp;)?mac[Ii][dD]=(\d+)", page)), key=int)
     matches, mp = cache(league, "matches.json", {})
-    for mid in ids:
-        if mid in matches:
-            continue
-        m = parse_match(get(f"{TFF}?pageID=29&macId={mid}"))
-        if m["played"] and m["teams"][0]["xi"]:
-            matches[mid] = m
-        time.sleep(0.2)
+    todo = [mid for mid in ids if mid not in matches]
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        for i, (mid, m) in enumerate(zip(todo, ex.map(lambda x: parse_match(get(f"{TFF}?pageID=29&macId={x}")), todo))):
+            if m["played"] and m["teams"][0]["xi"]:
+                matches[mid] = m
+            if i % 25 == 0:
+                json.dump(matches, open(mp, "w", encoding="utf-8"), ensure_ascii=False)
     matches = {k: v for k, v in matches.items() if LEAGUES[league][1] in v["org"]}
     json.dump(matches, open(mp, "w", encoding="utf-8"), ensure_ascii=False)
     print(f"{league}: {len(matches)} oynanmış maç")
@@ -198,7 +198,6 @@ def do_fetch(league):
     clubs = {}
     for r in table:
         clubs[r["kulup"]] = squad(r["kulup"])
-        time.sleep(0.3)
     json.dump({"table": table, "squads": clubs}, open(os.path.join(raw_dir(league), "squads.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=0)
 
@@ -225,10 +224,12 @@ def do_fetch(league):
                 st[(t["kulup"], kid)]["goals"] += 1
 
     people, pp = cache(league, "players.json", {})
-    for (kulup, kid) in st:
-        if kid not in people:
-            people[kid] = person(kid)
-            time.sleep(0.2)
+    todo = sorted({kid for (_, kid) in st if kid not in people})
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        for i, (kid, info) in enumerate(zip(todo, ex.map(person, todo))):
+            people[kid] = info
+            if i % 25 == 0:
+                json.dump(people, open(pp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     json.dump(people, open(pp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
     for r in table:
