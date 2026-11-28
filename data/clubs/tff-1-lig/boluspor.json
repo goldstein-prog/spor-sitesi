@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1846687",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kevin Cuesta",
@@ -110,7 +110,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1861977",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Abdulsamet Kırım",
@@ -125,7 +125,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "652779",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Can Özdemir",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1225746",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Juan Arguello",
@@ -170,12 +170,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "990483",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Arda Tuğra Saygı",
    "num": 22,
-   "pos": "OS",
+   "pos": "DF",
    "age": 19,
    "nat": "Türkiye",
    "apps": 5,
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2057769",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Furkan Metin",
@@ -200,7 +200,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1615674",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Elvin Yunuszade",
@@ -215,12 +215,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935144",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ali Çırak",
    "num": 5,
-   "pos": "OS",
+   "pos": "DF",
    "age": 25,
    "nat": "Türkiye",
    "apps": 1,
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2685632",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammet Zeki Dursun",
@@ -265,7 +265,7 @@
   {
    "name": "Mustafa Alptekin Çaylı",
    "num": 17,
-   "pos": "OS",
+   "pos": "FV",
    "age": 22,
    "nat": "Türkiye",
    "apps": 11,
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1816476",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Jose Martin Hosue Diaz Lopez",
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935225",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Can Arda Yılmaz",
@@ -305,12 +305,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2820903",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erdem Can Polat",
    "num": 7,
-   "pos": "OS",
+   "pos": "FV",
    "age": 24,
    "nat": "Türkiye",
    "apps": 1,
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1756433",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Rodrigo Rivas",
@@ -365,12 +365,12 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1857923",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bertu Alican Özyürek",
    "num": 67,
-   "pos": "FV",
+   "pos": "OS",
    "age": 25,
    "nat": "Türkiye",
    "apps": 10,
@@ -380,7 +380,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "1665615",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Fernando Escobar",
@@ -395,7 +395,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2935220",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Nurettin Korkmaz",
@@ -425,7 +425,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1947773",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yusuf Can Esendemir",
@@ -485,7 +485,7 @@
    "minutes": null,
    "class": 4.0,
    "tff": "2665314",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

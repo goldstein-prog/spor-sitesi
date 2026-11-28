@@ -76,8 +76,9 @@ def round_value(v):
     if v >= 20: step = 1.0
     elif v >= 5: step = .5
     elif v >= 1: step = .1
-    else: step = .05
-    return max(.1, round(round(v / step) * step, 2))
+    elif v >= .1: step = .05
+    else: step = .025  # alt ligler
+    return max(.025, round(round(v / step) * step, 3))
 
 
 def fmt(v):

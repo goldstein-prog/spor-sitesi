@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 4,
    "tff": "849783",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Evren Korkmaz",
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1360879",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Salih Sarıkaya",
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1263579",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Abdulkerim Canlı",
@@ -200,12 +200,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1265419",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yasin Eratilla",
    "num": 22,
-   "pos": "DF",
+   "pos": "FV",
    "age": 22,
    "nat": "Türkiye",
    "apps": 9,
@@ -215,12 +215,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1903325",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erdem Dağlı",
    "num": 19,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 0,
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1949277",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Özgür Çoban",
@@ -290,7 +290,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "943217",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammet Ali Özbaskıcı",
@@ -325,7 +325,7 @@
   {
    "name": "Gökhan Akkan",
    "num": 33,
-   "pos": "OS",
+   "pos": "DF",
    "age": 28,
    "nat": "Türkiye",
    "apps": 4,
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1087368",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mert Akoğlu",
@@ -350,12 +350,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1632370",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yunus Emre Tekerci",
    "num": 45,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Türkiye",
    "apps": 1,
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2205192",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

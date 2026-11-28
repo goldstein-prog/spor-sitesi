@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1588833",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Semih Üstün",
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1158237",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Massıs Gülük",
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2561881",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "İbrahim Can Köse",
@@ -160,7 +160,7 @@
   {
    "name": "Furkan Fehmi Güneş",
    "num": 17,
-   "pos": "OS",
+   "pos": "FV",
    "age": 27,
    "nat": "Türkiye",
    "apps": 12,
@@ -170,12 +170,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1358911",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Berke Can Özsoy",
    "num": 22,
-   "pos": "OS",
+   "pos": "FV",
    "age": 21,
    "nat": "Türkiye",
    "apps": 8,
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2025480",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammet Akpınar",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2089821",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Onur Karakabak",
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1789727",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yakup Arda Kılıç",

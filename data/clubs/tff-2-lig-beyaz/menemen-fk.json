@@ -70,7 +70,7 @@
   {
    "name": "Göktürk Efe Görgün",
    "num": 26,
-   "pos": "DF",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 12,
@@ -80,12 +80,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2031256",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mustafa Can Birol",
    "num": 5,
-   "pos": "DF",
+   "pos": "OS",
    "age": 20,
    "nat": "Türkiye",
    "apps": 12,
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1996844",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Eren Fansa",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1272939",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Yiğit Kerem",
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1745221",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Burak İngenç",
@@ -170,12 +170,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1898151",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Burak Enes Fıstıkçıoğlu",
    "num": 24,
-   "pos": "OS",
+   "pos": "DF",
    "age": 22,
    "nat": "Türkiye",
    "apps": 13,
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1806356",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Alican Özfesli",
@@ -205,7 +205,7 @@
   {
    "name": "Hakan Selim Yıldız",
    "num": 53,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 12,
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1725560",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Doğukan Emeksiz",
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1146544",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erkan Gövercin",
@@ -245,12 +245,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1286839",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ömer Ege Ökte",
    "num": 9,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Türkiye",
    "apps": 11,
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2210950",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Fırat Arslan",

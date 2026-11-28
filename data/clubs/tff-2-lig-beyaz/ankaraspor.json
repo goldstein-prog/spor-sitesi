@@ -55,7 +55,7 @@
   {
    "name": "Yusuf Buğra Koşal",
    "num": 9,
-   "pos": "OS",
+   "pos": "FV",
    "age": 24,
    "nat": "Türkiye",
    "apps": 13,
@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1692102",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Serdarcan Eralp",
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1917842",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Alaaddin Okumuş",
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1720226",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Enes Subaşı",
@@ -190,7 +190,7 @@
   {
    "name": "Mehmet Burak Tarlabölen",
    "num": 20,
-   "pos": "OS",
+   "pos": "FV",
    "age": 24,
    "nat": "Türkiye",
    "apps": 13,
@@ -200,7 +200,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1777739",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Doğukan Efe",
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1510359",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erdem Onur Beytaş",
@@ -235,7 +235,7 @@
   {
    "name": "Berkant Gündem",
    "num": 66,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 9,
@@ -245,12 +245,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1545001",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "İsmail Yahşi",
    "num": 36,
-   "pos": "OS",
+   "pos": "FV",
    "age": 20,
    "nat": "Türkiye",
    "apps": 4,
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2031260",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammed Himmet Ertürk",
@@ -295,7 +295,7 @@
   {
    "name": "Ömer Faruk Yılmaz",
    "num": 54,
-   "pos": "OS",
+   "pos": "DF",
    "age": 28,
    "nat": "Türkiye",
    "apps": 10,
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1628955",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Onur Atasayar",
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1430128",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emre Can Örme",
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2428469",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emre Kaya",
@@ -370,7 +370,7 @@
   {
    "name": "Mehmet Efe Çakmak",
    "num": 61,
-   "pos": "OS",
+   "pos": "FV",
    "age": 17,
    "nat": "Türkiye",
    "apps": 6,
@@ -380,12 +380,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2187104",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Hacı Ömer Doğru",
    "num": 91,
-   "pos": "OS",
+   "pos": "FV",
    "age": 29,
    "nat": "Türkiye",
    "apps": 5,
@@ -395,12 +395,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "987752",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ramazan Eren Demir",
    "num": 77,
-   "pos": "OS",
+   "pos": "FV",
    "age": 22,
    "nat": "Türkiye",
    "apps": 0,
@@ -410,12 +410,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1694947",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Berkay Akbaş",
    "num": 89,
-   "pos": "OS",
+   "pos": "DF",
    "age": 21,
    "nat": "Türkiye",
    "apps": 0,
@@ -425,7 +425,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2038358",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

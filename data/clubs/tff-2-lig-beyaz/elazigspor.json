@@ -50,7 +50,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "898116",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Veli Çetin",
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "897776",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Onur Eriş",
@@ -110,7 +110,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "111545",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Erhan Kartal",
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1802810",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Hakan Yavuz",
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1400771",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ali Yeşilyurt",
@@ -205,7 +205,7 @@
   {
    "name": "Alp Ada Abay",
    "num": 35,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 3,
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2010639",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammet Berat Sağlam",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2106723",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Muhammed Demirci",
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "958783",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Alperen Pak",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "972735",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mert Örnek",
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1919486",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Enes Soy",
@@ -325,7 +325,7 @@
   {
    "name": "Mustafa Emir Akyıldız",
    "num": 55,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 6,
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1866897",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kemal Rüzgar",
@@ -355,7 +355,7 @@
   {
    "name": "Serhat Genç",
    "num": 19,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 0,
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2294684",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   }
  ]
 }

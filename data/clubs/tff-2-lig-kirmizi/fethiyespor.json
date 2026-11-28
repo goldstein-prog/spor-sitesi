@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1460281",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Eren Erdoğan",
@@ -190,7 +190,7 @@
   {
    "name": "Uğur Ayhan",
    "num": 19,
-   "pos": "FV",
+   "pos": "OS",
    "age": 34,
    "nat": "Türkiye",
    "apps": 10,
@@ -200,7 +200,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "730790",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bora Aydınlık",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1733281",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Burak Süleyman",
@@ -295,7 +295,7 @@
   {
    "name": "Kerem Pala",
    "num": 48,
-   "pos": "OS",
+   "pos": "FV",
    "age": 27,
    "nat": "Türkiye",
    "apps": 3,
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1475788",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Fatih Ok",
@@ -380,7 +380,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1477305",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ramazan Çevik",

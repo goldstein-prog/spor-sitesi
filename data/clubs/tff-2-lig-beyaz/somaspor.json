@@ -70,7 +70,7 @@
   {
    "name": "Ferit Bay Gündüz",
    "num": 5,
-   "pos": "DF",
+   "pos": "OS",
    "age": 22,
    "nat": "Türkiye",
    "apps": 12,
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1781064",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bilal Selamet",
@@ -110,12 +110,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2108624",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mustafa Taner Tamer",
    "num": 23,
-   "pos": "OS",
+   "pos": "FV",
    "age": 19,
    "nat": "Türkiye",
    "apps": 7,
@@ -125,7 +125,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2012353",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mehmet Melih Altınışık",
@@ -145,7 +145,7 @@
   {
    "name": "Serkan Yola",
    "num": 17,
-   "pos": "OS",
+   "pos": "DF",
    "age": 29,
    "nat": "Türkiye",
    "apps": 5,
@@ -155,12 +155,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1231953",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Arda Kutluer",
    "num": 66,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 4,
@@ -170,12 +170,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1976047",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Enes Keskin",
    "num": 11,
-   "pos": "OS",
+   "pos": "FV",
    "age": 20,
    "nat": "Türkiye",
    "apps": 0,
@@ -185,7 +185,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2936990",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mehmet Gündüz",
@@ -200,12 +200,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1551132",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mert Polat Keklik",
    "num": 13,
-   "pos": "OS",
+   "pos": "FV",
    "age": 26,
    "nat": "Türkiye",
    "apps": 13,
@@ -215,7 +215,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1517487",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Enes Yetkin",
@@ -230,12 +230,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1839016",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Eniscan Atik",
    "num": 33,
-   "pos": "OS",
+   "pos": "DF",
    "age": 25,
    "nat": "Türkiye",
    "apps": 12,
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1681186",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Berke Kayar",
@@ -260,12 +260,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1606452",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ömür Pektaş",
    "num": 9,
-   "pos": "OS",
+   "pos": "FV",
    "age": 24,
    "nat": "Türkiye",
    "apps": 11,
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2821550",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Emir Şenocak",
@@ -325,7 +325,7 @@
   {
    "name": "Yağız Aydın",
    "num": 21,
-   "pos": "OS",
+   "pos": "DF",
    "age": 20,
    "nat": "Türkiye",
    "apps": 0,
@@ -335,12 +335,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2094354",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Sadettin Derviş Erkan",
    "num": 97,
-   "pos": "FV",
+   "pos": "DF",
    "age": 24,
    "nat": "Türkiye",
    "apps": 14,
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2936986",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mustafa Doğru",

@@ -160,7 +160,7 @@
   {
    "name": "Bedirhan Çetin",
    "num": 3,
-   "pos": "OS",
+   "pos": "DF",
    "age": 21,
    "nat": "Türkiye",
    "apps": 1,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1762871",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Kayhan",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1671694",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Ertuğrul Öztürk",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1066427",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Abdul Kadir Dursun",
@@ -335,7 +335,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1444888",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Arda Yumurtacı",

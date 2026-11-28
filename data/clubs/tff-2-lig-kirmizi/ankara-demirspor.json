@@ -40,7 +40,7 @@
   {
    "name": "Furkan Işıkdemir",
    "num": 5,
-   "pos": "DF",
+   "pos": "OS",
    "age": 33,
    "nat": "Türkiye",
    "apps": 12,
@@ -50,12 +50,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "865544",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Eralp Aydın",
    "num": 6,
-   "pos": "DF",
+   "pos": "OS",
    "age": 22,
    "nat": "Türkiye",
    "apps": 12,
@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1717283",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Murat Karadeniz",
@@ -100,7 +100,7 @@
   {
    "name": "Mehmet Aslanboğa",
    "num": 24,
-   "pos": "OS",
+   "pos": "DF",
    "age": 23,
    "nat": "Türkiye",
    "apps": 4,
@@ -110,7 +110,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1621040",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Deniz Yaşar",
@@ -130,7 +130,7 @@
   {
    "name": "Batuhan Süer",
    "num": 17,
-   "pos": "OS",
+   "pos": "DF",
    "age": 28,
    "nat": "Türkiye",
    "apps": 12,
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1256780",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Mehmet Özdıraz",
@@ -160,7 +160,7 @@
   {
    "name": "Berk Yiğit Karadağ",
    "num": 7,
-   "pos": "OS",
+   "pos": "FV",
    "age": 25,
    "nat": "Türkiye",
    "apps": 12,
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1561095",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Semih Akyıldız",
@@ -340,7 +340,7 @@
   {
    "name": "Kerem Hakan Vapurluoğlu",
    "num": 77,
-   "pos": "OS",
+   "pos": "DF",
    "age": 32,
    "nat": "Türkiye",
    "apps": 1,
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "887969",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Şems Yusuf Çakıroğlu",

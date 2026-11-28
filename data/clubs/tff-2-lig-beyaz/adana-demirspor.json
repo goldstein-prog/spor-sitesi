@@ -65,7 +65,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1963255",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Aslan Atay",
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1885958",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Gökdeniz Tunç",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1938625",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ali Fidan",
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1748501",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Sefa Gülay",
@@ -230,12 +230,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2056858",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Arda Birinci",
    "num": 9,
-   "pos": "OS",
+   "pos": "FV",
    "age": 21,
    "nat": "Türkiye",
    "apps": 12,
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1911116",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kayra Saygan",
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2165546",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Toprak Bayar",

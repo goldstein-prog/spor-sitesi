@@ -819,5 +819,320 @@
   "#0a7a3c",
   "#d71920",
   "duz"
+ ],
+ "12-bingolspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "1922-aksehirspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "1964-silifkespor": [
+  "#ff0000",
+  "#00008b",
+  "duz"
+ ],
+ "68-aksaray-belediyespor": [
+  "#000000",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-01-fk": [
+  "#ff6600",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-adaletgucu": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "agri-1970": [
+  "#ffff00",
+  "#000000",
+  "duz"
+ ],
+ "alanya-1221": [
+  "#ff8c00",
+  "#0000ff",
+  "duz"
+ ],
+ "amasyaspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "ankara-demirspor": [
+  "#000080",
+  "#0000ff",
+  "duz"
+ ],
+ "ankaraspor": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "arnavutkoy-belediyesi": [
+  "#0000ff",
+  "#008000",
+  "duz"
+ ],
+ "ayvalikgucu-belediyespor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "bandirmaspor": [
+  "#800000",
+  "#ffffff",
+  "duz"
+ ],
+ "batman-petrolspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "beykoz-anadoluspor": [
+  "#f6ea41",
+  "#000000",
+  "duz"
+ ],
+ "beyoglu-yeni-carsi": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "bigaspor": [
+  "#000080",
+  "#ffffff",
+  "duz"
+ ],
+ "bitlis-1916": [
+  "#000000",
+  "#ffff00",
+  "duz"
+ ],
+ "bursa-yildirimspor": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "corluspor-1947": [
+  "#ff0000",
+  "#ffff00",
+  "duz"
+ ],
+ "duzcespor": [
+  "#ff0000",
+  "#000033",
+  "duz"
+ ],
+ "erbaaspor": [
+  "#056fd1",
+  "#ffffff",
+  "duz"
+ ],
+ "esenler-erokspor": [
+  "#0e833f",
+  "#ffff00",
+  "duz"
+ ],
+ "etimesgutspor": [
+  "#ffdd00",
+  "#002d72",
+  "duz"
+ ],
+ "fatsa-belediyespor": [
+  "#000080",
+  "#000000",
+  "duz"
+ ],
+ "fethiyespor": [
+  "#000080",
+  "#ffffff",
+  "duz"
+ ],
+ "galataspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "gaziemir-gog": [
+  "#ff0000",
+  "#ffff00",
+  "duz"
+ ],
+ "gebzespor": [
+  "#800080",
+  "#ffffff",
+  "duz"
+ ],
+ "gemlik-sumerbey": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "golcukspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "igdir-fk": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "inegol-kafkasspor": [
+  "#008000",
+  "#000000",
+  "duz"
+ ],
+ "inegolspor": [
+  "#990000",
+  "#ffffff",
+  "duz"
+ ],
+ "iskenderunspor": [
+  "#ff7f00",
+  "#0000ff",
+  "duz"
+ ],
+ "isparta-32-spor": [
+  "#008000",
+  "#ff69b4",
+  "duz"
+ ],
+ "istiklalspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "karabuk-idmanyurdu": [
+  "#ff0000",
+  "#0000ff",
+  "duz"
+ ],
+ "karakopru-belediyespor": [
+  "#e80000",
+  "#000000",
+  "duz"
+ ],
+ "karaman-fk": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "kepezspor": [
+  "#40e0d0",
+  "#ff0033",
+  "duz"
+ ],
+ "kirikkale-fk": [
+  "#000080",
+  "#ff0000",
+  "duz"
+ ],
+ "kirklarelispor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "kucukcekmece-sinopspor": [
+  "#f4c430",
+  "#000080",
+  "duz"
+ ],
+ "kutahyaspor": [
+  "#00ccff",
+  "#000080",
+  "duz"
+ ],
+ "mardin-1969-spor": [
+  "#ff2400",
+  "#00008b",
+  "duz"
+ ],
+ "menemen-fk": [
+  "#003663",
+  "#d7c129",
+  "duz"
+ ],
+ "muglaspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "mus-spor": [
+  "#fee21b",
+  "#ffffff",
+  "duz"
+ ],
+ "orduspor-1967": [
+  "#8f00ff",
+  "#ffffff",
+  "duz"
+ ],
+ "osmaniyespor": [
+  "#ffd700",
+  "#228b22",
+  "duz"
+ ],
+ "pazarspor": [
+  "#aad0ff",
+  "#ffffff",
+  "duz"
+ ],
+ "serikspor": [
+  "#0f9154",
+  "#ffffff",
+  "duz"
+ ],
+ "silivrispor": [
+  "#ff0000",
+  "#0000ff",
+  "duz"
+ ],
+ "soke-1970": [
+  "#ff0000",
+  "#000080",
+  "duz"
+ ],
+ "somaspor": [
+  "#000000",
+  "#ffffff",
+  "duz"
+ ],
+ "tokat-belediyespor": [
+  "#800000",
+  "#ffffff",
+  "duz"
+ ],
+ "usakspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "vanspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "yalova-fk-77": [
+  "#cfb53b",
+  "#ffffff",
+  "duz"
+ ],
+ "yeni-mersin-idmanyurdu": [
+  "#000080",
+  "#ff0000",
+  "duz"
+ ],
+ "yozgat-bozokspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
  ]
 }

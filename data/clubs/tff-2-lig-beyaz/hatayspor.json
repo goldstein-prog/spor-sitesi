@@ -50,7 +50,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1999837",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Engin Can Aksoy",
@@ -95,7 +95,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1781363",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Melih Şen",
@@ -140,7 +140,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2820944",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ahmet Bayam",
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2095790",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ersin Aydemir",
@@ -200,7 +200,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1987133",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Taylan Özgün",
@@ -230,7 +230,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2375188",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ali Yıldız",
@@ -260,7 +260,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2090603",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "İbrahim Efe Sucuoğlu",
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2269881",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Ensar Arslan",
@@ -295,7 +295,7 @@
   {
    "name": "Alperen Alaca",
    "num": 55,
-   "pos": "OS",
+   "pos": "DF",
    "age": 18,
    "nat": "Türkiye",
    "apps": 7,
@@ -305,12 +305,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2110520",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Seyit Gazanfer",
    "num": 21,
-   "pos": "OS",
+   "pos": "DF",
    "age": 28,
    "nat": "Türkiye",
    "apps": 7,
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1660061",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Bilal Toğ",
@@ -335,12 +335,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2266438",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Atakan Özenir",
    "num": 83,
-   "pos": "OS",
+   "pos": "DF",
    "age": 18,
    "nat": "Türkiye",
    "apps": 1,
@@ -350,12 +350,12 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2040927",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Barış Uzel",
    "num": 77,
-   "pos": "OS",
+   "pos": "DF",
    "age": 19,
    "nat": "Türkiye",
    "apps": 13,
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1972964",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   }
  ]
 }

@@ -65,12 +65,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1158336",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Sertan Yıldız",
    "num": 26,
-   "pos": "DF",
+   "pos": "OS",
    "age": 19,
    "nat": "Türkiye",
    "apps": 12,
@@ -80,7 +80,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "1958120",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Sadık Baş",
@@ -145,7 +145,7 @@
   {
    "name": "Sirac Susancak",
    "num": 77,
-   "pos": "OS",
+   "pos": "DF",
    "age": 26,
    "nat": "Türkiye",
    "apps": 13,
@@ -155,7 +155,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1446018",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Maksut Taşkıran",
@@ -170,7 +170,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "980403",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Harun Alpsoy",
@@ -245,7 +245,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1857306",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Abdullah Balıkuv",
@@ -265,7 +265,7 @@
   {
    "name": "Ahmet Daniel Akyıldız",
    "num": 99,
-   "pos": "OS",
+   "pos": "FV",
    "age": 23,
    "nat": "Türkiye",
    "apps": 0,
@@ -275,7 +275,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2251556",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Orkhan Tufan",
@@ -290,12 +290,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2223415",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Tunahan Basak",
    "num": 19,
-   "pos": "OS",
+   "pos": "FV",
    "age": 18,
    "nat": "Türkiye",
    "apps": 0,
@@ -305,7 +305,7 @@
    "minutes": null,
    "class": 3.0,
    "tff": "2032401",
-   "pos_src": "tahmin"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Musa Caner Aktaş",
@@ -320,7 +320,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1323342",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kadir Ari",
@@ -335,12 +335,12 @@
    "minutes": null,
    "class": 3.5,
    "tff": "904393",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Kasım Alperen Köşker",
    "num": 66,
-   "pos": "FV",
+   "pos": "OS",
    "age": 23,
    "nat": "Türkiye",
    "apps": 13,
@@ -350,7 +350,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "2023923",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   },
   {
    "name": "Şahin Fıstıkcı",
@@ -365,7 +365,7 @@
    "minutes": null,
    "class": 3.5,
    "tff": "1013144",
-   "pos_src": "TFF ilk 11"
+   "pos_src": "Vikipedi"
   }
  ]
 }
