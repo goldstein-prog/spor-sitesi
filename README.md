@@ -44,6 +44,9 @@ python3 tools/tff_fetch.py standings tff-1-lig  # puan durumu
 - Varsayılan seviye 1. Lig'de 4 (19 yaş ve altı 3,5), 2. Lig'de 3,5 (3); seviye ölçeği tüm liglerde ortak.
 - Uyrukta TFF lisansı esas (yabancı sayısı buna göre); ESPN uyruğu sadece TFF kodu belirsizse (GBR, PRK) kullanılır.
 
+## Veri API ve uygulama
+Site ve uygulama tek kaynaktan beslenir: derleme `docs/api/v1/` altında JSON da üretir, site ayrıca PWA (yüklenebilir, çevrimdışı). Ayrıntı: `API.md`.
+
 ## Derleme
 `python3 build.py` → `docs/` (GitHub Pages buradan yayınlar)
 
