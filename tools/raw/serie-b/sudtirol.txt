@@ -1,0 +1,31 @@
+Alessio Cragno|28|G|32|Italy|0|0|0|0
+Alessandro Plizzari|22|G|26|Italy|13|0|0|0
+Rok Vadjunec|12|G|||0|0|0|0
+Tommaso Laureti|32|G|||0|0|0|0
+Lukas Ploner|1|G|||0|0|0|0
+Simone Davi|24|D|27|Italy|11|7|1|0
+Marco Varnier|13|D|28|Italy||||
+Hamza El Kaouakibi|94|D|28|Morocco||||
+Riccardo Stivanello|4|D|22|Italy|12|0|1|0
+Davide Veroli|3|D|23|Italy|10|7|0|0
+Andrea Giorgini|55|D|24|Italy|13|0|1|0
+Giacomo Stabile|27|D|21|Italy|10|1|0|0
+Federico Davi|23|D|24|Italy|3|1|0|0
+Mattia Pellini|19|D|19|Italy|2|1|0|0
+Marco Iuliano|39|D|||0|0|0|0
+Salvatore Molina|79|M|34|Italy|13|0|1|2
+Fabian Tait|21|M|33|Italy|2|2|0|0
+Simone Tronchin|5|M|24|Italy|13|0|0|1
+Bjarki Steinn Bjarkason|20|M|26|Iceland|5|0|0|0
+Aljosa Vasic|14|M|24|Serbia|11|2|2|2
+Niklas Pyyhtia|8|M|23|Finland|3|2|0|0
+Kevin Zeroli|18|M|21|Italy|6|5|0|1
+Fabio Rispoli|10|M|20|Italy|13|2|3|2
+Dhirar Brik|46|M|19|Tunisia|6|4|0|1
+Elias Schrott|80|M|||3|2|0|0
+Vasco Lopes|11|F|27|Cape Verde Islands|12|1|1|1
+Rares Burnete|9|F|22|Romania|13|9|1|1
+Okoro Obinna|90|F|21|Italy|12|3|1|0
+Kenny Mixtur|25|F|23|Guadeloupe|11|9|2|0
+Lorenzo Anghelè|17|F|21|Italy|4|2|0|0
+Jannik Leitner|40|F|||0|0|0|0

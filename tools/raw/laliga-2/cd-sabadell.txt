@@ -1,0 +1,32 @@
+Marc Vidal|25|G|26|Spain|0|0|0|0
+Diego Fuoli|1|G|29|Spain|16|0|0|0
+Jose Ortega|13|G|35|Spain|0|0|0|0
+Manel Estévez Rubio|31|G|||0|0|0|0
+Edgar González|6|D|29|Spain|13|0|1|0
+Juan Carlos Lázaro Cervera|15|D|30|Spain|4|3|0|0
+Pipa|2|D|28|Spain|5|4|0|0
+Gerard Fornés|3|D|26|Spain|4|0|0|0
+Miquel Codina|4|D|24|Spain|11|2|0|0
+José Luis Català Vázquez|27|D|22|Spain|15|8|0|0
+Roger Farrerons Vila|32|D||||||
+Óscar Sanz|14|M|26|Spain|15|0|2|0
+Pere Pons|8|M|33|Spain|16|3|0|1
+Arthur Bonaldo|5|M|30|Brazil|9|1|0|0
+Quadri Liameed|22|M|24|Nigeria|13|0|0|3
+Alain Ribeiro|21|M|29|Spain|9|7|1|0
+Eneko Aguilar|24|M|26|Spain|14|13|1|0
+Urri|20|M|28|Spain|12|0|1|1
+Javi López|11|M|25|Spain|10|8|0|0
+Yussif Owusu|18|M|20|England|4|3|0|0
+Samuel Bauló Mejías|37|M||||||
+Nikolai Óbolo|9|F|29|Russia|11|10|0|0
+Yanis Rahmani|19|F|31|France|12|7|0|1
+Nicholas Gioacchini|16|F|26|USA|5|1|3|0
+Ton Ripoll|7|F|28|Spain|16|0|0|4
+Ángel Baena|10|F|26|Spain|13|3|3|1
+Joel Priego|23|F|27|Spain|16|0|0|1
+Patrick Nuamah|29|F|20|Italy|0|0|0|0
+Gastón Valles|12|F|25|Uruguay|10|4|1|0
+Xavi Moreno|30|F|22|Spain|2|2|0|0
+Quim Utgés|33|F|21|Spain|0|0|0|0
+Fran Rivera Clavero|40|F||||||

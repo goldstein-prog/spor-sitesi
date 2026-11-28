@@ -1,0 +1,30 @@
+Simone Colombi|91|G|35|Italy|0|0|0|0
+Federico Del Frate|22|G|30|Italy|12|0|0|0
+Edoardo Torrielli|12|G|||1|0|0|0
+Matteo Tassara|1|G|||0|0|0|0
+Francesco D'Alterio|33|G|||0|0|0|0
+Ivan Marconi|15|D|37|Italy|8|3|0|0
+Luca Parodi|23|D|31|Italy|8|0|0|1
+Andrea Tiritiello|6|D|31|Italy|11|1|1|1
+Luca Vignali|8|D|30|Italy|12|4|0|3
+Nicolás Previtali|3|M|31|Argentina|8|3|0|0
+Mattia Motolese|39|D|22|Italy|0|0|0|0
+Mattia Alborghetti|27|D|28|Italy|10|0|1|0
+Marwane Kritta|70|D|||5|5|0|0
+Riccardo Brighenti|29|D|||0|0|0|0
+Davide Bariti|7|M|35|Italy||||
+Francesco Mezzoni|94|M|26|Italy|8|2|0|0
+Leonardo Benedetti|80|M|26|Italy|11|5|0|1
+Lucas Felippe Martello Nascimento|55|M|26|Brazil|8|6|0|1
+Niccolò Squizzato|5|M|24|Italy|12|1|0|0
+Riccardo Turicchia|16|M|23|Italy|2|1|0|0
+Gabriele Costa|40|M|21|Italy|0|0|0|0
+Stefano Di Mario|26|M|22|Italy|13|0|0|1
+Andrea Franzoni|24|M|29|Italy|13|1|1|1
+Tommaso Annoni|18|M|||9|5|1|0
+Mattia Valori|28|M|||1|1|0|0
+Francesco Forte|32|F|33|Italy|6|2|0|0
+Luigi Cuppone|10|F|29|Italy|12|4|2|0
+Bernat Guiu|11|F|26|Spain|13|4|2|2
+Giacomo Corona|9|F|22|Italy|12|10|3|0
+Mattia Tirelli|17|F|24|Italy|12|6|2|0

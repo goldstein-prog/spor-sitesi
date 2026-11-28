@@ -1,0 +1,30 @@
+Iker Álvarez|1|G|25|Andorra|9|0|0|0
+Guilherme Fernandes|13|G|25|Portugal|6|0|0|0
+Alejandro Arevalo|26|G|19|Spain|0|0|0|0
+Nélson Monte|20|D|31|Portugal|2|0|0|0
+Rubén González|16|D|32|Spain|14|2|1|0
+Carlos Albarrán|21|D|32|Spain|8|7|0|0
+Álex Martín|4|D|28|Spain|10|2|0|0
+Franck Fomeyem|12|D|27|Cameroon||||
+Diego Bri|11|D|24|Spain|14|1|3|3
+Dani Tasende|3|D|26|Spain|14|0|0|1
+Juan Gutiérrez|5|D|26|Spain|11|3|0|0
+Egoitz Muñoz|27|D|22|Spain|7|3|0|1
+Daniel Budesca|30|D|20|Spain|13|2|1|2
+Álex López|32|D|21|Spain|0|0|0|0
+Jacobo Martí|29|D|22|Spain||||
+Isma Ruiz|8|M|25|Spain|14|0|2|1
+Theo Zidane|7|M|24|France|7|7|0|0
+Damián|6|M|23|Spain|9|8|0|0
+Youssouf Diarra|22|M|28|Mali|7|0|1|0
+Eder García|28|M|22|Spain|14|0|4|3
+Borja García Criado|38|M|||0|0|0|0
+Víctor Sánchez|15|D|22|Paraguay|9|7|2|0
+Adilson|17|F|29|Portugal||||
+Cristian Carracedo|23|F|30|Spain|13|0|1|4
+Kevin Villodres|10|F|25|Spain|9|8|1|0
+Percan|9|F|25|Spain|15|2|6|4
+Ibai Sanz|19|F|23|Spain|3|3|0|0
+Enol Rodríguez|18|F|25|Spain|11|10|1|1
+Salim El Jebari|24|F|22|Morocco|6|4|1|0
+Adnane Ghailan|14|F|26|Morocco|14|5|2|1

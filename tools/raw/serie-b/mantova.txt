@@ -1,0 +1,32 @@
+Francesco Bardi|22|G|34|Italy|13|0|0|0
+Manuel Gasparini|12|G|24|Italy|0|0|0|0
+Luca Gemello|1|G|26|Italy|0|0|0|0
+Andrea Meroni|13|D|29|Italy|2|2|0|0
+Stefano Cella|29|D|25|Italy|13|0|0|1
+Nicolò Radaelli|17|D|23|Italy|3|1|0|0
+Tommaso Del Lungo|58|D|23|Italy|8|4|0|1
+Bodin Tomasevic|5|D|20|Montenegro|13|0|1|0
+Fahem Benaissa-Yahia|50|D|24|France|13|0|1|2
+Alessio Castellini|27|D|23|Italy|13|0|0|5
+Eman Kospo|75|D|19|Switzerland|2|2|0|0
+Cristian Marai|33|D|18|Italy|0|0|0|0
+Simone Trimboli|21|M|24|Italy|9|0|0|0
+David Wieser|10|M|24|Italy|3|3|0|0
+Rares Ilie|8|M|23|Romania|12|2|2|2
+Francesco Ruocco|19|M|25|Italy|13|0|5|0
+Flavio Paoletti|20|M|23|Italy|2|2|0|0
+Lorenzo Ignacchiti|25|M|22|Italy|12|4|0|1
+Rachid Kouda|80|M|24|Italy|12|4|1|1
+Jonathan Silva|41|M|22|Brazil|6|0|0|0
+Sambaly Keïta|18|M|25|France|1|1|0|0
+Giacomo Fedel||M|24|Italy||||
+Jean-Pierre Mboyo|6|M|24|Belgium|6|5|1|0
+Filippo Vesentini|77|M|||3|2|0|0
+Ismael Cajazzo|11|M|||8|8|0|0
+Ettore Gliozzi|9|F|31|Italy|10|3|2|1
+Vanja Vlahovic|99|F|22|Serbia|9|7|2|1
+Davide Bragantini|30|F|23|Italy|12|6|2|2
+Federico Chinetti|71|F|21|Italy|2|2|0|0
+Matteo Spinaccè|7|F|20|Italy|5|4|2|0
+Badr Bayou|14|F||||||
+Yassin|44|F||||||

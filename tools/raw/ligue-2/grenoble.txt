@@ -1,0 +1,34 @@
+Bobby Allain|16|G|35|France|0|0|0|0
+Alexandre Olliero|20|G|30|France|13|0|0|0
+Théo Borne|25|G|24|France|0|0|0|0
+Clément Vidal|5|D|26|France|12|0|0|0
+Yvann Maçon|97|D|28|Guadeloupe|8|3|0|1
+Farouq Limouri|3|D|23|Netherlands|5|2|0|0
+Mattheo Xantippe|27|D|24|France|11|0|1|1
+Nesta Zahui|19|D|23|France|12|1|0|0
+Jules Mouton|46|D|21|France|3|3|0|0
+Aurelien Pelon|43|D|22|France|8|0|0|0
+Ange Loïc N’Gatta|22|D|22|France||||
+Owen Kouassi|21|D|23|France|6|2|0|0
+Sakhalou Niakaté|48|D|21|France|2|2|0|0
+Abdel Medroub|50|D|20|France|1|1|0|0
+Mael Corboz|14|M|32|USA|11|2|2|0
+Yohann Magnin|6|M|29|France|12|2|0|1
+Lucas Bernadou|8|M|26|France|13|4|0|0
+Baptiste Mouazan|10|M|25|France|11|1|1|1
+Samba Diba|30|M|22|Senegal|12|3|2|0
+Matteo D'Antona||M|22|France||||
+Owen Martinez-Jullien|44|M|21|France|0|0|0|0
+Charlie Dressel|50|M|21|England|0|0|0|0
+Jean-Guy Akpa Akpro|92|M|||13|5|0|1
+Manny Vincent Max Allégret|49|M||||||
+Romain Da Silva Pereira|45|M||||||
+Moussa Djitté|2|F|27|Senegal|7|7|0|0
+Ugo Bonnet|12|F|33|France|11|3|3|2
+Dillion Hoogerwerf|23|F|23|Netherlands|4|4|0|0
+Leonardo Cerri|17|F|23|Italy|6|2|0|0
+Zé Leite|34|F|27|Portugal|0|0|0|0
+Arthur Lallias|9|F|23|France|1|1|0|0
+Mohamed Bechikh|37|F|21|France|3|3|0|1
+Kyliann Fofana|47|F|||11|7|1|0
+Bathele Kouassi||F||||||

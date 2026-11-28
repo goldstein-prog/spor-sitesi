@@ -1,0 +1,33 @@
+Marcel Engelhardt|31|G|33|Germany|0|0|0|0
+Timon Weiner|1|G|27|Germany|12|0|0|0
+Lio Rothenhagen|41|G|20|Germany|0|0|0|0
+Ben Schmit|49|G|18|Luxembourg||||
+Sebastian Schonlau|4|D|32|Germany|2|0|0|0
+John Tolkin|47|D|24|USA|6|2|0|0
+David Zec|26|D|26|Slovenia|9|2|0|0
+Niko Takahashi|3|D|21|Japan|1|1|0|0
+Lasse Rosenboom|23|D|24|Germany|1|1|0|0
+Frederik Roslyng|2|D|20|Denmark||||
+Hiroki Sekine|32|D|24|Japan|12|0|1|0
+Noah Madsen|5|D|17|Denmark|8|1|0|0
+Ivan Nekic|13|D|25|Croatia|9|1|0|0
+Leon Parduzi|40|D|19|Kosovo|10|2|0|0
+Caspar Julius Medlin|46|D||||||
+Jonas Meffert|28|M|32|Germany|12|0|0|1
+Guillermo Balzi|8|M|25|Argentina|11|1|1|1
+Jonas Therkelsen|10|M|23|Norway|11|3|2|1
+Taisei Abe|24|M|22|Japan||||
+Kasper Davidsen|15|M|21|Denmark|9|0|0|0
+Andu Kelati|16|M|24|Germany|1|1|0|0
+Hamza Muqaj|48|M|21|Kosovo|0|0|0|0
+Ikem Ugoh|27|M|21|Germany|7|5|0|0
+Tayar Tasdelen|30|M|||1|1|0|0
+Moritz Reimers|22|M|||0|0|0|0
+Till Wiese|43|M|||4|3|0|0
+Steven Skrzybski|7|F|34|Germany|3|3|0|0
+Giorgi Kvilitaia|9|F|33|Georgia|7|5|1|0
+Adrian Kapralik|20|F|24|Slovakia|11|1|1|2
+Phil Harres|19|F|24|Germany|12|0|5|3
+Faride Alidou|17|F|25|Germany|6|6|0|0
+Gyan De Regt|11|F|23|Netherlands|10|6|0|0
+Mark Richter Montserrat|44|F|||2|2|0|0

@@ -1,0 +1,26 @@
+Robin Himmelmann|30|G|37|Germany|0|0|0|0
+Hans Christian Bernat|1|G|26|Denmark|12|0|0|0
+Ferdinand Gebert|18|G||||||
+Sebastian Jung|2|G|21|Germany|8|2|0|0
+Marcel Franke|28|D|33|Germany|10|0|0|1
+Helintón|4|D|31|Brazil|3|3|0|0
+Christoph Kobald|22|D|29|Austria|12|1|1|0
+Sandro Tremoulet|24|D|27|Madagascar|8|2|0|0
+Viktor Bergh|33|D|27|Sweden|10|5|0|0
+Rafael Pedrosa|36|D|19|Germany|10|1|1|0
+Paul Scholl|15|D|20|Germany|7|4|0|0
+Deniz Ofli|3|D|19|Türkiye|12|2|1|0
+Marvin Wanitzek|10|M|33|Germany|12|0|3|6
+Santeri Vaananen|6|M|24|Finland|9|3|0|0
+Tim Civeja|23|M|24|Albania|9|5|2|0
+Lilian Egloff|25|M|24|Germany|8|5|0|1
+Kevin Wiethaup|7|M|21|Germany|10|3|2|0
+Noel Eichinger|11|M|25|Germany|11|5|0|0
+Kwon Hyeok-Kyu|5|M|25||0|0|0|0
+Louey Farhat|19|M|20|Tunisia|8|3|0|1
+Danyal Zor|26|M|19|Germany|9|3|0|0
+Moritz Broschinski|9|F|26|Germany|2|0|2|0
+Shio Fukuda|13|F|22|Japan|10|0|3|2
+Eymen Laghrissi|17|F|18|Germany|0|0|0|0
+Jason Manuel Ponente Ramirez|37|F|||5|5|0|0
+John Davis Meyer|27|F|||4|4|0|0

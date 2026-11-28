@@ -1,0 +1,32 @@
+Juan Palomares|13|G|26|Spain|1|0|0|0
+Ramon Vila|1|G|24|Spain|14|0|0|1
+David Bernabeu|36|G|21|Spain|0|0|0|0
+Javier Olaizola|34|D|19|Spain|2|0|0|0
+Iker Ortega|2|D|25|Spain|8|4|0|0
+Jesus Clemente|17|D|26|Spain|11|1|1|0
+Juan Larios|3|D|22|Spain|10|4|0|0
+Jordi Martín|23|D|25|Spain|11|6|0|2
+Floris Smand|4|D|23|Netherlands|14|0|0|0
+Álex Serra|5|D|24|Spain|14|1|0|0
+Julien Yanda|22|D|19|Germany|0|0|0|0
+David Ruiz Montero|21|D|23|Spain|8|0|0|0
+Iker Carbonell García|26|D|||0|0|0|0
+Antonio David Marín Fernández|31|D|||0|0|0|0
+Justin Smith|14|M|23|Canada|13|0|1|0
+Javier Martínez|24|M|26|Spain|13|8|1|1
+Roberto López|12|M|26|Spain|9|5|1|0
+Marcos Bustillo|8|M|25|Spain|9|4|0|1
+Borja Calvo|6|M|24|Spain|2|2|0|0
+Carlos Guirao|15|M|23|Spain|12|4|0|1
+Guillermo Macho|18|M|23|Spain|8|3|1|0
+David Rodríguez|30|M|21|Spain|0|0|0|0
+Cristian Amarillo Bleda|27|M|||0|0|0|0
+Fidel|10|F|37|Spain|13|0|2|0
+Waldo Rubio|20|F|31|Spain|5|4|0|0
+Manuel Nieto|11|F|28|Spain|11|7|0|0
+Jorge Rastrojo|7|F|26|Spain|13|6|3|1
+Aingeru Olabarrieta|33|F|21|Spain|12|3|2|1
+Pau Cabanes|16|F|21|Spain|5|2|0|1
+Mariano Carmona|9|F|25|Spain|10|3|3|0
+Álex Ibarrondo|19|F|25|Spain|7|3|0|0
+Dinis Rodrigues|29|F|21|Portugal|1|1|0|0

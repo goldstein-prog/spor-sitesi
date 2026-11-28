@@ -638,5 +638,325 @@
    "id": "352",
    "espn": "Wrexham"
   }
+ },
+ "laliga-2": {
+  "albacete": {
+   "id": "2737",
+   "espn": "Albacete"
+  },
+  "almeria": {
+   "id": "6832",
+   "espn": "Almería"
+  },
+  "burgos": {
+   "id": "12597",
+   "espn": "Burgos"
+  },
+  "cadiz": {
+   "id": "3842",
+   "espn": "Cádiz"
+  },
+  "castellon": {
+   "id": "4438",
+   "espn": "Castellón"
+  },
+  "cd-sabadell": {
+   "id": "11487",
+   "espn": "CD Sabadell"
+  },
+  "ceuta": {
+   "id": "5404",
+   "espn": "Ceuta"
+  },
+  "cordoba": {
+   "id": "8447",
+   "espn": "Córdoba"
+  },
+  "eibar": {
+   "id": "3752",
+   "espn": "Eibar"
+  },
+  "eldense": {
+   "id": "7320",
+   "espn": "Eldense"
+  },
+  "fc-andorra": {
+   "id": "20179",
+   "espn": "FC Andorra"
+  },
+  "girona": {
+   "id": "9812",
+   "espn": "Girona"
+  },
+  "granada": {
+   "id": "3747",
+   "espn": "Granada"
+  },
+  "las-palmas": {
+   "id": "98",
+   "espn": "Las Palmas"
+  },
+  "leganes": {
+   "id": "17534",
+   "espn": "Leganés"
+  },
+  "mallorca": {
+   "id": "84",
+   "espn": "Mallorca"
+  },
+  "rc-celta-fortuna": {
+   "id": "131858",
+   "espn": "RC Celta Fortuna"
+  },
+  "real-oviedo": {
+   "id": "92",
+   "espn": "Real Oviedo"
+  },
+  "real-sociedad-ii": {
+   "id": "20983",
+   "espn": "Real Sociedad II"
+  },
+  "real-valladolid": {
+   "id": "95",
+   "espn": "Real Valladolid"
+  },
+  "sporting-gijon": {
+   "id": "3788",
+   "espn": "Sporting Gijón"
+  },
+  "tenerife": {
+   "id": "245",
+   "espn": "Tenerife"
+  }
+ },
+ "serie-b": {
+  "arezzo": {
+   "id": "3345",
+   "espn": "Arezzo"
+  },
+  "ascoli": {
+   "id": "3346",
+   "espn": "Ascoli"
+  },
+  "benevento": {
+   "id": "4059",
+   "espn": "Benevento"
+  },
+  "carrarese": {
+   "id": "3988",
+   "espn": "Carrarese"
+  },
+  "catanzaro": {
+   "id": "3257",
+   "espn": "Catanzaro"
+  },
+  "cesena": {
+   "id": "3337",
+   "espn": "Cesena"
+  },
+  "cremonese": {
+   "id": "4050",
+   "espn": "Cremonese"
+  },
+  "empoli": {
+   "id": "2574",
+   "espn": "Empoli"
+  },
+  "hellas-verona": {
+   "id": "119",
+   "espn": "Hellas Verona"
+  },
+  "juve-stabia": {
+   "id": "3975",
+   "espn": "Juve Stabia"
+  },
+  "mantova": {
+   "id": "3991",
+   "espn": "Mantova"
+  },
+  "modena": {
+   "id": "2573",
+   "espn": "Modena"
+  },
+  "padova": {
+   "id": "3952",
+   "espn": "Padova"
+  },
+  "palermo": {
+   "id": "2923",
+   "espn": "Palermo"
+  },
+  "pisa": {
+   "id": "3956",
+   "espn": "Pisa"
+  },
+  "sampdoria": {
+   "id": "2734",
+   "espn": "Sampdoria"
+  },
+  "sudtirol": {
+   "id": "11139",
+   "espn": "Sudtirol"
+  },
+  "us-avellino": {
+   "id": "4055",
+   "espn": "US Avellino"
+  },
+  "vicenza": {
+   "id": "120",
+   "espn": "Vicenza"
+  },
+  "virtus-entella": {
+   "id": "11137",
+   "espn": "Virtus Entella"
+  }
+ },
+ "2-bundesliga": {
+  "arminia-bielefeld": {
+   "id": "2506",
+   "espn": "Arminia Bielefeld"
+  },
+  "dynamo-dresden": {
+   "id": "7017",
+   "espn": "Dynamo Dresden"
+  },
+  "energie-cottbus": {
+   "id": "123",
+   "espn": "Energie Cottbus"
+  },
+  "fc-heidenheim": {
+   "id": "6418",
+   "espn": "1. FC Heidenheim 1846"
+  },
+  "fc-magdeburg": {
+   "id": "10382",
+   "espn": "1. FC Magdeburg"
+  },
+  "fc-nurnberg": {
+   "id": "269",
+   "espn": "1. FC Nürnberg"
+  },
+  "hannover": {
+   "id": "2428",
+   "espn": "Hannover 96"
+  },
+  "hertha-berlin": {
+   "id": "129",
+   "espn": "Hertha Berlin"
+  },
+  "holstein-kiel": {
+   "id": "7884",
+   "espn": "Holstein Kiel"
+  },
+  "kaiserslautern": {
+   "id": "130",
+   "espn": "Kaiserslautern"
+  },
+  "karlsruher-sc": {
+   "id": "4471",
+   "espn": "Karlsruher SC"
+  },
+  "spvgg-greuther-furth": {
+   "id": "3070",
+   "espn": "SpVgg Greuther Fürth"
+  },
+  "st-pauli": {
+   "id": "270",
+   "espn": "St. Pauli"
+  },
+  "sv-darmstadt": {
+   "id": "3812",
+   "espn": "SV Darmstadt 98"
+  },
+  "tsv-eintracht-braunschweig": {
+   "id": "3067",
+   "espn": "TSV Eintracht Braunschweig"
+  },
+  "vfl-bochum": {
+   "id": "121",
+   "espn": "VfL Bochum"
+  },
+  "vfl-osnabruck": {
+   "id": "7013",
+   "espn": "VfL Osnabruck"
+  },
+  "vfl-wolfsburg": {
+   "id": "138",
+   "espn": "VfL Wolfsburg"
+  }
+ },
+ "ligue-2": {
+  "annecy": {
+   "id": "18066",
+   "espn": "Annecy"
+  },
+  "as-nancy-lorraine": {
+   "id": "3267",
+   "espn": "AS Nancy Lorraine"
+  },
+  "boulogne": {
+   "id": "7869",
+   "espn": "Boulogne"
+  },
+  "clermont-foot": {
+   "id": "3171",
+   "espn": "Clermont Foot"
+  },
+  "dijon-fco": {
+   "id": "3170",
+   "espn": "Dijon FCO"
+  },
+  "dunkerque": {
+   "id": "7732",
+   "espn": "Dunkerque"
+  },
+  "grenoble": {
+   "id": "6994",
+   "espn": "Grenoble"
+  },
+  "guingamp": {
+   "id": "171",
+   "espn": "Guingamp"
+  },
+  "metz": {
+   "id": "177",
+   "espn": "Metz"
+  },
+  "montpellier": {
+   "id": "274",
+   "espn": "Montpellier"
+  },
+  "nantes": {
+   "id": "165",
+   "espn": "Nantes"
+  },
+  "pau": {
+   "id": "10678",
+   "espn": "Pau"
+  },
+  "red-star-fc": {
+   "id": "11884",
+   "espn": "Red Star FC 93"
+  },
+  "rodez-aveyron": {
+   "id": "7719",
+   "espn": "Rodez Aveyron"
+  },
+  "saint-etienne": {
+   "id": "178",
+   "espn": "Saint-Étienne"
+  },
+  "sochaux": {
+   "id": "272",
+   "espn": "Sochaux"
+  },
+  "stade-de-reims": {
+   "id": "3243",
+   "espn": "Stade de Reims"
+  },
+  "stade-laval": {
+   "id": "3266",
+   "espn": "Stade Laval"
+  }
  }
 }

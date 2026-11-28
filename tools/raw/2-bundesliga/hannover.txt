@@ -1,0 +1,35 @@
+Leo Weinkauf|30|G|30|Germany|11|0|0|0
+Pascal Loretz|1|G|23|Switzerland|1|0|0|0
+Jonas Schwanke|40|G|20|Germany||||
+Virgil Ghita|5|D|28|Romania|10|2|0|0
+Boris Tomiak|3|D|28|Germany|12|0|0|0
+Jean Hugonet|4|D|27|France|8|0|1|0
+Maurice Neubauer|33|D|30|Germany|10|0|1|0
+Bastian Allgeier|17|D|24|Germany|11|4|0|0
+Hayate Matsuda|27|D|23|Japan|8|5|0|0
+Ime Okon|20|D|22|South Africa|7|6|0|0
+Manuel Braun|42|D|21|Germany|0|0|0|0
+Karl Steinmann|16|D|20|Germany||||
+Joschua Caspar Siewert|35|D||||||
+Marcel Hartel|10|M|30|Germany|11|0|3|2
+Waniss Taibi|8|M|24|France|11|3|1|0
+Stefán Teitur Thórdarson|23|M|28|Iceland|11|1|3|0
+Franz Roggow|13|M|24|Germany|9|4|0|1
+Kolja Oudenne|29|M|25|Sweden|11|1|0|2
+Lars Gindorf|25|M|25|Germany|7|1|3|0
+Noah Engelbreth|22|M|21|Germany|1|1|0|0
+Mwisho Mhango|21|M|19|Malawi|1|1|0|0
+Asuma Ikari|99|M|||1|1|0|0
+Alexander Vogel|37|M||||||
+Jasper Fynn Reinhold|38|M|||1|1|0|0
+Emir Sahiti|44|F|27|Kosovo|4|2|0|0
+Mustapha Bundu|7|F|29|Sierra Leone|7|3|0|0
+Benjamin Kallman|9|F|28|Finland|12|4|0|2
+Benedikt Pichler|11|F|29|Austria|8|6|0|0
+Husseyn Chakroun|14|F|22|Lebanon|9|4|2|0
+Taycan Kurt|39|F|18|Türkiye||||
+Tom Hobrecht|26|F|20|Germany|1|1|0|0
+Taycan Macid Etcibasi|28|F|||3|3|0|0
+Yunus Ünal|24|F|||0|0|0|0
+Merlin Sinanović|49|F|||2|2|0|0
+Milo Barde|45|F||||||

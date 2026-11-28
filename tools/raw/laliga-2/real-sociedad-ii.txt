@@ -1,0 +1,34 @@
+Aitor Fraga|1|G|23|Spain|10|0|0|0
+Lander Olasagasti|32|G|22|Spain|5|0|0|0
+Theo Folgado|13|G|21|Spain|0|0|0|0
+Daniel Galilea Tellaeche|35|G|||0|0|0|0
+Kazunari Kita|5|D|21|Japan|13|0|1|0
+Iñaki Rupérez|22|D|23|Spain|9|1|1|1
+Luken Beitia|4|D|22|Spain|4|0|0|0
+Jon Balda|3|D|24|Spain|13|3|1|1
+Unax Agote|23|D|23|Spain|10|4|0|0
+Iker Ropero|29|D|20|Spain|4|0|0|0
+Jon Garro|2|D|21|Spain|10|3|0|0
+Iker Calderon|15|D|20|Spain|8|0|0|0
+Unax Larrañaga|24|D|20|Spain|3|3|0|0
+Beñat Isasa Torrea|26|D|||0|0|0|0
+Peru Larrañaga Vázquez|30|D|||1|1|0|0
+Alex Lebarbier|6|M|22|France|11|3|1|0
+Jon Eceizabarrena|21|M|21|Spain|11|9|0|2
+Gorka Gorosabel|16|M|20|Spain|14|4|3|1
+Tomás Carbonell|14|M|21|Spain|15|2|0|1
+Ibai Aguirre|8|M|19|Spain|13|5|0|0
+Joan Oleaga|12|M|20|Spain|3|3|0|0
+Oihan Telletxea Sein|31|M|||0|0|0|0
+Sydney Osazuwa|20|F|19|Spain|4|3|0|0
+Daniel Díaz|7|F|20|Spain|15|0|2|5
+Ekain Orobengoa|9|F|22|Spain|2|2|0|0
+Arkaitz Mariezkurrena|10|F|21|Spain|13|8|2|0
+Alex Marchal|11|F|19|Spain|6|0|0|0
+Gorka Carrera|18|F|21|Spain|13|4|2|0
+Javier Soroeta|19|F|21|Spain|12|8|1|1
+Lander Astiazarán|17|F|20|Spain|12|3|3|1
+Andrews Adjabeng|34|F|20|Ghana|7|7|0|0
+Eloy Nebreda Martinez|33|F|||0|0|0|0
+Hodei Garitaonaindia Uriarte|36|F|||0|0|0|0
+Xuban Fernández Isasa|38|F|||0|0|0|0

@@ -1,0 +1,37 @@
+Iván Cuéllar|25|G|42|Spain|0|0|0|0
+Arnau Tenas|1|G|25|Spain|14|0|0|1
+Lucas Bergstrom|13|G|24|Finland|0|0|0|0
+Toni Dols|37|G||Spain|0|0|0|0
+Alberto Moreno|5|D|34|Spain|7|1|0|0
+Luis Orejuela|29|D|19|Spain|3|3|0|0
+Martin Valjent|24|D|30|Slovakia|11|0|0|0
+Antonio Raíllo|21|D|35|Spain|14|0|1|0
+Toni Lato|3|D|29|Spain|11|6|0|0
+John Donald|15|D|26|Spain|5|1|0|0
+Francisco Tafalla||D|22|Spain||||
+David López|4|D|23|Spain|0|0|0|0
+Aboubaka Soumahoro|22|D|21|France|8|3|0|0
+Miguel Calatayud|34|D|20|Spain|13|5|0|0
+Iago Mendes Vicens|41|D|||0|0|0|0
+Álex Sala|7|M|25|Spain|14|1|2|3
+Sergi Darder|10|M|32|Spain|12|5|2|1
+Pablo Torre|20|M|23|Spain|14|2|3|0
+Manu Morlanes|8|M|27|Spain|7|0|0|0
+Antonio Sánchez|6|M|29|Spain|10|4|0|0
+Arnau Puigmal|17|M|25|Spain|7|4|0|0
+Daniel Luna|14|M|23|Colombia|0|0|0|0
+Guille Fernández|2|M|18|Spain|7|7|0|0
+Jan Salas|28|M|21|Spain||||
+Jandro García|39|M|20|Spain|0|0|0|0
+Abdourahamane Diallo Conde|32|M||||||
+Alejandro Yerga González|40|M|||0|0|0|0
+Oriol Tejada Lladonet|42|M||||||
+Abdón Prats|9|F|33|Spain|1|1|0|0
+Adam Buksa|16|F|30|Poland|9|8|2|0
+Zito Luvumbo|11|F|24|Angola|10|2|1|2
+Fuentes|18|F|30|Spain|14|0|7|1
+Josep Cerdà|19|F|23|Spain|10|6|0|2
+Justin-Noel Kalumba|30|F|21|France|1|1|0|0
+Antoniu Roca|23|F|24|Spain|6|3|0|0
+Adrián Liso|33|F|21|Spain|14|5|0|3
+Aimar Peña|36|F|22|Spain|0|0|0|0

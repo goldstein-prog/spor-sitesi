@@ -21,11 +21,13 @@ OVERRIDES = {
     "millwall": {"city": "Londra"}, "charlton-athletic": {"city": "Londra", "stadium": "The Valley"},
     "bolton-wanderers": {"city": "Bolton"}, "preston-north-end": {"city": "Preston"},
     "wrexham": {"stadium": "Racecourse Ground"},
+    "real-sociedad-ii": {"city": "San Sebastián", "stadium": "Zubieta"},
+    "dunkerque": {"city": "Dunkerque"}, "st-pauli": {"city": "Hamburg"}, "red-star-fc": {"city": "Paris"},
 }
 
 
 def slugify(n):
-    return re.sub(r"-+", "-", key(n).replace(" ", "-")).strip("-")
+    return re.sub(r"-+", "-", key(n.replace("-", " ")).replace(" ", "-")).strip("-")
 
 
 def plain(x):
@@ -81,6 +83,21 @@ def run(league):
     json.dump(kits, open(kits_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def fill(league):
+    """Şehri veya statı boş kalan kulüpleri Vikipedi'den tamamlar."""
+    d = os.path.join(ROOT, "data", "clubs", league)
+    for f in sorted(os.listdir(d)):
+        c = json.load(open(os.path.join(d, f), encoding="utf-8"))
+        if c["city"] and c["stadium"]:
+            continue
+        info = {**wiki_info(c["name"]), **OVERRIDES.get(c["slug"], {})}
+        c["city"] = c["city"] or info["city"]
+        c["stadium"] = c["stadium"] or info["stadium"]
+        json.dump(c, open(os.path.join(d, f), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{league}/{c['slug']}: şehir={c['city']} stat={c['stadium']}", flush=True)
+
+
 if __name__ == "__main__":
-    for lg in sys.argv[1:]:
-        run(lg)
+    a = sys.argv[1:]
+    for lg in a[1:] if a[0] == "fill" else a:
+        fill(lg) if a[0] == "fill" else run(lg)

@@ -1,0 +1,35 @@
+Diego Mariño|13|G|36|Spain|11|0|0|0
+Carlos Marín|1|G|29|Spain|4|0|0|0
+Mario Ramos|30|G|22|Spain|0|0|0|0
+Javier Moreno|5|D|26|Spain|3|0|0|0
+Jesús Vallejo|24|D|29|Spain|10|1|1|0
+Lluis López|22|D|29|Spain|15|0|0|0
+Fran Gamez|15|D|35|Spain|9|2|0|0
+Carlos Neva|21|D|30|Spain|15|0|0|0
+Pepe Sanchez|23|D|26|Spain|5|2|0|0
+Lorenzo Aguado|2|D|24|Spain|10|1|0|0
+Joaquín Domingo|40|D|20|Spain|0|0|0|0
+Daniel Bernabeu|27|D|19|Spain|12|11|1|0
+Antonio Velilla|28|D|19|Spain|0|0|0|0
+Vicente Vidal|34|D|22|Spain|0|0|0|0
+Agus Medina|4|M|32|Spain|13|7|0|1
+Victor San Bartolomé|14|M|27|Spain|8|0|2|0
+Antonio Pacheco Ruiz|6|M|24|Spain|14|4|1|0
+Ortu|18|M|27|Spain|14|2|0|1
+Capi|26|M|20|Spain|0|0|0|0
+Javi Villar|8|M|23|Spain|8|4|0|0
+Antonio Moreno|44|M|21|Spain|2|2|0|0
+Diego Rodríguez Rivas|38|M|||0|0|0|0
+Higinio Marín|12|F|33|Spain|9|6|3|0
+Antonio Puertas|7|F|34|Spain||||
+Munir El Haddadi|16|F|31|Morocco|3|2|0|0
+José Corpas|17|F|35|Spain|12|0|0|0
+Samuel Obeng|20|F|29|Ghana|1|0|0|0
+Mario Soberón|9|F|29|Spain|14|6|0|1
+Roberto González|10|F|25|Spain|9|4|1|0
+Víctor Valverde Da Silva|11|F|24|Spain|9|0|0|2
+Álex Rubio|19|F|24|Spain|13|5|2|0
+Agustín Albarracín|32|F|21|Uruguay|9|8|0|0
+Tomás Inglés|33|F|22|Spain|3|3|0|0
+Fabio Garcia-Moreno|39|F|18|Spain|1|1|0|0
+Miguel Scott Belem Escribano|35|F||||||

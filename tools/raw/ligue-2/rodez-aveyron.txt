@@ -1,0 +1,25 @@
+Quentin Braat|1|G|29|France|7|0|0|0
+Lucas Margueron|16|G|25|France|5|0|0|0
+Enzo Crombez|30|G|23|France|1|0|0|0
+Mohamed Sylla|5|D|17|France|2|2|0|0
+Steven Luyambulabiwa|28|D|24|France|10|4|0|0
+Jean Lambert Evans|15|D|27|France|11|6|1|0
+Ryan Ponti|20|D|28|Madagascar|11|4|1|1
+Mathis Magnin|4|D|25|Switzerland|13|0|0|1
+Raphael Lipinski|3|D|24|France|13|0|2|3
+Loni Quenabio|24|D|25|France|13|0|0|0
+Corentin Issanchou|13|D|21|France|9|3|2|0
+Luzolo Vangi Vungele|17|D|21|France|2|1|0|0
+Djibril Mavounia-Kouka|33|D|||0|0|0|0
+Damjan Pavlovic|8|M|25|Serbia|11|4|0|0
+Octave Joly|22|M|24|France|11|7|2|0
+Cheick Mohamed Doumbia|23|M|22|Mali||||
+Antonin Cartillier|29|M|22|France|13|2|1|2
+Mathis Saka|10|M|20|France|9|4|0|0
+Jordan Mendes|6|M|22|France|13|2|0|1
+Marco Essimi|27|F|27|France|4|3|1|1
+Kelian Nsona|21|F|24|France|8|3|2|0
+Kenny Nagera|7|F|24|France|13|9|1|3
+Hermann Tebily|19|F|24|France||||
+Nachon Nsingi|9|F|25|Belgium|11|5|0|0
+Mathis Touho|11|F|22|France|11|4|0|1

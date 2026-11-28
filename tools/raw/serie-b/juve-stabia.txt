@@ -1,0 +1,31 @@
+Pietro Boer|23|G|24|Italy|6|0|0|0
+Ante Vukovic|1|G|22|Croatia|7|0|0|0
+Paolo Vismara|95|G|23|Italy|0|0|0|0
+Alessandro Signorini|16|G|27|Italy||||
+Marco Bellich|6|D|27|Italy|13|0|2|1
+Davide Bettella|87|D|26|Italy|11|1|0|0
+Terrence Douglas|25|D|25|Netherlands|9|1|0|2
+Manuel Ricciardi|2|D|26|Italy|7|3|0|0
+Matteo Baldi|4|D|24|Italy|3|2|0|0
+Tommaso Maggioni|96|D|25|Italy|10|1|0|0
+Nicola Pietrangeli|19|D|26|Italy|2|0|0|0
+Francesco Gallea Beidi|92|D|||0|0|0|0
+Giulio Scuderi|73|D|||4|0|0|0
+Fabio Maistro|37|M|28|Italy|10|3|1|4
+Davide Buglio|8|M|28|Italy|8|0|0|0
+Thomas Battistella|5|M|25|Italy|10|6|0|1
+Christian Pierobon|10|M|24|Italy|12|0|0|0
+Nermin Karic|17|M|27|Sweden|11|5|0|0
+Federico Artioli|80|M|25|Italy|11|6|0|1
+Justin Kumi|24|M|22|Italy|8|4|0|0
+Alessandro Louati|68|M|23|Tunisia||||
+Daniel Perin|18|M|||1|0|0|0
+Antonio Di Nardo|9|F|28|Italy|12|2|7|0
+Leonardo Candellone|27|F|29|Italy|13|7|0|0
+Kevin Piscopo|11|F|28|Italy|6|3|0|0
+Giuseppe Sibilli|33|F|30|Italy|11|4|2|1
+Luigi Caccavo|20|F|22|Italy|2|2|0|0
+Nicola Patanè|7|F|22|Italy|7|2|0|0
+Saná Fernandes|77|F|20|Portugal|9|9|0|1
+Edoardo Lonardo||F||||||
+Romeo Sandrucci|30|F|||4|3|1|0

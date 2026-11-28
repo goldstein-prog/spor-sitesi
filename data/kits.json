@@ -1245,11 +1245,6 @@
   "#f1e7e0",
   "duz"
  ],
- "wolverhampton-wanderers": [
-  "#fdb913",
-  "#32a8dd",
-  "duz"
- ],
  "wrexham": [
   "#c8142f",
   "#ffffff",
@@ -1408,6 +1403,161 @@
  "virtus-entella": [
   "#000000",
   "#c60000",
+  "duz"
+ ],
+ "fc-heidenheim": [
+  "#da0308",
+  "#003399",
+  "duz"
+ ],
+ "fc-magdeburg": [
+  "#0068b2",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-nurnberg": [
+  "#9f0000",
+  "#1a1a1a",
+  "duz"
+ ],
+ "arminia-bielefeld": [
+  "#00599f",
+  "#2c2d37",
+  "duz"
+ ],
+ "dynamo-dresden": [
+  "#f2a71d",
+  "#962807",
+  "duz"
+ ],
+ "energie-cottbus": [
+  "#cc0000",
+  "#ffff00",
+  "duz"
+ ],
+ "hannover": [
+  "#179d33",
+  "#1a1a1a",
+  "duz"
+ ],
+ "hertha-berlin": [
+  "#0000dd",
+  "#091453",
+  "duz"
+ ],
+ "holstein-kiel": [
+  "#0754ba",
+  "#f9fbfc",
+  "duz"
+ ],
+ "kaiserslautern": [
+  "#8c273d",
+  "#1a1a1a",
+  "duz"
+ ],
+ "sv-darmstadt": [
+  "#003399",
+  "#fafafc",
+  "duz"
+ ],
+ "spvgg-greuther-furth": [
+  "#288a00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "st-pauli": [
+  "#442e23",
+  "#ffffff",
+  "duz"
+ ],
+ "tsv-eintracht-braunschweig": [
+  "#ffde16",
+  "#1a1a1a",
+  "duz"
+ ],
+ "vfl-bochum": [
+  "#000055",
+  "#aac4f2",
+  "duz"
+ ],
+ "vfl-wolfsburg": [
+  "#81f733",
+  "#1a1a1a",
+  "duz"
+ ],
+ "as-nancy-lorraine": [
+  "#ef2f24",
+  "#0000bf",
+  "duz"
+ ],
+ "annecy": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "clermont-foot": [
+  "#8c3140",
+  "#ffffff",
+  "duz"
+ ],
+ "dijon-fco": [
+  "#ef2f24",
+  "#ffffff",
+  "duz"
+ ],
+ "dunkerque": [
+  "#005a9c",
+  "#000000",
+  "duz"
+ ],
+ "grenoble": [
+  "#005da3",
+  "#000000",
+  "duz"
+ ],
+ "guingamp": [
+  "#ef2f24",
+  "#1a1a1a",
+  "duz"
+ ],
+ "metz": [
+  "#8c3140",
+  "#e6c168",
+  "duz"
+ ],
+ "montpellier": [
+  "#011f68",
+  "#ffffff",
+  "duz"
+ ],
+ "nantes": [
+  "#ffff00",
+  "#011f68",
+  "duz"
+ ],
+ "pau": [
+  "#0070b1",
+  "#f3cf56",
+  "duz"
+ ],
+ "red-star-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "sochaux": [
+  "#ffff00",
+  "#000040",
+  "duz"
+ ],
+ "stade-de-reims": [
+  "#ef2f24",
+  "#0000bf",
+  "duz"
+ ],
+ "saint-etienne": [
+  "#51cc5f",
+  "#ffffff",
   "duz"
  ]
 }

@@ -1,0 +1,31 @@
+Raúl Fernández|1|G|38|Spain|4|0|0|0
+Luca Zidane|13|G|28|Algeria|13|1|0|0
+Alejandro González Gorrin|38|G|24|Spain|0|0|0|0
+Nico Lozano|31|G|20|Spain|0|0|0|0
+Gonzalo Aguilar|6|D|24|Spain|11|0|0|0
+Ignasi Miquel|5|D|34|Spain|11|0|0|0
+Rubén Peña|7|D|35|Spain|8|3|0|0
+Álvaro Tejero|23|D|30|Spain|8|3|0|0
+Francisco Montero|3|D|27|Spain|8|2|0|0
+Enric Franquesa|15|D|29|Spain|6|3|0|0
+Ruben Pulido Peñas|4|D|26|Spain|10|6|0|0
+Marvel|2|D|23|Spain|13|0|0|0
+Álex Fita|28|D|19|Spain|0|0|0|0
+Sulaiman Mulumba|36|D|||0|0|0|0
+Diego Pérez Moreno|40|D|||0|0|0|0
+Dani Rodríguez|14|M|38|Spain|15|9|1|0
+Amadou Diawara|24|M|29|Guinea|3|1|0|0
+Miguel Atienza|20|M|27|Spain|13|0|1|0
+Zico Buurmeester|10|M|24|Netherlands|14|4|0|0
+Yassine Kechta|8|M|24|Morocco|14|4|0|0
+Jorge Herrero|33|M|21|Spain|0|0|0|0
+Álvaro Morata|21|F|34|Spain|12|3|4|1
+Serge Patrick Njoh|19|F|29|Cameroon|16|8|1|0
+Álex Millán|9|F|27|Spain|12|6|4|0
+Ismaël Gharbi|17|F|22|Tunisia|14|2|2|2
+Naim García|11|F|24|Spain|15|5|3|1
+Álex Sancris|22|F|29|Spain|13|2|0|5
+Suleiman El Haddadi Mohamed|32|F|20|Morocco|7|7|0|2
+Andrés Campos|18|F|24|Spain|2|2|0|0
+Unax Del Cura|16|F|21|Spain|9|6|0|1
+Jorge Martínez Jiménez|39|F|||3|1|0|0

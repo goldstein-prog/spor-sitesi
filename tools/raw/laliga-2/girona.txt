@@ -1,0 +1,33 @@
+Paulo Gazzaniga|13|G|34|Argentina|15|0|0|1
+Sergi Puig|1|G|28|Spain|0|0|0|0
+Vladyslav Krapyvtsov|25|G|21|Ukraine|1|1|0|0
+Jordi Danso|44|G|19|Gambia|0|0|0|0
+Álex Moreno|11|D|33|Spain|14|0|0|2
+David López|5|D|37|Spain|11|0|0|0
+Abdul Mumin|2|D|28|Ghana|9|8|0|0
+Mateu Morey|3|D|26|Spain|7|1|0|1
+Alejandro Francés|16|D|24|Spain|15|2|0|0
+Javier Boñar|4|D|21|Spain|8|4|0|1
+Mauro Furtado|33|D|18|Portugal|0|0|0|0
+Gibert Jordana|28|D|19|Spain|0|0|0|0
+Holmes Zamorano|38|D|17|Spain|8|0|1|0
+Guillem Badía Gutiérrez|39|D|||1|1|0|0
+Donny van de Beek|6|M|29|Netherlands|9|6|1|1
+Fran Beltrán|8|M|27|Spain|14|1|1|1
+Unai Hernandez|30|M|21|Spain|9|5|2|1
+Ivan Ruiz Morante|14|M|25|Spain|10|6|0|1
+Yáser Asprilla|22|M|23|Colombia|12|5|5|1
+Izan González|24|M|22|Spain|15|1|1|0
+Lancinet Kourouma|29|M|22|Guinea|4|4|0|0
+Cristhian Stuani|7|F|40|Uruguay|5|5|0|0
+Portu|10|F|34|Spain|5|5|0|0
+Carles Pérez|23|F|28|Spain|12|2|3|1
+Abel Ruiz|9|F|26|Spain|12|3|3|1
+Bryan Gil|17|F|25|Spain|8|2|1|0
+Vladyslav Vanat|19|F|24|Ukraine|10|0|6|2
+Juan Arango|32|F|20|Venezuela|2|1|0|0
+Jastin García|21|F|22|Portugal|2|1|1|0
+Mohammed Hamony|35|F|20|Morocco|0|0|0|0
+Oleksandr Pishchur|15|F|21|Ukraine|12|9|1|2
+Javier Sarasa|36|F|21|Spain|2|0|0|0
+Alex Cantarell Rull|40|F|||0|0|0|0
