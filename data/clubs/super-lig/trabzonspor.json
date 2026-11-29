@@ -4,7 +4,7 @@
  "city": "Trabzon",
  "stadium": "Papara Park",
  "source": "ESPN kadro istatistikleri (Süper Lig)",
- "updated": "2026-11-26",
+ "updated": "2026-11-29",
  "players": [
   {
    "name": "Ahmet Doğan Yıldırım",
@@ -14,8 +14,8 @@
    "nat": "Türkiye",
    "apps": 0,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 4.5
   },
@@ -27,8 +27,8 @@
    "nat": "Kamerun",
    "apps": 12,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 8
   },
@@ -40,8 +40,8 @@
    "nat": "Türkiye",
    "apps": 0,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 4.5
   },
@@ -53,23 +53,10 @@
    "nat": "Türkiye",
    "apps": 0,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 4
-  },
-  {
-   "name": "Samet Akaydın",
-   "num": 4,
-   "pos": "DF",
-   "age": 32,
-   "nat": "Türkiye",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   },
   {
    "name": "Stefan Savić",
@@ -98,6 +85,58 @@
    "class": 5
   },
   {
+   "name": "Cenk Özkacar",
+   "num": 39,
+   "pos": "DF",
+   "age": 26,
+   "nat": "Türkiye",
+   "apps": 6,
+   "sub": 5,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Samet Akaydın",
+   "num": 4,
+   "pos": "DF",
+   "age": 32,
+   "nat": "Türkiye",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Arseniy Batahov",
+   "num": 44,
+   "pos": "DF",
+   "age": 24,
+   "nat": "Ukrayna",
+   "apps": 0,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Sidny Lopes Cabral",
+   "num": 55,
+   "pos": "DF",
+   "age": 24,
+   "nat": "Yeşil Burun Adaları",
+   "apps": 12,
+   "sub": 7,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Wagner Pina",
    "num": 20,
    "pos": "DF",
@@ -124,58 +163,6 @@
    "class": 6.5
   },
   {
-   "name": "Cenk Özkacar",
-   "num": 39,
-   "pos": "DF",
-   "age": 26,
-   "nat": "Türkiye",
-   "apps": 6,
-   "sub": 5,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
-  },
-  {
-   "name": "Arseniy Batahov",
-   "num": 44,
-   "pos": "DF",
-   "age": 24,
-   "nat": "Ukrayna",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
-  },
-  {
-   "name": "Sidny Lopes Cabral",
-   "num": 55,
-   "pos": "DF",
-   "age": 24,
-   "nat": "Yeşil Burun Adaları",
-   "apps": 12,
-   "sub": 7,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Batista Mendy",
-   "num": 3,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Fransa",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Okay Yokuşlu",
    "num": 5,
    "pos": "OS",
@@ -183,8 +170,8 @@
    "nat": "Türkiye",
    "apps": 0,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
    "class": 5
   },
@@ -196,32 +183,6 @@
    "nat": "Brezilya",
    "apps": 10,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Ernest Muçi",
-   "num": 7,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Arnavutluk",
-   "apps": 11,
-   "sub": 0,
-   "goals": 3,
-   "assists": 6,
-   "minutes": null,
-   "class": 7
-  },
-  {
-   "name": "Benjamin Bouchouari",
-   "num": 8,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Fas",
-   "apps": 2,
-   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -254,17 +215,56 @@
    "class": 6
   },
   {
-   "name": "Tim Jabol-Folcarelli",
-   "num": 26,
+   "name": "Batista Mendy",
+   "num": 3,
    "pos": "OS",
    "age": 26,
    "nat": "Fransa",
-   "apps": 4,
-   "sub": 4,
+   "apps": 0,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Aral Şimşir",
+   "num": 58,
+   "pos": "OS",
+   "age": 24,
+   "nat": "Türkiye",
+   "apps": 9,
+   "sub": 2,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Benjamin Bouchouari",
+   "num": 8,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Fas",
+   "apps": 2,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6
+   "class": 6.5
+  },
+  {
+   "name": "Ernest Muçi",
+   "num": 7,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Arnavutluk",
+   "apps": 11,
+   "sub": 0,
+   "goals": 3,
+   "assists": 6,
+   "minutes": null,
+   "class": 7
   },
   {
    "name": "Melih Kabasakal",
@@ -280,15 +280,15 @@
    "class": 5
   },
   {
-   "name": "Aral Şimşir",
-   "num": 58,
+   "name": "Tim Jabol-Folcarelli",
+   "num": 26,
    "pos": "OS",
-   "age": 24,
-   "nat": "Türkiye",
-   "apps": 9,
-   "sub": 2,
-   "goals": 1,
-   "assists": 1,
+   "age": 26,
+   "nat": "Fransa",
+   "apps": 4,
+   "sub": 4,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 6
   },
@@ -306,19 +306,6 @@
    "class": 4
   },
   {
-   "name": "Franculino Djú",
-   "num": 9,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Gine-Bissau",
-   "apps": 6,
-   "sub": 2,
-   "goals": 4,
-   "assists": 2,
-   "minutes": null,
-   "class": 7
-  },
-  {
    "name": "Mohamed Salah",
    "num": 10,
    "pos": "FV",
@@ -330,19 +317,6 @@
    "assists": 3,
    "minutes": null,
    "class": 9
-  },
-  {
-   "name": "Umut Nayir",
-   "num": 14,
-   "pos": "FV",
-   "age": 33,
-   "nat": "Türkiye",
-   "apps": 2,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
   },
   {
    "name": "Paul Onuachu",
@@ -358,6 +332,19 @@
    "class": 6.5
   },
   {
+   "name": "Umut Nayir",
+   "num": 14,
+   "pos": "FV",
+   "age": 33,
+   "nat": "Türkiye",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
    "name": "Cihan Çanak",
    "num": 61,
    "pos": "FV",
@@ -369,19 +356,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5
-  },
-  {
-   "name": "Noah Saviolo",
-   "num": 70,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Portekiz",
-   "apps": 10,
-   "sub": 4,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 6.5
   },
   {
    "name": "Metehan Mimaroğlu",
@@ -397,6 +371,19 @@
    "class": 5
   },
   {
+   "name": "Franculino Djú",
+   "num": 9,
+   "pos": "FV",
+   "age": 22,
+   "nat": "Gine-Bissau",
+   "apps": 6,
+   "sub": 2,
+   "goals": 4,
+   "assists": 2,
+   "minutes": null,
+   "class": 7
+  },
+  {
    "name": "Ali Habeşoğlu",
    "num": 99,
    "pos": "FV",
@@ -408,6 +395,19 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
+  },
+  {
+   "name": "Noah Saviolo",
+   "num": 70,
+   "pos": "FV",
+   "age": 22,
+   "nat": "Portekiz",
+   "apps": 10,
+   "sub": 4,
+   "goals": 2,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
   }
  ]
 }

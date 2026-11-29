@@ -4,7 +4,7 @@
  "city": "İstanbul",
  "stadium": "Başakşehir Fatih Terim Stadyumu",
  "source": "ESPN kadro istatistikleri (Süper Lig); gol krallığı listeleriyle karşılaştırıldı",
- "updated": "2026-11-26",
+ "updated": "2026-11-29",
  "players": [
   {
    "name": "Volkan Babacan",
@@ -46,19 +46,6 @@
    "class": 5
   },
   {
-   "name": "Jerome Opoku",
-   "num": 3,
-   "pos": "DF",
-   "age": 28,
-   "nat": "Gana",
-   "apps": 7,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
    "name": "Onur Bulut",
    "num": 6,
    "pos": "DF",
@@ -68,19 +55,6 @@
    "sub": 2,
    "goals": 0,
    "assists": 2,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Hamza Güreler",
-   "num": 15,
-   "pos": "DF",
-   "age": 20,
-   "nat": "Türkiye",
-   "apps": 4,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
    "minutes": null,
    "class": 5
   },
@@ -98,19 +72,6 @@
    "class": 5
   },
   {
-   "name": "Emin Bayram",
-   "num": 23,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Türkiye",
-   "apps": 12,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
-  },
-  {
    "name": "Ousseynou Ba",
    "num": 27,
    "pos": "DF",
@@ -122,6 +83,32 @@
    "assists": 0,
    "minutes": null,
    "class": 5
+  },
+  {
+   "name": "Jerome Opoku",
+   "num": 3,
+   "pos": "DF",
+   "age": 28,
+   "nat": "Gana",
+   "apps": 7,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Emin Bayram",
+   "num": 23,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Türkiye",
+   "apps": 12,
+   "sub": 0,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
   },
   {
    "name": "Michał Karbownik",
@@ -137,6 +124,19 @@
    "class": 6
   },
   {
+   "name": "Hamza Güreler",
+   "num": 15,
+   "pos": "DF",
+   "age": 20,
+   "nat": "Türkiye",
+   "apps": 4,
+   "sub": 4,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Saba Kharebashvili",
    "num": 38,
    "pos": "DF",
@@ -150,13 +150,26 @@
    "class": 6.5
   },
   {
-   "name": "Onur Ergün",
-   "num": 4,
+   "name": "Edin Višća",
+   "num": 10,
+   "pos": "OS",
+   "age": 36,
+   "nat": "Bosna-Hersek",
+   "apps": 4,
+   "sub": 4,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Ömer Şahiner",
+   "num": 42,
    "pos": "OS",
    "age": 34,
    "nat": "Türkiye",
-   "apps": 7,
-   "sub": 7,
+   "apps": 8,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -176,14 +189,53 @@
    "class": 5.5
   },
   {
-   "name": "Edin Višća",
-   "num": 10,
+   "name": "Berkay Özcan",
+   "num": 19,
    "pos": "OS",
-   "age": 36,
-   "nat": "Bosna-Hersek",
-   "apps": 4,
-   "sub": 4,
+   "age": 28,
+   "nat": "Türkiye",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Andreas Skov Olsen",
+   "num": 70,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Danimarka",
+   "apps": 12,
+   "sub": 0,
+   "goals": 2,
+   "assists": 2,
+   "minutes": null,
+   "class": 7
+  },
+  {
+   "name": "Umut Güneş",
+   "num": 20,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Türkiye",
+   "apps": 7,
+   "sub": 1,
    "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Onur Ergün",
+   "num": 4,
+   "pos": "OS",
+   "age": 34,
+   "nat": "Türkiye",
+   "apps": 7,
+   "sub": 7,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 5
@@ -213,71 +265,6 @@
    "assists": 2,
    "minutes": null,
    "class": 6
-  },
-  {
-   "name": "Berkay Özcan",
-   "num": 19,
-   "pos": "OS",
-   "age": 28,
-   "nat": "Türkiye",
-   "apps": 2,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Umut Güneş",
-   "num": 20,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Türkiye",
-   "apps": 7,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Ömer Şahiner",
-   "num": 42,
-   "pos": "OS",
-   "age": 34,
-   "nat": "Türkiye",
-   "apps": 8,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Andreas Skov Olsen",
-   "num": 70,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Danimarka",
-   "apps": 12,
-   "sub": 0,
-   "goals": 2,
-   "assists": 2,
-   "minutes": null,
-   "class": 7
-  },
-  {
-   "name": "Yusuf Sarı",
-   "num": 7,
-   "pos": "FV",
-   "age": 28,
-   "nat": "Türkiye",
-   "apps": 7,
-   "sub": 6,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   },
   {
    "name": "Davie Selke",
@@ -315,6 +302,19 @@
    "sub": 4,
    "goals": 0,
    "assists": 1,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Yusuf Sarı",
+   "num": 7,
+   "pos": "FV",
+   "age": 28,
+   "nat": "Türkiye",
+   "apps": 7,
+   "sub": 6,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 5
   },

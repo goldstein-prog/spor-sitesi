@@ -1,4 +1,4 @@
-# Henüz yayınlanmayan / eksik kulüpler (28 Kasım 2026)
+# Henüz yayınlanmayan / eksik kulüpler (29 Kasım 2026)
 
 Ham kadro dosyaları ESPN'den alındı (Ad|No|Mevki|Yaş|Uyruk|Maç|Yedek|Gol|Asist).
 
@@ -7,6 +7,6 @@ Ham kadro dosyaları ESPN'den alındı (Ad|No|Mevki|Yaş|Uyruk|Maç|Yedek|Gol|As
 - **Serie A**: tamamlandı (20/20).
 - **La Liga**: tamamlandı (20/20). Málaga 28 Kasım'da eklendi (ESPN'in lige özel kadro sayfası `/team/squad/_/id/99/league/ESP.1` 2026-27 LALIGA verisini veriyor; genel kadro sayfası hâlâ geçen sezonun toplamlarını gösteriyor).
 
-Eksik kulüp yok. Yeni lig açmak kullanıcı onayı gerektirir (bkz. data/expansion_queue.json).
+Eksik kulüp yok. Not (29 Kasım): Amed, Gençlerbirliği, Samsunspor ve Gaziantep FK kadro istatistikleri bu gün güncellenmedi; ESPN kadro verisi 28 Kasım maçlarını henüz içermiyordu (maç sayısı/gol puan tablosuyla tutmadı). Sonraki günlük güncellemede yeniden denenecek. Yeni lig açmak kullanıcı onayı gerektirir (bkz. data/expansion_queue.json).
 
 Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.

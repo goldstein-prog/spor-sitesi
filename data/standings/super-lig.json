@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "week": 12,
  "rows": [
   {
@@ -15,16 +15,16 @@
    "p": 28
   },
   {
+   "team": "Amed Sportif Faaliyetler",
+   "o": 13,
+   "av": 12,
+   "p": 26
+  },
+  {
    "team": "Beşiktaş",
    "o": 12,
    "av": 13,
    "p": 25
-  },
-  {
-   "team": "Amed Sportif Faaliyetler",
-   "o": 12,
-   "av": 11,
-   "p": 23
   },
   {
    "team": "Kasımpaşa",
@@ -69,15 +69,15 @@
    "p": 16
   },
   {
-   "team": "Gençlerbirliği",
+   "team": "Erzurumspor FK",
    "o": 12,
    "av": -8,
    "p": 14
   },
   {
-   "team": "Erzurumspor FK",
-   "o": 12,
-   "av": -8,
+   "team": "Gençlerbirliği",
+   "o": 13,
+   "av": -10,
    "p": 14
   },
   {
@@ -93,16 +93,16 @@
    "p": 11
   },
   {
-   "team": "Gaziantep FK",
-   "o": 12,
-   "av": -11,
-   "p": 8
+   "team": "Samsunspor",
+   "o": 13,
+   "av": -14,
+   "p": 10
   },
   {
-   "team": "Samsunspor",
-   "o": 12,
-   "av": -16,
-   "p": 7
+   "team": "Gaziantep FK",
+   "o": 13,
+   "av": -12,
+   "p": 8
   },
   {
    "team": "Eyüpspor",
