@@ -1,0 +1,31 @@
+Cañizares|1|G|24|İspanya|3|0||
+Ruly|25|G|26|İspanya|0|0||
+Carlos Araújo|28|G|22|Brezilya|10|1||
+Rodrigo Silva|95|G|17|Portekiz|0|0||
+Bebeto|2|D|36|Brezilya|6|6|1|0
+Ian Kamga|3|D|21|İngiltere|2|2|0|0
+Christian Marques|4|D|23|Portekiz|10|0|0|0
+João Afonso|5|D|36|Portekiz|3|1|0|0
+José García|6|D|25|İspanya|9|1|0|1
+Carraça|15|D|33|Portekiz|12|0|0|3
+Gabriel Ramalho|21|D|20|Portekiz|0|0|0|0
+Bruno Almeida|22|D|26|Portekiz|1|1|0|0
+Brayan Hurtado|23|D|24|Kolombiya|5|0|1|0
+Vasco Almeida|36|D|18|Portekiz|0|0|0|0
+Cascavel|7|M|21|Portekiz|12|0|2|3
+Hélder Tavares|8|M|36|Portekiz|10|0|0|0
+Yaya Sithole|13|M|27|Güney Afrika|7|6|0|0
+Xabier Armendariz|14|M|25|İspanya|9|8|1|0
+Mateus Sarará |37|M|24|Brezilya|8|2|1|0
+João Brito|38|M|18|Portekiz|0|0|0|0
+Cicero|97|M|29|Brezilya|5|0|0|0
+João Lima|9|F|26|Brezilya|10|7|2|0
+Henry Addo|10|F|23|Gana|3|3|0|0
+Richarllyson Alves|11|F|18|Brezilya|2|2|0|0
+José Ribeiro|12|D|28|Brezilya|12|0|0|0
+Gaston Novero|17|F|28|Arjantin|8|5|0|0
+Tomané|19|F|34|Portekiz|12|3|5|1
+Hugo Félix |20|F|22|Portekiz|12|0|1|1
+Harmen Heide|26|F|25|Hollanda|10|2|2|0
+Henrique Almeida|39|F|18|Portekiz|0|0|0|0
+Tiago Dias|77|F|28|Portekiz|9|9|0|2

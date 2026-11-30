@@ -1,0 +1,34 @@
+Francisco Meixedo|1|G|25|Portekiz|0|0||
+Diego Suarez|26|G|26|İspanya|12|0||
+Duarte Leite|99|G|17|Portekiz|0|0||
+Luiz Reis|2|D|27|Brezilya|10|1|0|1
+Kaiquy Vasco|3|D|20|Brezilya|0|0|0|0
+Antonio Mateo|4|D|26|İspanya|12|3|0|0
+Osasumwen Aigbe|5|D|19|Nijerya|0|0|0|0
+Pedro Pinto|14|D|32|Portekiz|12|0|0|0
+Diego Cledera|15|D|24|İspanya|9|2|0|0
+André Lopes|16|D|25|Portekiz|6|1|0|0
+João Oliveira|20|D|27|Portekiz|10|3|0|0
+João Queirós|40|D|28|Portekiz|6|0|0|1
+Miguel Rocha|41|D|21|Brezilya|0|0|0|0
+Dorival Oliveira|53|D|22|Brezilya|0|0|0|0
+Diogo Mendes|6|M|28|Portekiz|6|1|0|0
+Guilherme Santos|8|M|21|Portekiz|3|1|0|0
+Hassan Wahab|21|M|19|Nijerya|0|0|0|0
+Samad|22|M|21|Nijerya|7|3|0|1
+Diaby|24|M|30|Fransa|6|1|0|0
+Tiago Castro|27|M|30|Portekiz|11|6|1|0
+Tiago Antunes|54|M|23|Portekiz|3|0|0|0
+Isaac Valença|67|M|22|Brezilya|5|3|0|0
+GUILHERME ALVES|77|M|21|Brezilya|6|0|0|0
+Luís Pinto|90|M|20|Portekiz|6|1|0|0
+Arthur Viana|7|F|22|Brezilya|5|4|0|0
+Jair Monteiro|9|F|20|Portekiz|8|4|1|1
+Jonathan Monroy|10|F|25|İspanya|0|0|0|0
+Desmond Nketia|11|F|25|Gana|4|2|0|0
+Alexandre Guedes|19|F|32|Portekiz|7|3|1|0
+Pedro Silva|23|F|22|Brezilya|12|7|2|1
+Henrique Pereira|25|F|24|Portekiz|8|2|1|1
+Peter Adejimi|30|F|19|Nijerya|3|3|0|0
+Daniel Fernandez|47|F|23|İspanya|5|1|0|0
+Adriel Moraes|80|F|20|Brezilya|3|3|0|0
