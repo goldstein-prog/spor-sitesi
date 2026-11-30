@@ -86,7 +86,7 @@ def render(ctx):
         if m["completed"]:
             mid = f"<b class='sc'>{m['hs']} - {m['as']}</b>"
         else:
-            mid = f"<span class='tm'>{m['dt']:%H:%M}</span>"
+            mid = f"<time class='tm lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time>"
         pr = "" if m["completed"] else (f"<span class='pr'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
                                         f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>")
         return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])} {kit(m['home'])}</span>{mid}"
@@ -109,7 +109,7 @@ def render(ctx):
     for m in all_matches:
         hc, ac, lg, pr = m["hc"], m["ac"], m["lg"], m["prob"]
         head_mid = (f"<div class='msc'>{m['hs']} - {m['as']}</div><div class='muted'>Maç sonucu</div>" if m["completed"] else
-                    f"<div class='msc'>{m['dt']:%H:%M}</div><div class='muted'>{day_label(m['dt'])}</div>")
+                    f"<div class='msc'><time class='lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time></div><div class='muted'>{day_label(m['dt'])}</div>")
         def side(c, p):
             return (f"<a class='mteam' href='{link('kulup', c['slug'])}'>{kit(c['slug'], size=56)}<b>{e(c['name'])}</b>"
                     f"<small>{str(p) + '. sırada · ' if p else ''}{fmt(c['total'])}</small></a>")
@@ -193,10 +193,22 @@ def render(ctx):
         if ms:
             secs += (f"<section class='card'><h2>{lg['flag']} {e(lg['name'])}</h2><h3 class='sub'>Yaklaşan maçlar</h3>{fixture_list(ms)}"
                      f"<h3 class='sub'>Son sonuçlar</h3>{fixture_list(ms, upcoming=False)}</section>")
+    # haftanın maçı: oynanacak maçlar içinde toplam kadro değeri en yüksek olan
+    up = [m for m in all_matches if not m["completed"]]
+    star = ""
+    if up:
+        m = max(up, key=lambda m: m["hc"]["total"] + m["ac"]["total"])
+        pr = m["prob"]
+        star = (f"<a class='star' href='{mlink(m)}'><small>{m['lg']['flag']} Haftanın maçı · {e(m['lg']['short'])}</small>"
+                f"<div class='sr'><span>{kit(m['home'], size=40)}<b>{e(m['hc']['name'])}</b></span>"
+                f"<span class='mid'><time class='lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time><small>{day_label(m['dt'])}</small></span>"
+                f"<span>{kit(m['away'], size=40)}<b>{e(m['ac']['name'])}</b></span></div>"
+                f"<div class='pbar'><i style='width:{pr['home']*100:.1f}%'><b>%{pr['home']*100:.0f}</b></i><i class='d' style='width:{pr['draw']*100:.1f}%'><b>%{pr['draw']*100:.0f}</b></i>"
+                f"<i class='a' style='width:{pr['away']*100:.1f}%'><b>%{pr['away']*100:.0f}</b></i></div>"
+                f"<small>Sahaya çıkacak toplam kadro değeri {fmt(m['hc']['total'] + m['ac']['total'])}</small></a>")
     if secs:
         write(["maclar"], "Maçlar: Fikstür, Sonuçlar ve Maç Önizlemeleri",
               "Yaklaşan maçlar, son sonuçlar, muhtemel 11'ler ve kazanma ihtimalleri.",
-              f"<h1>Maçlar</h1><p class='muted'>Saatler Türkiye saatiyle. Kazanma ihtimali çubuğu: ev sahibi / beraberlik / deplasman.</p>{secs}",
-              [("Maçlar", None)])
+              f"<h1>Maçlar</h1>{star}{secs}", [("Maçlar", None)])
     json.dump(api_list, open(os.path.join(ctx["api"], "maclar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     return {lid: (lambda ms=ms: fixture_list(ms)) for lid, ms in by_league.items()}, bool(secs)
