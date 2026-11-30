@@ -1,0 +1,26 @@
+Macedo|1|G|27|Portekiz|0|0||
+Victor Braga|12|G|34|Brezilya|5|0||
+Carlos Alves|98|G|28|Portekiz|6|0||
+Xavier Sanchez|2|D|21|İspanya|7|0|0|0
+Ricardo Teixeira|3|D|25|Portekiz|12|1|0|0
+Guilherme Silva|4|D|26|Brezilya|6|1|0|0
+Edson Farias|11|M|34|Brezilya|4|1|0|0
+Kauan|13|D|23|Brezilya|0|0|0|0
+Kaká|15|D|34|Portekiz|8|1|0|1
+Hélder Lopes|22|D|37|Portekiz|11|4|1|0
+Texel|44|D|22|Danimarka|6|6|1|0
+Gabriel Rodrigues|54|D|23|Portekiz|10|2|0|0
+Leandro Silva|5|M|32|Portekiz|12|0|4|1
+Marcos Paulo|17|M|38|Brezilya|12|6|1|1
+Sinisterra|20|M|26|Kolombiya|11|0|2|1
+Leverton Pierre|25|M|28|Haiti|5|0|0|0
+Tiago Soares|26|M|16|Portekiz|0|0|0|0
+Hugo Nunes|46|M|24|Portekiz|10|9|0|0
+João Oliveira|60|M|34|Portekiz|5|5|0|0
+Alioune Mane|7|F|23|Senegal|11|4|0|0
+Lucien Zohi|8|F|29|Fildişi Sahili|9|3|1|1
+Martim Tavares|9|F|23|Portekiz|5|4|0|0
+Ilies Faure|10|F|25|İspanya|9|4|0|0
+Afonso Rodrigues|19|F|24|Portekiz|10|2|1|0
+Rui Gomes|23|F|29|Portekiz|12|8|1|1
+Amadou Coundoul|92|F|24|Senegal|9|3|3|1
