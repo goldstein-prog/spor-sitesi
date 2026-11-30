@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "careers": 145,
+ "updated": "2026-11-30",
+ "careers": 180,
  "queue": [
   {
    "club": "VfL Wolfsburg",
@@ -26,12 +26,43 @@
   },
   {
    "club": "PSV Eindhoven",
-   "links": 4,
+   "links": 5,
    "players": [
     "donyell-malen",
     "xavi-simons",
     "ismael-saibari",
-    "cody-gakpo"
+    "cody-gakpo",
+    "savio"
+   ]
+  },
+  {
+   "club": "Club Brugge",
+   "links": 4,
+   "players": [
+    "antonio-nusa",
+    "charles-de-ketelaere",
+    "maxim-de-cuyper",
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Girona",
+   "links": 4,
+   "players": [
+    "alex-baena",
+    "miguel-gutierrez",
+    "yan-couto",
+    "savio"
+   ]
+  },
+  {
+   "club": "Jong PSV",
+   "links": 4,
+   "players": [
+    "donyell-malen",
+    "ismael-saibari",
+    "cody-gakpo",
+    "savio"
    ]
   },
   {
@@ -71,15 +102,6 @@
    ]
   },
   {
-   "club": "Club Brugge",
-   "links": 3,
-   "players": [
-    "antonio-nusa",
-    "charles-de-ketelaere",
-    "maxim-de-cuyper"
-   ]
-  },
-  {
    "club": "Swansea City",
    "links": 3,
    "players": [
@@ -89,21 +111,12 @@
    ]
   },
   {
-   "club": "Girona",
+   "club": "Preston North End",
    "links": 3,
    "players": [
-    "alex-baena",
-    "miguel-gutierrez",
-    "yan-couto"
-   ]
-  },
-  {
-   "club": "Jong PSV",
-   "links": 3,
-   "players": [
-    "donyell-malen",
-    "ismael-saibari",
-    "cody-gakpo"
+    "anthony-gordon",
+    "alvaro-carreras",
+    "liam-delap"
    ]
   },
   {
@@ -129,6 +142,22 @@
    "players": [
     "milot-rashica",
     "martin-degaard"
+   ]
+  },
+  {
+   "club": "Birmingham City",
+   "links": 2,
+   "players": [
+    "jude-bellingham",
+    "jobe-bellingham"
+   ]
+  },
+  {
+   "club": "Willem II",
+   "links": 2,
+   "players": [
+    "alexander-isak",
+    "vangelis-pavlidis"
    ]
   },
   {
@@ -204,6 +233,14 @@
    ]
   },
   {
+   "club": "Middlesbrough",
+   "links": 2,
+   "players": [
+    "morgan-rogers",
+    "marcus-tavernier"
+   ]
+  },
+  {
    "club": "Hertha Berlin",
    "links": 2,
    "players": [
@@ -212,19 +249,19 @@
    ]
   },
   {
+   "club": "Atlético-MG",
+   "links": 2,
+   "players": [
+    "bremer",
+    "savio"
+   ]
+  },
+  {
    "club": "Bristol Rovers",
    "links": 2,
    "players": [
     "elliot-anderson",
     "jarell-quansah"
-   ]
-  },
-  {
-   "club": "Preston North End",
-   "links": 2,
-   "players": [
-    "anthony-gordon",
-    "alvaro-carreras"
    ]
   },
   {
@@ -252,11 +289,35 @@
    ]
   },
   {
+   "club": "Empoli",
+   "links": 2,
+   "players": [
+    "davide-frattesi",
+    "federico-dimarco"
+   ]
+  },
+  {
+   "club": "FC Sion",
+   "links": 2,
+   "players": [
+    "matheus-cunha",
+    "federico-dimarco"
+   ]
+  },
+  {
    "club": "St. Pauli",
    "links": 2,
    "players": [
     "omar-marmoush",
     "viktor-gyokeres"
+   ]
+  },
+  {
+   "club": "AZ Alkmaar",
+   "links": 2,
+   "players": [
+    "vangelis-pavlidis",
+    "milos-kerkez"
    ]
   },
   {
@@ -299,20 +360,6 @@
    "links": 1,
    "players": [
     "erling-haaland"
-   ]
-  },
-  {
-   "club": "Birmingham City",
-   "links": 1,
-   "players": [
-    "jude-bellingham"
-   ]
-  },
-  {
-   "club": "Willem II",
-   "links": 1,
-   "players": [
-    "alexander-isak"
    ]
   },
   {
@@ -470,13 +517,6 @@
    ]
   },
   {
-   "club": "Middlesbrough",
-   "links": 1,
-   "players": [
-    "morgan-rogers"
-   ]
-  },
-  {
    "club": "Blackpool",
    "links": 1,
    "players": [
@@ -509,13 +549,6 @@
    "links": 1,
    "players": [
     "antonio-nusa"
-   ]
-  },
-  {
-   "club": "Atlético-MG",
-   "links": 1,
-   "players": [
-    "bremer"
    ]
   },
   {
@@ -652,13 +685,6 @@
    ]
   },
   {
-   "club": "Empoli",
-   "links": 1,
-   "players": [
-    "davide-frattesi"
-   ]
-  },
-  {
    "club": "Ascoli",
    "links": 1,
    "players": [
@@ -677,13 +703,6 @@
    "links": 1,
    "players": [
     "alvaro-carreras"
-   ]
-  },
-  {
-   "club": "FC Sion",
-   "links": 1,
-   "players": [
-    "matheus-cunha"
    ]
   },
   {
@@ -733,6 +752,167 @@
    "links": 1,
    "players": [
     "randal-kolo-muani"
+   ]
+  },
+  {
+   "club": "Corinthians",
+   "links": 1,
+   "players": [
+    "murillo"
+   ]
+  },
+  {
+   "club": "Al Ahli",
+   "links": 1,
+   "players": [
+    "gabri-veiga"
+   ]
+  },
+  {
+   "club": "Anderlecht",
+   "links": 1,
+   "players": [
+    "jeremy-doku"
+   ]
+  },
+  {
+   "club": "Saint-Étienne",
+   "links": 1,
+   "players": [
+    "william-saliba"
+   ]
+  },
+  {
+   "club": "Milton Keynes Dons",
+   "links": 1,
+   "players": [
+    "marcus-tavernier"
+   ]
+  },
+  {
+   "club": "Dynamo Kyiv",
+   "links": 1,
+   "players": [
+    "illia-zabarnyi"
+   ]
+  },
+  {
+   "club": "1. FC Nürnberg",
+   "links": 1,
+   "players": [
+    "can-uzun"
+   ]
+  },
+  {
+   "club": "Hellas Verona",
+   "links": 1,
+   "players": [
+    "federico-dimarco"
+   ]
+  },
+  {
+   "club": "Ludogorets Razgrad",
+   "links": 1,
+   "players": [
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Cruzeiro",
+   "links": 1,
+   "players": [
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Queens Park Rangers",
+   "links": 1,
+   "players": [
+    "eberechi-eze"
+   ]
+  },
+  {
+   "club": "Wycombe Wanderers",
+   "links": 1,
+   "players": [
+    "eberechi-eze"
+   ]
+  },
+  {
+   "club": "Olympiacos",
+   "links": 1,
+   "players": [
+    "charalambos-kostoulas"
+   ]
+  },
+  {
+   "club": "VfL Bochum",
+   "links": 1,
+   "players": [
+    "vangelis-pavlidis"
+   ]
+  },
+  {
+   "club": "1. FC Union Berlin",
+   "links": 1,
+   "players": [
+    "nico-schlotterbeck"
+   ]
+  },
+  {
+   "club": "Hannover 96",
+   "links": 1,
+   "players": [
+    "maximilian-beier"
+   ]
+  },
+  {
+   "club": "Salernitana",
+   "links": 1,
+   "players": [
+    "antonio-raimondo"
+   ]
+  },
+  {
+   "club": "Ternana",
+   "links": 1,
+   "players": [
+    "antonio-raimondo"
+   ]
+  },
+  {
+   "club": "Clermont Foot",
+   "links": 1,
+   "players": [
+    "jeremy-jacquet"
+   ]
+  },
+  {
+   "club": "Jong AZ",
+   "links": 1,
+   "players": [
+    "milos-kerkez"
+   ]
+  },
+  {
+   "club": "Stoke City",
+   "links": 1,
+   "players": [
+    "liam-delap"
+   ]
+  },
+  {
+   "club": "Huddersfield Town",
+   "links": 1,
+   "players": [
+    "levi-colwill"
+   ]
+  },
+  {
+   "club": "AJ Auxerre",
+   "links": 1,
+   "players": [
+    "lassine-sinayoko"
    ]
   }
  ]
