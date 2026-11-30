@@ -1,0 +1,44 @@
+Miguéis|1|G|22|Portekiz|0|0||
+Yago Pazos|13|G|20|İspanya|0|0||
+Christian Leal|80|G|27|Küba|0|0||
+Jakob Odehnal|99|G|25|Avusturya|11|0||
+Marc Baró|3|D|27|İspanya|7|3|0|1
+Leonardo Kapilevich|4|D|23|İspanya|0|0|0|0
+Miguel Nóbrega|5|D|26|Portekiz|1|1|0|0
+Jose Garcia|14|D|23|İspanya|0|0|0|0
+José Gonçalves|16|D|24|Portekiz|9|0|1|0
+Pablo Blanco|17|F|30|İspanya|11|1|4|2
+Diogo Amado|25|M|36|Portekiz|0|0|0|0
+Quintino Candundu|34|D|20|Angola|1|0|0|0
+Sebastião Leandro|39|D|20|Portekiz|0|0|0|0
+Tomás Caturra|42|D|20|Portekiz|0|0|0|0
+Marcelo|44|D|37|Brezilya|10|0|1|0
+Miguel Maga|68|D|27|Portekiz|11|0|0|1
+Eboue Kouassi|6|M|28|Fildişi Sahili|8|4|0|0
+Reko|8|M|31|Portekiz|2|2|0|0
+Tharlley Silva|18|M|22|Brezilya|8|7|0|1
+Albert Lottin|19|M|25|Fransa|8|2|0|1
+Bernardo|20|M|22|Portekiz|1|1|0|0
+Tomás Bernardo|31|F|21|Portekiz|0|0|0|0
+Mathias Yepez|35|M|19|Venezuela|0|0|0|0
+Miguel Cruz|37|M|20|Portekiz|0|0|0|0
+Xavier Cavaco|38|M|20|Portekiz|0|0|0|0
+Hope Linus|41|M|20|Nijerya|0|0|0|0
+Pedro Oliveira|79|M|21|Portekiz|2|2|0|0
+Duarte Machado|87|M|19|Portekiz|0|0|0|0
+Diogo Martins|88|M|30|Portekiz|8|6|0|0
+Guirassy|98|M|28|Fransa|11|0|0|0
+Jose Ndjugu|7|F|21|Ekvator Ginesi|8|2|2|0
+Juan Muñoz|9|F|31|İspanya|11|0|4|2
+Jordan |10|F|27|Hollanda|0|0|0|0
+Jair Matheus|11|F|29|Brezilya|10|6|2|2
+Jaime Pinto|21|F|29|Portekiz|9|2|0|1
+João Santos|27|F|22|Brezilya|0|0|0|0
+Damien Loppy|29|F|29|Fransa|8|6|0|0
+Martim Ribeiro|30|F|20|Portekiz|0|0|0|0
+Lourenço Teixeira|33|F|21|Portekiz|0|0|0|0
+Justino Xavier|36|F|19|Angola|0|0|0|0
+Hugo Muadi-dado|70|F|22|Belçika|9|2|0|0
+Borislav Rupanov|77|F|22|Bulgaristan|0|0|0|0
+Samuel Ntanda-lukisa|82|F|21|Belçika|8|6|1|0
+Emanuel António|97|F|17|Mozambik|1|1|0|0

@@ -1,0 +1,51 @@
+Lucas Paes|1|G|28|Brezilya|2|1||
+Lisandru Olmeta|16|G|21|Fransa|1|0||
+Adriel Ramos|31|G|25|Brezilya|9|0||
+Bjerre|44|G|21|Danimarka|0|0||
+Arthur Nascimento|51|G|18|Brezilya|0|0||
+Diogo Clara|94|G|20|Portekiz|0|0||
+Stopira|2|D|38|Yeşil Burun Adaları|8|2|0|1
+Juan Serrano|3|D|25|İspanya|6|1|0|0
+Mohamed-Ali Diadie|5|D|22|Fransa|8|1|0|0
+David Bruno|22|D|34|Portekiz|9|1|0|0
+Javi Vázquez|23|D|26|İspanya|7|1|1|1
+Jérémy Mounsesse|25|D|21|Fransa|0|0|0|0
+Hugo Balderas|28|D|23|İspanya|5|4|0|0
+Jonathan Mutombo|45|D|24|Fransa|5|2|1|1
+Brian Agbor|46|D|25|Kamerun|0|0|0|0
+Danilo Santos|57|D|22|Brezilya|0|0|0|0
+Danillo Oliveira|58|D|19|Brezilya|0|0|0|0
+Enrico Silva|72|D|18|Brezilya|0|0|0|0
+Marcos Silva|81|D|19|Brezilya|0|0|0|0
+Christ Bouabre|92|D|18|Fildişi Sahili|0|0|0|0
+Alejandro Alfaro|8|M|24|İspanya|11|1|0|0
+Costinha|10|M|34|Portekiz|4|1|1|0
+Carlos Luengo|20|M|22|İspanya|1|0|0|0
+Nuha Jatta|21|M|20|Almanya|7|4|0|0
+Carraro Injai|24|M|20|Fransa|0|0|0|0
+André Simões|26|M|23|Portekiz|6|3|1|1
+Marcos Carvalho|40|M|22|Brezilya|0|0|0|0
+José Costa|55|M|22|Brezilya|2|1|0|0
+João Chagas|61|D|20|Brezilya|0|0|0|0
+Nuno Semedo|65|M|21|Portekiz|0|0|0|0
+Joel Hurtado|77|M|20|Kolombiya|1|0|0|0
+André Vakulyuyk|84|M|19|Portekiz|0|0|0|0
+David Morgado|87|M|19|Portekiz|0|0|0|0
+Jade Sanchez|88|M|19|Küba|0|0|0|0
+Josias Sabone-komessé|93|M|20|Fransa|0|0|0|0
+Dany Jean|7|F|24|Haiti|11|0|3|0
+Pozo|11|F|24|İspanya|9|4|1|0
+Jorge Aguirre|14|F|26|İspanya|3|1|0|1
+Musa Jaiteh|17|F|25|İspanya|11|5|0|1
+Zoabi|19|F|20|İsrail|4|4|0|0
+Abdul Abubakari|27|F|26|Gana|4|2|2|0
+Luis Hernandez|29|F|22|İspanya|7|3|0|0
+João Marques|33|F|24|Portekiz|7|3|0|0
+Paulo Bezerra|39|F|21|Brezilya|0|0|0|0
+Adama Baradji|47|F|19|Fransa|4|2|0|1
+Ryan Siva|50|F|20|Brezilya|0|0|0|0
+Omri Zoabi|78|F|19|İsrail|0|0|0|0
+Vando Félix|90|F|24|Gine-Bissau|4|3|0|0
+Tomás Mendes|91|F|19|Portekiz|0|0|0|0
+Kaio Santana|96|F|18|Brezilya|0|0|0|0
+Bryan Ngoua|98|F|20|Fransa|0|0|0|0

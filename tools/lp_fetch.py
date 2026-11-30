@@ -38,7 +38,8 @@ ISO = {"PT": "Portekiz", "BR": "Brezilya", "ES": "İspanya", "FR": "Fransa", "IT
        "DZ": "Cezayir", "TN": "Tunus", "EG": "Mısır", "LY": "Libya", "ZA": "Güney Afrika", "ZM": "Zambiya",
        "ZW": "Zimbabve", "KE": "Kenya", "TZ": "Tanzanya", "UG": "Uganda", "MG": "Madagaskar", "KM": "Komorlar",
        "MR": "Moritanya", "JP": "Japonya", "KR": "Güney Kore", "CN": "Çin", "AU": "Avustralya", "IR": "İran",
-       "IQ": "İrak", "SA": "Suudi Arabistan", "QA": "Katar", "TL": "Doğu Timor", "UZ": "Özbekistan", "KZ": "Kazakistan"}
+       "IQ": "İrak", "SA": "Suudi Arabistan", "QA": "Katar", "TL": "Doğu Timor", "UZ": "Özbekistan", "KZ": "Kazakistan", "CU": "Küba", "DO": "Dominik Cumhuriyeti", "MU": "Mauritius",
+       "NZ": "Yeni Zelanda", "BY": "Belarus"}
 
 
 def get(path, tries=4):

@@ -19,7 +19,7 @@ Giovani Bamba|6|M|27|İsviçre|12|0|0|0
 Bastunov|8|M|27|Bulgaristan|12|4|1|0
 Pires|16|M|24|Portekiz|9|1|1|1
 Rodrigo Ramos|21|F|22|Portekiz|4|3|0|0
-Mörschel|24|M|29|DO|9|3|0|2
+Mörschel|24|M|29|Dominik Cumhuriyeti|9|3|0|2
 Neto|31|M|35|Brezilya|10|7|1|1
 Alexis Tibidi|50|M|23|Fransa|0|0|0|0
 Kouadjo Angan|91|M|19|Fildişi Sahili|0|0|0|0

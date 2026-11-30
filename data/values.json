@@ -109706,6 +109706,6870 @@
 "Seviye": 0.5714285714285714
 },
 "d": "2026-11-28"
+},
+"rui-silva-sporting-cp-b": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kaique-sporting-cp-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diego-calai": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-pires": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"francisco-silva-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"debast": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"georgios-vagiannidis-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"moncef-zekri-sporting-cp-b": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"maxi-araujo-sporting-cp-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fresneda": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"goncalo-inacio-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diego-coxi": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"rodrigo-dias-sporting-cp-b": {
+"v": 0.75,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 1.534375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-alves": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"daniel-costa": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"salvador-blopa-sporting-cp-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"eduardo-quaresma-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"atanasio-cunha": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 1.6,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"rafael-mota": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"afonso-machado": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"lucas-taibo-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"silas-andersen-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"sergi-altimira-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-simoes-sporting-cp-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"rodrigo-zalazar-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-lima-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mateo-tanlongo-sporting-cp-b": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"micael-sanha": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"sotirios-alexandropoulos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kaua-pinto": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.009090909090909,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ivanildo-mendes": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.9545454545454546,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-camacho": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.6818181818181818,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"eduardo-felicissimo-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"issa-doumbia-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"besugo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"zaid-bafdili": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.7909090909090909,
+"Performans": 1.27,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"leonardo-varela": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.65,
+"Mevki": 1.15,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"samuel-justo-sporting-cp-b": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fotis-ioannidis-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-nel-sporting-cp-b": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 1.0545454545454545,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"geny-catamo-sporting-cp-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nuno-santos-sporting-cp-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"chris-grombahi": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"lucas-anjos": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-rodrigues-sporting-cp-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"mauro-couto-sporting-cp-b": {
+"v": 0.85,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 1.152479338842975,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-silva-sporting-cp-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"paulo-cardoso": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlos-justino": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.8454545454545455,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"miguel-almeida": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"luis-suarez-sporting-cp-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"anatoliy-trubin-benfica-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-soares-benfica-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-ferreira-benfica-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.75,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"arnas-voitinovicius": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"clement-lenglet-benfica-b": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alessandro-circati-benfica-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alexander-bah-benfica-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-dahl-benfica-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-queiroz": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"souffian-elkarouani": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tomas-araujo-benfica-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-capucho": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"joao-fonseca-benfica-b": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"daniel-banjaqui-benfica-b": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"jose-neto-benfica-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 1.20625,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"leandro-martins": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"duarte-soares": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 1.1181818181818182,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"rui-silva-benfica-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"enzo-barrenechea-benfica-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fredrik-aursnes-benfica-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"heorhii-sudakov": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"manu-benfica-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leandro-barreiro-benfica-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-palhinha-benfica-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nuno-felix": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-figueiredo-benfica-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"rafael-quintas": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 1.009090909090909,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"goncalo-moreira-benfica-b": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 1.1045454545454545,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"martim-ferreira": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-freitas": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 0.8333333333333334,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lukebakio": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jakub-kaminski-benfica-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pavlidis": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"schjelderup": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jhon-palacios": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-silva": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-rodrigues": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.65,
+"Mevki": 1.3,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"francisco-neto": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.9545454545454546,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"felipe-lima": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"federico-coletta": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"anisio-cabral-benfica-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"olivio-tome": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 0.9345454545454546,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tomas-soares": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.8454545454545455,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"stevan-manuel": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"osayande-edokpolor": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"francisco-silva-benfica-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"claudio-ramos-fc-porto-b": {
+"v": 0.05,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-costa-fc-porto-b": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-afonso-fc-porto-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.75,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"goncalo-ribeiro": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-costa-fc-porto-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jakub-kiwior-fc-porto-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jan-bednarek-fc-porto-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"christopher-smalling": {
+"v": 0.05,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"zaidu": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nehuen-perez-fc-porto-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alberto-baio": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dominik-prpic-fc-porto-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"antonio-ribeiro": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-gomes-fc-porto-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"francisco-moura": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dinis-rodrigues-fc-porto-b": {
+"v": 0.85,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"emanuel-balbinot": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"martim-cunha": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 0.95,
+"Oynama süresi": 1.009090909090909,
+"Performans": 1.5062499999999999,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"tiago-ferreira": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"martim-antunes": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 0.95,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"gabri-veiga-fc-porto-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cristian-rosario": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"vasco-sousa-fc-porto-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"inbeom-hwang": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alan-varela-fc-porto-b": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"seko-fofana-fc-porto-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kaue-pessanha": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 0.8833333333333333,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-silva-fc-porto-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"bernardo-lima": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"eirik-granaas": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.55,
+"Mevki": 1.15,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"joao-abreu": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"goncalo-oliveira-fc-porto-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"mateus-mide-fc-porto-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.15,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"joao-teixeira-fc-porto-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samu-fc-porto-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pepe-fc-porto-b": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"borja-eguskiza": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-silva-fc-porto-b": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"santiago-gimenez-fc-porto-b": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"trofim-melnichenko": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mame-niang": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cardoso-varela": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.7909090909090909,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"eduardo-ferreira": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 0.8281818181818181,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"yoan-pereira": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"duarte-cunha-fc-porto-b": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"domingos-muxito": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.65,
+"Mevki": 1.3,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"andre-miranda": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.6818181818181818,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"bryan-ramos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"anha-cande": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"gabriel-souza": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mateus-pasinato": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"felipe-scheibig": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eduardo-esteves": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-pinto": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.975,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eduardo-cruz": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 1.4874999999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"afonso-peixoto": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"armando-lopes": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.975,
+"Performans": 0.9875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"filipe-cruz": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-castro": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"afonso-freitas": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 1.1,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rampa": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bilal-guennouni": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.95,
+"Performans": 1.534375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"frederico-namora": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"henrique-martins": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"landinho": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 1.15,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"michel-costa": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bernabe-tomas": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-ribeiro-felgueiras": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-batista": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"franca": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.15,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mario-viondi": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-leite": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 1.075,
+"Performans": 0.9739669421487603,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-costa-felgueiras": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-fernandes": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lucas-duarte": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jovane-camara": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-silva-felgueiras": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"enrique-iv": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"adson-santos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-machado": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lucas-paes": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.75,
+"Oynama süresi": 0.6818181818181818,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lisandru-olmeta": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"adriel-ramos": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"stopira": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"juan-serrano": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mohamed-ali-diadie": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.009090909090909,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"david-bruno": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.95,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"javi-vazquez": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.9545454545454546,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hugo-balderas": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jonathan-mutombo": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"brian-agbor": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"danilo-santos": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alejandro-alfaro": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"costinha-torreense": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 1.15,
+"Oynama süresi": 0.7909090909090909,
+"Performans": 0.925,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlos-luengo": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nuha-jatta": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-simoes": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.8454545454545455,
+"Performans": 0.975,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marcos-carvalho": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-costa": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6818181818181818,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joel-hurtado": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dany-jean": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pozo": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jorge-aguirre": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"musa-jaiteh": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"zoabi": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"abdul-abubakari": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.9590909090909091,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-hernandez": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-marques": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"adama-baradji": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"vando-felix": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.7363636363636363,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"migueis": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"christian-leal": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jakob-odehnal": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marc-baro": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 1.1124999999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leonardo-kapilevich": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-nobrega": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-garcia-uniao-de-leiria": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-goncalves": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.0909090909090908,
+"Performans": 1.175,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pablo-blanco": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.3,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 0.9516528925619835,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-amado": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"quintino-candundu": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marcelo": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 1.1125,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-maga-uniao-de-leiria": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eboue-kouassi": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"reko": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.15,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tharlley-silva": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.8454545454545455,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"albert-lottin": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bernardo-uniao-de-leiria": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-oliveira": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6545454545454545,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-martins": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guirassy": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-ndjugu": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"juan-munoz": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.9516528925619835,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jordan": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jair-matheus": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8281818181818181,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jaime-pinto": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-santos-uniao-de-leiria": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"damien-loppy": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hugo-muadi-dado": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"borislav-rupanov": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-ntanda-lukisa": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"emanuel-antonio": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.65,
+"Mevki": 1.3,
+"Oynama süresi": 0.6272727272727272,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"antonio-aleman": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"aleksandar-vulic": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-souza": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alexander-geczy": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-gonzalez": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rhyner": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 1.175,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-rocha-vizela": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bright-godwin": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-tobar": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alfred-mina": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-sampaio": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ismael-diallo": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andrea-hristov": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jojo": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"giovani-bamba": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bastunov": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pires": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.025,
+"Performans": 0.8333333333333334,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-ramos": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"morschel": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"neto-vizela": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 1.15,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8049999999999999,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alexis-tibidi": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"aliou-traore": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"moustapha-sanogo": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"manuel-alvarez": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.725,
+"Performans": 0.8227272727272726,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"thio": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-tavares": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lucas-vieites": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"yassin-fortune": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 1.075,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"matias-lacava": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.85,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cristian-panesso": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"augustine-adamu": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"anthony-carter": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.3,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-valido": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 1.15,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-nascimento": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-rodriguez-chaves": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gudzulic": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"thiago-pereira": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"antony-forcheney": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"aaron": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bruno-rodrigues": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kiko-chaves": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ivo-serrano": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nestor-razo": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.95,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leo-alaba": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mamadou-tounkara": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-simoes": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.85,
+"Performans": 1.3375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ricardo-alves": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.95,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eboudje": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-teixeira-chaves": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-rodrigues": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 0.8227272727272726,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-pelagio": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dru-yearwood": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.725,
+"Performans": 0.8999999999999999,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gilberto-roa": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 1.075,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"keyns-abdala": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"costinha-chaves": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ailson-jr": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mohamed-fofana": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"robyn-esajas": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marcos-diniz": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"roberto": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.3,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"wilson-tavares": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.1,
+"Performans": 0.8295454545454545,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"junior-mendes": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"divin-muteba": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-cardoso": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-silva-chaves": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-oliveira": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eric-huerta": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"iano-silva": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"claudio-silva": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 1.1,
+"Performans": 0.94375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-miguel": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jaime-munoz": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"adrian-hernandez": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"douglas-torres": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jorge-perez": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"martim-alberto": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.7,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"duarte-oliveira": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"goncalo-negrao": {
+"v": 0.8,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"meireles-injai": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"teddy-alloh": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alex-valles": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 0.975,
+"Performans": 1.075,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-sa": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mairlon-oliveira": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"varela": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tomas-teixeira": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlinhos-augusto": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"svensson": {
+"v": 0.95,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 1.2181818181818183,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"antonio-rey": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.3,
+"Oynama süresi": 1.075,
+"Performans": 1.0340909090909092,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"juan-garrido": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.875,
+"Performans": 0.9474025974025974,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-pinto-penafiel": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.8022727272727272,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nfanseu-konrad": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nuno-martins": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"schutte": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"claudio-mendes": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.75,
+"Performans": 0.8227272727272726,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"eduardo-haesler": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"sebastian-cibois": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"wellington-santana": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"edney-silva": {
+"v": 0.75,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 1.346875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jarleysom-amurim": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"italo-barbosa": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"georgii": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-bengue": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 1.0187499999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-almeida-portimonense": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-reis": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 1.346875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"thauan-lara": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marlon-junior": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"danio-djassi": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 1.075,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-casimiro": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samuel-david-yepie": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"yanis-rocha": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"wermeson-silva": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-favero": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jader": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"shoya-nakajima": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.3,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-cabral": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mamede": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.9500000000000001,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"midana-cassama": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ericson-filho": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"goncalo-silva-portimonense": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"paulo-campos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"welinton-santos": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-hoffmann": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"simao-bertelli": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.75,
+"Oynama süresi": 0.7,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"caio-secco": {
+"v": 0.05,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.75,
+"Oynama süresi": 0.7,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-cardoso": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"igor-stefanovic": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.75,
+"Oynama süresi": 1.025,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fernando-fonseca": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lourenco-henriques": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.95,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"matheus-costa": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 0.95,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 1.0187499999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alysson-leixoes": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"simaozinho": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"serif-nhaga": {
+"v": 0.75,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.075,
+"Performans": 1.5343749999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"semeu-commey": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hugo-faria": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"paulinho-leixoes": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-silva": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"modibo-keita": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"amadu-balde": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.075,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-sousa": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-barbosa": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"arthur-velasco": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"agustin-armas": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"claudio-araujo": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.975,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jamerson-nascimento": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"salvador-agra": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 1.3,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-bica": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.9772727272727273,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"paraizo": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bryan": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.3,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 1.143181818181818,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kaique-santos": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-granja": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ruben-pina": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"morufdeen-moshood": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"francisco-meixedo": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diego-suarez": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luiz-reis": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.075,
+"Performans": 0.94375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"antonio-mateo": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-pinto": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diego-cledera": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-lopes": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-oliveira-feirense": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-queiros": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 1.20625,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dorival-oliveira": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-mendes": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-santos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"samad": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diaby": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-castro": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-antunes": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"isaac-valenca": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-alves": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-pinto": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"arthur-viana": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jair-monteiro": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jonathan-monroy": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"desmond-nketia": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alexandre-guedes": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.3,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-silva": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"henrique-pereira": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"peter-adejimi": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.3,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"daniel-fernandez-feirense": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.825,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"adriel-moraes": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-flores": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-figueiredo": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"goncalo-cunha": {
+"v": 0.75,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.95,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"feliciano": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 1.20625,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-teixeira-amarante": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-ricardo": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-souza": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 0.7,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"oluwatimilehin-adeniyi": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-beirao": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 1.1124999999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-costa-amarante": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ian-anjos": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-guedes": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-campelo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 1.15,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ruben-silva": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"abdoul-zangre": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fernando-gomes": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ruben-alves": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.15,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leandro-ferreira": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"francisco-oliveira": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"edgar-costa": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.9181818181818182,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"arome-idache": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-machado": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 1.3,
+"Oynama süresi": 1.025,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kenneth-ikugar": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bruno-silva": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.0,
+"Performans": 1.2166666666666666,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rudi-almeida": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jakob-tannander": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 0.7,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fabijan-buntic": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.75,
+"Oynama süresi": 1.1,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lucas-d-agrella": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-borges": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"derick-poloni": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"toni-herrero": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.0,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bernardo-antunes": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"goncalo-silva": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"matheus-goncalves": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dario-miranda": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"zolotic": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 0.9079545454545453,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alex-pinto": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-menino": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"singh": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 1.075,
+"Performans": 0.8772727272727273,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joseph-nduquidi": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mattheus-oliveira": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 1.0625,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"claudio-falcao": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 1.15,
+"Performans": 0.8227272727272728,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael-teixeira": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-resende": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-barbosa": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"nelson-oliveira": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 1.3,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-candeias": {
+"v": 0.75,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.15,
+"Performans": 1.0037190082644627,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cuba": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leonardo-oliveira": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"victor-barbara": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-gastao": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"edi-semedo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"daniel-rebollo": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 1.2,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"raul-steffens": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"estevao-marques": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lazar-rosic": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 1.0363636363636364,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"davi-schuindt": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.8181818181818181,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlos-ponck": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.9272727272727272,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leonardo-conge": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 0.9875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-silva": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.7909090909090909,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bernardo-conde": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.95,
+"Oynama süresi": 0.9818181818181817,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-sousa": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mateus-francisco": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jorge-meireles": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"pedro-pimentel": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.9,
+"Mevki": 1.15,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 0.8,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"roni-moura": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andrey-santos-afs": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 1.009090909090909,
+"Performans": 0.9500000000000001,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hiago-santos": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.9545454545454546,
+"Performans": 1.0562500000000001,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fernando-almeida": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 1.1727272727272728,
+"Performans": 1.0613636363636365,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-silva-afs": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.1454545454545455,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rodrigo-pinho": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.25,
+"Mevki": 1.3,
+"Oynama süresi": 1.0636363636363635,
+"Performans": 1.040909090909091,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"keita-abdoulaye": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.8727272727272727,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"regis": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.6818181818181818,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rafael": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 0.7636363636363636,
+"Performans": 1.0136363636363637,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ruan-assis": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.7090909090909091,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kerr-christopher": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"talles-wander": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.009090909090909,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-souza-lusitania-lourosa": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 0.75,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marco-sousa": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 0.75,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"brian-araujo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 0.95,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"josue": {
+"v": 0.075,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"dylan": {
+"v": 0.8,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 1.15,
+"Performans": 1.5727272727272728,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"silverio-silva": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.74,
+"Mevki": 0.95,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"luis-rocha": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bruno-faria": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.1,
+"Performans": 1.1125,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ricardo-miranda": {
+"v": 0.25,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8781249999999999,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-soares": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.775,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"francisco-machado": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8781249999999999,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"daniel-santos": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8125,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"antonio-montez": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"andre-ricardo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 0.7,
+"Performans": 0.925,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"arsenio": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.15,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 0.85,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"diogo-paulo": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"fabinho-lusitania-lourosa": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.62,
+"Mevki": 1.15,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"miguel-teixeira": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8333333333333334,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"micael-borges": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 1.0613636363636363,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-silva-lusitania-lourosa": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"moises-marquez": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-santos": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.3,
+"Oynama süresi": 1.15,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"saliou-djitte": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.15,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"paulite": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 1.125,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"iuri-moreira": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"canizares": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.75,
+"Oynama süresi": 0.75,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ruly": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlos-araujo": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.75,
+"Oynama süresi": 1.075,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bebeto": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.75,
+"Performans": 1.4874999999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ian-kamga": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"christian-marques": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-afonso-tondela": {
+"v": 0.05,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"jose-garcia": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.025,
+"Performans": 0.9875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carraca": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.4,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 1.5343749999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"bruno-almeida": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.625,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"brayan-hurtado": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 0.95,
+"Oynama süresi": 0.85,
+"Performans": 1.6,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cascavel": {
+"v": 0.7,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 1.0625,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"helder-tavares": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.15,
+"Oynama süresi": 1.1,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"yaya-sithole": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 1.15,
+"Oynama süresi": 0.7999999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"xabier-armendariz": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"mateus-sarara": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"cicero": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-lima": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.3,
+"Oynama süresi": 0.9249999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"henry-addo": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.6749999999999999,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"richarllyson-alves": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.75,
+"Mevki": 1.3,
+"Oynama süresi": 0.65,
+"Performans": 1.0,
+"Seviye": 0.4319593977248311
+},
+"d": "2026-11-30"
+},
+"jose-ribeiro": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.95,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gaston-novero": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tomane": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 1.3,
+"Oynama süresi": 1.125,
+"Performans": 0.9386363636363636,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hugo-felix": {
+"v": 0.65,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.2,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"harmen-heide": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"tiago-dias": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.3,
+"Oynama süresi": 0.825,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"macedo-academica": {
+"v": 0.2,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.0,
+"Mevki": 0.75,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"victor-braga": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.75,
+"Oynama süresi": 0.85,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"carlos-alves": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 0.75,
+"Oynama süresi": 0.8999999999999999,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"xavier-sanchez": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ricardo-teixeira": {
+"v": 0.45,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 0.95,
+"Oynama süresi": 1.1749999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"guilherme-silva": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 0.95,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"edson-farias": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 1.15,
+"Oynama süresi": 0.775,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kauan": {
+"v": 0.3,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.6,
+"Performans": 1.0,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"kaka": {
+"v": 0.15,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 0.95,
+"Oynama süresi": 0.975,
+"Performans": 1.0421875,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"helder-lopes": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 1.0613636363636365,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"texel": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 0.75,
+"Performans": 1.4874999999999998,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"gabriel-rodrigues": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 0.95,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leandro-silva": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.5,
+"Mevki": 1.15,
+"Oynama süresi": 1.2,
+"Performans": 1.1375,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"marcos-paulo": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.2,
+"Mevki": 1.15,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"sinisterra": {
+"v": 0.6,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.05,
+"Mevki": 1.15,
+"Oynama süresi": 1.15,
+"Performans": 0.9181818181818182,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"leverton-pierre": {
+"v": 0.35,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.94,
+"Mevki": 1.15,
+"Oynama süresi": 0.85,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"hugo-nunes": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.15,
+"Oynama süresi": 0.875,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"joao-oliveira": {
+"v": 0.1,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.32,
+"Mevki": 1.15,
+"Oynama süresi": 0.725,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"alioune-mane": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"lucien-zohi": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 0.975,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"martim-tavares": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.12,
+"Mevki": 1.3,
+"Oynama süresi": 0.75,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"ilies-faure": {
+"v": 0.5,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.08,
+"Mevki": 1.3,
+"Oynama süresi": 0.95,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"afonso-rodrigues": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 1.0499999999999998,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"rui-gomes": {
+"v": 0.4,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 0.85,
+"Mevki": 1.3,
+"Oynama süresi": 1.0,
+"Performans": 0.8,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
+},
+"amadou-coundoul": {
+"v": 0.55,
+"parts": {
+"Lig tabanı": 0.8,
+"Yaş": 1.1,
+"Mevki": 1.3,
+"Oynama süresi": 0.975,
+"Performans": 0.8863636363636364,
+"Seviye": 0.5714285714285714
+},
+"d": "2026-11-30"
 }
 }
 }
