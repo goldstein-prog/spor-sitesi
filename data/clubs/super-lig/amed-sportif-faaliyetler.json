@@ -7,6 +7,19 @@
  "updated": "2026-11-30",
  "players": [
   {
+   "name": "Alban Lafont",
+   "num": 40,
+   "pos": "KL",
+   "age": 27,
+   "nat": "Fildişi Sahili",
+   "apps": 13,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Mustafa Burak Boznan",
    "num": 27,
    "pos": "KL",
@@ -20,17 +33,17 @@
    "class": 5
   },
   {
-   "name": "Alban Lafont",
-   "num": 40,
-   "pos": "KL",
-   "age": 27,
-   "nat": "Fildişi Sahili",
-   "apps": 13,
-   "sub": 0,
+   "name": "Muhammed Damar",
+   "num": null,
+   "pos": "OS",
+   "age": 22,
+   "nat": "Almanya",
+   "apps": null,
+   "sub": null,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 6.5
+   "class": 5.0
   },
   {
    "name": "David Bates",
@@ -46,17 +59,17 @@
    "class": 5.5
   },
   {
-   "name": "Lumbardh Dellova",
-   "num": 5,
+   "name": "Kahraman Demirtapa",
+   "num": 47,
    "pos": "DF",
-   "age": 27,
-   "nat": "Kosova",
-   "apps": 9,
-   "sub": 0,
+   "age": 32,
+   "nat": "Türkiye",
+   "apps": 1,
+   "sub": 1,
    "goals": 0,
-   "assists": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 5.5
+   "class": 5
   },
   {
    "name": "Umut Meraş",
@@ -85,30 +98,17 @@
    "class": 5
   },
   {
-   "name": "Amadou Cissé",
-   "num": 33,
+   "name": "Lumbardh Dellova",
+   "num": 5,
    "pos": "DF",
-   "age": 20,
-   "nat": "Gine",
-   "apps": 7,
-   "sub": 5,
+   "age": 27,
+   "nat": "Kosova",
+   "apps": 9,
+   "sub": 0,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Kahraman Demirtapa",
-   "num": 47,
-   "pos": "DF",
-   "age": 32,
-   "nat": "Türkiye",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
+   "class": 5.5
   },
   {
    "name": "Ali Bülbül",
@@ -124,41 +124,15 @@
    "class": 5
   },
   {
-   "name": "Muhammed Damar",
-   "num": null,
-   "pos": "OS",
-   "age": 22,
-   "nat": "Almanya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Cem Üstündağ",
-   "num": 6,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Avusturya",
-   "apps": 8,
-   "sub": 6,
+   "name": "Amadou Cissé",
+   "num": 33,
+   "pos": "DF",
+   "age": 20,
+   "nat": "Gine",
+   "apps": 7,
+   "sub": 5,
    "goals": 0,
    "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Furkan Soyalp",
-   "num": 8,
-   "pos": "OS",
-   "age": 31,
-   "nat": "Türkiye",
-   "apps": 12,
-   "sub": 3,
-   "goals": 1,
-   "assists": 3,
    "minutes": null,
    "class": 5
   },
@@ -176,6 +150,32 @@
    "class": 5
   },
   {
+   "name": "Dia Saba",
+   "num": 91,
+   "pos": "OS",
+   "age": 34,
+   "nat": "İsrail",
+   "apps": 13,
+   "sub": 0,
+   "goals": 6,
+   "assists": 2,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Furkan Soyalp",
+   "num": 8,
+   "pos": "OS",
+   "age": 31,
+   "nat": "Türkiye",
+   "apps": 12,
+   "sub": 3,
+   "goals": 1,
+   "assists": 3,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Rayan Raveloson",
    "num": 22,
    "pos": "OS",
@@ -185,6 +185,45 @@
    "sub": 0,
    "goals": 0,
    "assists": 3,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Cem Üstündağ",
+   "num": 6,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Avusturya",
+   "apps": 8,
+   "sub": 6,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Berk Kızıldemir",
+   "num": 97,
+   "pos": "OS",
+   "age": 19,
+   "nat": "Türkiye",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Rayan Lutin",
+   "num": 93,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Fransa",
+   "apps": 9,
+   "sub": 5,
+   "goals": 0,
+   "assists": 2,
    "minutes": null,
    "class": 5.5
   },
@@ -202,69 +241,17 @@
    "class": 5
   },
   {
-   "name": "Dia Saba",
-   "num": 91,
-   "pos": "OS",
-   "age": 34,
-   "nat": "İsrail",
-   "apps": 13,
-   "sub": 0,
-   "goals": 6,
-   "assists": 2,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Rayan Lutin",
-   "num": 93,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Fransa",
+   "name": "Mbaye Diagne",
+   "num": 45,
+   "pos": "FV",
+   "age": 35,
+   "nat": "Senegal",
    "apps": 9,
    "sub": 5,
-   "goals": 0,
-   "assists": 2,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Berk Kızıldemir",
-   "num": 97,
-   "pos": "OS",
-   "age": 19,
-   "nat": "Türkiye",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
+   "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Ermal Krasniqi",
-   "num": 7,
-   "pos": "FV",
-   "age": 28,
-   "nat": "Kosova",
-   "apps": 12,
-   "sub": 0,
-   "goals": 1,
-   "assists": 2,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Samuel Ballet",
-   "num": 10,
-   "pos": "FV",
-   "age": 25,
-   "nat": "İsviçre",
-   "apps": 10,
-   "sub": 1,
-   "goals": 4,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.5
+   "class": 5
   },
   {
    "name": "Yira Sor",
@@ -280,30 +267,30 @@
    "class": 6
   },
   {
-   "name": "Mbaye Diagne",
-   "num": 45,
+   "name": "Samuel Ballet",
+   "num": 10,
    "pos": "FV",
-   "age": 35,
-   "nat": "Senegal",
-   "apps": 9,
-   "sub": 5,
-   "goals": 2,
-   "assists": 0,
+   "age": 25,
+   "nat": "İsviçre",
+   "apps": 10,
+   "sub": 1,
+   "goals": 4,
+   "assists": 1,
    "minutes": null,
-   "class": 5
+   "class": 5.5
   },
   {
-   "name": "Dilhan Demir",
-   "num": 77,
+   "name": "Ermal Krasniqi",
+   "num": 7,
    "pos": "FV",
-   "age": 23,
-   "nat": "Almanya",
-   "apps": 0,
+   "age": 28,
+   "nat": "Kosova",
+   "apps": 12,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": 1,
+   "assists": 2,
    "minutes": null,
-   "class": 5.0
+   "class": 5.5
   },
   {
    "name": "Gift Orban",
@@ -317,6 +304,19 @@
    "assists": 4,
    "minutes": null,
    "class": 7
+  },
+  {
+   "name": "Dilhan Demir",
+   "num": 77,
+   "pos": "FV",
+   "age": 23,
+   "nat": "Almanya",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
   }
  ]
 }

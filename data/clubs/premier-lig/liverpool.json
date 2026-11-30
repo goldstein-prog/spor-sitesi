@@ -4,8 +4,21 @@
  "city": "Liverpool",
  "stadium": "Anfield",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
+  {
+   "name": "Freddie Woodman",
+   "num": 28,
+   "pos": "KL",
+   "age": 29,
+   "nat": "İngiltere",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.5
+  },
   {
    "name": "Alisson Becker",
    "num": 1,
@@ -33,19 +46,6 @@
    "class": 7.0
   },
   {
-   "name": "Freddie Woodman",
-   "num": 28,
-   "pos": "KL",
-   "age": 29,
-   "nat": "İngiltere",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
    "name": "Vitezslav Jaros",
    "num": 56,
    "pos": "KL",
@@ -63,6 +63,19 @@
    "num": 95,
    "pos": "KL",
    "age": 23,
+   "nat": "İngiltere",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Luke Chambers",
+   "num": 44,
+   "pos": "DF",
+   "age": 22,
    "nat": "İngiltere",
    "apps": null,
    "sub": null,
@@ -98,30 +111,17 @@
    "class": 8.0
   },
   {
-   "name": "Jérémy Jacquet",
-   "num": 5,
+   "name": "Kostas Tsimikas",
+   "num": 21,
    "pos": "DF",
-   "age": 21,
-   "nat": "Fransa",
-   "apps": 11,
-   "sub": 0,
+   "age": 30,
+   "nat": "Yunanistan",
+   "apps": 4,
+   "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 7.5
-  },
-  {
-   "name": "Milos Kerkez",
-   "num": 6,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Macaristan",
-   "apps": 11,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.5
+   "class": 6.0
   },
   {
    "name": "Conor Bradley",
@@ -137,30 +137,17 @@
    "class": 6.5
   },
   {
-   "name": "Giovanni Leoni",
-   "num": 15,
+   "name": "Ronald Araujo",
+   "num": 33,
    "pos": "DF",
-   "age": 19,
-   "nat": "İtalya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
-   "name": "Kostas Tsimikas",
-   "num": 21,
-   "pos": "DF",
-   "age": 30,
-   "nat": "Yunanistan",
-   "apps": 4,
-   "sub": 3,
+   "age": 27,
+   "nat": "Uruguay",
+   "apps": 11,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 7.5
   },
   {
    "name": "Jeremie Frimpong",
@@ -176,30 +163,30 @@
    "class": 7.0
   },
   {
-   "name": "Ronald Araujo",
-   "num": 33,
+   "name": "Milos Kerkez",
+   "num": 6,
    "pos": "DF",
-   "age": 27,
-   "nat": "Uruguay",
+   "age": 23,
+   "nat": "Macaristan",
    "apps": 11,
-   "sub": 2,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 7.5
   },
   {
-   "name": "Luke Chambers",
-   "num": 44,
+   "name": "Jérémy Jacquet",
+   "num": 5,
    "pos": "DF",
-   "age": 22,
-   "nat": "İngiltere",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
+   "age": 21,
+   "nat": "Fransa",
+   "apps": 11,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
-   "class": 5.5
+   "class": 7.5
   },
   {
    "name": "Wellity Lucky",
@@ -215,6 +202,19 @@
    "class": 5.5
   },
   {
+   "name": "Giovanni Leoni",
+   "num": 15,
+   "pos": "DF",
+   "age": 19,
+   "nat": "İtalya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Wataru Endo",
    "num": 3,
    "pos": "OS",
@@ -226,32 +226,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
-  },
-  {
-   "name": "Florian Wirtz",
-   "num": 7,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 2,
-   "assists": 4,
-   "minutes": null,
-   "class": 9.0
-  },
-  {
-   "name": "Dominik Szoboszlai",
-   "num": 8,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Macaristan",
-   "apps": 9,
-   "sub": 1,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 8.0
   },
   {
    "name": "Alexis Mac Allister",
@@ -267,6 +241,19 @@
    "class": 8.5
   },
   {
+   "name": "Dominik Szoboszlai",
+   "num": 8,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Macaristan",
+   "apps": 9,
+   "sub": 1,
+   "goals": 2,
+   "assists": 1,
+   "minutes": null,
+   "class": 8.0
+  },
+  {
    "name": "Ryan Gravenberch",
    "num": 38,
    "pos": "OS",
@@ -280,17 +267,17 @@
    "class": 8.0
   },
   {
-   "name": "Trey Nyoni",
-   "num": 42,
+   "name": "Florian Wirtz",
+   "num": 7,
    "pos": "OS",
-   "age": 19,
-   "nat": "İngiltere",
-   "apps": 9,
-   "sub": 8,
-   "goals": 0,
-   "assists": 0,
+   "age": 23,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 2,
+   "assists": 4,
    "minutes": null,
-   "class": 6.5
+   "class": 9.0
   },
   {
    "name": "James McConnell",
@@ -306,6 +293,19 @@
    "class": 5.5
   },
   {
+   "name": "Trey Nyoni",
+   "num": 42,
+   "pos": "OS",
+   "age": 19,
+   "nat": "İngiltere",
+   "apps": 9,
+   "sub": 8,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Michael Laffey",
    "num": 94,
    "pos": "OS",
@@ -319,19 +319,6 @@
    "class": 5.5
   },
   {
-   "name": "Alexander Isak",
-   "num": 9,
-   "pos": "FV",
-   "age": 27,
-   "nat": "İsveç",
-   "apps": 10,
-   "sub": 0,
-   "goals": 7,
-   "assists": 0,
-   "minutes": null,
-   "class": 9.0
-  },
-  {
    "name": "Federico Chiesa",
    "num": 14,
    "pos": "FV",
@@ -343,6 +330,19 @@
    "assists": 0,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Alexander Isak",
+   "num": 9,
+   "pos": "FV",
+   "age": 27,
+   "nat": "İsveç",
+   "apps": 10,
+   "sub": 0,
+   "goals": 7,
+   "assists": 0,
+   "minutes": null,
+   "class": 9.0
   },
   {
    "name": "Cody Gakpo",
@@ -371,19 +371,6 @@
    "class": 8.0
   },
   {
-   "name": "Víctor Muñoz",
-   "num": 23,
-   "pos": "FV",
-   "age": 23,
-   "nat": "İspanya",
-   "apps": 10,
-   "sub": 5,
-   "goals": 3,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Bradley Barcola",
    "num": 29,
    "pos": "FV",
@@ -410,19 +397,6 @@
    "class": 5.5
   },
   {
-   "name": "Rio Ngumoha",
-   "num": 73,
-   "pos": "FV",
-   "age": 18,
-   "nat": "İngiltere",
-   "apps": 9,
-   "sub": 7,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Jayden Danns",
    "num": 76,
    "pos": "FV",
@@ -436,6 +410,19 @@
    "class": 5.5
   },
   {
+   "name": "Rio Ngumoha",
+   "num": 73,
+   "pos": "FV",
+   "age": 18,
+   "nat": "İngiltere",
+   "apps": 9,
+   "sub": 7,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Joshua Lambie",
    "num": 82,
    "pos": "FV",
@@ -447,6 +434,19 @@
    "assists": null,
    "minutes": null,
    "class": 4.5
+  },
+  {
+   "name": "Víctor Muñoz",
+   "num": 23,
+   "pos": "FV",
+   "age": 23,
+   "nat": "İspanya",
+   "apps": 10,
+   "sub": 5,
+   "goals": 3,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
   }
  ]
 }

@@ -1,0 +1,30 @@
+Dimitar Mitov|33|G|29|Bulgaria|0|0|0|0
+Ben Voll|1|G|25|Germany|12|0|0|0
+Simon Spari|30|G|24|Austria|0|0|0|0
+Marcus Mathiesen|6|D|30|Denmark|5|0|1|0
+Lars Ritzka|21|D|28|Germany|8|1|1|0
+Adam Dzwigala|25|D|31|Poland|3|3|0|0
+Dávid Németh|4|F|25|Austria|12|0|0|1
+Arkadiusz Pyrka|11|D|24|Poland|12|0|0|3
+Rony Jansson|2|D|22|Finland|1|1|0|0
+Louis Oppie|23|D|24|Germany|11|0|0|1
+Jannik Westphal|46|D|22|Germany|0|0|0|0
+Tomoya Ando|15|D|27|Japan|6|0|1|0
+Mathias Rasmussen|20|M|31|Denmark|11|0|0|0
+Eric Smith|8|M|29|Sweden|12|2|1|2
+Mathias Pereira Lage|28|M|29|Portugal||||
+Connor Metcalfe|24|M|27|Australia|10|3|0|1
+Joel Chima Fujita|16|M|24|Japan|10|0|1|0
+Erik Ahlstrand|14|M|25|Sweden|2|2|0|0
+Samuel Klein|22|M|22|Australia|9|9|0|0
+Gísli Thórdarson|5|M|22|Iceland||||
+Marwin Schmitz|42|M|19|Germany||||
+Nick Schmidt|44|M|19|Japan||||
+Branimir Hrgota|10|F|33|Sweden|10|3|0|2
+Martijn Kaars|19|F|27|Netherlands|12|8|2|0
+Taichi Hara|18|F|27|Japan|10|6|2|1
+Scott Banks|17|F|25|Scotland|1|1|0|0
+Ricky-Jade Jones|26|F|24|England|6|6|0|1
+Abdoulie Ceesay|9|F|22|Gambia|10|2|5|0
+Youssoupha Niang|7|F|20|Germany|10|4|1|0
+Haron Sabah|47|F|||0|0|0|0

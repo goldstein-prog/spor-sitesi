@@ -41,6 +41,8 @@ def perf_f(p, club=None):
     if club and club.get("apps_scope") == "all":
         return 1.0  # maç sayısı tüm turnuvalar, gol sadece lig: karşılaştırma adil olmaz
     exp = EXPECTED_GA[p["pos"]]
+    if club and club.get("no_assists"):
+        exp *= .7  # kaynak asist kaydetmiyor (TFF): beklenti sadece gole göre
     if not exp or p.get("goals") is None or not p["apps"]:
         return 1.0
     ga = (p["goals"] or 0) + .7 * (p.get("assists") or 0)
@@ -74,8 +76,9 @@ def round_value(v):
     if v >= 20: step = 1.0
     elif v >= 5: step = .5
     elif v >= 1: step = .1
-    else: step = .05
-    return max(.1, round(round(v / step) * step, 2))
+    elif v >= .1: step = .05
+    else: step = .025  # alt ligler
+    return max(.025, round(round(v / step) * step, 3))
 
 
 def fmt(v):

@@ -1,0 +1,114 @@
+{
+ "updated": "2026-11-30",
+ "week": 14,
+ "rows": [
+  {
+   "team": "Malatya Yeşilyurtspor",
+   "o": 14,
+   "av": 40,
+   "p": 36
+  },
+  {
+   "team": "Erciyes 38 FSK",
+   "o": 14,
+   "av": 18,
+   "p": 32
+  },
+  {
+   "team": "Mazıdağı Fosfatspor",
+   "o": 14,
+   "av": 19,
+   "p": 31
+  },
+  {
+   "team": "Bitlis 1916 FSK",
+   "o": 14,
+   "av": 22,
+   "p": 29
+  },
+  {
+   "team": "Niğde Belediyespor",
+   "o": 14,
+   "av": 12,
+   "p": 29
+  },
+  {
+   "team": "Kırıkkale FK",
+   "o": 14,
+   "av": 11,
+   "p": 27
+  },
+  {
+   "team": "Karaköprü Belediyespor",
+   "o": 14,
+   "av": 12,
+   "p": 26
+  },
+  {
+   "team": "Yeni Mersin İdmanyurdu",
+   "o": 13,
+   "av": 7,
+   "p": 25
+  },
+  {
+   "team": "Kırşehir FSK",
+   "o": 14,
+   "av": 14,
+   "p": 24
+  },
+  {
+   "team": "Osmaniyespor FK",
+   "o": 14,
+   "av": -1,
+   "p": 22
+  },
+  {
+   "team": "Diyarbekirspor",
+   "o": 14,
+   "av": -1,
+   "p": 16
+  },
+  {
+   "team": "Yozgat Bozokspor",
+   "o": 14,
+   "av": -16,
+   "p": 15
+  },
+  {
+   "team": "Adana Adaletgücü",
+   "o": 14,
+   "av": -11,
+   "p": 13
+  },
+  {
+   "team": "Ağrı 1970 Spor",
+   "o": 14,
+   "av": -10,
+   "p": 11
+  },
+  {
+   "team": "1964 Silifkespor",
+   "o": 14,
+   "av": -14,
+   "p": 9
+  },
+  {
+   "team": "Adanaspor",
+   "o": 14,
+   "av": -31,
+   "p": 7
+  },
+  {
+   "team": "Karaman FK",
+   "o": 13,
+   "av": -29,
+   "p": 6
+  },
+  {
+   "team": "Yeni Malatyaspor",
+   "o": 14,
+   "av": -42,
+   "p": -3
+  }
+ ]
+}

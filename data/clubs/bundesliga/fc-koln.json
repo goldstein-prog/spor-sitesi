@@ -7,19 +7,6 @@
  "updated": "2026-11-30",
  "players": [
   {
-   "name": "Marvin Schwäbe",
-   "num": 1,
-   "pos": "KL",
-   "age": 31,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Ron-Robert Zieler",
    "num": 20,
    "pos": "KL",
@@ -33,17 +20,17 @@
    "class": 3.0
   },
   {
-   "name": "Martin James",
-   "num": 21,
+   "name": "Marvin Schwäbe",
+   "num": 1,
    "pos": "KL",
-   "age": 18,
-   "nat": "Fransa",
-   "apps": null,
-   "sub": null,
+   "age": 31,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 4.5
+   "class": 5.0
   },
   {
    "name": "Matthias Köbbing",
@@ -59,15 +46,28 @@
    "class": 5.0
   },
   {
-   "name": "Joel Schmied",
-   "num": 2,
+   "name": "Martin James",
+   "num": 21,
+   "pos": "KL",
+   "age": 18,
+   "nat": "Fransa",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Luka Lochoshvili",
+   "num": 24,
    "pos": "DF",
    "age": 28,
-   "nat": "İsviçre",
-   "apps": 8,
-   "sub": 3,
+   "nat": "Gürcistan",
+   "apps": 9,
+   "sub": 1,
    "goals": 0,
-   "assists": 1,
+   "assists": 0,
    "minutes": null,
    "class": 5.0
   },
@@ -111,32 +111,6 @@
    "class": 5.0
   },
   {
-   "name": "Jahmai Simpson-Pusey",
-   "num": 22,
-   "pos": "DF",
-   "age": 21,
-   "nat": "İngiltere",
-   "apps": 11,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Luka Lochoshvili",
-   "num": 24,
-   "pos": "DF",
-   "age": 28,
-   "nat": "Gürcistan",
-   "apps": 9,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Sebastian Sebulonsen",
    "num": 28,
    "pos": "DF",
@@ -163,17 +137,30 @@
    "class": 5.0
   },
   {
-   "name": "Tom Krauss",
-   "num": 5,
-   "pos": "OS",
-   "age": 25,
-   "nat": "Almanya",
+   "name": "Joel Schmied",
+   "num": 2,
+   "pos": "DF",
+   "age": 28,
+   "nat": "İsviçre",
+   "apps": 8,
+   "sub": 3,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
+   "name": "Jahmai Simpson-Pusey",
+   "num": 22,
+   "pos": "DF",
+   "age": 21,
+   "nat": "İngiltere",
    "apps": 11,
-   "sub": 1,
+   "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5.5
+   "class": 6.0
   },
   {
    "name": "Ellyes Skhiri",
@@ -185,6 +172,45 @@
    "sub": 2,
    "goals": 0,
    "assists": 2,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Linton Maina",
+   "num": 37,
+   "pos": "OS",
+   "age": 27,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 1,
+   "goals": 1,
+   "assists": 2,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Alessio Castro-Montes",
+   "num": 17,
+   "pos": "OS",
+   "age": 29,
+   "nat": "Belçika",
+   "apps": 8,
+   "sub": 4,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
+   "name": "Tom Krauss",
+   "num": 5,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 5.5
   },
@@ -202,6 +228,19 @@
    "class": 6.0
   },
   {
+   "name": "Jan Thielmann",
+   "num": 29,
+   "pos": "OS",
+   "age": 24,
+   "nat": "Almanya",
+   "apps": 6,
+   "sub": 4,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
    "name": "Said El Mala",
    "num": 10,
    "pos": "OS",
@@ -215,19 +254,6 @@
    "class": 7.5
   },
   {
-   "name": "Alessio Castro-Montes",
-   "num": 17,
-   "pos": "OS",
-   "age": 29,
-   "nat": "Belçika",
-   "apps": 8,
-   "sub": 4,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Paul Okon-Engstler",
    "num": 23,
    "pos": "OS",
@@ -235,19 +261,6 @@
    "nat": "Avustralya",
    "apps": 9,
    "sub": 3,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Jan Thielmann",
-   "num": 29,
-   "pos": "OS",
-   "age": 24,
-   "nat": "Almanya",
-   "apps": 6,
-   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -265,19 +278,6 @@
    "assists": null,
    "minutes": null,
    "class": 4.5
-  },
-  {
-   "name": "Linton Maina",
-   "num": 37,
-   "pos": "OS",
-   "age": 27,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 1,
-   "goals": 1,
-   "assists": 2,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Luca Waldschmidt",
@@ -302,45 +302,6 @@
    "sub": 3,
    "goals": 1,
    "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Reigan Heskey",
-   "num": 11,
-   "pos": "FV",
-   "age": 18,
-   "nat": "İngiltere",
-   "apps": 6,
-   "sub": 6,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Imad Rondic",
-   "num": 15,
-   "pos": "FV",
-   "age": 27,
-   "nat": "-",
-   "apps": 2,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Malek El Mala",
-   "num": 19,
-   "pos": "FV",
-   "age": 21,
-   "nat": "Almanya",
-   "apps": 2,
-   "sub": 2,
-   "goals": 1,
-   "assists": 1,
    "minutes": null,
    "class": 5.0
   },
@@ -371,6 +332,19 @@
    "class": 4.0
   },
   {
+   "name": "Imad Rondic",
+   "num": 15,
+   "pos": "FV",
+   "age": 27,
+   "nat": "-",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
    "name": "Mikey Moore",
    "num": 47,
    "pos": "FV",
@@ -382,6 +356,32 @@
    "assists": 1,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Reigan Heskey",
+   "num": 11,
+   "pos": "FV",
+   "age": 18,
+   "nat": "İngiltere",
+   "apps": 6,
+   "sub": 6,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Malek El Mala",
+   "num": 19,
+   "pos": "FV",
+   "age": 21,
+   "nat": "Almanya",
+   "apps": 2,
+   "sub": 2,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.0
   }
  ]
 }

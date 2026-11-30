@@ -1,0 +1,27 @@
+Hüseyin Altıntaş|1|G|32|Türkiye|8|0|0||974194
+Atalay Gökçe|99|G|23|Türkiye|5|0|0||1714109
+Fatih Özkan|3|D|25|Türkiye|13|0|0||1510227
+Bahattin Karahan|9|D|24|Türkiye|13|0|12||2685633
+Batuhan Günaldı|13|D|23|Türkiye|13|4|1||1574961
+Özkan Yıldırım|10|D|33|Türkiye|12|1|3||1377094
+Mehmet Mustafa Yıldızaç|17|D|28|Türkiye|10|5|0||1330123
+Şiyar Kepir|5|D|28|Türkiye|8|3|0||993266
+Kral Hanifi Deniz|7|D|22|Türkiye|4|4|0||2687358
+Furkan Almacı|4|D|20|Türkiye|2|2|0||2016380
+Efe Niyazi Kurtulmuş|11|D|21|Türkiye|1|0|0||1838066
+Arda Yazıcı|77|D|21|Türkiye|0|0|0||2130979
+Aykut Uluç|48|M|33|Türkiye|12|5|0||877671
+Ahmet Kağan Malatyalı|19|M|23|Türkiye|11|2|0||1593613
+İsmail Zehir|23|M|23|Türkiye|11|3|1||1587688
+Hümeyir Albayrak|26|M|20|Türkiye|10|4|0||2054688
+Muhammet Onur Başyiğit|18|M|22|Türkiye|9|2|0||1813059
+Ömer Karacagün|21|M|23|Türkiye|1|1|0||2348940
+Muhammet Enes Erdem|52|F|27|Türkiye|13|3|6||1405518
+Ercan Yazıcı|55|F|32|Türkiye|12|0|0||1032404
+Melik Derin|92|F|34|Türkiye|11|5|0||899585
+Oltan Karakullukçu|61|F|35|Türkiye|5|1|0||861191
+Emirhan Aslan|68|F|19|Türkiye|4|1|1||1826380
+Cengiz Ötkün|27|F|35|Türkiye|3|3|0||2067932
+Devran Şahin|70|F|21|Türkiye|2|1|0||2687360
+Emirhan Arkutcu|37|F|20|Türkiye|2|2|0||1954838
+Yusuf Yardımcı|49|F|21|Türkiye|1|1|0||1838024

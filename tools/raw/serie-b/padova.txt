@@ -1,0 +1,31 @@
+Alessandro Sorrentino|22|G|24|Italy|13|0|0|0
+Simone Scaglia|12|G|22|Italy|0|0|0|0
+Louis Mouquet|1|G|22|Portugal|0|0|0|0
+Antonio Barreca|3|D|31|Italy|1|1|0|0
+Filippo Sgarbi|32|D|28|Italy|4|0|0|0
+Lorenzo Carissoni|24|D|29|Italy|12|2|0|2
+Matteo Lovato|5|D|26|Italy|9|0|0|0
+Christian Pastina|58|D|25|Italy|10|0|2|0
+Alessandro Dellavalle|27|D|22|Italy|10|0|0|0
+Carlo Faedo|72|D|27|Italy|1|1|0|0
+Matteo Cocchi|34|D|19|Italy|12|4|0|2
+Enrico Silletti|18|D|||4|1|0|0
+Simone Tonini|70|D|||0|0|0|0
+Gianfilippo Innocenti|13|D|||0|0|0|0
+Francesco Di Mariano|23|M|30|Italy|7|5|0|0
+Marco Pompetti|14|M|26|Italy|12|3|1|1
+Emanuele Zuelli|21|M|25|Italy|13|2|1|0
+Nicolas Galazzi|25|M|25|Italy|7|7|1|0
+Giovanni Giunti|6|M|21|Italy|9|2|1|1
+Kevin Varas Marcillo|7|M|33|Ecuador|8|4|1|1
+Alessandro Capelli|17|M|29|Italy|12|6|1|1
+Pietro Fusi|8|M|28|Italy|12|3|1|1
+Diego Marcolini|74|M|||0|0|0|0
+Gianluca Caprari|10|F|33|Italy|5|1|0|0
+Cristian Buonaiuto|92|F|33|Italy||||
+Kevin Lasagna|15|F|34|Italy|6|4|0|0
+Mattia Bortolussi|20|F|30|Italy|8|6|0|0
+Luca Zanimacchia|98|F|28|Italy|3|1|0|0
+Luca Moro|9|F|25|Italy|12|2|0|0
+Gabriele Artistico|90|F|24|Italy|7|1|3|1
+Alessandro Seghetti|11|F|22|Italy|10|8|0|0

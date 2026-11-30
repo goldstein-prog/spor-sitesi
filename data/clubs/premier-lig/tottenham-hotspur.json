@@ -4,21 +4,8 @@
  "city": "Londra",
  "stadium": "Tottenham Hotspur Stadium",
  "source": "ESPN kadro istatistikleri (Premier Lig)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
-  {
-   "name": "Antonín Kinsky",
-   "num": 31,
-   "pos": "KL",
-   "age": 23,
-   "nat": "Çekya",
-   "apps": 11,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 6.5
-  },
   {
    "name": "Martin Dúbravka",
    "num": 39,
@@ -46,6 +33,19 @@
    "class": 5.5
   },
   {
+   "name": "Antonín Kinsky",
+   "num": 31,
+   "pos": "KL",
+   "age": 23,
+   "nat": "Çekya",
+   "apps": 11,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
    "name": "Luca Gunter",
    "num": 46,
    "pos": "KL",
@@ -57,6 +57,19 @@
    "assists": null,
    "minutes": null,
    "class": 5.5
+  },
+  {
+   "name": "Ben Davies",
+   "num": 33,
+   "pos": "DF",
+   "age": 33,
+   "nat": "Galler",
+   "apps": 2,
+   "sub": 2,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
   },
   {
    "name": "Andy Robertson",
@@ -98,6 +111,19 @@
    "class": 6.0
   },
   {
+   "name": "Pedro Porro",
+   "num": 23,
+   "pos": "DF",
+   "age": 27,
+   "nat": "İspanya",
+   "apps": 7,
+   "sub": 2,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Jan Paul van Hecke",
    "num": 6,
    "pos": "DF",
@@ -114,7 +140,7 @@
    "name": "Destiny Udogie",
    "num": 13,
    "pos": "DF",
-   "age": 23,
+   "age": 24,
    "nat": "İtalya",
    "apps": 6,
    "sub": 3,
@@ -122,32 +148,6 @@
    "assists": 0,
    "minutes": null,
    "class": 7.0
-  },
-  {
-   "name": "Pedro Porro",
-   "num": 23,
-   "pos": "DF",
-   "age": 27,
-   "nat": "İspanya",
-   "apps": 7,
-   "sub": 2,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
-   "name": "Ben Davies",
-   "num": 33,
-   "pos": "DF",
-   "age": 33,
-   "nat": "Galler",
-   "apps": 2,
-   "sub": 2,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
   },
   {
    "name": "Micky van de Ven",
@@ -163,32 +163,6 @@
    "class": 8.0
   },
   {
-   "name": "Xavi Simons",
-   "num": 7,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Hollanda",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 8.0
-  },
-  {
-   "name": "Conor Gallagher",
-   "num": 8,
-   "pos": "OS",
-   "age": 26,
-   "nat": "İngiltere",
-   "apps": 9,
-   "sub": 5,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "James Maddison",
    "num": 10,
    "pos": "OS",
@@ -202,30 +176,17 @@
    "class": 7.0
   },
   {
-   "name": "Archie Gray",
-   "num": 14,
+   "name": "Rodrigo Bentancur",
+   "num": 30,
    "pos": "OS",
-   "age": 20,
-   "nat": "İngiltere",
-   "apps": 10,
-   "sub": 2,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
-   "name": "Lucas Bergvall",
-   "num": 15,
-   "pos": "OS",
-   "age": 20,
-   "nat": "İsveç",
-   "apps": 5,
+   "age": 29,
+   "nat": "Uruguay",
+   "apps": 7,
    "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 7.5
+   "class": 6.5
   },
   {
    "name": "Sandro Tonali",
@@ -241,19 +202,6 @@
    "class": 8.0
   },
   {
-   "name": "Mateus Fernandes",
-   "num": 18,
-   "pos": "OS",
-   "age": 22,
-   "nat": "Portekiz",
-   "apps": 11,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Mohammed Kudus",
    "num": 20,
    "pos": "OS",
@@ -265,6 +213,19 @@
    "assists": 3,
    "minutes": null,
    "class": 7.5
+  },
+  {
+   "name": "Conor Gallagher",
+   "num": 8,
+   "pos": "OS",
+   "age": 26,
+   "nat": "İngiltere",
+   "apps": 9,
+   "sub": 5,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
   },
   {
    "name": "Dejan Kulusevski",
@@ -293,17 +254,56 @@
    "class": 5.5
   },
   {
-   "name": "Rodrigo Bentancur",
-   "num": 30,
+   "name": "Archie Gray",
+   "num": 14,
    "pos": "OS",
-   "age": 29,
-   "nat": "Uruguay",
-   "apps": 7,
+   "age": 20,
+   "nat": "İngiltere",
+   "apps": 10,
+   "sub": 2,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.5
+  },
+  {
+   "name": "Xavi Simons",
+   "num": 7,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Hollanda",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 8.0
+  },
+  {
+   "name": "Mateus Fernandes",
+   "num": 18,
+   "pos": "OS",
+   "age": 22,
+   "nat": "Portekiz",
+   "apps": 11,
+   "sub": 4,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Lucas Bergvall",
+   "num": 15,
+   "pos": "OS",
+   "age": 20,
+   "nat": "İsveç",
+   "apps": 5,
    "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 7.5
   },
   {
    "name": "Callum Olusesi",
@@ -345,32 +345,6 @@
    "class": 6.0
   },
   {
-   "name": "Mathys Tel",
-   "num": 11,
-   "pos": "FV",
-   "age": 21,
-   "nat": "Fransa",
-   "apps": 8,
-   "sub": 2,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
-   "name": "Sávio",
-   "num": 17,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Brezilya",
-   "apps": 5,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
    "name": "Dominic Solanke",
    "num": 19,
    "pos": "FV",
@@ -397,10 +371,36 @@
    "class": 7.5
   },
   {
+   "name": "Sávio",
+   "num": 17,
+   "pos": "FV",
+   "age": 22,
+   "nat": "Brezilya",
+   "apps": 5,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.5
+  },
+  {
+   "name": "Mathys Tel",
+   "num": 11,
+   "pos": "FV",
+   "age": 21,
+   "nat": "Fransa",
+   "apps": 8,
+   "sub": 2,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
    "name": "Wilson Odobert",
    "num": 28,
    "pos": "FV",
-   "age": 21,
+   "age": 22,
    "nat": "Fransa",
    "apps": null,
    "sub": null,

@@ -1,0 +1,35 @@
+Álvaro Aceves|1|G|23|Spain|15|0|0|0
+Lucas Lavagnino|26|G|22|Argentina|0|0|0|0
+Daniel Martín|13|G|21|Spain|0|0|0|0
+Hugo Wauthier|31|G|20|Spain|0|0|0|0
+Carlos Clerc|18|D|34|Spain|8|3|0|0
+Homam Ahmed|3|D|27|Qatar|1|1|0|0
+Miguel Rubio|12|D|28|Spain|7|0|2|1
+Pablo Tomeo|15|D|26|Spain|9|4|0|0
+Trilli|2|D|23|Spain|4|1|0|0
+Ramón Martínez|5|D|24|Spain|6|2|0|0
+Guillermo Bueno|3|D|24|Spain||||
+David Torres|4|D|23|Spain|14|0|1|0
+Iván Garriel|27|D|21|Spain|11|1|1|1
+Alejandro Galdeano|35|D|19|Spain|0|0|0|0
+Ryotaro Ito|10|M|28|Japan|1|1|0|0
+Julien Ponceau|21|M|26|France|15|0|3|6
+Stanko Juric|24|M|30|Croatia|11|1|0|0
+Mathis Lachuer|6|M|26|France|8|6|0|0
+Thiago Ojeda|8|M|23|Argentina|10|1|0|1
+Álex Balboa|16|M|25|Equatorial Guinea|5|4|0|0
+Daniel Pérez|28|M|21|Spain|4|3|0|0
+Víctor Fernández|30|M|19|Spain|14|3|1|6
+Marcos Parriego|32|M|20|Spain|1|1|0|0
+Iván Alejo|14|F|31|Spain|13|1|0|2
+Kaj de Rooij|22|F|26|Netherlands|10|7|0|0
+Tai Abed|23|F|22|Israel|7|1|2|1
+Luis Rodriguez|7|F|26|Spain|11|4|1|0
+Juan Latasa|9|F|25|Spain|10|3|3|0
+Yeray Cabanzón|11|F|23|Spain|11|7|0|1
+Victor Barberà|17|F|22|Spain|10|9|3|0
+Robin Van Duiven|20|F|20|Netherlands|9|6|0|0
+Adrián Arnun|19|F|19|Spain|11|1|5|1
+Brain Obosso|34|F|21|Nigeria|0|0|0|0
+Tomás Fernández Sabatini|33|F|||1|1|0|0
+Hugo Calvo Vadillo|37|F|||0|0|0|0

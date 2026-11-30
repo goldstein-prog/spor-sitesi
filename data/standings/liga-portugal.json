@@ -5,145 +5,109 @@
   {
    "team": "FC Porto",
    "o": 12,
-   "w": 12,
-   "d": 0,
-   "l": 0,
+   "av": 24,
    "p": 36
   },
   {
    "team": "Benfica",
    "o": 11,
-   "w": 9,
-   "d": 1,
-   "l": 1,
+   "av": 20,
    "p": 28
   },
   {
    "team": "Sporting CP",
    "o": 12,
-   "w": 7,
-   "d": 3,
-   "l": 2,
+   "av": 11,
    "p": 24
   },
   {
    "team": "Santa Clara",
    "o": 12,
-   "w": 7,
-   "d": 3,
-   "l": 2,
+   "av": 10,
    "p": 24
   },
   {
    "team": "Gil Vicente",
    "o": 12,
-   "w": 6,
-   "d": 3,
-   "l": 3,
+   "av": 5,
    "p": 21
   },
   {
    "team": "Arouca",
    "o": 12,
-   "w": 6,
-   "d": 3,
-   "l": 3,
+   "av": 5,
    "p": 21
   },
   {
    "team": "Académico de Viseu",
    "o": 12,
-   "w": 6,
-   "d": 2,
-   "l": 4,
+   "av": 1,
    "p": 20
   },
   {
    "team": "Braga",
    "o": 11,
-   "w": 5,
-   "d": 2,
-   "l": 4,
+   "av": 2,
    "p": 17
   },
   {
    "team": "Alverca",
    "o": 12,
-   "w": 4,
-   "d": 3,
-   "l": 5,
+   "av": 0,
    "p": 15
   },
   {
    "team": "Moreirense",
    "o": 12,
-   "w": 4,
-   "d": 2,
-   "l": 6,
+   "av": -7,
    "p": 14
   },
   {
    "team": "Famalicão",
    "o": 11,
-   "w": 3,
-   "d": 4,
-   "l": 4,
+   "av": 1,
    "p": 13
   },
   {
    "team": "Nacional",
    "o": 12,
-   "w": 4,
-   "d": 1,
-   "l": 7,
+   "av": -7,
    "p": 13
   },
   {
    "team": "Estrela Amadora",
    "o": 12,
-   "w": 2,
-   "d": 5,
-   "l": 5,
+   "av": -5,
    "p": 11
   },
   {
    "team": "Vitória de Guimarães",
    "o": 12,
-   "w": 2,
-   "d": 4,
-   "l": 6,
+   "av": -1,
    "p": 10
   },
   {
    "team": "Marítimo",
    "o": 11,
-   "w": 2,
-   "d": 2,
-   "l": 7,
+   "av": -13,
    "p": 8
   },
   {
    "team": "Casa Pia",
    "o": 11,
-   "w": 2,
-   "d": 2,
-   "l": 7,
+   "av": -14,
    "p": 8
   },
   {
    "team": "Rio Ave",
    "o": 12,
-   "w": 2,
-   "d": 2,
-   "l": 8,
+   "av": -15,
    "p": 8
   },
   {
    "team": "Estoril",
    "o": 11,
-   "w": 0,
-   "d": 2,
-   "l": 9,
+   "av": -17,
    "p": 2
   }
  ]

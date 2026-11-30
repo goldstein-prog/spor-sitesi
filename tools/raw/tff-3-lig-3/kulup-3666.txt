@@ -1,0 +1,27 @@
+Ahmet Çağrı Güney|93|G|23|Türkiye|9|0|0||1602188
+Umut Kılıç|13|G|22|Türkiye|4|1|0||1998295
+Talha Gök|5|D|21|Türkiye|12|0|1||1990012
+Batuhan Öztürk|6|D|24|Türkiye|11|2|0||1541495
+Burak Özduman|19|D|22|Türkiye|10|2|1||1745308
+Selahattin Torbacı|9|D|19|Türkiye|8|5|0||2105998
+Emre Yıldırım|2|D|24|Türkiye|7|1|0||1601247
+Ege Asım Duyar|4|D|19|Türkiye|5|3|0||2102574
+İslam Aydın|7|D|20|Türkiye|4|2|0||2047253
+Fırat Aras|17|D|28|Türkiye|4|0|0||1337083
+Abdullah Öner|11|D|20|Türkiye|2|1|0||1958816
+Emir Tunalı|21|M|21|Türkiye|13|4|0||1864973
+Muhammet Ali Dedik|33|M|23|Türkiye|13|4|4||1785348
+Aygün Duman|20|M|27|Türkiye|11|3|0||1363156
+Olcay Atmaca|35|M|20|Türkiye|11|6|0||1727926
+Cumali Turhan|27|M|19|Türkiye|10|0|0||2199081
+Emre Karataş|24|M|26|Türkiye|8|4|0||1503240
+Yusuf Yiğit Ünal|8|M|18|Türkiye|8|5|0||2057762
+Şevki Çoban|14|M|20|Türkiye|1|1|0||1945232
+Arda Özkan|88|F|21|Türkiye|12|5|2||1978380
+Ekrem Çalışanlar|53|F|29|Türkiye|11|0|0||1053129
+Bekircan Çoban|99|F|25|Türkiye|10|1|5||1525777
+Burak Martin|80|F|19|Türkiye|8|7|0||1936721
+Utkucan Buğra Boğa|77|F|22|Türkiye|7|4|0||1742719
+Mustafa Murat Uslu|92|F|34|Türkiye|5|1|0||953361
+Yiğit Sarp Kılınç|62|F|18|Türkiye|2|2|0||2208263
+Kadir Baha Bortaş|84|F|18|Türkiye|1|1|0||2310411

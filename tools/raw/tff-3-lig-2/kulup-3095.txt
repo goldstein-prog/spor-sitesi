@@ -1,0 +1,27 @@
+Egeberk Gabel|13|G|23|Türkiye|10|0|0||1525435
+İbrahim Karaca|1|G|39|Türkiye|3|0|0||314881
+Burak Kortulu|35|G|21|Türkiye|0|0|0||1978930
+Onur Şirin|4|D|34|Türkiye|13|0|0||892503
+Murat Erdemir|25|D|37|Türkiye|13|1|0||330585
+Sedat Yahşi|17|D|32|Türkiye|11|4|0||1297802
+Mehmet Alperen Kızkapan|7|D|26|Türkiye|9|2|0||1458940
+İsmail Uluhan Kaçaranoğlu|53|D|36|Türkiye|9|1|0||236892
+Miraç Furkan Türközü|90|M|26|Türkiye|13|2|3||1432639
+Gökhan Bozca|9|M|22|Türkiye|12|10|1||1721458
+Anıl Doyuran|3|M|24|Türkiye|11|0|0||1516778
+Ege Batur|44|M|20|Türkiye|10|6|0||1860069
+Emir Enes Araz|27|M|20|Türkiye|10|5|1||1857929
+Kemal Güzel|8|M|21|Türkiye|9|1|0||1780382
+Metehan Mustafa Mollaoğlu|99|M|23|Türkiye|8|8|0||1774142
+Emirhan Özkan|11|M|24|Türkiye|8|2|3||1510570
+Işıkcan Koca|47|M|21|Türkiye|7|6|2||2160477
+Emin Can Uysal|98|M|24|Türkiye|3|2|0||1809406
+Murat Efe Akdemir|5|M|21|Türkiye|0|0|0||1740629
+Efe Uymur|21|M|18|Türkiye|0|0|0||2036940
+Mustafa Çalışkan|10|F|25|Türkiye|12|0|5||1584646
+Kadir Otçeken|18|F|23|Türkiye|10|4|0||1586562
+Emir Efe Kodalak|29|F|19|Türkiye|9|0|0||1965822
+Onur Efe|77|F|24|Türkiye|4|0|1||1548959
+Arda Kardaş|88|F|18|Türkiye|1|1|0||2319363
+Arda Çelik|66|F|18|Türkiye|0|0|0||2075090
+Efe Alkaç|94|F|19|Türkiye|0|0|0||1984892

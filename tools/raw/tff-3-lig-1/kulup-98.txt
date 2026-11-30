@@ -1,0 +1,24 @@
+Ersin Aydın|1|G|36|Türkiye|13|0|0||712964
+Akil Şakirt|27|G|21|Türkiye|0|0|0||1903739
+Kaan Onaran|6|D|22|Türkiye|13|0|0||1630232
+Emrullah Ertuş|7|D|25|Türkiye|13|1|1||1556826
+Bilal Güney|5|D|23|Türkiye|11|3|0||1679453
+Emirhan Kayar|8|D|21|Türkiye|11|0|1||1744618
+Samet Bulut|9|D|30|Türkiye|11|1|7||2116958
+Arda Doruk Kılıççeken|4|D|17|Türkiye|0|0|0||2237155
+Enishan Ceylan|20|D|22|Türkiye|0|0|0||1908665
+Kadir Turhan|17|M|32|Türkiye|13|0|0||912364
+Caner Doğan|21|M|22|Türkiye|11|4|0||1742705
+Özcan Yaşar|10|M|24|Türkiye|10|0|3||2259746
+Mahmut Esat Çelebi|11|M|18|Türkiye|10|8|0||2321403
+Yusuf Enes Çoşkun|14|M|21|Türkiye|8|1|0||1712905
+Doğukan Ateş|33|M|27|Türkiye|3|3|0||1562236
+Sinan Bahar|47|M|19|Türkiye|1|1|0||1936603
+Batuhan Kurt|99|F|28|Türkiye|13|3|2||1339776
+Hakan Akgül|23|F|23|Türkiye|13|4|3||1613383
+Ali Alperen Çelik|58|F|23|Türkiye|12|11|1||1524809
+Onur Seis|61|F|25|Türkiye|10|0|0||1510081
+Abdurrahman Ayhanoğlu|29|F|32|Türkiye|6|0|1||979871
+Ömer Faruk Uzun|74|F|19|Türkiye|4|4|0||2010451
+Emircan Bayrakdar|55|F|23|Türkiye|1|0|0||1790089
+Oğuz Çakıroğlu|81|F|18|Türkiye|1|1|0||2009574

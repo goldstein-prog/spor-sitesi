@@ -1,0 +1,34 @@
+Aynsley Pears|1|G|28|England|5|0|0|0
+Balazs Toth|22|G|29|Hungary|12|0|0|0
+Felix Goddard|37|G|22|England|0|0|0|0
+Yuri Ribeiro|4|D|29|Portugal|9|4|0|0
+Scott Wharton|16|D|29|England|0|0|0|0
+Harry Pickering|3|D|27|England|13|1|0|2
+Hayden Carter|17|D|26|England|13|4|0|0
+Sean McLoughlin|15|D|30|Republic of Ireland|17|0|1|2
+Lewis Miller|33|D|26|Australia||||
+Ryan Alebiousu|2|D|24|Nigeria|14|0|0|0
+Tom Atcheson|6|D|20|Northern Ireland|11|0|0|1
+Gady Beyuku|27|D|21|France|7|4|0|0
+Matty Litherland|40|D|21|England|0|0|0|0
+Harvey Pates|39|D|||1|1|0|0
+Michael Decandia|46|D|||0|0|0|0
+Sam Morsy|8|M|35|Egypt|14|2|0|1
+Adam Forshaw|28|M|35|England|5|2|0|0
+Todd Cantwell|10|M|28|England|17|0|4|1
+Ryoya Morishita|25|M|29|Japan|13|2|2|2
+Dion De Neve|14|M|25|Belgium|1|1|0|0
+Jake Garrett|30|M|23|England|7|7|0|0
+Kristi Montgomery|31|M|22|Scotland|16|0|1|1
+James Edmondson|36|M|21|England|0|0|0|0
+Moussa Baradji|24|M|26|France|10|6|0|0
+Isaac Dunn|48|M||England|0|0|0|0
+Frank Vare|53|M|19|England|1|1|0|0
+Harry Lister|42|M|||0|0|0|0
+Harvey Higgins|45|M|||2|2|0|0
+Oladapo Afolayan|21|F|29|England|17|0|5|2
+Mathias Jørgensen|29|F|26|Denmark|2|2|0|0
+Augustus Kargbo|7|F|27|Sierra Leone|8|8|0|0
+Yuki Ohashi|23|F|30|Japan|7|7|0|1
+Jayden Fevrier|11|F|23|England|17|11|0|2
+Andri Gudjohnsen|9|F|24|Iceland|16|3|11|1

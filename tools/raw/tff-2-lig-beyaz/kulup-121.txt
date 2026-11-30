@@ -1,0 +1,24 @@
+Demir Sarıcalı|34|G|21|Türkiye|11|0|0||1890216
+Mert Çiçek|1|G|19|Türkiye|3|0|0||2064823
+Abdulkadir Adıyaman|16|D|20|Türkiye|13|0|0||1999837
+Engin Can Aksoy|17|D|23|Türkiye|13|0|0||1799918
+Recep Burak Yılmaz|15|D|31|Türkiye|12|1|0||939274
+Halil Can Cemali|6|D|23|Türkiye|9|6|0||1781363
+Melih Şen|5|D|20|Türkiye|8|0|0||1931659
+Birhan Vatansever|8|D|29|Türkiye|7|2|0||957654
+Sinan Özen|4|D|21|Türkiye|7|4|0||2820944
+Ahmet Bayam|24|D|19|Türkiye|7|3|0||2095790
+Ersin Aydemir|33|D|20|Türkiye|3|2|0||1826663
+Sedat Keleş|98|D|16|Türkiye|0|0|0||2243255
+Mustafa Said Aydın|25|M|19|Türkiye|14|4|0||1987133
+Taylan Özgün|9|M|27|Türkiye|14|2|2||1351649
+Mustafa Çınar Baytar|31|M|19|Türkiye|12|5|1||2375188
+Ali Yıldız|20|M|19|Türkiye|10|0|1||1972165
+Cemil Berk Aksu|23|M|20|Türkiye|9|1|0||2090603
+İbrahim Efe Sucuoğlu|11|M|18|Türkiye|8|8|0||2269881
+Ensar Arslan|10|M|25|Türkiye|8|1|0||2350510
+Alperen Alaca|55|M|18|Türkiye|7|2|0||2110520
+Seyit Gazanfer|21|M|28|Türkiye|7|3|0||1660061
+Bilal Toğ|72|M|19|Türkiye|2|2|0||2266438
+Atakan Özenir|83|M|18|Türkiye|1|1|0||2040927
+Barış Uzel|77|F|19|Türkiye|13|0|1||1972964

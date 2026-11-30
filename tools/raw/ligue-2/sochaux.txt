@@ -1,0 +1,30 @@
+Mehdi Jeannin|40|G|35|Algeria|13|0|0|0
+Alexandre Pierre|30|G|25|Haiti|0|0|0|0
+Matthis Schübler-Lecart|16|G|19|France|0|0|0|0
+Grégory Hoareau|50|G|||0|0|0|0
+Mathieu Peybernes|14|D|36|France|12|0|0|0
+Benjaloud Youssouf|17|D|32|Comoros Islands|6|2|0|1
+Saad Agouzoul|97|D|29|Morocco|6|1|0|1
+Dylan Tavares|42|D|30|Cape Verde Islands|12|5|0|0
+Arthur Vitelli|4|D|26|France|4|1|0|0
+Dalangunypole Gomis|3|D|22|France|10|1|0|0
+Élie N'Gatta|26|D|20|France|13|1|0|0
+Mohamed Toure|2|D|20|Guinea|1|1|0|0
+Yohan Demoncy|24|M|30|France|7|2|1|0
+Jonathan Mexique|15|M|31|Martinique|10|5|0|0
+Julien Masson|23|M|28|France|12|0|0|0
+Victor Lobry|19|M|31|France|7|3|0|0
+Honoré Bayanginisa|8|M|20||4|1|1|0
+Pape Yatma Diop|25|M||Senegal|0|0|0|0
+Boubacar Fofana|10|F|28|France|12|8|1|0
+Bakary Diawara|21|F|23|France|8|3|0|1
+Kapitbafan Djoco|9|F|31|France|11|4|0|1
+Samy Baghdadi|5|F|29|France|12|6|1|2
+Benjamin Gomel|7|F|28|France|10|1|3|0
+Louicius Deedson|11|F|25|Haiti|7|3|2|0
+Mathis Claricia|91|F|24|France|13|8|1|0
+Julien Vetro|47|F|22|France|0|0|0|0
+Landry Nomel|77|F|29|France|11|2|0|0
+Noa Kotto Kotto Mouyema|44|F|20|France|4|4|0|0
+Victor Monthieu|92|F|18|France|1|1|0|0
+Ethan Cortes|29|F||||||

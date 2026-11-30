@@ -1,31 +1,31 @@
-Mark Flekken|1|G|33|Netherlands|10|0||
-Janis Blaswich|28|G|35|Germany|0|0||
+Janis Blaswich|28|G|35|Germany|0|0|0|0
 Niklas Lomb|36|G|33|Germany||||
+Mark Flekken|1|G|33|Netherlands|10|0|0|0
+Lucas Vázquez|17|D|35|Spain|5|3|0|0
 Facundo Medina|2|D|27|Argentina|9|1|1|0
+Edmond Tapsoba|12|D|27|Burkina Faso|10|0|0|1
 Miguel Gutiérrez|3|D|25|Spain|10|0|1|4
 Jarell Quansah|4|D|23|England|10|1|1|1
 Loïc Badé|5|D|26|France|5|3|0|0
-Edmond Tapsoba|12|D|27|Burkina Faso|10|0|0|1
 Tim Oermann|15|D|23|Germany|1|1|0|0
-Lucas Vázquez|17|D|35|Spain|5|3|0|0
 Guela Doué|20|D|24|Ivory Coast|1|1|0|0
 Ben Hawighorst|43|D|18|Germany||||
-Ezequiel Fernández|6|M|24|Argentina|10|1|2|0
 Jonas Hofmann|7|M|29|Germany|7|7|0|0
 Robert Andrich|8|M|32|Germany|7|6|1|0
-Malik Tillman|10|M|24|USA|9|5|0|2
-Kennet Eichhorn|18|M|17|Germany||||
 Aleix García|24|M|29|Spain|10|0|1|2
+Malik Tillman|10|M|24|USA|9|5|0|2
 Ibrahim Maza|30|M|21|Algeria|9|0|3|3
-Kenan Doganay|39|M|17|France|0|0|0|0
+Ezequiel Fernández|6|M|24|Argentina|10|1|2|0
+Kennet Eichhorn|18|M|17|Germany||||
 Montrell Culbreath|42|M|19|Germany|0|0|0|0
+Kenan Doganay|39|M|17|France|0|0|0|0
 Gabriel Minutillo|45|M||||||
-Afonso Moreira|9|F|21|Portugal|10|1|2|2
-Martin Terrier|11|F|29|France|2|2|0|0
 Patrik Schick|14|F|30|Czechia|10|1|9|2
+Martin Terrier|11|F|29|France|2|2|0|0
+Nathan Tella|23|F|27|Nigeria|4|2|0|2
 Moussa Diaby|19|F|27|France|7|2|1|0
 Victor Boniface|22|F|25|Nigeria|2|2|0|0
-Nathan Tella|23|F|27|Nigeria|4|2|0|2
 Eliesse Ben Seghir|29|F|21|Morocco|0|0|0|0
+Afonso Moreira|9|F|21|Portugal|10|1|2|2
 Christian Kofane|35|F|20|Cameroon|5|4|2|0
 Dustin Buck|37|F|||0|0|0|0

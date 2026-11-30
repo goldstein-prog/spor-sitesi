@@ -1,0 +1,32 @@
+Pedro López|1|G|31|Spain|5|0|0|0
+Guillermo|13|G|31|Spain|10|0|0|0
+Ayoube Akabou||G|19|France||||
+Carlos Hernández|6|D|36|Spain|15|1|4|1
+Matos|3|D|31|Spain|12|3|0|0
+Redru|16|D|29|Spain|8|1|0|0
+Adrián Lapeña Ruíz|5|D|30|Spain|4|0|0|0
+José Antonio Abad|2|D|30|Spain|5|2|0|0
+Alex Petxarromán|18|D|29|Spain|8|4|0|0
+Capa|4|D|28|Spain|8|1|0|0
+José Miguel Gómez Bapori|36|D|||0|0|0|0
+Daniel Mas Soria|34|D|||3|0|0|0
+Magno Alexander Murillo Arboleda|33|D|||0|0|0|0
+Yann Bodiger|14|M|31|France|11|1|2|0
+Anuar|23|M|31|Morocco|7|2|0|0
+Kuki Zalazar|8|M|28|Spain|15|0|0|1
+Cedric Teguia|11|M|25|Spain|9|2|1|0
+Alejandro Camacho|7|F|18|Bolivia|15|5|1|0
+Alejandro Meléndez|20|M|27|Spain|14|6|0|0
+Edgar Sevikyan|19|M|25|Armenia|9|2|0|0
+Joaquín Felipe González Rodríguez|15|M|26|Spain|6|2|0|1
+Marino Illescas|10|M|25|Spain|11|3|0|0
+Mawuli Mensah|17|M|23|Ghana|2|0|0|0
+Kenneth Mamah|21|M|28|Nigeria|1|1|0|0
+Adrián Romero|31|M|20|Spain|1|1|0|0
+Gabriel Okoro|32|M|19|Nigeria|14|8|0|0
+Arick Betancourt|26|M|22|Spain|3|2|0|0
+Abraham Bueno Espinosa|28|M|||5|5|0|1
+Jordi Escobar|9|F|24|Spain|15|6|4|1
+Kialy Kone|22|F|29||7|2|0|3
+Omar Sadik|29|F|22|Morocco|10|8|0|0
+Umaru|27|F|22|Spain|3|3|0|0

@@ -1,0 +1,28 @@
+Marco Silvestri|1|G|35|İtalya|15|0|0||2935061
+Batuhan Ahmet Şen|23|G|27|Türkiye|0|0|0||1390345
+Davide Biraschi|4|D|32|İtalya|15|0|1||2342794
+Muhammed Emin Sarıkaya|25|D|24|Türkiye|14|3|0||1602456
+Ramazan Civelek|22|D|30|Türkiye|11|4|1||933874
+Robın Yalçın|6|D|32|Türkiye|11|2|0||1822711
+Çağtay Kurukalıp|33|D|24|Türkiye|11|2|0||1718185
+Candan Başkale|21|D|21|Türkiye|7|1|0||2673621
+Anıl Yiğit Çınar|28|D|23|Türkiye|7|1|0||1690958
+Atınç Nukan|3|D|33|Türkiye|3|1|0||743087
+Berke Can Evli|98|D|17|Türkiye|0|0|0||2346568
+Emre Akbaba|5|M|34|Türkiye|15|0|2||1533064
+Emmanouil Siopis|20|M|32|Yunanistan|13|0|0||2212793
+Dorukhan Toköz|8|M|30|Türkiye|11|6|0||1247487
+Yaya Onogo|19|M|18|Fildişi Sahili|10|2|1||2885968
+Daniele Verde|10|M|30|İtalya|10|5|2||2886225
+Maruis Tresor Doh|14|M|22|Fildişi Sahili|8|8|0||2685616
+Tarık Buğra Kalpaklı|17|M|17|Türkiye|2|2|0||2244951
+Tiago Süer Barbaros Çukur|11|F|23|Türkiye|14|7|0||2198340
+Ahmed Traore|26|F|19|Fildişi Sahili|14|4|3||2877246
+Cenk Tosun|9|F|35|Türkiye|13|6|2||1391900
+Aleksandar Pesic|72|F|34|Sırbistan|9|2|5||2294022
+Barış Jakob Kalaycı|7|F|21|Türkiye|9|5|1||2467794
+Halis Joshua Esen|41|F|22|Türkiye|7|3|0||2938647
+Kaan Arda Demir|53|F|19|Türkiye|1|1|0||1984886
+Muhammed İyyad Kadıoğlu|27|F|19|Türkiye|0|0|0||2306181
+Kerem Özmen|93|F|18|Türkiye|0|0|0||2111974
+Burhan Ersoy|24|F|23|Türkiye|0|0|0||2292996

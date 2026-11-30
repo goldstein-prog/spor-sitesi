@@ -5,10 +5,10 @@
 
 data/clubs/*.json  -> kulüp kadroları (oyuncu: name,num,pos,age,nat,apps,sub,goals,assists,minutes,class)
 data/standings.json, data/transfers.json
-data/value_history.json -> her derlemede bugünün değerleri eklenir (değer geçmişi grafiği)
+data/value_history.json -> yeni oyuncu ve yeniden değerlemede değer kaydı (değer geçmişi grafiği)
 Çıktı: docs/  (GitHub Pages)
 """
-import json, os, re, shutil, sys, unicodedata, html
+import hashlib, json, os, re, shutil, sys, unicodedata, html
 from datetime import date
 from valuation import value, fmt, POS_NAME
 import kits
@@ -51,7 +51,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     bc = "" if not crumbs else '<div class="crumbs">' + " › ".join(
         f'<a href="{h}">{e(n)}</a>' if h else e(n) for n, h in [("Ana Sayfa", link()), *crumbs]) + "</div>"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
-    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues] + [
+    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1] + [
         ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
         ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
@@ -60,7 +60,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 {'<meta name="robots" content="noindex">' if noindex else ''}<link rel="canonical" href="{URL}/{rel}/">
 <link rel="alternate" hreflang="{L}" href="{URL}/{rel}/">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">
-<link rel="preload" href="{BASE}/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{BASE}/assets/style.css"><link rel="icon" type="image/png" href="{BASE}/assets/favicon-32.png"><link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png"><meta property="og:image" content="{URL}/assets/icon-512.png"><meta name="theme-color" content="#0d0d0d">{ld}</head><body>
+<link rel="preload" href="{BASE}/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{BASE}/assets/style.css"><link rel="icon" type="image/png" href="{BASE}/assets/favicon-32.png"><link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png"><meta property="og:image" content="{URL}/assets/icon-512.png"><meta name="theme-color" content="#0d0d0d"><link rel="manifest" href="{BASE}/manifest.webmanifest">{ld}</head><body>
 <header><div class="wrap top"><a class="logo" href="{link()}"><img src="{BASE}/assets/logo-light.png" alt="{SN}" width="157" height="55"></a>
 <div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div></div>
 <nav class="wrap">{nav}</nav></header>
@@ -68,7 +68,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
 <p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a></p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
-<script>window.BASE="{BASE}";window.LANG="{L}";</script><script src="{BASE}/assets/search.js" defer></script>
+<script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js" defer></script>
 </body></html>""")
     if not noindex:
         sitemap.append(f"{URL}/{rel}/")
@@ -82,6 +82,8 @@ for lg in leagues:
     lg["clubs"] = []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         c = load(f"clubs/{lg['id']}/{f}")
+        if not c["players"]:
+            continue  # kadrosu henüz alınmamış kulüp
         c["league"] = lg
         for p in c["players"]:
             p["value"], p["parts"], p["share"] = value(p, c, lg["base"])
@@ -390,7 +392,13 @@ def build():
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
 
     # ana sayfa
-    lcards = "".join(f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>" for lg in leagues)
+    tile = lambda lg: f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>"
+    lcards = "".join(tile(lg) for lg in leagues if lg.get("tier", 1) == 1)
+    lower = [lg for lg in leagues if lg.get("tier", 1) > 1]
+    for title, grp in (("Türkiye alt ligleri", [lg for lg in lower if lg["country"] == "Türkiye"]),
+                       ("Avrupa ikinci ligleri", [lg for lg in lower if lg["country"] != "Türkiye"])):
+        if grp:
+            lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>
@@ -401,6 +409,52 @@ def build():
 <section class="card"><h2>Son transferler</h2><div class='tbl'><table><tbody>{''.join(trs.split('</tr>')[i] + '</tr>' for i in range(min(8, len(tr['items']))))}</tbody></table></div>
 <a class="more" href="{link('transferler')}">Tüm transferler →</a></section></div>"""
     write([], "Futbolcu Piyasa Değerleri, Kadro Değerleri ve Transferler", "Süper Lig ve Avrupa liglerinde futbolcuların güncel piyasa değerleri, kulüp kadro değerleri ve transferler.", body)
+
+    # ---------- veri API'si (site ve uygulama tek kaynaktan: data/ -> docs/api/v1/) ----------
+    api = os.path.join(OUT, "api", "v1")
+    for sub in ("lig", "kulup"):
+        os.makedirs(os.path.join(api, sub), exist_ok=True)
+
+    def jp(p):
+        return {"slug": p["slug"], "name": p["name"], "num": p.get("num"), "pos": p["pos"], "age": p["age"], "nat": p["nat"],
+                "apps": p.get("apps"), "sub": p.get("sub"), "goals": p.get("goals"), "assists": p.get("assists"),
+                "value": p["value"], "url": URL + link("oyuncu", p["slug"])[len(BASE):]}
+
+    def jc(c, full=False):
+        d = {"slug": c["slug"], "name": c["name"], "league": c["league"]["id"], "city": c.get("city", ""),
+             "stadium": c.get("stadium", ""), "total": c["total"], "avg_age": c["avg_age"], "foreign": c["foreign"],
+             "players": len(c["players"]), "kit": kits.kit_for(c["slug"])[:2], "url": URL + link("kulup", c["slug"])[len(BASE):]}
+        if full:
+            d["squad"] = [jp(p) for p in sorted(c["players"], key=lambda p: -p["value"])]
+            d["source"] = c.get("source", "")
+        return d
+
+    jleagues = [{"id": lg["id"], "name": lg["name"], "short": lg["short"], "country": lg["country"], "flag": lg["flag"],
+                 "tier": lg.get("tier", 1), "clubs": len(lg["clubs"]), "players": len(lg["players"])} for lg in leagues]
+    payload = {"ligler.json": jleagues}
+    for lg in leagues:
+        payload[f"lig/{lg['id']}.json"] = {**next(x for x in jleagues if x["id"] == lg["id"]),
+                                            "standings": lg["standings"], "clubs": [jc(c) for c in lg["clubs"]]}
+    for c in clubs:
+        payload[f"kulup/{c['slug']}.json"] = jc(c, True)
+    payload["oyuncular.json"] = [{**jp(p), "club": p["club"]["slug"], "league": p["club"]["league"]["id"]} for p in players]
+    blob = {k: json.dumps(v, ensure_ascii=False, sort_keys=True, separators=(",", ":")) for k, v in payload.items()}
+    version = hashlib.sha1("".join(blob[k] for k in sorted(blob)).encode()).hexdigest()[:12]
+    for k, v in blob.items():
+        open(os.path.join(api, k), "w", encoding="utf-8").write(v)
+    json.dump({"version": version, "data_date": TODAY.isoformat() if hasattr(TODAY, "isoformat") else str(TODAY),
+               "value_date": str(VALUE_DATE), "next_revalue": C["next_revalue"], "season": C["season"],
+               "counts": {"leagues": len(leagues), "clubs": len(clubs), "players": len(players)},
+               "files": ["ligler.json", "oyuncular.json", "lig/<id>.json", "kulup/<slug>.json"]},
+              open(os.path.join(api, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
+    # ---------- PWA: uygulama tanımı ve çevrimdışı önbellek ----------
+    json.dump({"name": SN, "short_name": SN, "description": C["tagline"], "lang": L, "start_url": f"{BASE}/{L}/",
+               "scope": f"{BASE}/", "display": "standalone", "background_color": "#0d0d0d", "theme_color": "#0d0d0d",
+               "icons": [{"src": f"{BASE}/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                         {"src": f"{BASE}/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+              open(os.path.join(OUT, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False)
+    open(os.path.join(OUT, "sw.js"), "w", encoding="utf-8").write(SW.replace("__VERSION__", version).replace("__BASE__", BASE))
 
     # arama dizini, yönlendirme, sitemap
     idx = [{"n": p["name"], "u": link("oyuncu", p["slug"]), "c": p["club"]["name"], "v": fmt(p["value"])} for p in players] + \
@@ -413,6 +467,24 @@ def build():
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"{len(players)} oyuncu, {len(clubs)} kulüp, {len(sitemap)} sayfa -> docs/")
 
+
+# Service worker: sayfa ve API ağdan (güncel), yoksa önbellekten; statik dosyalar önbellekten.
+# Sürüm veri parmak iziyle değişir: site güncellenince eski önbellek silinir.
+SW = """const V = "kramponomi-__VERSION__", BASE = "__BASE__";
+self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll([BASE + "/tr/", BASE + "/assets/style.css", BASE + "/assets/search.js", BASE + "/api/v1/meta.json"]))); });
+self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener("fetch", e => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== "GET" || u.origin !== location.origin) return;
+  const fresh = e.request.mode === "navigate" || u.pathname.includes("/api/") || u.pathname.endsWith("index.json");
+  if (fresh) {
+    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; })
+      .catch(() => caches.match(e.request).then(r => r || caches.match(BASE + "/tr/"))));
+  } else {
+    e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(n => { const c = n.clone(); caches.open(V).then(x => x.put(e.request, c)); return n; })));
+  }
+});
+"""
 
 METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>

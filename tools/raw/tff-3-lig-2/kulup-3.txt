@@ -1,0 +1,23 @@
+Bora Göymen|1|G|25|Türkiye|13|0|0||1837919
+Kaan Çinkaya|54|G|22|Türkiye|0|0|0||1637545
+Ertuğrul Kurtuluş|16|D|24|Türkiye|12|0|0||1587986
+Ozan İsmail Koç|5|D|25|Türkiye|12|1|0||1588008
+Tayfun Tatlı|8|D|24|Türkiye|12|4|0||1577377
+Mehmet Bağlı|14|D|24|Türkiye|11|3|1||1616674
+Abdulkadir Öksüz|4|D|27|Türkiye|10|1|0||1480864
+Ahmet Lütfi Kara|3|D|20|Türkiye|10|4|0||1997537
+Ahmet Dereli|7|D|34|Türkiye|7|3|1||1472268
+Arda Pehlivan|98|D|18|Türkiye|0|0|0||2106916
+Mert Başer|11|M|20|Türkiye|13|8|3||2880188
+Beykan Şimşek|10|M|32|Türkiye|11|0|5||978786
+İsmail Kulet|17|M|22|Türkiye|11|6|3||1710563
+Sarper Çağlar|97|M|23|Türkiye|7|0|0||1535498
+Murat Şenel|22|M|23|Türkiye|6|1|0||1593869
+Fırat Sarı|80|M|22|Türkiye|6|5|0||1789441
+Emre Tangeldi|35|M|20|Türkiye|3|3|0||1846619
+Hasan Kaya|28|F|31|Türkiye|13|1|8||1173431
+Osman Arslantaş|45|F|21|Türkiye|12|7|1||1730634
+Kerem Baykuş|20|F|26|Türkiye|11|3|7||1505138
+Atalay Yıldırım|99|F|24|Türkiye|11|7|6||1530897
+Arda Okumuş|26|F|24|Türkiye|8|3|1||1605903
+Emre Sarıkaya|88|F|23|Türkiye|2|2|0||1843506

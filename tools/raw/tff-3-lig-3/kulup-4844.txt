@@ -1,0 +1,23 @@
+Halil Bağcı|1|G|23|Türkiye|12|0|0||1854932
+Hacı Ramazan Özkanlı|32|G|23|Türkiye|1|0|0||1782379
+Admir Carlos Balat|99|G|21|Türkiye|0|0|0||1737297
+Oktay Gürdal|50|D|24|Türkiye|13|0|0||1617364
+Koray Uzun|22|D|31|Türkiye|13|0|2||1771729
+Fadıl Kocaoğlu|4|D|25|Türkiye|13|0|1||1592695
+Eren Şimşek|14|D|24|Türkiye|13|0|1||1586442
+Eyüp Değirmenci|20|D|19|Türkiye|4|4|0||2236206
+Furkan Çolak|5|D|21|Türkiye|3|3|0||1738953
+Enes Nalbantoğlu|10|M|31|Türkiye|12|0|13||971481
+Cemal Kaya|34|M|21|Türkiye|11|6|0||1875453
+Yiğit Ulaş|44|M|22|Türkiye|6|6|1||1909835
+Berkay Kumlu|88|M|21|Türkiye|5|5|0||1749840
+Zeki Görkem Koca|8|M|22|Türkiye|3|3|0||2938160
+Mert Göze|58|M|24|Türkiye|1|1|0||1611937
+Muhammed Enes Yılmaz|11|F|30|Türkiye|13|3|8||916861
+Aykut Sarıdoğan|73|F|30|Türkiye|11|0|7||945727
+Ümitcan Ekşi|90|F|22|Türkiye|11|9|1||1802606
+Tayyib Kanarya|39|F|31|Türkiye|10|2|7||924738
+Yılmaz Basravi|27|F|26|Türkiye|9|3|1||1430720
+Kadir Can Gündoğdu|7|F|23|Türkiye|9|6|3||2348345
+Emre Furtana|77|F|22|Türkiye|3|3|0||1777342
+Ensar Duman|17|F|20|Türkiye|1|1|0||1919142

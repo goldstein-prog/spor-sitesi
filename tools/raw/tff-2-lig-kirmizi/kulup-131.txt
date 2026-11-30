@@ -1,0 +1,26 @@
+Harun Tekin|1|G|37|Türkiye|9|1|0||868021
+Emre Şeker|30|G|24|Türkiye|5|1|0||1563653
+Mete Sevinç|16|D|28|Türkiye|12|0|0||1129397
+Yusuf Tursun|5|D|28|Türkiye|12|0|0||1386821
+Behzat Taha Dede|4|D|18|Türkiye|12|4|0||2148459
+Muratcan Tutal|3|D|20|Türkiye|6|1|0||2005997
+Oğuz Ceylan|17|D|35|Türkiye|4|0|0||846805
+Abdullah Başdere|33|D|19|Türkiye|3|3|0||2063620
+Efekan Karayazı|6|D|21|Türkiye|2|2|0||1923465
+Taha Recep Cebeci|10|M|20|Türkiye|12|5|0||1960067
+Orhan Aktaş|20|M|32|Türkiye|11|1|1||1626182
+Kadir Bakırtaş|19|M|24|Türkiye|10|1|1||1609691
+Hasan Hüseyin Acar|8|M|31|Türkiye|10|0|2||1051415
+Emircan Altıntaş|11|M|31|Türkiye|9|1|1||966501
+Mehmet Yılmaz|71|M|31|Türkiye|9|1|0||971921
+Furkan Sakı|61|M|29|Türkiye|8|2|0||970469
+Koray Kılınç|9|M|26|Türkiye|8|1|5||1539881
+Abdussamed Karnuçu|58|M|26|Türkiye|7|4|0||1437252
+Erdem Aygül|24|M|25|Türkiye|6|6|0||1603035
+Kerem Duran|35|M|19|Türkiye|4|4|0||2024907
+Kaan Berk Teşneli|7|M|19|Türkiye|3|3|0||2935629
+Abdullah Emre Oğuz|66|M|21|Türkiye|1|1|0||2426591
+Görkem İbrahim Demirel|91|F|20|Türkiye|12|8|1||1868590
+Uğur Çetinkaya|90|F|24|Türkiye|10|3|1||1605026
+Kaan Akyazı|70|F|21|Türkiye|5|5|0||1724233
+Salih Kaan Kılıçoğlu|77|F|19|Türkiye|1|1|0||2103778

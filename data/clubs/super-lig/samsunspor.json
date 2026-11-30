@@ -20,19 +20,6 @@
    "class": 5
   },
   {
-   "name": "Efe Üstün",
-   "num": 13,
-   "pos": "KL",
-   "age": 18,
-   "nat": "Türkiye",
-   "apps": 0,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
    "name": "Bilal Bayazıt",
    "num": 25,
    "pos": "KL",
@@ -46,30 +33,17 @@
    "class": 5
   },
   {
-   "name": "Josafat Mendes",
-   "num": 2,
-   "pos": "DF",
-   "age": 23,
-   "nat": "İsveç",
-   "apps": 13,
+   "name": "Efe Üstün",
+   "num": 13,
+   "pos": "KL",
+   "age": 18,
+   "nat": "Türkiye",
+   "apps": 0,
    "sub": 0,
-   "goals": 1,
-   "assists": 2,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Igor Drapiński",
-   "num": 3,
-   "pos": "DF",
-   "age": 22,
-   "nat": "Polonya",
-   "apps": 6,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
+   "class": 4.5
   },
   {
    "name": "Strahinja Eraković",
@@ -98,6 +72,19 @@
    "class": 6
   },
   {
+   "name": "Josafat Mendes",
+   "num": 2,
+   "pos": "DF",
+   "age": 23,
+   "nat": "İsveç",
+   "apps": 13,
+   "sub": 0,
+   "goals": 1,
+   "assists": 2,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
    "name": "Yunus Emre Çift",
    "num": 22,
    "pos": "DF",
@@ -109,6 +96,32 @@
    "assists": 0,
    "minutes": null,
    "class": 5
+  },
+  {
+   "name": "Gabriele Guarino",
+   "num": 34,
+   "pos": "DF",
+   "age": 22,
+   "nat": "İtalya",
+   "apps": 9,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Igor Drapiński",
+   "num": 3,
+   "pos": "DF",
+   "age": 22,
+   "nat": "Polonya",
+   "apps": 6,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
   },
   {
    "name": "Enes Albak",
@@ -137,19 +150,6 @@
    "class": 5.0
   },
   {
-   "name": "Gabriele Guarino",
-   "num": 34,
-   "pos": "DF",
-   "age": 22,
-   "nat": "İtalya",
-   "apps": 9,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
    "name": "Elliot Watt",
    "num": 4,
    "pos": "OS",
@@ -161,32 +161,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.5
-  },
-  {
-   "name": "Celil Yüksel",
-   "num": 5,
-   "pos": "OS",
-   "age": 28,
-   "nat": "Türkiye",
-   "apps": 8,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Samed Onur",
-   "num": 8,
-   "pos": "OS",
-   "age": 24,
-   "nat": "Türkiye",
-   "apps": 11,
-   "sub": 6,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   },
   {
    "name": "Emre Kılınç",
@@ -202,6 +176,19 @@
    "class": 5
   },
   {
+   "name": "Celil Yüksel",
+   "num": 5,
+   "pos": "OS",
+   "age": 28,
+   "nat": "Türkiye",
+   "apps": 8,
+   "sub": 0,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Yalçın Kayan",
    "num": 20,
    "pos": "OS",
@@ -209,6 +196,32 @@
    "nat": "Türkiye",
    "apps": 10,
    "sub": 4,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Afonso Sousa",
+   "num": 77,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Portekiz",
+   "apps": 7,
+   "sub": 3,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Samed Onur",
+   "num": 8,
+   "pos": "OS",
+   "age": 24,
+   "nat": "Türkiye",
+   "apps": 11,
+   "sub": 6,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -228,17 +241,30 @@
    "class": 5.5
   },
   {
-   "name": "Afonso Sousa",
-   "num": 77,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Portekiz",
-   "apps": 7,
-   "sub": 3,
-   "goals": 0,
+   "name": "Mohamed Bayo",
+   "num": 18,
+   "pos": "FV",
+   "age": 28,
+   "nat": "Gine",
+   "apps": 9,
+   "sub": 1,
+   "goals": 2,
    "assists": 1,
    "minutes": null,
    "class": 5.5
+  },
+  {
+   "name": "Fatih Kaya",
+   "num": 14,
+   "pos": "FV",
+   "age": 27,
+   "nat": "Almanya",
+   "apps": 5,
+   "sub": 3,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 5
   },
   {
    "name": "Elayis Tavşan",
@@ -267,19 +293,6 @@
    "class": 6
   },
   {
-   "name": "Fatih Kaya",
-   "num": 14,
-   "pos": "FV",
-   "age": 27,
-   "nat": "Almanya",
-   "apps": 5,
-   "sub": 3,
-   "goals": 1,
-   "assists": 1,
-   "minutes": null,
-   "class": 5
-  },
-  {
    "name": "Kouadou Assoumou",
    "num": 15,
    "pos": "FV",
@@ -291,19 +304,6 @@
    "assists": 1,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Mohamed Bayo",
-   "num": 18,
-   "pos": "FV",
-   "age": 28,
-   "nat": "Gine",
-   "apps": 9,
-   "sub": 1,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Oskar Øhlenschlæger",

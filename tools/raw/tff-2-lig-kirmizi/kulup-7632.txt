@@ -1,0 +1,24 @@
+Mızhat Burak Sarı|99|G|27|Türkiye|11|0|0||1461461
+Yusuf Karagöz|30|G|27|Türkiye|2|0|0||1362312
+Ahmet Furkan Özcan|5|D|27|Türkiye|13|0|3||1423978
+Cem Ekinci|7|D|36|Türkiye|13|1|0||1726123
+Berkay Muratoğlu|14|D|18|Türkiye|13|0|0||2048475
+Muhammed Eren|11|D|21|Türkiye|11|8|0||1918723
+Kerem Çağatay|6|D|32|Türkiye|11|2|0||884330
+Cıvan Süer|47|D|20|Türkiye|10|9|0||2363169
+Ömer Yanık|12|D|29|Türkiye|9|2|1||1364587
+Mehmet Gence Çelik|3|D|21|Türkiye|1|1|0||1763998
+Emre Çirkin|33|D|22|Türkiye|0|0|0||1712212
+Serkan Yavuz|21|M|30|Türkiye|13|0|1||1021124
+Baran Sarka|34|M|25|Türkiye|13|2|1||2343965
+Hasan Ayaroğlu|10|M|31|Türkiye|12|1|2||904337
+Aykut Hamdi Tezcan|15|M|19|Türkiye|10|8|0||2005913
+Melih Alcu|90|M|26|Türkiye|8|7|0||1571910
+Mertan Caner Öztürk|48|M|34|Türkiye|7|3|0||750198
+Hüseyin Öztürk|32|M|29|Türkiye|5|0|0||1022775
+Muhammet Furkan Azak|20|M|22|Türkiye|3|3|0||1967078
+Sergen Yatağan|8|M|27|Türkiye|2|0|0||1124940
+Koray Yağcı|22|F|23|Türkiye|13|4|4||1718228
+Talha Bulut|88|F|25|Türkiye|13|0|0||1558890
+Emirhan Çavuş|23|F|24|Türkiye|9|8|0||1617304
+Arda Berk Özüarap|93|F|21|Türkiye|1|1|0||1752895

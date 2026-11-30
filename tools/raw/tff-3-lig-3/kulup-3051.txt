@@ -1,0 +1,23 @@
+Hüseyin Elma|72|G|25|Türkiye|8|0|0||1587723
+Mehmet Mert İslah|1|G|24|Türkiye|4|0|0||1586538
+Berke Çelik|4|D|22|Türkiye|12|1|0||1657458
+Emir Miray Köksal|18|D|25|Türkiye|12|1|0||1629979
+İsmail Karakaş|3|D|27|Türkiye|11|0|0||1434820
+Ahmet Baha Bilgin|6|D|25|Türkiye|6|2|0||1645757
+Selahattin Furkan Cöcü|8|M|21|Türkiye|12|1|0||1671660
+Berkecan Çevik|23|M|22|Türkiye|12|7|1||1957643
+Mustafa Yılmaz|7|M|27|Türkiye|11|1|2||1635427
+Yakup Alkan|9|M|34|Türkiye|11|9|5||1193883
+Muhammed Eren Kıryolcu|28|M|23|Türkiye|10|4|0||1715682
+Murat Çaydemir|10|M|37|Türkiye|10|5|2||329914
+Mustafa Durgun|24|M|23|Türkiye|8|3|0||1615915
+Enes Ertuğrul|20|M|18|Türkiye|6|5|0||2114239
+Muzaffer Efe Asker|17|M|18|Türkiye|2|2|0||2147362
+Efekan Kadir Kıran|61|M|19|Türkiye|1|1|0||2017009
+Yağız Efe Kaya|21|M|20|Türkiye|1|1|0||1976602
+Mustafa İnan|88|F|26|Türkiye|12|5|0||1437741
+Ali Mevran Ablak|80|F|23|Türkiye|11|1|0||1790153
+Ömer Hasan Şişmanoğlu|77|F|37|Türkiye|10|1|8||1252882
+Çağatay Yılmaz|11|F|26|Türkiye|7|1|1||1450952
+Çağrı Ortakaya|65|F|37|Türkiye|6|5|0||707234
+Mehmet Ali Yalçın|94|F|18|Türkiye|0|0|0||2120514

@@ -1,0 +1,114 @@
+{
+ "updated": "2026-11-30",
+ "week": 14,
+ "rows": [
+  {
+   "team": "Etimesgutspor",
+   "o": 14,
+   "av": 23,
+   "p": 32
+  },
+  {
+   "team": "Eskişehirspor",
+   "o": 14,
+   "av": 29,
+   "p": 31
+  },
+  {
+   "team": "Balıkesirspor",
+   "o": 14,
+   "av": 20,
+   "p": 30
+  },
+  {
+   "team": "Karşıyaka",
+   "o": 14,
+   "av": 16,
+   "p": 30
+  },
+  {
+   "team": "Gemlik Sümerbey",
+   "o": 14,
+   "av": 23,
+   "p": 28
+  },
+  {
+   "team": "Bigaspor",
+   "o": 14,
+   "av": 7,
+   "p": 26
+  },
+  {
+   "team": "Bursa Yıldırımspor",
+   "o": 14,
+   "av": 4,
+   "p": 23
+  },
+  {
+   "team": "Eskişehir Anadoluspor",
+   "o": 14,
+   "av": 5,
+   "p": 22
+  },
+  {
+   "team": "Ayvalıkgücü Belediyespor",
+   "o": 14,
+   "av": 0,
+   "p": 22
+  },
+  {
+   "team": "Gaziemir GOG",
+   "o": 14,
+   "av": -9,
+   "p": 19
+  },
+  {
+   "team": "Kepezspor",
+   "o": 14,
+   "av": -7,
+   "p": 14
+  },
+  {
+   "team": "Alanya 1221 FSK",
+   "o": 14,
+   "av": -15,
+   "p": 14
+  },
+  {
+   "team": "Uşakspor",
+   "o": 14,
+   "av": -5,
+   "p": 13
+  },
+  {
+   "team": "Altay",
+   "o": 14,
+   "av": -15,
+   "p": 10
+  },
+  {
+   "team": "1922 Akşehirspor",
+   "o": 14,
+   "av": -19,
+   "p": 10
+  },
+  {
+   "team": "Söke 1970 Spor",
+   "o": 14,
+   "av": -14,
+   "p": 9
+  },
+  {
+   "team": "Bucaspor 1928",
+   "o": 14,
+   "av": -19,
+   "p": 8
+  },
+  {
+   "team": "Denizli İdmanyurdu",
+   "o": 14,
+   "av": -24,
+   "p": 8
+  }
+ ]
+}

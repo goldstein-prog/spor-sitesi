@@ -4,7 +4,7 @@
  "city": "Cenova",
  "stadium": "Stadio Luigi Ferraris",
  "source": "ESPN kadro istatistikleri (Serie A)",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "players": [
   {
    "name": "Justin Bijlow",
@@ -46,11 +46,11 @@
    "class": 5
   },
   {
-   "name": "Mario Mitaj",
-   "num": 2,
+   "name": "Stefano Sabelli",
+   "num": 20,
    "pos": "DF",
-   "age": 23,
-   "nat": "Arnavutluk",
+   "age": 33,
+   "nat": "İtalya",
    "apps": 2,
    "sub": 1,
    "goals": 0,
@@ -72,17 +72,17 @@
    "class": 5
   },
   {
-   "name": "Leo Østigård",
-   "num": 5,
+   "name": "Johan Vásquez",
+   "num": 22,
    "pos": "DF",
-   "age": 26,
-   "nat": "Norveç",
-   "apps": 12,
+   "age": 28,
+   "nat": "Meksika",
+   "apps": 11,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 6
+   "class": 6.5
   },
   {
    "name": "Cody Drameh",
@@ -98,11 +98,24 @@
    "class": 5
   },
   {
-   "name": "Stefano Sabelli",
-   "num": 20,
+   "name": "Leo Østigård",
+   "num": 5,
    "pos": "DF",
-   "age": 33,
-   "nat": "İtalya",
+   "age": 27,
+   "nat": "Norveç",
+   "apps": 12,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Mario Mitaj",
+   "num": 2,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Arnavutluk",
    "apps": 2,
    "sub": 1,
    "goals": 0,
@@ -111,17 +124,17 @@
    "class": 5
   },
   {
-   "name": "Johan Vásquez",
-   "num": 22,
+   "name": "Sebastian Otoa",
+   "num": 34,
    "pos": "DF",
-   "age": 28,
-   "nat": "Meksika",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
+   "age": 22,
+   "nat": "Danimarka",
+   "apps": 4,
+   "sub": 1,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 6
   },
   {
    "name": "Alessandro Marcandalli",
@@ -150,19 +163,6 @@
    "class": 5
   },
   {
-   "name": "Sebastian Otoa",
-   "num": 34,
-   "pos": "DF",
-   "age": 22,
-   "nat": "Danimarka",
-   "apps": 4,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
-  },
-  {
    "name": "Mamedi Doucouré",
    "num": 74,
    "pos": "DF",
@@ -176,43 +176,17 @@
    "class": 4.5
   },
   {
-   "name": "Alexsandro Amorim",
-   "num": 4,
+   "name": "Djibril Sow",
+   "num": 97,
    "pos": "OS",
-   "age": 21,
-   "nat": "Brezilya",
-   "apps": 8,
-   "sub": 5,
+   "age": 29,
+   "nat": "İsviçre",
+   "apps": 7,
+   "sub": 3,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
    "class": 6
-  },
-  {
-   "name": "Tommaso Baldanzi",
-   "num": 8,
-   "pos": "OS",
-   "age": 23,
-   "nat": "İtalya",
-   "apps": 8,
-   "sub": 1,
-   "goals": 1,
-   "assists": 2,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Ethan Meichtry",
-   "num": 11,
-   "pos": "OS",
-   "age": 21,
-   "nat": "İsviçre",
-   "apps": 8,
-   "sub": 8,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   },
   {
    "name": "Hamed Traoré",
@@ -241,17 +215,17 @@
    "class": 6.5
   },
   {
-   "name": "Samuel Wiafe",
-   "num": 71,
+   "name": "Tommaso Baldanzi",
+   "num": 8,
    "pos": "OS",
-   "age": 18,
+   "age": 23,
    "nat": "İtalya",
-   "apps": 7,
-   "sub": 3,
-   "goals": 0,
-   "assists": 0,
+   "apps": 8,
+   "sub": 1,
+   "goals": 1,
+   "assists": 2,
    "minutes": null,
-   "class": 4.5
+   "class": 6.5
   },
   {
    "name": "Mikael Ellertsson",
@@ -267,30 +241,56 @@
    "class": 6
   },
   {
-   "name": "Djibril Sow",
-   "num": 97,
+   "name": "Alexsandro Amorim",
+   "num": 4,
    "pos": "OS",
-   "age": 29,
-   "nat": "İsviçre",
-   "apps": 7,
-   "sub": 3,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 6
-  },
-  {
-   "name": "Vitinha",
-   "num": 9,
-   "pos": "FV",
-   "age": 26,
-   "nat": "Portekiz",
-   "apps": 11,
-   "sub": 7,
+   "age": 21,
+   "nat": "Brezilya",
+   "apps": 8,
+   "sub": 5,
    "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 6
+  },
+  {
+   "name": "Ethan Meichtry",
+   "num": 11,
+   "pos": "OS",
+   "age": 21,
+   "nat": "İsviçre",
+   "apps": 8,
+   "sub": 8,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Samuel Wiafe",
+   "num": 71,
+   "pos": "OS",
+   "age": 18,
+   "nat": "İtalya",
+   "apps": 7,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Stephan El Shaarawy",
+   "num": 92,
+   "pos": "FV",
+   "age": 34,
+   "nat": "İtalya",
+   "apps": 7,
+   "sub": 3,
+   "goals": 0,
+   "assists": 2,
+   "minutes": null,
+   "class": 5
   },
   {
    "name": "Junior Messias",
@@ -306,19 +306,6 @@
    "class": 5
   },
   {
-   "name": "Elias Havel",
-   "num": 17,
-   "pos": "FV",
-   "age": 23,
-   "nat": "Avusturya",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Milutin Osmajić",
    "num": 18,
    "pos": "FV",
@@ -330,19 +317,6 @@
    "assists": 1,
    "minutes": null,
    "class": 6
-  },
-  {
-   "name": "Robinho Junior",
-   "num": 21,
-   "pos": "FV",
-   "age": 18,
-   "nat": "Brezilya",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
   },
   {
    "name": "Lorenzo Colombo",
@@ -358,17 +332,43 @@
    "class": 5.5
   },
   {
-   "name": "Stephan El Shaarawy",
-   "num": 92,
+   "name": "Elias Havel",
+   "num": 17,
    "pos": "FV",
-   "age": 34,
-   "nat": "İtalya",
-   "apps": 7,
-   "sub": 3,
+   "age": 23,
+   "nat": "Avusturya",
+   "apps": 0,
+   "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5
+   "class": 5.0
+  },
+  {
+   "name": "Vitinha",
+   "num": 9,
+   "pos": "FV",
+   "age": 26,
+   "nat": "Portekiz",
+   "apps": 11,
+   "sub": 7,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Robinho Junior",
+   "num": 21,
+   "pos": "FV",
+   "age": 18,
+   "nat": "Brezilya",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
   }
  ]
 }

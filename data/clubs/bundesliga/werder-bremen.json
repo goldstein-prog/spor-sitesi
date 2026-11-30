@@ -7,19 +7,6 @@
  "updated": "2026-11-30",
  "players": [
   {
-   "name": "Karl Hein",
-   "num": 1,
-   "pos": "KL",
-   "age": 24,
-   "nat": "Estonya",
-   "apps": 11,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
    "name": "Markus Kolke",
    "num": 25,
    "pos": "KL",
@@ -46,6 +33,19 @@
    "class": 5.0
   },
   {
+   "name": "Karl Hein",
+   "num": 1,
+   "pos": "KL",
+   "age": 24,
+   "nat": "Estonya",
+   "apps": 11,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
    "name": "Stefan Smarkalev",
    "num": 37,
    "pos": "KL",
@@ -57,6 +57,71 @@
    "assists": null,
    "minutes": null,
    "class": 4.5
+  },
+  {
+   "name": "Mitchell Weiser",
+   "num": 8,
+   "pos": "DF",
+   "age": 32,
+   "nat": "Almanya",
+   "apps": 7,
+   "sub": 5,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Niklas Stark",
+   "num": 4,
+   "pos": "DF",
+   "age": 31,
+   "nat": "Almanya",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Marco Friedl",
+   "num": 32,
+   "pos": "DF",
+   "age": 28,
+   "nat": "Avusturya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Amos Pieper",
+   "num": 5,
+   "pos": "DF",
+   "age": 28,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.5
+  },
+  {
+   "name": "Felix Agu",
+   "num": 27,
+   "pos": "DF",
+   "age": 27,
+   "nat": "Nijerya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.0
   },
   {
    "name": "Olivier Deman",
@@ -85,45 +150,6 @@
    "class": 5.5
   },
   {
-   "name": "Niklas Stark",
-   "num": 4,
-   "pos": "DF",
-   "age": 31,
-   "nat": "Almanya",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Amos Pieper",
-   "num": 5,
-   "pos": "DF",
-   "age": 28,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Mitchell Weiser",
-   "num": 8,
-   "pos": "DF",
-   "age": 32,
-   "nat": "Almanya",
-   "apps": 7,
-   "sub": 5,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
    "name": "Arthur",
    "num": 13,
    "pos": "DF",
@@ -148,32 +174,6 @@
    "assists": 0,
    "minutes": null,
    "class": 5.0
-  },
-  {
-   "name": "Felix Agu",
-   "num": 27,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Nijerya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Marco Friedl",
-   "num": 32,
-   "pos": "DF",
-   "age": 28,
-   "nat": "Avusturya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Mick Schmetgens",
@@ -215,6 +215,19 @@
    "class": 6.0
   },
   {
+   "name": "Ludovit Reis",
+   "num": 15,
+   "pos": "OS",
+   "age": 26,
+   "nat": "Hollanda",
+   "apps": 11,
+   "sub": 0,
+   "goals": 2,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
    "name": "Senne Lynen",
    "num": 14,
    "pos": "OS",
@@ -228,17 +241,30 @@
    "class": 6.0
   },
   {
-   "name": "Ludovit Reis",
-   "num": 15,
+   "name": "Youri Regeer",
+   "num": 44,
    "pos": "OS",
-   "age": 26,
+   "age": 23,
    "nat": "Hollanda",
-   "apps": 11,
+   "apps": 10,
    "sub": 0,
-   "goals": 2,
-   "assists": 1,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
-   "class": 6.0
+   "class": 5.5
+  },
+  {
+   "name": "Skelly Alvero",
+   "num": 28,
+   "pos": "OS",
+   "age": 24,
+   "nat": "Fransa",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.0
   },
   {
    "name": "Chuki",
@@ -267,45 +293,6 @@
    "class": 6.0
   },
   {
-   "name": "Skelly Alvero",
-   "num": 28,
-   "pos": "OS",
-   "age": 24,
-   "nat": "Fransa",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Youri Regeer",
-   "num": 44,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Hollanda",
-   "apps": 10,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
-   "name": "Keke Topp",
-   "num": 9,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Almanya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.5
-  },
-  {
    "name": "Niclas Füllkrug",
    "num": 10,
    "pos": "FV",
@@ -319,17 +306,17 @@
    "class": 5.0
   },
   {
-   "name": "Justin Njinmah",
-   "num": 11,
+   "name": "Cedric Itten",
+   "num": 26,
    "pos": "FV",
-   "age": 26,
-   "nat": "Almanya",
-   "apps": 3,
-   "sub": 1,
-   "goals": 2,
+   "age": 29,
+   "nat": "İsviçre",
+   "apps": 8,
+   "sub": 8,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5.5
+   "class": 5.0
   },
   {
    "name": "Marco Grüll",
@@ -358,30 +345,30 @@
    "class": 6.0
   },
   {
-   "name": "Kenny Quetant",
-   "num": 19,
+   "name": "Keke Topp",
+   "num": 9,
    "pos": "FV",
-   "age": 20,
-   "nat": "Fransa",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "age": 22,
+   "nat": "Almanya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 5.0
+   "class": 5.5
   },
   {
-   "name": "Cedric Itten",
-   "num": 26,
+   "name": "Justin Njinmah",
+   "num": 11,
    "pos": "FV",
-   "age": 29,
-   "nat": "İsviçre",
-   "apps": 8,
-   "sub": 8,
-   "goals": 0,
+   "age": 26,
+   "nat": "Almanya",
+   "apps": 3,
+   "sub": 1,
+   "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 5.0
+   "class": 5.5
   },
   {
    "name": "Salim Musah",
@@ -391,6 +378,19 @@
    "nat": "Almanya",
    "apps": 3,
    "sub": 3,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
+   "name": "Kenny Quetant",
+   "num": 19,
+   "pos": "FV",
+   "age": 20,
+   "nat": "Fransa",
+   "apps": 0,
+   "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,

@@ -1,0 +1,42 @@
+Ahmet Yildirim|1|G|20|Türkiye|0|0|0|0
+André Onana|24|G|30|Cameroon|12|0|0|0
+Onuralp Çevikkan|25|G|20|Türkiye|0|0|0|0
+Erol Çolak|96|G|20|Türkiye|0|0|0|0
+Stefan Savic|15|D|35|Montenegro|12|0|1|0
+Mustafa Eskihellac|19|D|29|Türkiye|11|2|0|2
+Cenk Özkacar|39|D|26|Türkiye|6|5|0|0
+Samet Akaydin|4|D|32|Türkiye|1|1|0|0
+Arsenii Batahov|44|D|24|Ukraine||||
+Sidny Lopes Cabral|55|D|24|Cape Verde Islands|12|7|0|0
+Wagner Pina|20|D|24|Cape Verde Islands|11|1|1|2
+Chibuike Nwaiwu|27|D|23|Nigeria|11|0|1|1
+Mustafa Kuzey Akçay|81|D|||0|0|0|0
+Murat Mert Lakot||D||||||
+Alperen Çakıroğlu||D||||||
+Esad Turan Uzun||D||||||
+Ferhat Yağız Usta||D||||||
+Okay Yokuslu|5|M|32|Türkiye||||
+Fabinho|6|M|33|Brazil|10|0|0|0
+Ozan Tufan|11|M|31|Türkiye|12|7|2|1
+Ruslan Malinovskyi|17|M|33|Ukraine|2|0|0|0
+Batista Mendy|3|M|26|France||||
+Aral Simsir|58|M|24|Türkiye|9|2|1|1
+Benjamin Bouchouari|8|M|25|Morocco|2|1|0|0
+Ernest Muçi|7|M|25|Albania|11|0|3|6
+Melih Kabasakal|57|M|30|Türkiye|10|4|1|0
+Tim Jabol-Folcarelli|26|M|26|France|4|4|0|0
+Yigithan Çubukcu|82|M|18|Türkiye|0|0|0|0
+Oguzhan Ertem|90|M|18|Türkiye||||
+Mohamed Salah|10|F|34|Egypt|12|1|9|3
+Paul Onuachu|30|F|32|Nigeria|10|2|2|1
+Mehmet Umut Nayir|14|F|33|Türkiye|2|2|0|0
+Cihan Canak|61|F|21|Türkiye|0|0|0|0
+Metehan Mimaroglu|77|F|32|Türkiye|5|4|0|1
+Franculino Djú|9|F|22|Guinea-Bissau|6|2|4|2
+Ali Habesoglu|99|F|22|Türkiye|1|1|0|0
+Noah Saviolo|70|F|22|Portugal|10|4|2|1
+Ahmet Cemi̇L Güren|89|F||||||
+Hakan Yılmaz|92|F||||||
+Mehmet Ali Şaşmaz|94|F||||||
+Mümin Barış Nazlı|93|F||||||
+Emir Aslan|46|F||||||

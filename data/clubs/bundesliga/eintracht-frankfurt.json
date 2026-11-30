@@ -7,19 +7,6 @@
  "updated": "2026-11-30",
  "players": [
   {
-   "name": "Noah Atubolu",
-   "num": 1,
-   "pos": "KL",
-   "age": 24,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Jens Grahl",
    "num": 33,
    "pos": "KL",
@@ -33,17 +20,17 @@
    "class": 5.0
   },
   {
-   "name": "Amil Siljevic",
-   "num": 39,
+   "name": "Noah Atubolu",
+   "num": 1,
    "pos": "KL",
-   "age": 19,
+   "age": 24,
    "nat": "Almanya",
-   "apps": null,
-   "sub": null,
+   "apps": 11,
+   "sub": 0,
    "goals": null,
    "assists": null,
    "minutes": null,
-   "class": 4.5
+   "class": 6.5
   },
   {
    "name": "Kauã Santos",
@@ -59,56 +46,17 @@
    "class": 6.0
   },
   {
-   "name": "Elias Baum",
-   "num": 2,
-   "pos": "DF",
-   "age": 21,
+   "name": "Amil Siljevic",
+   "num": 39,
+   "pos": "KL",
+   "age": 19,
    "nat": "Almanya",
-   "apps": 10,
-   "sub": 2,
-   "goals": 0,
-   "assists": 1,
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Lilian Brassier",
-   "num": 3,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Fransa",
-   "apps": 10,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Robin Koch",
-   "num": 4,
-   "pos": "DF",
-   "age": 30,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 0,
-   "assists": 2,
-   "minutes": null,
-   "class": 6.0
-  },
-  {
-   "name": "Otávio",
-   "num": 5,
-   "pos": "DF",
-   "age": 21,
-   "nat": "Brezilya",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.0
+   "class": 4.5
   },
   {
    "name": "Timothy Chandler",
@@ -124,17 +72,30 @@
    "class": 3.0
   },
   {
-   "name": "Keita Kosugi",
-   "num": 26,
+   "name": "Robin Koch",
+   "num": 4,
    "pos": "DF",
-   "age": 20,
-   "nat": "Japonya",
-   "apps": 8,
+   "age": 30,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 0,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.0
+  },
+  {
+   "name": "Lilian Brassier",
+   "num": 3,
+   "pos": "DF",
+   "age": 27,
+   "nat": "Fransa",
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 6.0
   },
   {
    "name": "Nnamdi Collins",
@@ -148,6 +109,45 @@
    "assists": 0,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Keita Kosugi",
+   "num": 26,
+   "pos": "DF",
+   "age": 20,
+   "nat": "Japonya",
+   "apps": 8,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Elias Baum",
+   "num": 2,
+   "pos": "DF",
+   "age": 21,
+   "nat": "Almanya",
+   "apps": 10,
+   "sub": 2,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Otávio",
+   "num": 5,
+   "pos": "DF",
+   "age": 21,
+   "nat": "Brezilya",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5.0
   },
   {
    "name": "Jeremiaha Maluze",
@@ -176,14 +176,40 @@
    "class": 5.0
   },
   {
-   "name": "Oscar Højlund",
-   "num": 6,
+   "name": "Mario Götze",
+   "num": 27,
    "pos": "OS",
-   "age": 21,
-   "nat": "Danimarka",
-   "apps": 4,
-   "sub": 4,
+   "age": 34,
+   "nat": "Almanya",
+   "apps": 8,
+   "sub": 5,
    "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Ritsu Doan",
+   "num": 20,
+   "pos": "OS",
+   "age": 28,
+   "nat": "Japonya",
+   "apps": 10,
+   "sub": 0,
+   "goals": 0,
+   "assists": 1,
+   "minutes": null,
+   "class": 7.0
+  },
+  {
+   "name": "Raphael Onyedika",
+   "num": 25,
+   "pos": "OS",
+   "age": 25,
+   "nat": "Nijerya",
+   "apps": 11,
+   "sub": 0,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
    "class": 6.5
@@ -215,43 +241,30 @@
    "class": 6.5
   },
   {
-   "name": "Ritsu Doan",
-   "num": 20,
+   "name": "Can Uzun",
+   "num": 42,
    "pos": "OS",
-   "age": 28,
-   "nat": "Japonya",
-   "apps": 10,
-   "sub": 0,
-   "goals": 0,
+   "age": 21,
+   "nat": "Türkiye",
+   "apps": 8,
+   "sub": 1,
+   "goals": 2,
    "assists": 1,
    "minutes": null,
-   "class": 7.0
+   "class": 7.5
   },
   {
-   "name": "Raphael Onyedika",
-   "num": 25,
+   "name": "Oscar Højlund",
+   "num": 6,
    "pos": "OS",
-   "age": 25,
-   "nat": "Nijerya",
-   "apps": 11,
-   "sub": 0,
-   "goals": 1,
+   "age": 21,
+   "nat": "Danimarka",
+   "apps": 4,
+   "sub": 4,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
    "class": 6.5
-  },
-  {
-   "name": "Mario Götze",
-   "num": 27,
-   "pos": "OS",
-   "age": 34,
-   "nat": "Almanya",
-   "apps": 8,
-   "sub": 5,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 4.5
   },
   {
    "name": "Love Arrhov",
@@ -267,30 +280,17 @@
    "class": 4.5
   },
   {
-   "name": "Can Uzun",
-   "num": 42,
-   "pos": "OS",
-   "age": 21,
-   "nat": "Türkiye",
-   "apps": 8,
-   "sub": 1,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 7.5
-  },
-  {
-   "name": "Ansgar Knauff",
-   "num": 7,
+   "name": "Jessic Ngankam",
+   "num": 44,
    "pos": "FV",
-   "age": 24,
+   "age": 26,
    "nat": "Almanya",
-   "apps": 8,
-   "sub": 4,
-   "goals": 1,
-   "assists": 1,
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 6.0
+   "class": 5.0
   },
   {
    "name": "Jonathan Burkardt",
@@ -304,6 +304,19 @@
    "assists": 2,
    "minutes": null,
    "class": 7.0
+  },
+  {
+   "name": "Ansgar Knauff",
+   "num": 7,
+   "pos": "FV",
+   "age": 24,
+   "nat": "Almanya",
+   "apps": 8,
+   "sub": 4,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.0
   },
   {
    "name": "Younes Ebnoutalib",
@@ -322,7 +335,7 @@
    "name": "Ayoube Amaimouni",
    "num": 29,
    "pos": "FV",
-   "age": 21,
+   "age": 22,
    "nat": "Fas",
    "apps": 6,
    "sub": 5,
@@ -343,19 +356,6 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
-  },
-  {
-   "name": "Jessic Ngankam",
-   "num": 44,
-   "pos": "FV",
-   "age": 26,
-   "nat": "Almanya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
   }
  ]
 }

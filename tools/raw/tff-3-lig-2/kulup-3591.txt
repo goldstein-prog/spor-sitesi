@@ -1,0 +1,30 @@
+Ulaş Hasan Özçelik|1|G|21|Türkiye|12|0|0||1749384
+Arhan Deniz|13|G|20|Türkiye|1|0|0||2011992
+Kerem Can Göksal|12|G|19|Türkiye|0|0|0||2127081
+Nurullah Efe Kocatürk|28|D|20|Türkiye|12|2|0||2012207
+Anıl Serhan Öztürk|34|D|21|Türkiye|12|2|0||1790178
+Sefa Özdemir|5|D|28|Türkiye|10|1|0||1313815
+Yunus Efe Sarıkaya|30|D|20|Türkiye|9|2|0||2012196
+Mert Yıldırım|20|D|20|Türkiye|8|4|0||1959334
+Arif Yanarlı|4|D|19|Türkiye|7|0|1||2077674
+Ahmet Yakup Çoban|15|D|20|Türkiye|5|1|0||1987928
+Kemal Şen|23|D|19|Türkiye|1|1|0||2077668
+Enes Kondakcılar|42|D|18|Türkiye|0|0|0||2182590
+Çınar Taha Aydöner|21|D|17|Türkiye|0|0|0||2152037
+Mehmet Nur Kaymaz|22|M|20|Türkiye|13|4|2||2051820
+Osman Utkan Gülalan|24|M|17|Türkiye|12|3|0||2146879
+Salih Oktay|18|M|22|Türkiye|12|1|1||1730519
+Özay Hepgüler|33|M|20|Türkiye|11|3|0||1941653
+İsa Toygar Ekinci|25|M|20|Türkiye|10|5|0||1968919
+Efe Pehlivan|14|M|21|Türkiye|8|8|0||1927198
+Caner Baycan|7|M|24|Türkiye|7|5|0||1545409
+Emirhan Kör|85|M|19|Türkiye|7|7|0||2079967
+Sani Gerçek|27|M|20|Türkiye|5|5|0||2012220
+Murat Uluç|11|M|45|Türkiye|4|4|0||285578
+Barış Şentürk|29|M|17|Türkiye|2|2|0||2190698
+Ali Kızılkuyu|35|F|25|Türkiye|13|1|0||1670613
+Mehmet Onur Yıldız|9|F|19|Türkiye|12|0|4||2077667
+Oktay Özdede|48|F|21|Türkiye|11|2|1||1780574
+Enes Türker Türkoğlu|53|F|20|Türkiye|1|1|0||1959599
+Mehmet Baran Köse|26|F|20|Türkiye|1|1|0||2014475
+Ahmet Enes Erdem|39|F|17|Türkiye|0|0|0||2610246

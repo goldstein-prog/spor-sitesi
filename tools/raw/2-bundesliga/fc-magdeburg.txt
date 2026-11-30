@@ -1,0 +1,29 @@
+Dominik Reimann|1|G|29|Germany|12|0|0|0
+Noah Kruth|30|G|23|Germany|0|0|0|0
+Robert Kampa|40|G|21|Germany||||
+Tobias Müller|5|D|32|Germany|11|1|1|1
+Lubambo Musonda|19|D|31|Zambia|0|0|0|0
+Tarek Chahed|24|D|30|Germany|0|0|0|0
+Herbert Bockhorn|7|D|31|Uganda|10|4|1|1
+Paul Jaeckel|6|D|28|Germany|4|3|0|0
+Daniel Heber|15|D|32|Germany|4|2|0|1
+Eldin Dzogovic|4|D|23|Luxembourg|2|2|0|0
+Anselmo Garcia MacNulty|3|D|23|Republic of Ireland|11|0|2|0
+Pierre Nadjombe|28|D|23|Togo|12|4|0|1
+Torben Müsel|26|M|27|Germany|9|3|0|3
+Moritz-Broni Kwarteng|10|M|28|Germany|8|0|1|2
+Falko Michel|21|M|25|Germany|8|1|1|0
+Luka Hyryläinen|38|M|22|Finland|12|0|1|2
+Felipe Chávez|11|M|19|Peru|9|7|1|2
+Tony Reitz|14|M|||1|1|0|0
+Leon Noel Mergner|33|M|||5|3|1|0
+Emmanuel Iyoha|8|F|29|Germany|12|0|7|0
+Baris Atik|23|F|31|Türkiye|11|0|0|6
+Mateusz Zukowski|22|F|25|Poland|11|0|6|0
+Alexander Nollenberger|17|F|29|Germany|11|1|3|1
+Roko Simic|9|F|23|Croatia|9|8|2|0
+Richmond Tachie|29|F|27|Germany|10|10|0|0
+Yoon Do-Yong|27|F|20|South Korea||||
+Magnus Baars|35|F|20|Germany|8|8|0|0
+Kevin Simon Manthey|20|F|||1|1|0|0
+Chung-Hyun Lee|18|F||||||

@@ -1,0 +1,35 @@
+Luca Ferretti|13|G|22|Italy|0|0|0|0
+Jonathan Klinsmann|33|G|29|USA||||
+Alessandro Siano|1|G|25|Italy|13|0|0|0
+Simone Gianfanti|48|G|19|Italy|0|0|0|0
+Niccolò Fontana|39|G|19|Italy|0|0|0|0
+Tommaso Mazzi|90|G|||0|0|0|0
+Massimiliano Mangraviti|24|D|28|Italy|12|4|0|0
+Gianluca Frabotta|7|D|27|Italy|13|4|0|2
+Andrea Ciofi|15|D|27|Italy|13|1|0|0
+Mark Natta|2|D|24|Australia|0|0|0|0
+Mihajlo Ilic|6|D|23|Serbia|11|0|0|0
+Matteo Piacentini|26|D|27|Italy|2|1|0|0
+Vittorio Magni|23|D|20|Italy|4|4|0|0
+Antonio David|3|D|22|Romania|3|1|0|0
+Jacopo Gelli|4|D|25|Italy|12|2|2|0
+Dimitri Bisoli|25|M|32|Italy|12|2|0|3
+Emil Bohinen|32|M|27|Norway|7|2|0|0
+Luca Schirone|5|M|23|Italy|1|1|0|0
+Matteo Francesconi|8|M|22|Italy|8|5|1|0
+Riccardo Pagano|10|M|22|Italy|12|0|0|1
+Matteo Guidi|18|M|23|Italy|13|7|0|1
+Marco Dalla Vecchia|27|M|21|Italy|7|3|0|0
+Matteo Lontani|34|M|19|Italy|0|0|0|0
+Xavello Djave Lyam Druiventak|14|M|||12|4|0|2
+Enea Casadei|76|M||||||
+Matteo Casadei|20|M|||0|0|0|0
+Cristian Shpendi|9|F|23|Albania|13|0|12|1
+Luca D'Andrea|16|F|22|Italy|10|4|0|2
+Maat Caprini|11|F|20|Italy|4|2|1|1
+Alessandro Debenedetti|91|F|23|Italy|10|10|0|0
+Antonio Fiori|80|F|23|Italy|12|4|2|0
+Filippo Galvagno|75|F|19|Italy|0|0|0|0
+Filippo Bertaccini|43|F|19|Italy|0|0|0|0
+Maurizio Junior Rossetti|71|F||||||
+Thomas Poletti|79|F|||0|0|0|0

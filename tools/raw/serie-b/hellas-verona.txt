@@ -1,0 +1,33 @@
+Nicola Leali|1|G|33|Italy|5|0|0|0
+Simone Perilli|34|G|31|Italy|8|0|0|0
+Giacomo Toniolo|22|G|22|Italy|0|0|0|0
+Arthur Borghi|47|G|19|Brazil|0|0|0|0
+Pawel Dawidowicz|27|D|31|Poland|9|2|0|0
+Martin Frese|3|D|28|Denmark|6|2|0|0
+Gabriele Zappa|4|D|26|Italy|12|0|1|1
+Domagoj Bradaric|6|D|26|Croatia|7|3|0|2
+Seid Korac|48|D|25|Luxembourg|4|1|0|0
+Andrias Edmundsson|5|D|25|Faroe Islands|11|1|0|0
+Tobias Slotsager|28|D|20|Denmark|8|3|0|0
+Nicolò Calabrese|37|D|22|Italy|4|2|0|0
+Davide De Battisti|71|D|20|Italy|4|0|0|0
+Fallou Cham|70|D|20|Gambia|2|2|0|0
+Noe Mael Tagne|33|D|||0|0|0|0
+Grigoris Kastanos|20|M|28|Cyprus|5|3|0|0
+Suat Serdar|8|M|29|Germany|0|0|0|0
+Nunzio Lella|23|M|26|Italy|5|3|0|0
+Antoine Bernede|24|M|27|France|11|2|0|0
+Abdou Harroui|21|M|28|Morocco|10|3|2|0
+Tomás Suslov|10|M|24|Slovakia|4|3|0|1
+Mattia Compagnon|11|M|25|Italy|3|0|0|0
+Edoardo Iannoni|44|M|25|Italy|11|3|2|1
+Andréa Leborgne|17|M|20|France|13|3|0|2
+Ruben Akalé|38|M|19|France|2|2|0|0
+Leorat Bega|18|M|||1|1|0|0
+Caleb Ekuban|81|F|32|Ghana|5|4|0|0
+Daniel Mosquera|25|F|27|Colombia|9|3|7|0
+Samuele Mulattieri|19|F|26|Italy|10|3|2|1
+Amin Sarr|9|F|25|Sweden|13|1|4|4
+Dailon Livramento|14|F|25|Cape Verde Islands|13|6|0|2
+Kacper Sezonienko|79|F|23|Poland|6|3|0|1
+Salvatore Cerbone|35|F|||6|6|2|0

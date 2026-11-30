@@ -1,0 +1,31 @@
+Jesus Lopez|30|G|24|Spain|0|0|0|0
+Andrés Fernández|1|G|28|Chile|15|0|0|0
+Fernando Martínez|13|G|36|Spain|0|0|0|0
+Áron Yaakobishvili|31|G|20|Hungary|0|0|0|0
+Jorge Pulido|5|D|35|Spain|9|1|0|0
+Rodrigo Ely|19|D|33|Brazil|2|0|0|0
+Álex Muñoz|3|D|32|Spain|15|6|0|2
+Chumi|21|D|27|Spain|7|1|1|0
+Federico Bonini|18|D|25|Italy|15|0|1|0
+Daijiro Chirino|22|D|24|Netherlands|10|4|1|0
+Leonardo Lelo|15|D|26|Portugal|9|3|0|0
+Marcos Luna Marcos Ruiz|2|D|23|Spain|14|5|0|2
+Andrej Popovic|32|D|20|Serbia|0|0|0|0
+Ayouba Koné|28|D||||||
+Javi Muñoz|14|M|31|Spain|12|0|2|4
+Mikel Vesga|6|M|33|Spain|11|6|0|0
+Nicolás Melamed|10|M|25|Spain|7|3|2|1
+Sergio Arribas|11|M|25|Spain|12|2|5|3
+Guilherme Borges Guedes|8|M|24|Portugal|5|4|0|0
+Quim Junyent|33|M|19|Spain|14|5|1|2
+Stefan Dzodic|29|M|21|Serbia|12|0|1|1
+Kassoum Koné|26|M|29||0|0|0|0
+Daniel Sánchez|27|M|||0|0|0|0
+Ibrahim Kone|28|M|24|Guinea|0|0|0|0
+Léo Baptistão|12|F|34|Brazil|12|9|1|1
+Adri Embarba|23|F|34|Spain|9|3|0|0
+Miguel de la Fuente|24|F|27|Spain|15|2|9|1
+Álex Sola|20|F|27|Spain|8|7|0|0
+Jon Morcillo|7|F|28|Spain|6|5|0|0
+Brian Cipenga|17|F|28|Congo DR|13|3|3|4
+Thalys|9|F|21|Brazil|4|2|1|0

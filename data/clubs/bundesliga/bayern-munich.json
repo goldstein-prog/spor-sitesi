@@ -33,19 +33,6 @@
    "class": 3.0
   },
   {
-   "name": "Jannis Bärtl",
-   "num": 35,
-   "pos": "KL",
-   "age": 20,
-   "nat": "Almanya",
-   "apps": 0,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
    "name": "Jonas Urbig",
    "num": 40,
    "pos": "KL",
@@ -59,17 +46,43 @@
    "class": 6.5
   },
   {
-   "name": "Dayot Upamecano",
-   "num": 2,
-   "pos": "DF",
-   "age": 28,
-   "nat": "Fransa",
-   "apps": 10,
+   "name": "Jannis Bärtl",
+   "num": 35,
+   "pos": "KL",
+   "age": 20,
+   "nat": "Almanya",
+   "apps": 0,
    "sub": 0,
-   "goals": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5.0
+  },
+  {
+   "name": "Hiroki Ito",
+   "num": 21,
+   "pos": "DF",
+   "age": 27,
+   "nat": "Japonya",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 8.0
+   "class": 6.5
+  },
+  {
+   "name": "Nathaniel Brown",
+   "num": 11,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Almanya",
+   "apps": 11,
+   "sub": 4,
+   "goals": 2,
+   "assists": 2,
+   "minutes": null,
+   "class": 7.0
   },
   {
    "name": "Kim Min-Jae",
@@ -98,17 +111,17 @@
    "class": 7.0
   },
   {
-   "name": "Nathaniel Brown",
-   "num": 11,
+   "name": "Dayot Upamecano",
+   "num": 2,
    "pos": "DF",
-   "age": 23,
-   "nat": "Almanya",
-   "apps": 11,
-   "sub": 4,
-   "goals": 2,
-   "assists": 2,
+   "age": 28,
+   "nat": "Fransa",
+   "apps": 10,
+   "sub": 0,
+   "goals": 3,
+   "assists": 0,
    "minutes": null,
-   "class": 7.0
+   "class": 8.0
   },
   {
    "name": "Alphonso Davies",
@@ -124,17 +137,17 @@
    "class": 7.5
   },
   {
-   "name": "Hiroki Ito",
-   "num": 21,
+   "name": "Josip Stanisic",
+   "num": 44,
    "pos": "DF",
-   "age": 27,
-   "nat": "Japonya",
-   "apps": 2,
-   "sub": 2,
+   "age": 26,
+   "nat": "Hırvatistan",
+   "apps": 10,
+   "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 7.0
   },
   {
    "name": "Sacha Boey",
@@ -163,14 +176,14 @@
    "class": 4.5
   },
   {
-   "name": "Josip Stanisic",
-   "num": 44,
-   "pos": "DF",
-   "age": 26,
-   "nat": "Hırvatistan",
-   "apps": 10,
-   "sub": 3,
-   "goals": 0,
+   "name": "Konrad Laimer",
+   "num": 27,
+   "pos": "OS",
+   "age": 29,
+   "nat": "Avusturya",
+   "apps": 8,
+   "sub": 1,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
    "class": 7.0
@@ -189,17 +202,17 @@
    "class": 8.5
   },
   {
-   "name": "Tom Bischof",
-   "num": 8,
+   "name": "Michael Olise",
+   "num": 17,
    "pos": "OS",
-   "age": 21,
-   "nat": "Almanya",
+   "age": 24,
+   "nat": "Fransa",
    "apps": 10,
-   "sub": 7,
-   "goals": 0,
+   "sub": 1,
+   "goals": 6,
    "assists": 3,
    "minutes": null,
-   "class": 7.5
+   "class": 8.75
   },
   {
    "name": "Jamal Musiala",
@@ -215,32 +228,6 @@
    "class": 9.5
   },
   {
-   "name": "Michael Olise",
-   "num": 17,
-   "pos": "OS",
-   "age": 24,
-   "nat": "Fransa",
-   "apps": 10,
-   "sub": 1,
-   "goals": 6,
-   "assists": 3,
-   "minutes": null,
-   "class": 8.75
-  },
-  {
-   "name": "Konrad Laimer",
-   "num": 27,
-   "pos": "OS",
-   "age": 29,
-   "nat": "Avusturya",
-   "apps": 8,
-   "sub": 1,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7.0
-  },
-  {
    "name": "Ismael Saibari",
    "num": 34,
    "pos": "OS",
@@ -254,30 +241,17 @@
    "class": 7.5
   },
   {
-   "name": "Bara Sapoko Ndiaye",
-   "num": 39,
+   "name": "Tom Bischof",
+   "num": 8,
    "pos": "OS",
-   "age": 18,
-   "nat": "Senegal",
-   "apps": 1,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Lennart Karl",
-   "num": 42,
-   "pos": "OS",
-   "age": 18,
+   "age": 21,
    "nat": "Almanya",
    "apps": 10,
-   "sub": 4,
-   "goals": 2,
-   "assists": 0,
+   "sub": 7,
+   "goals": 0,
+   "assists": 3,
    "minutes": null,
-   "class": 8.0
+   "class": 7.5
   },
   {
    "name": "Aleksandar Pavlovic",
@@ -293,12 +267,38 @@
    "class": 8.5
   },
   {
+   "name": "Lennart Karl",
+   "num": 42,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Almanya",
+   "apps": 10,
+   "sub": 4,
+   "goals": 2,
+   "assists": 0,
+   "minutes": null,
+   "class": 8.0
+  },
+  {
    "name": "David Daiber",
    "num": 47,
    "pos": "OS",
    "age": 19,
    "nat": "Portekiz",
    "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Bara Sapoko Ndiaye",
+   "num": 39,
+   "pos": "OS",
+   "age": 18,
+   "nat": "Senegal",
+   "apps": 1,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -319,19 +319,6 @@
    "class": 4.5
   },
   {
-   "name": "Serge Gnabry",
-   "num": 7,
-   "pos": "FV",
-   "age": 31,
-   "nat": "Almanya",
-   "apps": 5,
-   "sub": 3,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
    "name": "Harry Kane",
    "num": 9,
    "pos": "FV",
@@ -343,6 +330,19 @@
    "assists": 8,
    "minutes": null,
    "class": 9.5
+  },
+  {
+   "name": "Serge Gnabry",
+   "num": 7,
+   "pos": "FV",
+   "age": 31,
+   "nat": "Almanya",
+   "apps": 5,
+   "sub": 3,
+   "goals": 1,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Luis Díaz",

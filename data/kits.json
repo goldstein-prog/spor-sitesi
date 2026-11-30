@@ -669,5 +669,895 @@
   "#f2c300",
   "#0b4ea2",
   "cizgili"
+ ],
+ "bursaspor": [
+  "#00753a",
+  "#ffffff",
+  "cizgili"
+ ],
+ "kayserispor": [
+  "#ffd200",
+  "#e30613",
+  "cizgili"
+ ],
+ "keciorengucu": [
+  "#5b2a86",
+  "#ffffff",
+  "duz"
+ ],
+ "bodrum-fk": [
+  "#0a7a3c",
+  "#ffffff",
+  "duz"
+ ],
+ "fatih-karagumruk": [
+  "#d71920",
+  "#111111",
+  "cizgili"
+ ],
+ "antalyaspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "sariyer": [
+  "#1b2a5c",
+  "#ffffff",
+  "duz"
+ ],
+ "umraniyespor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "pendikspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "sivasspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "istanbulspor": [
+  "#ffd200",
+  "#111111",
+  "duz"
+ ],
+ "boluspor": [
+  "#e30613",
+  "#ffffff",
+  "duz"
+ ],
+ "sakaryaspor": [
+  "#00843d",
+  "#111111",
+  "cizgili"
+ ],
+ "ankaragucu": [
+  "#ffd200",
+  "#1b2a5c",
+  "duz"
+ ],
+ "hatayspor": [
+  "#7a1f2b",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-demirspor": [
+  "#1b2a5c",
+  "#6cace4",
+  "cizgili"
+ ],
+ "elazigspor": [
+  "#7a1f2b",
+  "#ffffff",
+  "duz"
+ ],
+ "sanliurfaspor": [
+  "#0a7a3c",
+  "#ffd200",
+  "duz"
+ ],
+ "52-orduspor": [
+  "#7a1f2b",
+  "#2b6cb0",
+  "duz"
+ ],
+ "erzincanspor": [
+  "#d71920",
+  "#111111",
+  "duz"
+ ],
+ "1461-trabzon-fk": [
+  "#7a1f2b",
+  "#6cace4",
+  "duz"
+ ],
+ "eskisehirspor": [
+  "#d71920",
+  "#111111",
+  "cizgili"
+ ],
+ "karsiyaka": [
+  "#0a7a3c",
+  "#d71920",
+  "duz"
+ ],
+ "altay": [
+  "#111111",
+  "#ffffff",
+  "cizgili"
+ ],
+ "balikesirspor": [
+  "#d71920",
+  "#ffffff",
+  "duz"
+ ],
+ "zonguldakspor": [
+  "#1b2a5c",
+  "#d71920",
+  "duz"
+ ],
+ "yeni-malatyaspor": [
+  "#ffd200",
+  "#111111",
+  "duz"
+ ],
+ "adanaspor": [
+  "#f47b20",
+  "#ffffff",
+  "duz"
+ ],
+ "bucaspor-1928": [
+  "#ffd200",
+  "#1b2a5c",
+  "duz"
+ ],
+ "diyarbekirspor": [
+  "#0a7a3c",
+  "#d71920",
+  "duz"
+ ],
+ "12-bingolspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "1922-aksehirspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "1964-silifkespor": [
+  "#ff0000",
+  "#00008b",
+  "duz"
+ ],
+ "68-aksaray-belediyespor": [
+  "#000000",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-01-fk": [
+  "#ff6600",
+  "#ffffff",
+  "duz"
+ ],
+ "adana-adaletgucu": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "agri-1970": [
+  "#ffff00",
+  "#000000",
+  "duz"
+ ],
+ "alanya-1221": [
+  "#ff8c00",
+  "#0000ff",
+  "duz"
+ ],
+ "amasyaspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "ankara-demirspor": [
+  "#000080",
+  "#0000ff",
+  "duz"
+ ],
+ "ankaraspor": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "arnavutkoy-belediyesi": [
+  "#0000ff",
+  "#008000",
+  "duz"
+ ],
+ "ayvalikgucu-belediyespor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "bandirmaspor": [
+  "#800000",
+  "#ffffff",
+  "duz"
+ ],
+ "batman-petrolspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "beykoz-anadoluspor": [
+  "#f6ea41",
+  "#000000",
+  "duz"
+ ],
+ "beyoglu-yeni-carsi": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "bigaspor": [
+  "#000080",
+  "#ffffff",
+  "duz"
+ ],
+ "bitlis-1916": [
+  "#000000",
+  "#ffff00",
+  "duz"
+ ],
+ "bursa-yildirimspor": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "corluspor-1947": [
+  "#ff0000",
+  "#ffff00",
+  "duz"
+ ],
+ "duzcespor": [
+  "#ff0000",
+  "#000033",
+  "duz"
+ ],
+ "erbaaspor": [
+  "#056fd1",
+  "#ffffff",
+  "duz"
+ ],
+ "esenler-erokspor": [
+  "#0e833f",
+  "#ffff00",
+  "duz"
+ ],
+ "etimesgutspor": [
+  "#ffdd00",
+  "#002d72",
+  "duz"
+ ],
+ "fatsa-belediyespor": [
+  "#000080",
+  "#000000",
+  "duz"
+ ],
+ "fethiyespor": [
+  "#000080",
+  "#ffffff",
+  "duz"
+ ],
+ "galataspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "gaziemir-gog": [
+  "#ff0000",
+  "#ffff00",
+  "duz"
+ ],
+ "gebzespor": [
+  "#800080",
+  "#ffffff",
+  "duz"
+ ],
+ "gemlik-sumerbey": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "golcukspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "igdir-fk": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "inegol-kafkasspor": [
+  "#008000",
+  "#000000",
+  "duz"
+ ],
+ "inegolspor": [
+  "#990000",
+  "#ffffff",
+  "duz"
+ ],
+ "iskenderunspor": [
+  "#ff7f00",
+  "#0000ff",
+  "duz"
+ ],
+ "isparta-32-spor": [
+  "#008000",
+  "#ff69b4",
+  "duz"
+ ],
+ "istiklalspor": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "karabuk-idmanyurdu": [
+  "#ff0000",
+  "#0000ff",
+  "duz"
+ ],
+ "karakopru-belediyespor": [
+  "#e80000",
+  "#000000",
+  "duz"
+ ],
+ "karaman-fk": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "kepezspor": [
+  "#40e0d0",
+  "#ff0033",
+  "duz"
+ ],
+ "kirikkale-fk": [
+  "#000080",
+  "#ff0000",
+  "duz"
+ ],
+ "kirklarelispor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "kucukcekmece-sinopspor": [
+  "#f4c430",
+  "#000080",
+  "duz"
+ ],
+ "kutahyaspor": [
+  "#00ccff",
+  "#000080",
+  "duz"
+ ],
+ "mardin-1969-spor": [
+  "#ff2400",
+  "#00008b",
+  "duz"
+ ],
+ "menemen-fk": [
+  "#003663",
+  "#d7c129",
+  "duz"
+ ],
+ "muglaspor": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "mus-spor": [
+  "#fee21b",
+  "#ffffff",
+  "duz"
+ ],
+ "orduspor-1967": [
+  "#8f00ff",
+  "#ffffff",
+  "duz"
+ ],
+ "osmaniyespor": [
+  "#ffd700",
+  "#228b22",
+  "duz"
+ ],
+ "pazarspor": [
+  "#aad0ff",
+  "#ffffff",
+  "duz"
+ ],
+ "serikspor": [
+  "#0f9154",
+  "#ffffff",
+  "duz"
+ ],
+ "silivrispor": [
+  "#ff0000",
+  "#0000ff",
+  "duz"
+ ],
+ "soke-1970": [
+  "#ff0000",
+  "#000080",
+  "duz"
+ ],
+ "somaspor": [
+  "#000000",
+  "#ffffff",
+  "duz"
+ ],
+ "tokat-belediyespor": [
+  "#800000",
+  "#ffffff",
+  "duz"
+ ],
+ "usakspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "vanspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "yalova-fk-77": [
+  "#cfb53b",
+  "#ffffff",
+  "duz"
+ ],
+ "yeni-mersin-idmanyurdu": [
+  "#000080",
+  "#ff0000",
+  "duz"
+ ],
+ "yozgat-bozokspor": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "birmingham-city": [
+  "#0000fa",
+  "#fe5442",
+  "duz"
+ ],
+ "blackburn-rovers": [
+  "#0000fa",
+  "#1a1a1a",
+  "duz"
+ ],
+ "bolton-wanderers": [
+  "#ffffff",
+  "#1a1a1a",
+  "duz"
+ ],
+ "bristol-city": [
+  "#f42727",
+  "#ffffff",
+  "duz"
+ ],
+ "burnley": [
+  "#6c1d45",
+  "#00ffff",
+  "duz"
+ ],
+ "cardiff-city": [
+  "#0000fa",
+  "#c6d4db",
+  "duz"
+ ],
+ "charlton-athletic": [
+  "#c8142f",
+  "#020202",
+  "duz"
+ ],
+ "derby-county": [
+  "#ffffff",
+  "#abebc5",
+  "duz"
+ ],
+ "lincoln-city": [
+  "#c8142f",
+  "#c6d4db",
+  "duz"
+ ],
+ "middlesbrough": [
+  "#f42727",
+  "#87cced",
+  "duz"
+ ],
+ "millwall": [
+  "#091453",
+  "#007066",
+  "duz"
+ ],
+ "norwich-city": [
+  "#ffff00",
+  "#1d428a",
+  "duz"
+ ],
+ "portsmouth": [
+  "#0000fa",
+  "#1a1a1a",
+  "duz"
+ ],
+ "preston-north-end": [
+  "#ffffff",
+  "#87cced",
+  "duz"
+ ],
+ "queens-park-rangers": [
+  "#0000d4",
+  "#1a1a1a",
+  "duz"
+ ],
+ "sheffield-united": [
+  "#f42727",
+  "#1d428a",
+  "duz"
+ ],
+ "southampton": [
+  "#ed1a3b",
+  "#f1ee13",
+  "duz"
+ ],
+ "stoke-city": [
+  "#f42727",
+  "#1a1a1a",
+  "duz"
+ ],
+ "swansea-city": [
+  "#ffffff",
+  "#1d428a",
+  "duz"
+ ],
+ "watford": [
+  "#ffff00",
+  "#1d428a",
+  "duz"
+ ],
+ "west-bromwich-albion": [
+  "#091453",
+  "#ffff00",
+  "duz"
+ ],
+ "west-ham-united": [
+  "#7c2c3b",
+  "#f1e7e0",
+  "duz"
+ ],
+ "wrexham": [
+  "#c8142f",
+  "#ffffff",
+  "duz"
+ ],
+ "wolves": [
+  "#fdb913",
+  "#32a8dd",
+  "duz"
+ ],
+ "albacete": [
+  "#bc0814",
+  "#c60000",
+  "duz"
+ ],
+ "almeria": [
+  "#c8142f",
+  "#1a1a1a",
+  "duz"
+ ],
+ "burgos": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "cd-sabadell": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "cadiz": [
+  "#ffff00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "cordoba": [
+  "#288a00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "eibar": [
+  "#c00000",
+  "#000099",
+  "duz"
+ ],
+ "eldense": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-andorra": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "girona": [
+  "#c60000",
+  "#004996",
+  "duz"
+ ],
+ "granada": [
+  "#c8142f",
+  "#3366cc",
+  "duz"
+ ],
+ "las-palmas": [
+  "#ffff00",
+  "#3366cc",
+  "duz"
+ ],
+ "leganes": [
+  "#6cace4",
+  "#32cd32",
+  "duz"
+ ],
+ "mallorca": [
+  "#c8142f",
+  "#ccff00",
+  "duz"
+ ],
+ "rc-celta-fortuna": [
+  "#6cace4",
+  "#004996",
+  "duz"
+ ],
+ "real-oviedo": [
+  "#e23627",
+  "#ffd200",
+  "duz"
+ ],
+ "real-sociedad-ii": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "real-valladolid": [
+  "#7a2d9d",
+  "#ffffff",
+  "duz"
+ ],
+ "sporting-gijon": [
+  "#c8142f",
+  "#1a1a1a",
+  "duz"
+ ],
+ "tenerife": [
+  "#008bc4",
+  "#1a1a1a",
+  "duz"
+ ],
+ "benevento": [
+  "#c60000",
+  "#ffff00",
+  "duz"
+ ],
+ "cesena": [
+  "#1a1a1a",
+  "#000099",
+  "duz"
+ ],
+ "cremonese": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "empoli": [
+  "#005bdd",
+  "#ffffff",
+  "duz"
+ ],
+ "hellas-verona": [
+  "#00239c",
+  "#ffffff",
+  "duz"
+ ],
+ "padova": [
+  "#aa0001",
+  "#1a1a1a",
+  "duz"
+ ],
+ "palermo": [
+  "#f9bed4",
+  "#fafafc",
+  "duz"
+ ],
+ "sampdoria": [
+  "#2234a4",
+  "#ffffff",
+  "duz"
+ ],
+ "sudtirol": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "virtus-entella": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-heidenheim": [
+  "#da0308",
+  "#003399",
+  "duz"
+ ],
+ "fc-magdeburg": [
+  "#0068b2",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-nurnberg": [
+  "#9f0000",
+  "#1a1a1a",
+  "duz"
+ ],
+ "arminia-bielefeld": [
+  "#00599f",
+  "#2c2d37",
+  "duz"
+ ],
+ "dynamo-dresden": [
+  "#f2a71d",
+  "#962807",
+  "duz"
+ ],
+ "energie-cottbus": [
+  "#cc0000",
+  "#ffff00",
+  "duz"
+ ],
+ "hannover": [
+  "#179d33",
+  "#1a1a1a",
+  "duz"
+ ],
+ "hertha-berlin": [
+  "#0000dd",
+  "#091453",
+  "duz"
+ ],
+ "holstein-kiel": [
+  "#0754ba",
+  "#f9fbfc",
+  "duz"
+ ],
+ "kaiserslautern": [
+  "#8c273d",
+  "#1a1a1a",
+  "duz"
+ ],
+ "sv-darmstadt": [
+  "#003399",
+  "#fafafc",
+  "duz"
+ ],
+ "spvgg-greuther-furth": [
+  "#288a00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "st-pauli": [
+  "#442e23",
+  "#ffffff",
+  "duz"
+ ],
+ "tsv-eintracht-braunschweig": [
+  "#ffde16",
+  "#1a1a1a",
+  "duz"
+ ],
+ "vfl-bochum": [
+  "#000055",
+  "#aac4f2",
+  "duz"
+ ],
+ "vfl-wolfsburg": [
+  "#81f733",
+  "#1a1a1a",
+  "duz"
+ ],
+ "as-nancy-lorraine": [
+  "#ef2f24",
+  "#0000bf",
+  "duz"
+ ],
+ "annecy": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "clermont-foot": [
+  "#8c3140",
+  "#ffffff",
+  "duz"
+ ],
+ "dijon-fco": [
+  "#ef2f24",
+  "#ffffff",
+  "duz"
+ ],
+ "dunkerque": [
+  "#005a9c",
+  "#000000",
+  "duz"
+ ],
+ "grenoble": [
+  "#005da3",
+  "#000000",
+  "duz"
+ ],
+ "guingamp": [
+  "#ef2f24",
+  "#1a1a1a",
+  "duz"
+ ],
+ "metz": [
+  "#8c3140",
+  "#e6c168",
+  "duz"
+ ],
+ "montpellier": [
+  "#011f68",
+  "#ffffff",
+  "duz"
+ ],
+ "nantes": [
+  "#ffff00",
+  "#011f68",
+  "duz"
+ ],
+ "pau": [
+  "#0070b1",
+  "#f3cf56",
+  "duz"
+ ],
+ "red-star-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "sochaux": [
+  "#ffff00",
+  "#000040",
+  "duz"
+ ],
+ "stade-de-reims": [
+  "#ef2f24",
+  "#0000bf",
+  "duz"
+ ],
+ "saint-etienne": [
+  "#51cc5f",
+  "#ffffff",
+  "duz"
  ]
 }

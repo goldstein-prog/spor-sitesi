@@ -1,0 +1,28 @@
+Brice Maubleu|1|G|36|France|13|0|0|0
+Esteban Salles|30|G|32|France|0|0|0|0
+Georges Grimaud|40|G|20|France||||
+Maxime Adam|16|G|||0|0|0|0
+Gaëtan Paquiez|29|D|32|France|13|1|0|0
+Anthony Briancon|23|D|31|France|10|1|1|2
+Akim Abdallah|97|D|29|Comoros Islands|9|3|0|0
+Axel Bamba|88|D|27|Ivory Coast|11|0|0|0
+Mathys Tourraine|39|D|25|Morocco|10|4|0|1
+Souleymane Basse|8|D|23|Senegal|7|4|0|0
+Rony Mimb Baheng|22|D|21|Cameroon|5|5|0|0
+Axel Dodote|4|D|19|France|7|1|0|0
+Lucas Rakotozafy||D||||||
+Cheikh Fall|6|M|22|Senegal|13|2|3|0
+Jessy Benet|21|M|31|France|12|0|1|3
+Quentin Daubin|25|M|31|France|0|0|0|0
+Lorenzo Rajot|5|M|29|France|13|4|2|3
+Brahimi Bilal|10|M|26|France|6|4|1|0
+Tom Pouilly|2|M|23|France|10|0|0|0
+Kylian Gasnier|90|M|24|France|1|0|0|0
+Luan Gadegbeku|27|M|19|France|6|5|0|0
+Alexis Lefebvre|11|F|23|France|6|4|0|0
+Hacène Benali|7|F|27|Algeria|12|1|3|0
+Jeremy Sebas|18|F|23|Martinique|8|6|1|2
+Tom Saettel|19|F|21|France|8|5|0|0
+Royce Openda|14|F|24|Gabon|1|1|0|0
+Abdoulaye Mbaye|56|F||Senegal|4|3|1|0
+Babacar Leye|9|F|||13|4|4|1

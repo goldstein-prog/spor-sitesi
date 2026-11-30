@@ -1,0 +1,30 @@
+Rubén Yáñez|1|G|33|Spain|15|0|0|0
+Egoitz Arana|13|G|24|Spain|0|0|0|0
+Pablo García|3|D|26|Spain|12|8|1|1
+Alex Diego|34|D|18|Spain||||
+Pablo Vázquez|15|D|32|Spain|8|0|0|0
+Jorge|23|D|30|Spain|8|0|0|0
+Emanuel Gularte|4|D|29|Uruguay|5|1|0|0
+Guillermo Rosas|2|D|26|Spain|15|0|3|1
+Diego Sanchez|5|D|23|Spain|5|4|0|1
+Andrés Cuenca|44|D|19|Spain|14|0|0|2
+Aimar Duñabeitia|24|D|23|Spain|11|1|2|0
+Iker Martínez|26|D|22|Spain|4|4|0|0
+Mamadou Loum|21|M|29|Senegal|11|11|0|0
+Àlex Corredera|14|M|30|Spain|14|0|1|2
+Hugo Guillamón|22|M|26|Spain|6|3|0|0
+César Gelabert|10|M|26|Spain|10|0|1|0
+Konrad De La Fuente|11|M|25|USA|5|2|0|0
+Gaspar Campos|7|M|26|Spain|10|2|0|1
+Ignacio Martín|6|M|24|Spain|9|4|0|0
+Manu Rodríguez|8|M|21|Spain|7|0|0|0
+Christian Ferreres|35|M|22|Spain|1|1|0|0
+Bruno Rubio|36|M|19|Spain|6|6|0|0
+Mata|34|M|19|Spain|7|5|0|1
+Juan Otero|19|F|31|Colombia|11|1|1|1
+Nikita Iosifov|20|F|25|Russia|10|1|1|2
+Antonio Casas|17|F|26|Spain|5|3|3|0
+Andrés Ferrari|9|F|23|Uruguay|3|2|0|0
+Alejo Sarco|16|F|20|Argentina|12|7|3|0
+Enol Prendes|27|F|22|Spain|8|3|0|0
+Miguel Conde|28|F|20|Spain|5|3|0|0

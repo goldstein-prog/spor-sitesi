@@ -1,0 +1,34 @@
+Günay Güvenc|19|G|35|Türkiye|0|0|0|0
+Ugurcan Çakir|1|G|30|Türkiye|11|0|0|0
+Jankat Yilmaz|24|G|22|Türkiye|1|0|0|0
+Enes Büyük|70|G|20|Türkiye||||
+Arda Yilmaz|60|G|18|Türkiye||||
+Kaan Ayhan|23|D|32|Türkiye|2|1|0|0
+Abdülkerim Bardakçi|42|D|32|Türkiye|10|1|2|0
+Davinson Sánchez|6|D|30|Colombia|11|0|1|1
+Ismail Jakobs|4|D|27|Senegal|10|2|0|1
+Wilfried Singo|90|D|25|Ivory Coast|6|4|0|1
+Eren Elmali|17|D|26|Türkiye|12|7|0|0
+Kazimcan Karatas|88|D|23|Türkiye|4|4|0|0
+El Chadaille Bitshiabu|3|D|21|France|1|1|0|0
+Arda Ünyay|91|D|19|Türkiye|0|0|0|0
+Ilkay Gündogan|20|M|36|Germany|4|4|0|0
+Mario Lemina|99|M|33|Gabon|9|3|1|0
+Lucas Torreira|34|M|30|Uruguay|11|0|2|3
+Gabriel Sara|8|M|27|Brazil|12|2|2|6
+Lesley Ugochukwu|18|M|22|France|6|6|0|0
+Eyüp Aydin|5|M|22|Türkiye||||
+Alexey Batrakov|83|M|21|Russia|10|3|2|3
+Furkan Koçak||M|18|Türkiye||||
+Renato Nhaga|74|M|19|Guinea-Bissau|4|4|0|0
+Eyüp Karasu||M|19|Türkiye||||
+Leroy Sané|10|F|30|Germany|12|8|0|0
+Roland Sallai|7|F|29|Hungary|10|0|1|1
+Victor Osimhen|45|F|27|Nigeria|8|1|9|3
+Rafael Leão|27|F|27|Portugal|8|3|2|0
+Yunus Akgün|11|F|26|Türkiye|12|1|3|0
+Baris Alper Yilmaz|53|F|26|Türkiye|11|2|2|1
+Deniz Gül|21|F|22|Türkiye|8|4|0|0
+Berat Lus|76|F|19|||||
+Can Güner|29|F|18|Argentina||||
+Ada Yüzgec||F|17|Türkiye||||

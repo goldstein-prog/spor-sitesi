@@ -1,0 +1,31 @@
+David Gil|1|G|32|Spain|6|0|0|0
+Jokin Ezkieta|13|G|30|Spain|9|0|0|0
+Rubén Domínguez|26|G|21|Spain|0|0|0|0
+Javier Castro|4|M|26|Spain|12|0|1|0
+Giorgi Gocholeishvili|12|D|25|Georgia|6|1|0|0
+Kenan Toubibou|15|D|21|France|0|0|0|0
+Cristian Gutiérrez|22|D|25|Spain|7|5|0|0
+Bojan Kovacevic|14|D|22|Serbia|10|4|0|0
+Beñat De Jesús|2|D|24|Spain|5|3|0|0
+Juan Díaz|27|D|20|Spain|10|3|0|0
+Sergio Arribas|3|D|23|Spain|10|1|0|0
+Manuel Fernández|6|D|25|Spain|7|0|0|0
+Noah Ukwuije|31|D|18|France|6|1|0|0
+César Díaz Camacho|30|D||||||
+Manuel Rivera Domínguez|33|D|||4|0|0|0
+Roberto Rosado Márquez|32|D|||1|1|0|0
+Javi Ontiveros|10|M|29|Spain|7|5|0|0
+Jandro Orellana|18|M|26|Spain|7|1|0|0
+Marc-Oliver Doué|5|M|26|France|8|1|0|0
+Aimen Moueffek|17|M|25|Morocco|5|2|1|1
+Damián Rodríguez|23|M|23|Spain|12|4|0|0
+Dilan Zárate|28|M|19|Spain|12|2|0|1
+Ibon Sánchez|24|M|22|Spain|14|3|2|2
+Iuri Tabatadze|7|F|26|Georgia||||
+Urko Izeta|19|F|27|Spain|14|6|3|0
+Gonzalo Petit|25|F|20|Uruguay|2|2|0|0
+Antonio Cordero|16|F|20|Spain|15|2|6|4
+Borja Vázquez|20|F|21|Spain|15|8|3|1
+Vladyslav Kopotun|21|F|23|Ukraine|12|6|2|1
+García Pascual|9|F|24|Spain|9|3|0|1
+Efe Ugiagbe|8|F|22|Nigeria|4|4|0|0

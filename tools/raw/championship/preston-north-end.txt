@@ -1,0 +1,31 @@
+Lee Nicholls|21|G|34|England|3|0|0|0
+Daniel Iversen|1|G|29|Denmark|14|0|0|0
+Andrew Hughes|16|D|34|Wales|13|1|2|0
+Liam Lindsay|6|D|31|Scotland|9|1|1|0
+Andrija Vukcevic|3|D|30|Montenegro|15|4|0|2
+Jordan Storey|14|D|29|England|13|1|0|0
+Lewis Gibson|19|D|26|England|6|2|0|0
+Pol Valentín|2|D|29|Spain|3|2|0|0
+Harrison Clarke|4|D|25|England|8|0|0|0
+Caleb Wiley|12|D|21|USA|5|3|1|0
+Odeluga Offiah|24|D|24|England|15|3|0|0
+Thierry Small|11|D|22|England|12|8|1|0
+Ed Nolan|32|D|19|England|3|3|0|0
+Isaac Irwin|35|D||England|0|0|0|0
+Nathan Snowball|33|D|||0|0|0|0
+Brad Potts|44|M|32|England|6|4|0|0
+Greg Docherty|5|M|30|Scotland|3|2|0|0
+Jordan Thompson|15|M|29|Northern Ireland|16|1|2|1
+Alistair McCann|8|M|26|Northern Ireland|2|0|0|0
+Leo Leroy|27|M|26|France|14|2|1|1
+Liam Gibbs|20|M|23|England|5|3|0|0
+Alfie Devine|7|M|22|England|16|1|2|2
+Andy Moran|23|M|23|Republic of Ireland|8|4|1|1
+Stanley Mills|17|M|23|England|13|3|0|2
+Theo Carrol|20|M|19|England||||
+Cathal O'Sullivan|39|M|19|||||
+Callum Lang|10|F|28|England|17|4|4|0
+Delano Burgzorg|37|F|28|Suriname|15|7|0|2
+Jusef Erabi|9|F|23|Sweden|13|9|1|0
+Johnny Kenny|38|F|23||8|1|2|0
+George Gryba|30|F||England|1|1|0|0

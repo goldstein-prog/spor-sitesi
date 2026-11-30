@@ -1,0 +1,30 @@
+Onur Can Özdemir|1|G|24|Türkiye|10|0|0||1627846
+Fatih Gülmez|93|G|32|Türkiye|3|0|0||855696
+Mehmet Kalkan|75|G|21|Türkiye|0|0|0||2024000
+Kaan Yüksel|6|D|29|Türkiye|12|0|1||1066300
+Oğulcan Başol|41|D|21|Türkiye|12|0|0||1884517
+Furkan Uludaş|88|D|23|Türkiye|10|7|0||1566411
+Yiğithan Güveli|3|D|28|Türkiye|9|1|0||979773
+Hamit Kulya|11|D|28|Türkiye|8|0|1||1313089
+Bedirhan Altunbaş|26|D|27|Türkiye|7|1|0||1374658
+Mazlum Demir|35|D|35|Türkiye|4|0|0||877034
+Emirhan Parmaksız|24|D|21|Türkiye|1|1|0||1918450
+Enes Eriş|22|D|19|Türkiye|0|0|0||2074970
+Mustafa Tıknaz|15|D|18|Türkiye|0|0|0||2059658
+Bahadır Yıldırım|77|M|24|Türkiye|12|3|0||1655926
+Kerem Nurhan|21|M|18|Türkiye|11|4|0||1936915
+Muhammed Mustafa Özbay|25|M|22|Türkiye|11|2|0||1626898
+Enver Cenk Şahin|10|M|32|Türkiye|10|2|3||944496
+Mustafa Acar|8|M|25|Türkiye|9|3|0||1577205
+Alperen Karaca|17|M|22|Türkiye|4|3|0||1922433
+Hasip Korkmazyürek|66|M|23|Türkiye|4|2|0||2444437
+Fatih Aktay|51|F|29|Türkiye|11|2|5||1033243
+Vedat Bora|70|F|31|Türkiye|11|1|0||1153697
+Keni Var Uzun|9|F|27|Türkiye|11|7|3||2552340
+İlke Tankul|98|F|28|Türkiye|7|3|1||1329872
+Metehan Tiryaki|45|F|18|Türkiye|5|5|0||2075087
+Muhammed Mert Dursun|80|F|21|Türkiye|5|4|2||1741846
+Eray Akar|23|F|23|Türkiye|5|3|1||2033929
+Devrim Taşkaya|7|F|29|Türkiye|5|4|1||1331387
+Nurettin Çakır|20|F|31|Türkiye|4|0|1||973823
+Mustafa Uslu|19|F|19|Türkiye|0|0|0||2102394

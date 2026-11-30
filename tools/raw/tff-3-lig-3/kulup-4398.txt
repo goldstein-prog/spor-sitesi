@@ -1,0 +1,24 @@
+Mertcan Dağlı|16|G|25|Türkiye|11|0|0||1654744
+Kerem Yandal|1|G|20|Türkiye|1|0|0||1886979
+Ensar Bilir|54|D|24|Türkiye|12|3|0||1536082
+Halil Duman|4|D|25|Türkiye|12|0|0||1553717
+Mehmet Eksik|2|D|31|Türkiye|11|0|0||935828
+Hüseyincan Kırıkcı|74|D|22|Türkiye|8|5|0||1978344
+Kemal Çetinkaya|22|D|21|Türkiye|4|0|0||1740517
+Caner Kaban|6|D|20|Türkiye|3|3|0||1871157
+Güney Gençel|5|M|25|Türkiye|12|1|0||1513822
+Çağrı Yağız Yasak|7|M|27|Türkiye|12|4|3||1056702
+İlkay İşler|19|M|25|Türkiye|12|7|3||1581732
+Mikail Koçak|66|M|33|Türkiye|11|1|0||1449745
+Mehmet Tosun|8|M|34|Türkiye|11|6|3||897782
+Fatih Yiğit Şanlitürk|11|M|23|Türkiye|10|3|2||1540684
+Seyit Ali Kahya|17|M|24|Türkiye|9|8|0||1540116
+Utkan Gökçen|77|M|25|Türkiye|8|0|0||1734117
+Hakan Eren Atabey|3|M|20|Türkiye|0|0|0||1998397
+Burak Efe Arslan|18|M|21|Türkiye|0|0|0||1737333
+Berkay Ekici|23|F|31|Türkiye|12|8|5||1177092
+Artun Akçakın|9|F|33|Türkiye|11|0|5||652987
+Osman Şahin|10|F|28|Türkiye|10|0|2||1425529
+Ali Kılıç|99|F|22|Türkiye|7|7|2||1969647
+Batuhan Özgan|38|F|19|Türkiye|3|2|1||2111549
+Berke Özçelik|79|F|19|Türkiye|0|0|0||2182821

@@ -1,0 +1,22 @@
+Bartu Dinç|31|G|23|Türkiye|13|0|0||1678887
+Ali Ali|1|G|21|Türkiye|0|0|0||2058413
+Görkem Mehmet Tugan|25|G|23|Türkiye|0|0|0||1716807
+Ahmet Batuhan Akyüz|2|D|27|Türkiye|13|0|0||1398829
+Adnan Demir|3|D|25|Türkiye|11|1|1||1699749
+Ufuk Özcan|8|D|31|Türkiye|11|2|3||1048578
+Melih Turğut|7|D|22|Türkiye|11|7|0||1760300
+Halil Cengiz|26|D|20|Türkiye|9|4|0||1905045
+Furkan Kozhan|5|D|24|Türkiye|8|2|0||1561948
+Zekican Keleşoğlu|6|D|18|Türkiye|4|4|0||2328303
+Sarp Yavrucu|28|D|21|Türkiye|0|0|0||1748654
+Mustafa Emirhan Özyaşar|27|M|25|Türkiye|13|1|2||1636268
+Yavuz Selim Taşer|41|M|25|Türkiye|13|2|0||1530672
+Bekir Mustafa Meral|55|M|26|Türkiye|12|0|0||1344070
+Hüseyin Erkan|34|M|26|Türkiye|11|9|0||1457990
+Burak Gürler|29|M|25|Türkiye|9|2|1||1540234
+Abdülkadir Çelik|17|M|20|Türkiye|4|4|0||1887448
+Hamit Kurt|61|F|29|Türkiye|13|0|0||1155605
+Yağız Haydar Doğan|99|F|21|Türkiye|13|5|1||1826248
+Atakan Akbulut|71|F|25|Türkiye|13|1|10||1550604
+Taha Berk Aksu|77|F|24|Türkiye|7|6|0||2879189
+Çınar Fırat|22|F|19|Türkiye|1|0|0||2088709

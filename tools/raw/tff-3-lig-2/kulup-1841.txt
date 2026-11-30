@@ -1,0 +1,26 @@
+Erten Ersu|13|G|32|Türkiye|9|0|0||893585
+Yakup Akbaba|1|G|17|Türkiye|4|1|0||2131191
+Yunus Emre Tekoğul|54|G|21|Türkiye|2|1|0||1740645
+Burak Karapınar|3|D|27|Türkiye|12|0|0||1122872
+Ergün Nazlı|6|D|25|Türkiye|12|2|0||1674212
+Turan Ali Demirci|12|D|24|Türkiye|12|0|0||1800969
+Fatih Kılıç|7|D|20|Türkiye|10|2|0||1872648
+Atakan Gündüz|14|D|25|Türkiye|9|1|0||1565954
+Muhammed Emin Özkul|5|D|19|Türkiye|8|3|0||1941110
+Kutay Yalçın|22|D|18|Türkiye|1|0|0||2031949
+Ender Aygören|17|M|26|Türkiye|13|0|0||1448994
+Tolga Cevher|9|M|25|Türkiye|13|1|6||1879612
+Barışcan Işık Altunbaş|19|M|25|Türkiye|11|1|0||1542586
+Emir Can Gencel|10|M|25|Türkiye|10|1|0||2685622
+Abdurrahman Bayram|61|M|21|Türkiye|10|2|2||1912882
+Hüseyin Solaklı|24|M|25|Türkiye|6|3|0||1523374
+Furkan Yazıcı|20|M|20|Türkiye|5|5|0||1920483
+Muhammed Agit Doğan|11|M|20|Türkiye|4|4|0||1991114
+Özkan Kuray|21|M|20|Türkiye|2|1|0||1961437
+Semih Nazım Küçük|88|M|19|Türkiye|1|1|0||2155050
+Bahadır Mehmet Gündoğdu|30|F|24|Türkiye|13|0|4||2884437
+Oğuzhan Kolak|4|F|29|Türkiye|6|5|0||1030112
+Oğuzhan Aydın|55|F|20|Türkiye|6|3|0||2879172
+Mehmet Eren Dağbaşı|90|F|19|Türkiye|3|3|0||1948806
+Can Toksoy|97|F|20|Türkiye|2|2|0||1905027
+Yağız Yılmaz|58|F|17|Türkiye|0|0|0||2131186

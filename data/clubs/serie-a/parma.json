@@ -7,38 +7,12 @@
  "updated": "2026-11-28",
  "players": [
   {
-   "name": "Gabriele Casentini",
-   "num": null,
-   "pos": "KL",
-   "age": 19,
-   "nat": "İtalya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
    "name": "Simone Ghidotti",
    "num": 22,
    "pos": "KL",
    "age": 26,
    "nat": "İtalya",
    "apps": 0,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Giovanni Daffara",
-   "num": 30,
-   "pos": "KL",
-   "age": 21,
-   "nat": "İtalya",
-   "apps": 4,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -59,6 +33,32 @@
    "class": 5
   },
   {
+   "name": "Giovanni Daffara",
+   "num": 30,
+   "pos": "KL",
+   "age": 21,
+   "nat": "İtalya",
+   "apps": 4,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "Gabriele Casentini",
+   "num": null,
+   "pos": "KL",
+   "age": 19,
+   "nat": "İtalya",
+   "apps": null,
+   "sub": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
    "name": "Alessandro Mazzocchi",
    "num": 75,
    "pos": "KL",
@@ -72,43 +72,17 @@
    "class": 4.5
   },
   {
-   "name": "Abdoulaye Ndiaye",
-   "num": 3,
-   "pos": "DF",
-   "age": 24,
-   "nat": "Senegal",
-   "apps": 3,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Lautaro Valenti",
-   "num": 5,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Arjantin",
-   "apps": 1,
-   "sub": 1,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Ousmane Diallo",
-   "num": 7,
+   "name": "Diego Carlos",
+   "num": 34,
    "pos": "DF",
    "age": 33,
-   "nat": "Fransa",
-   "apps": 2,
-   "sub": 2,
+   "nat": "Brezilya",
+   "apps": 6,
+   "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5.0
+   "class": 5
   },
   {
    "name": "Emanuele Valeri",
@@ -137,17 +111,30 @@
    "class": 5
   },
   {
-   "name": "Sascha Britschgi",
-   "num": 27,
+   "name": "Lautaro Valenti",
+   "num": 5,
    "pos": "DF",
-   "age": 20,
-   "nat": "İsviçre",
-   "apps": 10,
-   "sub": 3,
+   "age": 27,
+   "nat": "Arjantin",
+   "apps": 1,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 6
+   "class": 5
+  },
+  {
+   "name": "Abdoulaye Ndiaye",
+   "num": 3,
+   "pos": "DF",
+   "age": 24,
+   "nat": "Senegal",
+   "apps": 3,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
   },
   {
    "name": "Franco Carboni",
@@ -156,19 +143,6 @@
    "age": 23,
    "nat": "Arjantin",
    "apps": 3,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
-  },
-  {
-   "name": "Diego Carlos",
-   "num": 34,
-   "pos": "DF",
-   "age": 33,
-   "nat": "Brezilya",
-   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -189,17 +163,17 @@
    "class": 6
   },
   {
-   "name": "Djibril Diallo",
-   "num": 70,
+   "name": "Sascha Britschgi",
+   "num": 27,
    "pos": "DF",
-   "age": 17,
-   "nat": "İtalya",
-   "apps": 1,
-   "sub": 1,
+   "age": 20,
+   "nat": "İsviçre",
+   "apps": 10,
+   "sub": 3,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 6
   },
   {
    "name": "Dominik Drobnič",
@@ -208,6 +182,19 @@
    "age": 19,
    "nat": "Slovenya",
    "apps": 6,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
+   "name": "Djibril Diallo",
+   "num": 70,
+   "pos": "DF",
+   "age": 17,
+   "nat": "İtalya",
+   "apps": 1,
    "sub": 1,
    "goals": 0,
    "assists": 0,
@@ -228,19 +215,6 @@
    "class": 5
   },
   {
-   "name": "Benjamin Cremaschi",
-   "num": 8,
-   "pos": "OS",
-   "age": 21,
-   "nat": "ABD",
-   "apps": 3,
-   "sub": 2,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6
-  },
-  {
    "name": "Adrián Bernabé",
    "num": 10,
    "pos": "OS",
@@ -254,6 +228,19 @@
    "class": 6.5
   },
   {
+   "name": "Hans Nicolussi Caviglia",
+   "num": 41,
+   "pos": "OS",
+   "age": 26,
+   "nat": "İtalya",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 5
+  },
+  {
    "name": "Mandela Keita",
    "num": 16,
    "pos": "OS",
@@ -263,6 +250,19 @@
    "sub": 0,
    "goals": 0,
    "assists": 0,
+   "minutes": null,
+   "class": 6
+  },
+  {
+   "name": "Giovanni Fabbian",
+   "num": 80,
+   "pos": "OS",
+   "age": 23,
+   "nat": "İtalya",
+   "apps": 10,
+   "sub": 4,
+   "goals": 1,
+   "assists": 2,
    "minutes": null,
    "class": 6
   },
@@ -280,17 +280,17 @@
    "class": 6
   },
   {
-   "name": "Hans Nicolussi Caviglia",
-   "num": 41,
+   "name": "Benjamin Cremaschi",
+   "num": 8,
    "pos": "OS",
-   "age": 26,
-   "nat": "İtalya",
-   "apps": 2,
+   "age": 21,
+   "nat": "ABD",
+   "apps": 3,
    "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5
+   "class": 6
   },
   {
    "name": "Abdou-Salam Konaté",
@@ -306,30 +306,17 @@
    "class": 4.5
   },
   {
-   "name": "Giovanni Fabbian",
-   "num": 80,
-   "pos": "OS",
-   "age": 23,
-   "nat": "İtalya",
-   "apps": 10,
-   "sub": 4,
-   "goals": 1,
-   "assists": 2,
-   "minutes": null,
-   "class": 6
-  },
-  {
-   "name": "José Romero",
-   "num": 9,
-   "pos": "FV",
-   "age": 23,
-   "nat": "Arjantin",
-   "apps": 9,
-   "sub": 3,
-   "goals": 2,
+   "name": "Ousmane Diallo",
+   "num": 7,
+   "pos": "DF",
+   "age": 33,
+   "nat": "Fransa",
+   "apps": 2,
+   "sub": 2,
+   "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 5
+   "class": 5.0
   },
   {
    "name": "Pontus Almqvist",
@@ -354,6 +341,19 @@
    "sub": 1,
    "goals": 0,
    "assists": 1,
+   "minutes": null,
+   "class": 5
+  },
+  {
+   "name": "José Romero",
+   "num": 9,
+   "pos": "FV",
+   "age": 23,
+   "nat": "Arjantin",
+   "apps": 9,
+   "sub": 3,
+   "goals": 2,
+   "assists": 0,
    "minutes": null,
    "class": 5
   },

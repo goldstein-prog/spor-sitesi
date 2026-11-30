@@ -1,0 +1,108 @@
+{
+ "updated": "2026-11-30",
+ "week": 13,
+ "rows": [
+  {
+   "team": "52 Orduspor FK",
+   "o": 13,
+   "av": 15,
+   "p": 30
+  },
+  {
+   "team": "Erzincanspor",
+   "o": 13,
+   "av": 10,
+   "p": 27
+  },
+  {
+   "team": "Sakaryaspor",
+   "o": 13,
+   "av": 11,
+   "p": 26
+  },
+  {
+   "team": "Beyoğlu Yeni Çarşı",
+   "o": 13,
+   "av": 15,
+   "p": 24
+  },
+  {
+   "team": "Ankara Demirspor",
+   "o": 13,
+   "av": 15,
+   "p": 23
+  },
+  {
+   "team": "Kahramanmaraş İstiklalspor",
+   "o": 13,
+   "av": 7,
+   "p": 23
+  },
+  {
+   "team": "Kütahyaspor",
+   "o": 14,
+   "av": -2,
+   "p": 22
+  },
+  {
+   "team": "Adana 01 FK",
+   "o": 13,
+   "av": 6,
+   "p": 21
+  },
+  {
+   "team": "1461 Trabzon FK",
+   "o": 13,
+   "av": 3,
+   "p": 21
+  },
+  {
+   "team": "Karacabey Belediyespor",
+   "o": 13,
+   "av": -6,
+   "p": 19
+  },
+  {
+   "team": "12 Bingölspor",
+   "o": 14,
+   "av": -6,
+   "p": 16
+  },
+  {
+   "team": "Fethiyespor",
+   "o": 13,
+   "av": -9,
+   "p": 14
+  },
+  {
+   "team": "Kırklarelispor",
+   "o": 13,
+   "av": -4,
+   "p": 13
+  },
+  {
+   "team": "MKE Ankaragücü",
+   "o": 13,
+   "av": 1,
+   "p": 11
+  },
+  {
+   "team": "Serikspor",
+   "o": 14,
+   "av": -13,
+   "p": 7
+  },
+  {
+   "team": "İnegölspor",
+   "o": 13,
+   "av": -12,
+   "p": 5
+  },
+  {
+   "team": "İskenderunspor",
+   "o": 13,
+   "av": -31,
+   "p": -1
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+Alexander Nübel|1|G|30|Germany|12|0|0|0
+Dogan Alemdar|80|G|24|Türkiye|0|0|0|0
+Emir Yasar|96|G|20|Türkiye||||
+Amir Murillo|62|D|30|Panama|11|1|1|2
+Emir Han Topcu|53|D|26|Türkiye|9|1|1|0
+Tiago Djaló|35|D|26|Portugal|7|2|0|0
+Ridvan Yilmaz|33|D|25|Türkiye|11|0|1|1
+Emmanuel Agbadou|12|D|29|Ivory Coast|12|1|0|1
+Umit Akdag|50|D|23|Romania|1|1|0|0
+Kassoum Ouattara|11|D|22|France|6|5|0|0
+Yasin Ozcan|58|D|20|Türkiye|1|1|0|0
+Taylan Bulut|22|D|20|Germany|5|3|0|0
+Mustafa Yortaç|63|D|18|||||
+Wilfred Ndidi|4|M|29|Nigeria|11|6|0|1
+Milot Rashica|7|M|30|Kosovo|3|3|0|0
+Salih Özcan|6|M|28|Türkiye|12|0|0|0
+Orkun Kökçü|10|M|25|Türkiye|8|0|2|2
+Kartal Kayra Yilmaz|8|M|26|Türkiye|4|4|0|0
+Junior Olaitan|15|M|24|Benin|11|2|1|2
+Fabio Miretti|21|M|23|Italy|5|3|0|0
+Ozan Sevim|66|M||||||
+Leandro Trossard|19|F|31|Belgium|11|0|3|4
+Václav Cerný|18|F|29|Czechia|11|2|3|1
+Dusan Vlahovic|28|F|26|Serbia|10|1|11|0
+Oh Hyeon-Gyu|9|F|25|South Korea|10|8|1|1
+Ernest Poku|17|F|22|Netherlands|6|4|1|1
+Semih Kiliçsoy|90|F|21|Türkiye|2|1|0|0
+Mustafa Hekimoglu|23|F|19|Türkiye||||
+Ilhan Fakili|29|F|20|France|10|8|1|1
+Ahmet Bircan|70|F|19|Türkiye||||

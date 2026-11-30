@@ -1,0 +1,25 @@
+Ahmet Pekgöz|1|G|32|Türkiye|9|0|0||1306577
+Hüseyin Koç|99|G|28|Türkiye|4|0|0||1317230
+Batuhan Ekinci|17|D|25|Türkiye|11|1|0||1555412
+Barış Zeren|6|D|27|Türkiye|11|5|0||1121490
+Mahsun Çapkan|10|D|27|Türkiye|11|1|2||1135685
+Ali Eren İyican|33|D|27|Türkiye|10|1|0||1131592
+Ömer Faruk Aydemir|23|D|26|Türkiye|8|1|0||1566215
+Muhammet Beşir|97|D|29|Türkiye|8|0|7||1154817
+Alpay Koldaş|35|D|29|Türkiye|7|0|1||1026749
+Muharrem Doğan|3|D|34|Türkiye|6|2|0||732873
+Recai Efe Kaygusuz|61|D|20|Türkiye|2|2|0||1993367
+Anıl Hekimoğulları|98|D|18|Türkiye|0|0|0||2110117
+Recep Yemişci|77|M|27|Türkiye|13|0|0||1349471
+Yılmaz Ceylan|13|M|26|Türkiye|13|2|0||1586388
+Ali Han Tunçer|7|M|31|Türkiye|13|4|5||1121600
+Oğuzhan Yıldırım|5|M|31|Türkiye|12|0|1||1046741
+Volkan Uluğ|14|M|26|Türkiye|11|3|0||1572792
+Adnan Karahisar|9|M|20|Türkiye|11|10|2||1874993
+Furkan Özyapı|8|M|27|Türkiye|7|2|1||1481345
+Sinan Baki Usluer|68|M|20|Türkiye|4|4|0||2182838
+Buğra Çağlıyan|27|M|22|Türkiye|3|3|0||1629802
+Yusuf Kaplan|19|F|26|Türkiye|12|3|2||1477475
+Esat Yiğit Alkurt|91|F|19|Türkiye|8|7|0||1964267
+Efe Geçim|50|F|22|Türkiye|0|0|0||1845110
+Asım Efe Işık|2|F|19|Türkiye|0|0|0||1984896

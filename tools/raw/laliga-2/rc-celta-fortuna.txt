@@ -1,0 +1,32 @@
+Coke Carrillo|1|G|24|Spain|15|0|0|0
+Caio Albado Barone|13|G|20|Brazil|0|0|0|0
+Marcos González|25|G|20|Spain|0|0|0|0
+Joel Lopez Salguero|18|D|24|Spain|14|3|0|1
+Jan Oliveras|14|D|22|Spain|9|5|0|0
+Alexis Olmedo|21|D|20|Spain|4|1|0|0
+Seyni Ndiaye|4|D|21|Senegal|6|3|0|0
+Pablo Meixús|6|D|23|Spain|13|5|0|0
+Anxo Rodríguez|20|D|19|Spain|10|1|0|1
+Anthony Michel Khayat||D||||||
+Frank Germain Jonathan Miller|23|D|||15|4|0|2
+Pablo Gavián Alonso|2|D|||10|3|0|1
+Enrique Ribes|3|D|||14|1|0|1
+Mateo Sobral|29|D|||8|3|0|0
+Raúl Chirveches Sánchez|31|D|||2|0|0|0
+Hugo López|32|M|19|Spain|0|0|0|0
+Stefan Bajcetic|22|M|22|Spain|5|4|0|0
+Hugo Cuenca|17|M|21|Paraguay|9|6|0|1
+Adrià Capdevila|16|M|22|Spain|14|0|1|0
+Aldrine Kibet|15|M|20|Kenya|12|5|3|2
+Óscar Marcos|10|M|20|Spain|14|2|3|1
+Andrés Antañón|8|M|19|Spain|5|1|1|0
+Hugo Burcio|5|M|20|Spain|4|1|0|0
+Noah Rodríguez Guallar|27|M|||2|2|0|0
+David Sueiro Muiños|33|M|||3|3|0|0
+Pablo Rodríguez Dominguez|34|M|||0|0|0|0
+Alvaro Marin|9|F|23|Spain|15|2|8|1
+Vladimir Silva|28|F|17|Portugal|8|6|0|0
+Ángel Arcos|11|F|20|Spain|15|2|1|0
+Bernard Sarppong Somuah|7|F|||6|4|2|0
+Jorge Pérez-Lafuente Rey|26|F|||3|3|0|0
+Angel Davila Outerelo|19|F|||5|5|0|0

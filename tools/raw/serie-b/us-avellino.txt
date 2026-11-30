@@ -1,0 +1,28 @@
+Antony Iannarilli|1|G|35|Italy|0|0|0|0
+Jacopo Sassi|22|G|23|Italy|0|0|0|0
+Tomasso Martinelli|50|G|20|Italy|13|0|0|0
+Manuele Margiotta|51|G|||0|0|0|0
+Marco Sala|3|D|27|Italy|5|4|0|0
+Armando Izzo|4|D|34|Italy|13|1|1|1
+Tommaso Cancellotti|29|D|34|Italy|7|3|0|0
+Lorenco Simic|44|D|30|Croatia|3|0|0|0
+Michael Venturi|23|D|27|Italy|11|2|0|0
+Patrick Enrici|56|D|25|Italy|12|0|0|0
+Filippo Missori|2|D|22|Italy|11|1|0|0
+Brando Moruzzi|27|D|22|Italy|13|1|2|2
+Alessandro Di Bitonto|5|D|||1|0|0|0
+Dimitris Sounas|24|M|32|Greece|12|10|0|1
+Luca Palmiero|6|M|30|Italy|9|2|0|0
+Martin Palumbo|20|M|24|Norway|13|2|1|5
+Emanuele Adamo|30|M|28|Italy|2|2|1|0
+Giacomo Faticanti|16|M|22|Italy|5|4|0|0
+Michele Besaggio|39|M|24|Italy|13|1|3|1
+Luca Di Maggio|8|M|21|Italy|10|4|1|0
+Thomas Berenbruch|18|M|21|Italy|1|1|0|0
+Tommaso Biasci|14|F|32|Italy|11|8|0|0
+Andrea Favilli|99|F|29|Italy|8|5|0|3
+Luca Pandolfi|7|F|28|Italy|8|6|1|0
+Walid Cheddira|9|F|28|Morocco|11|4|5|0
+Daniel Fila|11|F|24|Czechia|1|0|0|0
+Raffaele Russo|10|F|27|Italy|13|2|6|2
+Sebastiano Di Paolo|77|F|20|Italy|2|2|0|0

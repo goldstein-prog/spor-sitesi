@@ -1,0 +1,36 @@
+Amir Saipi|1|G|26|Kosovo|0|0|0|0
+Romain Matthys|13|G|28|Belgium|14|0|0|0
+Sergi Torner|35|G|22|Spain|0|0|0|0
+Federico Ceccherini|11|D|34|Italy|1|0|0|0
+Alberto|5|D|34|Spain|13|0|0|1
+Fabrizio Brignani|3|D|28|Italy||||
+Juanjo|2|D|32|Spain|10|1|0|1
+Jeremy Mellot|22|D|32|France|13|1|0|0
+Agustín Sienra|4|D|27|Argentina|13|0|3|1
+Martín Conde|20|D|23|Spain|1|1|0|0
+Ilias Kostis|15|D|23|Greece|4|3|0|0
+Lucas Alcázar|12|D|24|Spain|9|6|0|0
+Iago Parente|28|D|20|Spain|0|0|0|0
+Michal Willmann|30|D|22|Poland|1|1|0|0
+Antonio Gala|27|M|22|Italy|10|9|0|0
+Francisco Castillo|17|M|29|Spain|6|3|1|1
+Axel Pérez|32|M|24|Uruguay|0|0|0|0
+Iñigo Córdoba|14|M|29|Spain|13|3|0|1
+Diego Hernández Barriuso|8|M|31|Spain|14|0|1|0
+Jari Vlak|25|M|28|Netherlands|7|7|0|0
+Israel Suero|10|M|32|Spain|10|2|6|2
+Álvaro Martín|21|M|25|Spain|13|3|1|1
+Matías Orozco|6|M|18|Colombia|8|1|1|4
+Óscar Albiol Giner|31|M|||0|0|0|0
+José Nadal Sanchis|36|M||||||
+Manuel Juan Portela|38|M||||||
+Jaime Pérez|34|F|22|Spain||||
+Raúl Sánchez|7|F|29|Spain|8|5|0|0
+Adam Jakobsen|16|F|27|Denmark|11|1|4|1
+David|24|F|23|Angola|2|2|0|0
+Varo|23|F|27|Spain|10|9|2|1
+Pablo Santiago|18|F|26|Spain|13|2|3|2
+Hamza Bellari|19|F|23|Morocco|3|3|0|0
+Ousmane Camara|9|F|25|Guinea|9|0|4|1
+Miguelon|33|F|20|Spain|0|0|0|0
+Rodrigo Rêgo|26|F|21|Portugal|6|5|0|0

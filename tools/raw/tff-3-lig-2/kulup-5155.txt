@@ -1,0 +1,29 @@
+Mert Can Salık|66|G|25|Türkiye|13|0|0||1638377
+Mustafa Tuna|31|G|20|Türkiye|0|0|0||2155094
+Mert Topuz|1|G|25|Türkiye|0|0|0||1608588
+Çağan Kayra Erciyas|2|D|23|Türkiye|13|3|0||1828171
+Ercan Çifci|5|D|26|Türkiye|13|1|1||1470387
+Tahsin Hacımustafaoğlu|10|D|29|Türkiye|11|1|0||1016014
+Yasin Öztekin|7|D|39|Türkiye|7|0|2||1384873
+Doğan Can Otman|4|D|36|Türkiye|7|4|0||697875
+Nizamettin Çalışkan|6|D|39|Türkiye|7|3|0||980936
+Tahir Kaan Özdoğan|3|D|21|Türkiye|4|1|0||1837150
+Kerem Zıroğlu|40|D|18|Türkiye|0|0|0||2176295
+Halil Ertürk|22|M|22|Türkiye|13|0|1||2148446
+Berkcan Aytaç|27|M|25|Türkiye|13|0|0||1569815
+Efecan Barlık|9|M|23|Türkiye|12|4|0||1566092
+Muhammed Arif Akbaş|12|M|25|Türkiye|10|0|0||2294708
+Eray Gürcan|20|M|22|Türkiye|9|4|1||2120902
+Yakup Anıl Karadağ|23|M|24|Türkiye|7|3|2||1529311
+Efecan Akyıldız|77|M|20|Türkiye|6|5|0||2251406
+Miralay Bekir Bakır|17|M|19|Türkiye|1|1|0||2275269
+Ekin Arda Atmaca|36|M|19|Türkiye|0|0|0||1993221
+Eymen Karademir|44|M|17|Türkiye|0|0|0||2258718
+Fatih Karadirek|61|F|21|Türkiye|12|2|1||1782827
+İzzet Topatar|52|F|25|Türkiye|9|6|0||1577335
+Yusufhan Çalık|70|F|23|Türkiye|8|0|1||1578512
+Anıl Arıcıoğlu|99|F|26|Türkiye|8|5|1||1355482
+Ömer Yiğit Kirişkuzu|19|F|20|Türkiye|5|4|0||1996832
+Denizhan Akçay|75|F|19|Türkiye|0|0|0||1975100
+Davut Yusuf Özçelik|53|F|19|Türkiye|0|0|0||2074517
+Hakan Gençay|60|F|18|Türkiye|0|0|0||2105424

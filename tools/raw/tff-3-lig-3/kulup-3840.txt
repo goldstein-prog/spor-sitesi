@@ -1,0 +1,23 @@
+Mücahit Çıra|1|G|24|Türkiye|10|0|0||1557314
+Eren Kaya|96|G|22|Türkiye|4|0|0||1812549
+Ahmet Çolak|33|G|25|Türkiye|0|0|0||1554839
+Alper Uludağ|25|D|35|Türkiye|14|0|0||1063448
+Yusuf Efe Saydam|19|D|21|Türkiye|13|12|1||1812251
+Gürkan Başkan|5|D|24|Türkiye|12|0|2||1571238
+Muhammed Fatih Kunat|64|D|25|Türkiye|12|0|2||1556284
+Ali Akkuş|15|D|27|Türkiye|12|0|4||1445018
+Mert Denizli|35|D|22|Türkiye|12|6|0||1750720
+Vural Altan|12|D|22|Türkiye|11|4|0||1774296
+Ayaz Arslan|21|D|20|Türkiye|2|0|0||1877878
+Tuğkan Kamışoğlu|20|M|28|Türkiye|14|7|0||990559
+Mert Çayir|17|M|23|Türkiye|14|3|5||1565199
+Enes İslam İlkin|7|M|26|Türkiye|14|5|3||1429185
+Okan Toprak|72|M|31|Türkiye|13|0|3||1137960
+Sitenliy Okavuçi|13|M|36|Türkiye|13|10|3||2687566
+Enes Bağdemir|24|M|23|Türkiye|4|1|0||1631023
+Efe Kemal Güler|37|M|19|Türkiye|2|2|0||2150838
+Ali Kabahasanoğlu|3|M|21|Türkiye|0|0|0||1805394
+Halil Yılmaz|28|F|33|Türkiye|14|3|3||1266815
+Muhammet Arslantaş|9|F|25|Türkiye|14|3|6||1529953
+Ömer Faruk Gümüş|88|F|23|Türkiye|13|7|1||1576820
+Mehmet Emin Öztürk|58|F|21|Türkiye|3|3|0||1847327

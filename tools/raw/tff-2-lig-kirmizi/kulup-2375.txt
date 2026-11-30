@@ -1,0 +1,24 @@
+Türker Dırdıroğlu|1|G|30|Türkiye|10|0|0||1136360
+Melih Ataş|35|G|24|Türkiye|2|0|0||1577648
+Furkan Can Kolcu|83|G|21|Türkiye|0|0|0||1782814
+İshak Çakmak|5|D|34|Türkiye|12|1|1||648630
+Emir Tintiş|3|D|22|Türkiye|11|3|0||1753100
+Ömer Faruk Çalışkan|8|D|26|Türkiye|11|2|0||1360937
+Yasin Cemal Kaya|11|D|26|Türkiye|9|6|0||2935139
+Muzaffer Can Değirmenci|7|D|25|Türkiye|7|4|1||2935129
+Metehan Yilmaz|6|D|26|Türkiye|7|5|1||1443003
+Serhat Polat|17|D|25|Türkiye|7|2|1||2935138
+Naim Saruhan Dönmez|34|M|20|Türkiye|12|1|2||2005198
+Ahmet Eren|61|M|29|Türkiye|12|5|0||1149237
+Hamza Özdemir|28|M|25|Türkiye|10|0|1||1561268
+Yusuf Şahin Örnek|23|M|24|Türkiye|10|2|0||2174551
+Enes Karakuş|9|M|25|Türkiye|8|3|4||1548409
+Mehmet Zahit Çınar|22|M|29|Türkiye|8|1|0||1341071
+Eren Tokat|52|M|33|Türkiye|8|2|0||909332
+Celal Bozkurt|10|M|28|Türkiye|8|1|4||2935091
+Rahmi Can Mutlu|30|M|20|Türkiye|5|5|0||1946713
+Süleyman Samet Yılmaz|94|F|20|Türkiye|9|4|0||1860785
+Alperen Kuyubaşı|4|F|26|Türkiye|8|6|0||1454094
+Sami Satılmış|80|F|22|Türkiye|8|1|0||1624920
+Yasir Kuduban|99|F|20|Türkiye|7|3|4||1911188
+Yiğit Kemal Turan|97|F|20|Türkiye|1|1|0||1895187

@@ -7,12 +7,12 @@
  "updated": "2026-11-28",
  "players": [
   {
-   "name": "Devis Vásquez",
-   "num": 32,
+   "name": "Pierluigi Gollini",
+   "num": 95,
    "pos": "KL",
-   "age": 28,
-   "nat": "Kolombiya",
-   "apps": 1,
+   "age": 31,
+   "nat": "İtalya",
+   "apps": 5,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -20,25 +20,12 @@
    "class": 5
   },
   {
-   "name": "Giorgio De Marzi",
-   "num": 70,
+   "name": "Devis Vásquez",
+   "num": 32,
    "pos": "KL",
-   "age": 19,
-   "nat": "ABD",
-   "apps": 0,
-   "sub": 0,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Pierluigi Gollini",
-   "num": 95,
-   "pos": "KL",
-   "age": 31,
-   "nat": "İtalya",
-   "apps": 5,
+   "age": 28,
+   "nat": "Kolombiya",
+   "apps": 1,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -59,43 +46,17 @@
    "class": 7.5
   },
   {
-   "name": "Devyne Rensch",
-   "num": 2,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Hollanda",
-   "apps": 7,
-   "sub": 5,
-   "goals": 0,
-   "assists": 0,
+   "name": "Giorgio De Marzi",
+   "num": 70,
+   "pos": "KL",
+   "age": 19,
+   "nat": "ABD",
+   "apps": 0,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
    "minutes": null,
-   "class": 6
-  },
-  {
-   "name": "Konstantinos Koulierakis",
-   "num": 3,
-   "pos": "DF",
-   "age": 22,
-   "nat": "Yunanistan",
-   "apps": 7,
-   "sub": 5,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 6.5
-  },
-  {
-   "name": "Evan Ndicka",
-   "num": 5,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Fildişi Sahili",
-   "apps": 10,
-   "sub": 2,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 7
+   "class": 4.5
   },
   {
    "name": "Nahuel Molina",
@@ -105,6 +66,19 @@
    "nat": "Arjantin",
    "apps": 10,
    "sub": 3,
+   "goals": 0,
+   "assists": 2,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Gianluca Mancini",
+   "num": 23,
+   "pos": "DF",
+   "age": 30,
+   "nat": "İtalya",
+   "apps": 10,
+   "sub": 1,
    "goals": 0,
    "assists": 2,
    "minutes": null,
@@ -124,17 +98,17 @@
    "class": 6
   },
   {
-   "name": "Gianluca Mancini",
-   "num": 23,
+   "name": "Evan Ndicka",
+   "num": 5,
    "pos": "DF",
-   "age": 30,
-   "nat": "İtalya",
+   "age": 27,
+   "nat": "Fildişi Sahili",
    "apps": 10,
-   "sub": 1,
-   "goals": 0,
-   "assists": 2,
+   "sub": 2,
+   "goals": 1,
+   "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 7
   },
   {
    "name": "Leonardo Balerdi",
@@ -150,6 +124,19 @@
    "class": 6.5
   },
   {
+   "name": "Devyne Rensch",
+   "num": 2,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Hollanda",
+   "apps": 7,
+   "sub": 5,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6
+  },
+  {
    "name": "Wesley",
    "num": 43,
    "pos": "DF",
@@ -161,6 +148,32 @@
    "assists": 5,
    "minutes": null,
    "class": 7.5
+  },
+  {
+   "name": "Konstantinos Koulierakis",
+   "num": 3,
+   "pos": "DF",
+   "age": 23,
+   "nat": "Yunanistan",
+   "apps": 7,
+   "sub": 5,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.5
+  },
+  {
+   "name": "Daniele Ghilardi",
+   "num": 87,
+   "pos": "DF",
+   "age": 23,
+   "nat": "İtalya",
+   "apps": 8,
+   "sub": 6,
+   "goals": 1,
+   "assists": 1,
+   "minutes": null,
+   "class": 6.5
   },
   {
    "name": "Emanuele Lulli",
@@ -176,17 +189,17 @@
    "class": 6
   },
   {
-   "name": "Daniele Ghilardi",
-   "num": 87,
-   "pos": "DF",
-   "age": 23,
-   "nat": "İtalya",
+   "name": "Marten de Roon",
+   "num": 15,
+   "pos": "OS",
+   "age": 35,
+   "nat": "Hollanda",
    "apps": 8,
-   "sub": 6,
-   "goals": 1,
-   "assists": 1,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
-   "class": 6.5
+   "class": 5.5
   },
   {
    "name": "Bryan Cristante",
@@ -213,19 +226,6 @@
    "assists": 0,
    "minutes": null,
    "class": 6.5
-  },
-  {
-   "name": "Marten de Roon",
-   "num": 15,
-   "pos": "OS",
-   "age": 35,
-   "nat": "Hollanda",
-   "apps": 8,
-   "sub": 3,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5.5
   },
   {
    "name": "Manu Koné",
@@ -267,6 +267,19 @@
    "class": 7.5
   },
   {
+   "name": "Paulo Dybala",
+   "num": 21,
+   "pos": "FV",
+   "age": 33,
+   "nat": "Arjantin",
+   "apps": 7,
+   "sub": 0,
+   "goals": 0,
+   "assists": 4,
+   "minutes": null,
+   "class": 7
+  },
+  {
    "name": "Santiago Castro",
    "num": 9,
    "pos": "FV",
@@ -306,17 +319,17 @@
    "class": 7.5
   },
   {
-   "name": "Paulo Dybala",
-   "num": 21,
+   "name": "Mandjou Camara",
+   "num": 78,
    "pos": "FV",
-   "age": 33,
-   "nat": "Arjantin",
-   "apps": 7,
+   "age": 21,
+   "nat": "Gine",
+   "apps": 0,
    "sub": 0,
    "goals": 0,
-   "assists": 4,
+   "assists": 0,
    "minutes": null,
-   "class": 7
+   "class": 5
   },
   {
    "name": "Antonio Arena",
@@ -330,19 +343,6 @@
    "assists": 0,
    "minutes": null,
    "class": 4.5
-  },
-  {
-   "name": "Mandjou Camara",
-   "num": 78,
-   "pos": "FV",
-   "age": 21,
-   "nat": "Gine",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 5
   }
  ]
 }

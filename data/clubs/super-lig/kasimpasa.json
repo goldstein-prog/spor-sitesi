@@ -4,7 +4,7 @@
  "city": "İstanbul",
  "stadium": "Recep Tayyip Erdoğan Stadyumu",
  "source": "ESPN kadro istatistikleri (Süper Lig); gol krallığı listeleriyle karşılaştırıldı",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "players": [
   {
    "name": "Andreas Gianniotis",
@@ -38,8 +38,8 @@
    "pos": "KL",
    "age": 19,
    "nat": "Türkiye",
-   "apps": 0,
-   "sub": 0,
+   "apps": null,
+   "sub": null,
    "goals": null,
    "assists": null,
    "minutes": null,
@@ -59,13 +59,13 @@
    "class": 3.5
   },
   {
-   "name": "Kamil Ahmet Corekci",
+   "name": "Kamil Ahmet Çörekçi",
    "num": 22,
    "pos": "DF",
    "age": 34,
    "nat": "Türkiye",
-   "apps": 0,
-   "sub": 0,
+   "apps": null,
+   "sub": null,
    "goals": null,
    "assists": null,
    "minutes": null,
@@ -319,7 +319,7 @@
    "class": 6
   },
   {
-   "name": "Sinan Alkas",
+   "name": "Sinan Alkaş",
    "num": 23,
    "pos": "FV",
    "age": 20,

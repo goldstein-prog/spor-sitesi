@@ -1,0 +1,24 @@
+Orhan Kurşun|31|G|24|Türkiye|11|0|0||1726882
+Onur Behiç Özalgan|1|G|32|Türkiye|1|0|0||977199
+İbrahim Has|22|D|29|Türkiye|12|0|2||1125332
+Kerem Kaya|12|D|33|Türkiye|11|0|0||987444
+Reşo Akın|28|D|30|Türkiye|8|1|0||1195670
+Oğuz Çolak|4|D|22|Türkiye|7|0|0||1808743
+Yusuf Avcılar|90|D|27|Türkiye|7|2|0||1344796
+Doğanay Kılıç|8|D|30|Türkiye|7|0|0||1055138
+Enes Çalışkan|6|D|18|Türkiye|5|5|0||2105686
+Ali Kerim Yıldız|9|D|18|Türkiye|4|4|0||2059121
+Bedirhan Çetin|3|D|21|Türkiye|1|0|0||1762871
+Ahmet Kayhan|5|D|20|Türkiye|0|0|0||2006168
+Bora Yılmaz|18|M|26|Türkiye|11|4|1||1629396
+Furkan Kütük|97|M|23|Türkiye|11|6|1||1576849
+Sabrican Vural|19|M|25|Türkiye|11|11|0||1596139
+Berke Özgün|24|M|24|Türkiye|11|0|3||1671694
+Ahmet Ertuğrul Öztürk|23|M|23|Türkiye|10|4|0||1616563
+Niyazi Batuhan Salman|7|M|32|Türkiye|9|6|0||1066427
+Abdul Kadir Dursun|77|M|22|Türkiye|7|2|0||1717396
+Arda Bilmez|20|M|20|Türkiye|2|2|0||1916985
+Atakan Dama|79|F|22|Türkiye|12|0|1||1666630
+Tayyip Mevlüt Kaya|94|F|27|Türkiye|12|1|3||1444888
+Arda Yumurtacı|17|F|21|Türkiye|12|3|3||1907832
+Baran Engül|10|F|23|Türkiye|6|5|1||1926507

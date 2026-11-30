@@ -1,0 +1,24 @@
+Mahmut Eren Güler|19|G|22|Türkiye|13|0|0||1710710
+Durmuş Ayhan|44|G|20|Türkiye|0|0|0||1990534
+Can Ediz Yıldız|8|D|19|Türkiye|13|1|0||1927818
+Hüseyin İkiz|9|D|22|Türkiye|12|2|1||1886438
+Arda Deniz Yavaş|6|D|21|Türkiye|11|0|1||1750074
+Mustafa Yıldırım|2|D|20|Türkiye|9|4|0||2141071
+Ahmet Kerem Karaaslan|4|D|20|Türkiye|8|1|0||1848301
+Anıl Şahin|13|D|33|Türkiye|8|2|0||950722
+Arda Hacısalihoğlu|7|D|20|Türkiye|6|1|0||1906521
+Muhammet Can Uludağ|17|D|18|Türkiye|6|3|0||2099135
+Emre Öztürk|3|D|34|Türkiye|0|0|0||806933
+Mehmet Efe Şahin|11|M|20|Türkiye|11|4|0||1849476
+Rohat Çapa|25|M|18|Türkiye|11|6|0||2384633
+Cerem Talha Dinçer|10|M|30|Türkiye|10|0|5||1027066
+Kerem Çapan|18|M|20|Türkiye|10|6|0||1869504
+Mert Gürhan|88|M|19|Türkiye|3|3|0||2087506
+Kerem Bakacak|58|M|18|Türkiye|3|2|0||2051244
+Cebrail Koç|80|F|19|Türkiye|12|4|0||2008104
+Taha Dönmez|35|F|25|Türkiye|11|1|0||1533504
+Berkan Burak Turan|61|F|28|Türkiye|8|0|0||1153979
+Baran Erdoğan|77|F|21|Türkiye|7|2|0||2092542
+Semih Mert Korkmaz|21|F|19|Türkiye|7|4|0||2157794
+Eren Can Cömert|99|F|20|Türkiye|5|5|1||1847145
+Göktuğ Demirtürk|52|F|19|Türkiye|1|1|0||2087504

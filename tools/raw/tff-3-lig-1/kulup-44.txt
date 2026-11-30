@@ -1,0 +1,25 @@
+Onur Yıldırım|23|G|20|Türkiye|13|0|0||2104010
+Onur Alp Sarman|1|G|21|Türkiye|0|0|0||1759685
+Özkan Zileli|5|D|29|Türkiye|12|0|0||1133336
+Baran Işık|8|D|28|Türkiye|12|1|1||1413679
+Efe Baran Kara|61|D|19|Türkiye|9|1|0||1986336
+Bayram Enes An|4|D|24|Türkiye|8|1|0||1580240
+Atakan Aksoy|2|D|22|Türkiye|6|3|0||1721026
+Miraç Yaman Karakaş|16|D|19|Türkiye|0|0|0||2129120
+İlker Terzi|12|D|20|Türkiye|0|0|0||1842040
+Fatih Mankır|27|M|24|Türkiye|13|1|0||1608312
+Said Can Açıkalın|22|M|31|Türkiye|12|2|1||976511
+Salih Emin Sebetci|30|M|22|Türkiye|12|2|0||1659657
+İbrahim Aksu|20|M|24|Türkiye|10|7|0||1593670
+Mustafa Karaman|10|M|22|Türkiye|7|5|0||1640376
+Abdussamet Yılmaz|15|M|22|Türkiye|6|6|0||1952694
+Emirhan Türkmen|14|M|25|Türkiye|5|5|0||1510533
+Umut Aydın|9|F|29|Türkiye|13|1|9||1342708
+Hafız Görkem Vardar|7|F|25|Türkiye|11|3|1||1517051
+Mertcan Akkaya|21|F|24|Türkiye|10|6|0||1884081
+Efe Eriş|17|F|19|Türkiye|9|6|0||1965681
+Eray Pazar|99|F|28|Türkiye|9|7|0||1120445
+Bilal Musa Şentürk|11|F|22|Türkiye|9|0|3||1751810
+Yasin Atiş|19|F|20|Türkiye|3|3|0||2173499
+Yusuf Saitoğlu|70|F|23|Türkiye|1|0|0||1769466
+Muhammed İlham Mallayev|88|F|20|Türkiye|0|0|0||1898943

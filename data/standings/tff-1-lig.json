@@ -1,0 +1,126 @@
+{
+ "updated": "2026-11-30",
+ "week": 16,
+ "rows": [
+  {
+   "team": "Bursaspor",
+   "o": 16,
+   "av": 20,
+   "p": 36
+  },
+  {
+   "team": "Kayserispor",
+   "o": 16,
+   "av": 24,
+   "p": 34
+  },
+  {
+   "team": "Batman Petrolspor",
+   "o": 16,
+   "av": 8,
+   "p": 30
+  },
+  {
+   "team": "Iğdır FK",
+   "o": 16,
+   "av": 5,
+   "p": 29
+  },
+  {
+   "team": "Bodrum FK",
+   "o": 16,
+   "av": 10,
+   "p": 27
+  },
+  {
+   "team": "Keçiörengücü",
+   "o": 16,
+   "av": 9,
+   "p": 27
+  },
+  {
+   "team": "Mardin 1969 Spor",
+   "o": 16,
+   "av": 2,
+   "p": 25
+  },
+  {
+   "team": "Esenler Erokspor",
+   "o": 16,
+   "av": 5,
+   "p": 24
+  },
+  {
+   "team": "Antalyaspor",
+   "o": 16,
+   "av": 1,
+   "p": 23
+  },
+  {
+   "team": "Muğlaspor",
+   "o": 16,
+   "av": -6,
+   "p": 21
+  },
+  {
+   "team": "Fatih Karagümrük",
+   "o": 16,
+   "av": 1,
+   "p": 20
+  },
+  {
+   "team": "Sarıyer",
+   "o": 16,
+   "av": -5,
+   "p": 20
+  },
+  {
+   "team": "Ümraniyespor",
+   "o": 15,
+   "av": 4,
+   "p": 19
+  },
+  {
+   "team": "Manisa FK",
+   "o": 16,
+   "av": -1,
+   "p": 17
+  },
+  {
+   "team": "Bandırmaspor",
+   "o": 16,
+   "av": -2,
+   "p": 17
+  },
+  {
+   "team": "Vanspor",
+   "o": 16,
+   "av": -7,
+   "p": 17
+  },
+  {
+   "team": "Pendikspor",
+   "o": 16,
+   "av": -9,
+   "p": 17
+  },
+  {
+   "team": "Sivasspor",
+   "o": 16,
+   "av": -12,
+   "p": 13
+  },
+  {
+   "team": "İstanbulspor",
+   "o": 16,
+   "av": -23,
+   "p": 8
+  },
+  {
+   "team": "Boluspor",
+   "o": 15,
+   "av": -24,
+   "p": 5
+  }
+ ]
+}
