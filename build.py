@@ -12,12 +12,14 @@ import hashlib, json, os, re, shutil, sys, unicodedata, html
 from datetime import date
 from valuation import value, fmt, POS_NAME
 import kits
+import match_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 C = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 BASE, URL, L, SN = C["base_path"].rstrip("/"), C["site_url"].rstrip("/"), C["lang"], C["site_name"]
 TODAY = date.today().isoformat()
+HAS_MATCHES = False
 e = html.escape
 sitemap = []
 TRMAP = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
@@ -52,7 +54,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
         f'<a href="{h}">{e(n)}</a>' if h else e(n) for n, h in [("Ana Sayfa", link()), *crumbs]) + "</div>"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1] + [
-        ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
+        *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
         ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -286,6 +288,12 @@ def build():
         sp = os.path.join(ROOT, "data/standings", lg["id"] + ".json")
         lg["standings"] = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else None
 
+    # maç sayfaları (fikstür, önizleme, kazanma ihtimali); lig sayfalarından önce, çünkü lig sayfası yaklaşan maçları gösterir
+    global HAS_MATCHES
+    os.makedirs(os.path.join(OUT, "api", "v1", "mac"), exist_ok=True)
+    fixtures, HAS_MATCHES = match_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
+                                                "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
+
     def standings_rows(lg, n=None):
         st, known = lg["standings"], {c["name"]: c for c in lg["clubs"]}
         z = lg.get("zones", {"cl": 2, "el": 5, "rel": 3})
@@ -367,6 +375,8 @@ def build():
 <div class="two"><section class="card"><h2>En değerli oyuncular</h2>{player_table(lg['players'][:15], compact=True)}</section>
 <section class="card"><h2>Kulüp değerleri</h2>{club_table(lg['clubs'], compact=True)}{stp}</section></div>
 <section class="card"><h2>En değerli genç yetenekler (21 yaş altı)</h2>{player_table(lyoung[:10])}</section>"""
+        if lg["id"] in fixtures:
+            body = body.replace('<div class="two">', f"<section class='card'><h2>Yaklaşan maçlar</h2>{fixtures[lg['id']]()}<a class='more' href='{link('maclar')}'>Tüm maçlar →</a></section><div class=\"two\">", 1)
         write(["lig", lg["id"]], f"{lg['name']} Oyuncu Piyasa Değerleri ve Kadro Değerleri {C['season']}",
               f"{lg['name']} en değerli oyuncular, kulüplerin kadro değerleri ve puan durumu.", body, [(lg["short"], None)])
 
@@ -496,6 +506,8 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>
 <li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55 katkı beklenir). En az 3 maç gerekir; veri yoksa ya da maç ve gol sayıları farklı turnuvaları kapsıyorsa nötr (1,00) kalır. Sınırlar: 0,80 - 1,60.</li>
 <li><b>Seviye (1-10):</b> Oyuncunun gerçek kalitesi: geçmiş kulüpleri, milli takım düzeyi, uluslararası itibar ve gelişim potansiyeli. 5, kendi liginin ortalama oyuncusudur; her +1 puan değeri yaklaşık 1,75 katına çıkarır. Bu puanı editörümüz belirler ve sakatlık, form ve haberlere göre günceller.</li></ul>
+<h2 id="mac">Maç kazanma ihtimali</h2>
+<p>Maç sayfalarındaki ihtimaller kendi modelimizle hesaplanır, bahis oranı kullanılmaz. Her takıma bir güç puanı verilir: <b>0,55 × ln(kadro değeri / lig ortalaması) + 0,45 × maç başı averaj</b>. İki takımın güç farkından beklenen goller bulunur (ev sahibi için ortalama 1,45, deplasman için 1,15 gol, güç farkına göre artar ya da azalır) ve ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti ihtimalleri Poisson dağılımıyla hesaplanır. Muhtemel 11, takımın son maçtaki ilk 11'idir; resmî 11 açıklanınca o kullanılır. Son 3 maçın en az 2'sinde ilk 11'de olup son maçın kadrosunda bulunmayan oyuncular ayrıca belirtilir.</p>
 <h2>Değerler ne zaman güncellenir?</h2>
 <p>Piyasa değerleri her gün değişmez. Tek maçlık bir form patlaması ya da düşüşü değeri yanıltıcı şekilde oynatmasın diye değerleri yılda iki kez, <b>transfer dönemleri açılmadan önceki gece</b> toplu olarak güncelliyoruz: yaz transfer dönemi öncesi (Haziran sonu) ve kış transfer dönemi öncesi (Aralık sonu). Kadrolar, maç, gol ve asist sayıları ile puan durumları ise düzenli olarak güncellenir; bir sonraki değer güncellemesinde bu veriler hesaba katılır. Sezon ortasında kadroya eklenen yeni bir oyuncu ilk değerini eklendiği gün alır.</p>
 <h2>Bu değerler ne değildir?</h2>

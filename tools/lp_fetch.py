@@ -122,7 +122,12 @@ def do_fetch():
     os.makedirs(RAW, exist_ok=True)
     mp = json.load(open(map_file(), encoding="utf-8"))
     unknown = set()
+    force = "--yeniden" in sys.argv  # varsayılan: bugün çekilmiş kulüpleri atla (kesintide kaldığı yerden devam)
+    today = datetime.date.today()
     for slug, t in mp.items():
+        rp = os.path.join(RAW, f"{slug}.txt")
+        if not force and os.path.exists(rp) and datetime.date.fromtimestamp(os.path.getmtime(rp)) == today:
+            continue
         sq = [p for p in get(f"team/squad?id={t['external_id']}&season={SEASON}")["players"] if not p.get("hideFromSquad")]
         with concurrent.futures.ThreadPoolExecutor(6) as ex:
             stats = list(ex.map(player_stats, sq))

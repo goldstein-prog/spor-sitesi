@@ -47,6 +47,9 @@ python3 tools/tff_fetch.py standings tff-1-lig  # puan durumu
 ## Günlük puan durumu (otomatik)
 GitHub Actions (`.github/workflows/gunluk-puan-durumu.yml`) her gece 01:07'de (Türkiye) `tools/update_standings.py` ile 18 ligin puan durumunu çeker, siteyi derler ve değişiklik varsa `main`'e gönderir. Elle çalıştırmak için: Actions sekmesi → Günlük puan durumu → Run workflow. Kadrolar otomatik güncellenmez: transfer dönemlerinde ve fesih/transfer gibi haberlerde elle güncellenir.
 
+## Maçlar
+`python3 tools/matches.py` (ESPN) 7 üst ligin son ve gelecek 8 günlük maçlarını, muhtemel/resmî 11'leri ve formu `data/matches/<lig>.json`'a yazar; `match_pages.py` maç sayfalarını, `match_model.py` kazanma ihtimalini (açık formül, bahis oranı kullanmaz) üretir. Günlük görev günde 3 kez çalıştırır.
+
 ## Veri API ve uygulama
 Site ve uygulama tek kaynaktan beslenir: derleme `docs/api/v1/` altında JSON da üretir, site ayrıca PWA (yüklenebilir, çevrimdışı). Ayrıntı: `API.md`.
 
