@@ -1,36 +1,36 @@
 {
- "updated": "2026-11-28",
- "week": 10,
+ "updated": "2026-11-30",
+ "week": 11,
  "rows": [
   {
    "team": "Borussia Dortmund",
-   "o": 10,
-   "av": 10,
+   "o": 11,
+   "av": 9,
    "p": 24
   },
   {
    "team": "Bayern Münih",
-   "o": 10,
+   "o": 11,
    "av": 20,
-   "p": 22
+   "p": 23
   },
   {
    "team": "SC Freiburg",
-   "o": 10,
+   "o": 11,
    "av": 11,
-   "p": 22
+   "p": 23
   },
   {
    "team": "RB Leipzig",
-   "o": 10,
+   "o": 11,
    "av": 18,
-   "p": 21
+   "p": 22
   },
   {
    "team": "Bayer Leverkusen",
-   "o": 10,
-   "av": 7,
-   "p": 19
+   "o": 11,
+   "av": 8,
+   "p": 22
   },
   {
    "team": "Werder Bremen",
@@ -40,68 +40,68 @@
   },
   {
    "team": "Eintracht Frankfurt",
-   "o": 10,
+   "o": 11,
    "av": -4,
+   "p": 16
+  },
+  {
+   "team": "FC Augsburg",
+   "o": 11,
+   "av": 6,
    "p": 15
   },
   {
    "team": "VfB Stuttgart",
-   "o": 10,
+   "o": 11,
+   "av": 0,
+   "p": 14
+  },
+  {
+   "team": "1. FC Köln",
+   "o": 11,
+   "av": 1,
+   "p": 13
+  },
+  {
+   "team": "SC Paderborn",
+   "o": 11,
    "av": 0,
    "p": 13
   },
   {
-   "team": "SV Elversberg",
-   "o": 10,
+   "team": "Mainz 05",
+   "o": 11,
    "av": -2,
    "p": 13
   },
   {
-   "team": "FC Augsburg",
-   "o": 10,
-   "av": 2,
-   "p": 12
-  },
-  {
-   "team": "Hoffenheim",
-   "o": 10,
-   "av": -2,
-   "p": 12
+   "team": "SV Elversberg",
+   "o": 11,
+   "av": -7,
+   "p": 13
   },
   {
    "team": "Hamburger SV",
-   "o": 10,
+   "o": 11,
    "av": -14,
+   "p": 13
+  },
+  {
+   "team": "Hoffenheim",
+   "o": 11,
+   "av": -6,
    "p": 12
   },
   {
-   "team": "Mainz 05",
-   "o": 10,
-   "av": -3,
-   "p": 10
-  },
-  {
-   "team": "1. FC Köln",
-   "o": 10,
-   "av": -4,
-   "p": 10
-  },
-  {
-   "team": "SC Paderborn",
-   "o": 10,
-   "av": -7,
-   "p": 10
-  },
-  {
    "team": "Schalke 04",
-   "o": 10,
-   "av": -6,
+   "o": 11,
+   "av": -13,
    "p": 7
   },
   {
    "team": "Union Berlin",
-   "o": 10,
-   "av": -18,
+   "o": 11,
+   "av": -19,
    "p": 7
   },
   {

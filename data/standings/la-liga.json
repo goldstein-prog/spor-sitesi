@@ -1,35 +1,41 @@
 {
- "updated": "2026-11-28",
- "week": 13,
+ "updated": "2026-11-30",
+ "week": 14,
  "rows": [
   {
    "team": "Barcelona",
-   "o": 13,
-   "av": 36,
-   "p": 36
-  },
-  {
-   "team": "Real Madrid",
-   "o": 13,
-   "av": 22,
-   "p": 33
+   "o": 14,
+   "av": 40,
+   "p": 39
   },
   {
    "team": "Atlético Madrid",
-   "o": 13,
-   "av": 16,
-   "p": 31
+   "o": 14,
+   "av": 17,
+   "p": 34
+  },
+  {
+   "team": "Real Madrid",
+   "o": 14,
+   "av": 21,
+   "p": 33
   },
   {
    "team": "Real Betis",
-   "o": 13,
-   "av": 5,
+   "o": 14,
+   "av": 4,
    "p": 27
   },
   {
-   "team": "Real Sociedad",
-   "o": 13,
+   "team": "Sevilla",
+   "o": 14,
    "av": 0,
+   "p": 22
+  },
+  {
+   "team": "Real Sociedad",
+   "o": 14,
+   "av": -2,
    "p": 22
   },
   {
@@ -39,28 +45,28 @@
    "p": 20
   },
   {
-   "team": "Sevilla",
+   "team": "Athletic Club",
    "o": 13,
-   "av": -2,
+   "av": 4,
    "p": 19
   },
   {
-   "team": "Athletic Club",
-   "o": 12,
-   "av": 3,
-   "p": 16
-  },
-  {
    "team": "Alavés",
-   "o": 13,
-   "av": 0,
-   "p": 16
+   "o": 14,
+   "av": 1,
+   "p": 19
   },
   {
    "team": "Villarreal",
-   "o": 13,
-   "av": 1,
-   "p": 15
+   "o": 14,
+   "av": 2,
+   "p": 18
+  },
+  {
+   "team": "Osasuna",
+   "o": 14,
+   "av": -10,
+   "p": 16
   },
   {
    "team": "Espanyol",
@@ -70,38 +76,32 @@
   },
   {
    "team": "Deportivo La Coruña",
-   "o": 13,
-   "av": -1,
+   "o": 14,
+   "av": -5,
    "p": 15
   },
   {
-   "team": "Osasuna",
+   "team": "Rayo Vallecano",
    "o": 13,
-   "av": -10,
+   "av": -6,
    "p": 15
   },
   {
    "team": "Celta Vigo",
-   "o": 13,
-   "av": -1,
+   "o": 14,
+   "av": -2,
+   "p": 13
+  },
+  {
+   "team": "Valencia",
+   "o": 14,
+   "av": -11,
    "p": 13
   },
   {
    "team": "Levante",
    "o": 14,
    "av": -7,
-   "p": 12
-  },
-  {
-   "team": "Rayo Vallecano",
-   "o": 12,
-   "av": -7,
-   "p": 12
-  },
-  {
-   "team": "Valencia",
-   "o": 13,
-   "av": -11,
    "p": 12
   },
   {
@@ -112,14 +112,14 @@
   },
   {
    "team": "Elche",
-   "o": 13,
-   "av": -6,
+   "o": 14,
+   "av": -7,
    "p": 11
   },
   {
    "team": "Málaga",
-   "o": 13,
-   "av": -15,
+   "o": 14,
+   "av": -16,
    "p": 5
   }
  ]

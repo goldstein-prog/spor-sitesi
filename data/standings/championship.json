@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "week": 18,
  "rows": [
   {
@@ -39,6 +39,12 @@
    "p": 31
   },
   {
+   "team": "Swansea City",
+   "o": 18,
+   "av": 6,
+   "p": 30
+  },
+  {
    "team": "Queens Park Rangers",
    "o": 18,
    "av": 7,
@@ -60,12 +66,6 @@
    "team": "Sheffield United",
    "o": 18,
    "av": 6,
-   "p": 27
-  },
-  {
-   "team": "Swansea City",
-   "o": 17,
-   "av": 3,
    "p": 27
   },
   {
@@ -105,15 +105,15 @@
    "p": 19
   },
   {
-   "team": "Cardiff City",
-   "o": 17,
-   "av": -5,
-   "p": 18
-  },
-  {
    "team": "Millwall",
    "o": 18,
    "av": -7,
+   "p": 18
+  },
+  {
+   "team": "Cardiff City",
+   "o": 18,
+   "av": -8,
    "p": 18
   },
   {

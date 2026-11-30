@@ -1,47 +1,65 @@
 {
- "updated": "2026-11-28",
- "week": 11,
+ "updated": "2026-11-30",
+ "week": 12,
  "rows": [
   {
    "team": "Arsenal",
-   "o": 11,
+   "o": 12,
    "av": 10,
-   "p": 28
-  },
-  {
-   "team": "Brighton",
-   "o": 11,
-   "av": 17,
-   "p": 22
+   "p": 29
   },
   {
    "team": "Manchester City",
-   "o": 11,
+   "o": 12,
    "av": 8,
+   "p": 23
+  },
+  {
+   "team": "Brighton",
+   "o": 12,
+   "av": 16,
    "p": 22
   },
   {
    "team": "Liverpool",
-   "o": 11,
+   "o": 12,
    "av": 8,
-   "p": 21
+   "p": 22
   },
   {
    "team": "Bournemouth",
-   "o": 11,
-   "av": 4,
-   "p": 18
+   "o": 12,
+   "av": 5,
+   "p": 21
   },
   {
    "team": "Brentford",
-   "o": 11,
-   "av": 9,
-   "p": 17
+   "o": 12,
+   "av": 13,
+   "p": 20
   },
   {
    "team": "Leeds United",
-   "o": 11,
-   "av": 5,
+   "o": 12,
+   "av": 8,
+   "p": 20
+  },
+  {
+   "team": "Tottenham Hotspur",
+   "o": 12,
+   "av": 3,
+   "p": 18
+  },
+  {
+   "team": "Hull City",
+   "o": 12,
+   "av": 3,
+   "p": 17
+  },
+  {
+   "team": "Everton",
+   "o": 12,
+   "av": -2,
    "p": 17
   },
   {
@@ -51,34 +69,16 @@
    "p": 16
   },
   {
-   "team": "Everton",
-   "o": 11,
+   "team": "Newcastle United",
+   "o": 12,
    "av": -2,
    "p": 16
   },
   {
-   "team": "Tottenham Hotspur",
-   "o": 11,
-   "av": 1,
-   "p": 15
-  },
-  {
-   "team": "Hull City",
-   "o": 11,
-   "av": 2,
-   "p": 14
-  },
-  {
    "team": "Aston Villa",
-   "o": 11,
+   "o": 12,
    "av": -3,
-   "p": 14
-  },
-  {
-   "team": "Newcastle United",
-   "o": 11,
-   "av": -3,
-   "p": 13
+   "p": 15
   },
   {
    "team": "Nottingham Forest",
@@ -87,39 +87,39 @@
    "p": 12
   },
   {
+   "team": "Ipswich Town",
+   "o": 12,
+   "av": -7,
+   "p": 12
+  },
+  {
    "team": "Coventry City",
-   "o": 11,
-   "av": -8,
+   "o": 12,
+   "av": -11,
    "p": 12
   },
   {
    "team": "Fulham",
-   "o": 11,
-   "av": -2,
-   "p": 11
-  },
-  {
-   "team": "Ipswich Town",
-   "o": 11,
-   "av": -7,
+   "o": 12,
+   "av": -3,
    "p": 11
   },
   {
    "team": "Sunderland",
-   "o": 11,
-   "av": -9,
+   "o": 12,
+   "av": -11,
    "p": 9
   },
   {
    "team": "Manchester United",
-   "o": 11,
-   "av": -9,
+   "o": 12,
+   "av": -13,
    "p": 8
   },
   {
    "team": "Crystal Palace",
-   "o": 11,
-   "av": -15,
+   "o": 12,
+   "av": -16,
    "p": 7
   }
  ]

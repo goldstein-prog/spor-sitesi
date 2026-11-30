@@ -5,7 +5,7 @@
 
 data/clubs/*.json  -> kulüp kadroları (oyuncu: name,num,pos,age,nat,apps,sub,goals,assists,minutes,class)
 data/standings.json, data/transfers.json
-data/value_history.json -> her derlemede bugünün değerleri eklenir (değer geçmişi grafiği)
+data/value_history.json -> yeni oyuncu ve yeniden değerlemede değer kaydı (değer geçmişi grafiği)
 Çıktı: docs/  (GitHub Pages)
 """
 import hashlib, json, os, re, shutil, sys, unicodedata, html

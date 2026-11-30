@@ -1,18 +1,24 @@
 {
- "updated": "2026-11-28",
- "week": 15,
+ "updated": "2026-11-30",
+ "week": 16,
  "rows": [
   {
    "team": "Almería",
-   "o": 15,
-   "av": 16,
-   "p": 35
+   "o": 16,
+   "av": 17,
+   "p": 38
   },
   {
    "team": "Castellón",
-   "o": 14,
+   "o": 15,
    "av": 21,
-   "p": 33
+   "p": 34
+  },
+  {
+   "team": "Granada",
+   "o": 15,
+   "av": 9,
+   "p": 30
   },
   {
    "team": "Girona",
@@ -27,16 +33,16 @@
    "p": 27
   },
   {
-   "team": "Granada",
-   "o": 14,
-   "av": 7,
-   "p": 27
-  },
-  {
    "team": "Burgos",
    "o": 16,
    "av": 1,
    "p": 27
+  },
+  {
+   "team": "Córdoba",
+   "o": 16,
+   "av": 5,
+   "p": 26
   },
   {
    "team": "Las Palmas",
@@ -46,21 +52,21 @@
   },
   {
    "team": "Mallorca",
-   "o": 14,
-   "av": 8,
-   "p": 24
-  },
-  {
-   "team": "Córdoba",
    "o": 15,
-   "av": 3,
-   "p": 23
+   "av": 8,
+   "p": 25
   },
   {
    "team": "Sporting Gijón",
-   "o": 15,
-   "av": -3,
+   "o": 16,
+   "av": -4,
    "p": 23
+  },
+  {
+   "team": "Real Valladolid",
+   "o": 16,
+   "av": 3,
+   "p": 22
   },
   {
    "team": "Real Oviedo",
@@ -79,12 +85,6 @@
    "o": 16,
    "av": -5,
    "p": 20
-  },
-  {
-   "team": "Real Valladolid",
-   "o": 15,
-   "av": 1,
-   "p": 19
   },
   {
    "team": "Tenerife",
@@ -106,8 +106,8 @@
   },
   {
    "team": "Cádiz",
-   "o": 15,
-   "av": 1,
+   "o": 16,
+   "av": -1,
    "p": 14
   },
   {
@@ -118,8 +118,8 @@
   },
   {
    "team": "Real Sociedad II",
-   "o": 15,
-   "av": -10,
+   "o": 16,
+   "av": -12,
    "p": 13
   },
   {
@@ -130,8 +130,8 @@
   },
   {
    "team": "Ceuta",
-   "o": 15,
-   "av": -23,
+   "o": 16,
+   "av": -25,
    "p": 5
   }
  ]

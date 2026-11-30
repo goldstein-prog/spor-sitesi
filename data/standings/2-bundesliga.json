@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "week": 13,
  "rows": [
   {
@@ -9,22 +9,22 @@
    "p": 37
   },
   {
+   "team": "1. FC Magdeburg",
+   "o": 13,
+   "av": 13,
+   "p": 26
+  },
+  {
    "team": "1. FC Nürnberg",
    "o": 13,
    "av": 10,
    "p": 24
   },
   {
-   "team": "1. FC Magdeburg",
-   "o": 12,
-   "av": 12,
-   "p": 23
-  },
-  {
    "team": "VfL Wolfsburg",
-   "o": 12,
+   "o": 13,
    "av": 13,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Kaiserslautern",
@@ -40,15 +40,27 @@
   },
   {
    "team": "Arminia Bielefeld",
-   "o": 12,
+   "o": 13,
    "av": 1,
-   "p": 17
+   "p": 18
+  },
+  {
+   "team": "Hannover 96",
+   "o": 13,
+   "av": -4,
+   "p": 18
   },
   {
    "team": "VfL Bochum",
    "o": 13,
    "av": -2,
    "p": 17
+  },
+  {
+   "team": "TSV Eintracht Braunschweig",
+   "o": 13,
+   "av": -1,
+   "p": 15
   },
   {
    "team": "St. Pauli",
@@ -63,27 +75,15 @@
    "p": 15
   },
   {
-   "team": "Hannover 96",
-   "o": 12,
-   "av": -5,
-   "p": 15
-  },
-  {
-   "team": "TSV Eintracht Braunschweig",
-   "o": 12,
-   "av": -1,
-   "p": 14
+   "team": "SpVgg Greuther Fürth",
+   "o": 13,
+   "av": -7,
+   "p": 13
   },
   {
    "team": "VfL Osnabruck",
-   "o": 12,
-   "av": -4,
-   "p": 12
-  },
-  {
-   "team": "SpVgg Greuther Fürth",
-   "o": 12,
-   "av": -7,
+   "o": 13,
+   "av": -5,
    "p": 12
   },
   {
@@ -106,8 +106,8 @@
   },
   {
    "team": "Energie Cottbus",
-   "o": 12,
-   "av": -6,
+   "o": 13,
+   "av": -7,
    "p": 11
   }
  ]

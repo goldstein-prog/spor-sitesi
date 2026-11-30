@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28",
- "week": 11,
+ "updated": "2026-11-30",
+ "week": 12,
  "rows": [
   {
    "team": "FC Porto",
-   "o": 11,
-   "av": 22,
-   "p": 33
+   "o": 12,
+   "av": 24,
+   "p": 36
   },
   {
    "team": "Benfica",
@@ -16,33 +16,33 @@
   },
   {
    "team": "Sporting CP",
-   "o": 11,
-   "av": 13,
+   "o": 12,
+   "av": 11,
    "p": 24
   },
   {
    "team": "Santa Clara",
-   "o": 11,
-   "av": 8,
+   "o": 12,
+   "av": 10,
+   "p": 24
+  },
+  {
+   "team": "Gil Vicente",
+   "o": 12,
+   "av": 5,
    "p": 21
   },
   {
    "team": "Arouca",
-   "o": 11,
+   "o": 12,
    "av": 5,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Académico de Viseu",
-   "o": 11,
-   "av": 2,
+   "o": 12,
+   "av": 1,
    "p": 20
-  },
-  {
-   "team": "Gil Vicente",
-   "o": 11,
-   "av": 2,
-   "p": 18
   },
   {
    "team": "Braga",
@@ -51,9 +51,15 @@
    "p": 17
   },
   {
+   "team": "Alverca",
+   "o": 12,
+   "av": 0,
+   "p": 15
+  },
+  {
    "team": "Moreirense",
-   "o": 11,
-   "av": -5,
+   "o": 12,
+   "av": -7,
    "p": 14
   },
   {
@@ -69,22 +75,16 @@
    "p": 13
   },
   {
-   "team": "Alverca",
-   "o": 11,
-   "av": -1,
-   "p": 12
-  },
-  {
    "team": "Estrela Amadora",
-   "o": 11,
+   "o": 12,
    "av": -5,
-   "p": 10
+   "p": 11
   },
   {
    "team": "Vitória de Guimarães",
-   "o": 11,
+   "o": 12,
    "av": -1,
-   "p": 9
+   "p": 10
   },
   {
    "team": "Marítimo",
@@ -100,14 +100,14 @@
   },
   {
    "team": "Rio Ave",
-   "o": 11,
+   "o": 12,
    "av": -15,
-   "p": 7
+   "p": 8
   },
   {
    "team": "Estoril",
-   "o": 10,
-   "av": -14,
+   "o": 11,
+   "av": -17,
    "p": 2
   }
  ]

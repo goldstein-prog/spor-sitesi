@@ -1,36 +1,36 @@
 {
- "updated": "2026-11-28",
- "week": 13,
+ "updated": "2026-11-30",
+ "week": 14,
  "rows": [
   {
    "team": "Etimesgutspor",
-   "o": 13,
-   "av": 20,
-   "p": 29
+   "o": 14,
+   "av": 23,
+   "p": 32
   },
   {
    "team": "Eskişehirspor",
-   "o": 13,
-   "av": 23,
-   "p": 28
+   "o": 14,
+   "av": 29,
+   "p": 31
+  },
+  {
+   "team": "Balıkesirspor",
+   "o": 14,
+   "av": 20,
+   "p": 30
+  },
+  {
+   "team": "Karşıyaka",
+   "o": 14,
+   "av": 16,
+   "p": 30
   },
   {
    "team": "Gemlik Sümerbey",
    "o": 14,
    "av": 23,
    "p": 28
-  },
-  {
-   "team": "Balıkesirspor",
-   "o": 13,
-   "av": 16,
-   "p": 27
-  },
-  {
-   "team": "Karşıyaka",
-   "o": 13,
-   "av": 14,
-   "p": 27
   },
   {
    "team": "Bigaspor",
@@ -40,27 +40,33 @@
   },
   {
    "team": "Bursa Yıldırımspor",
-   "o": 13,
-   "av": 5,
+   "o": 14,
+   "av": 4,
    "p": 23
   },
   {
    "team": "Eskişehir Anadoluspor",
-   "o": 13,
-   "av": 8,
+   "o": 14,
+   "av": 5,
    "p": 22
   },
   {
    "team": "Ayvalıkgücü Belediyespor",
-   "o": 13,
-   "av": 1,
+   "o": 14,
+   "av": 0,
    "p": 22
   },
   {
    "team": "Gaziemir GOG",
-   "o": 13,
-   "av": -10,
-   "p": 16
+   "o": 14,
+   "av": -9,
+   "p": 19
+  },
+  {
+   "team": "Kepezspor",
+   "o": 14,
+   "av": -7,
+   "p": 14
   },
   {
    "team": "Alanya 1221 FSK",
@@ -70,33 +76,27 @@
   },
   {
    "team": "Uşakspor",
-   "o": 13,
-   "av": -3,
+   "o": 14,
+   "av": -5,
    "p": 13
   },
   {
-   "team": "Kepezspor",
-   "o": 13,
-   "av": -8,
-   "p": 11
+   "team": "Altay",
+   "o": 14,
+   "av": -15,
+   "p": 10
   },
   {
-   "team": "Altay",
-   "o": 13,
-   "av": -14,
+   "team": "1922 Akşehirspor",
+   "o": 14,
+   "av": -19,
    "p": 10
   },
   {
    "team": "Söke 1970 Spor",
-   "o": 13,
-   "av": -10,
+   "o": 14,
+   "av": -14,
    "p": 9
-  },
-  {
-   "team": "Denizli İdmanyurdu",
-   "o": 13,
-   "av": -18,
-   "p": 8
   },
   {
    "team": "Bucaspor 1928",
@@ -105,10 +105,10 @@
    "p": 8
   },
   {
-   "team": "1922 Akşehirspor",
-   "o": 13,
-   "av": -20,
-   "p": 7
+   "team": "Denizli İdmanyurdu",
+   "o": 14,
+   "av": -24,
+   "p": 8
   }
  ]
 }

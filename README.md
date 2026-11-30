@@ -44,6 +44,9 @@ python3 tools/tff_fetch.py standings tff-1-lig  # puan durumu
 - Varsayılan seviye 1. Lig'de 4 (19 yaş ve altı 3,5), 2. Lig'de 3,5 (3); seviye ölçeği tüm liglerde ortak.
 - Uyrukta TFF lisansı esas (yabancı sayısı buna göre); ESPN uyruğu sadece TFF kodu belirsizse (GBR, PRK) kullanılır.
 
+## Günlük puan durumu (otomatik)
+GitHub Actions (`.github/workflows/gunluk-puan-durumu.yml`) her gece 01:07'de (Türkiye) `tools/update_standings.py` ile 18 ligin puan durumunu çeker, siteyi derler ve değişiklik varsa `main`'e gönderir. Elle çalıştırmak için: Actions sekmesi → Günlük puan durumu → Run workflow. Kadrolar otomatik güncellenmez: transfer dönemlerinde ve fesih/transfer gibi haberlerde elle güncellenir.
+
 ## Veri API ve uygulama
 Site ve uygulama tek kaynaktan beslenir: derleme `docs/api/v1/` altında JSON da üretir, site ayrıca PWA (yüklenebilir, çevrimdışı). Ayrıntı: `API.md`.
 
