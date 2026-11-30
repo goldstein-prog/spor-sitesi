@@ -1559,5 +1559,80 @@
   "#51cc5f",
   "#ffffff",
   "duz"
+ ],
+ "afs": [
+  "#bc172d",
+  "#f09821",
+  "duz"
+ ],
+ "amarante": [
+  "#030303",
+  "#ffffff",
+  "duz"
+ ],
+ "feirense": [
+  "#1a1a93",
+  "#ffffff",
+  "duz"
+ ],
+ "tondela": [
+  "#009444",
+  "#facd00",
+  "duz"
+ ],
+ "felgueiras": [
+  "#2f70a9",
+  "#ee353b",
+  "duz"
+ ],
+ "penafiel": [
+  "#de1802",
+  "#000000",
+  "duz"
+ ],
+ "fc-porto-b": [
+  "#0073d6",
+  "#ffffff",
+  "duz"
+ ],
+ "vizela": [
+  "#004194",
+  "#ffffff",
+  "duz"
+ ],
+ "chaves": [
+  "#681b3d",
+  "#002b88",
+  "duz"
+ ],
+ "leixoes": [
+  "#e11e26",
+  "#ffffff",
+  "duz"
+ ],
+ "portimonense": [
+  "#1b1b1b",
+  "#ffbc00",
+  "duz"
+ ],
+ "farense": [
+  "#20222f",
+  "#dca702",
+  "duz"
+ ],
+ "torreense": [
+  "#621e2e",
+  "#09436e",
+  "duz"
+ ],
+ "benfica-b": [
+  "#ed172d",
+  "#ffffff",
+  "duz"
+ ],
+ "uniao-de-leiria": [
+  "#ff3038",
+  "#ffffff",
+  "duz"
  ]
 }

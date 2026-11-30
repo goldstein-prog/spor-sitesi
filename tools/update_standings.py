@@ -3,7 +3,7 @@ Günlük otomatik görev (.github/workflows/gunluk-puan-durumu.yml) bunu çalı�
 Kullanım: python3 tools/update_standings.py"""
 import json, os, sys, traceback
 sys.path.insert(0, os.path.dirname(__file__))
-import espn_fetch, tff_fetch  # noqa: E402
+import espn_fetch, lp_fetch, tff_fetch  # noqa: E402
 import tff_1_lig, tff_2_lig, tff_3_lig  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -21,6 +21,8 @@ def main():
         try:
             if lg in espn_fetch.ESPN:
                 espn_fetch.do_standings(lg)
+            elif lg == lp_fetch.LEAGUE:
+                lp_fetch.do_standings()
             elif lg in tff_fetch.LEAGUES:
                 tff_fetch.do_standings(lg, tff_names(lg))
             else:
