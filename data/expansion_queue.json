@@ -1,14 +1,68 @@
 {
- "updated": "2026-11-28",
- "careers": 109,
+ "updated": "2026-11-30",
+ "careers": 180,
  "queue": [
   {
    "club": "VfL Wolfsburg",
-   "links": 3,
+   "links": 5,
    "players": [
     "victor-osimhen",
     "salih-ozcan",
-    "felix-nmecha"
+    "felix-nmecha",
+    "micky-van-de-ven",
+    "omar-marmoush"
+   ]
+  },
+  {
+   "club": "Ajax Amsterdam",
+   "links": 5,
+   "players": [
+    "andre-onana",
+    "davinson-sanchez",
+    "jorrel-hato",
+    "ryan-gravenberch",
+    "mohammed-kudus"
+   ]
+  },
+  {
+   "club": "PSV Eindhoven",
+   "links": 5,
+   "players": [
+    "donyell-malen",
+    "xavi-simons",
+    "ismael-saibari",
+    "cody-gakpo",
+    "savio"
+   ]
+  },
+  {
+   "club": "Club Brugge",
+   "links": 4,
+   "players": [
+    "antonio-nusa",
+    "charles-de-ketelaere",
+    "maxim-de-cuyper",
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Girona",
+   "links": 4,
+   "players": [
+    "alex-baena",
+    "miguel-gutierrez",
+    "yan-couto",
+    "savio"
+   ]
+  },
+  {
+   "club": "Jong PSV",
+   "links": 4,
+   "players": [
+    "donyell-malen",
+    "ismael-saibari",
+    "cody-gakpo",
+    "savio"
    ]
   },
   {
@@ -30,12 +84,48 @@
    ]
   },
   {
-   "club": "Ajax Amsterdam",
+   "club": "Dinamo Zagreb",
    "links": 3,
    "players": [
-    "andre-onana",
-    "davinson-sanchez",
-    "jorrel-hato"
+    "josko-gvardiol",
+    "martin-baturina",
+    "dani-olmo"
+   ]
+  },
+  {
+   "club": "River Plate",
+   "links": 3,
+   "players": [
+    "enzo-fernandez",
+    "franco-mastantuono",
+    "julian-alvarez"
+   ]
+  },
+  {
+   "club": "Swansea City",
+   "links": 3,
+   "players": [
+    "marc-guehi",
+    "morgan-gibbs-white",
+    "viktor-gyokeres"
+   ]
+  },
+  {
+   "club": "Preston North End",
+   "links": 3,
+   "players": [
+    "anthony-gordon",
+    "alvaro-carreras",
+    "liam-delap"
+   ]
+  },
+  {
+   "club": "Jong Ajax",
+   "links": 3,
+   "players": [
+    "jorrel-hato",
+    "ryan-gravenberch",
+    "mohammed-kudus"
    ]
   },
   {
@@ -52,6 +142,22 @@
    "players": [
     "milot-rashica",
     "martin-degaard"
+   ]
+  },
+  {
+   "club": "Birmingham City",
+   "links": 2,
+   "players": [
+    "jude-bellingham",
+    "jobe-bellingham"
+   ]
+  },
+  {
+   "club": "Willem II",
+   "links": 2,
+   "players": [
+    "alexander-isak",
+    "vangelis-pavlidis"
    ]
   },
   {
@@ -95,19 +201,19 @@
    ]
   },
   {
+   "club": "West Ham United",
+   "links": 2,
+   "players": [
+    "declan-rice",
+    "mohammed-kudus"
+   ]
+  },
+  {
    "club": "Leicester City",
    "links": 2,
    "players": [
     "harry-kane",
     "wilfred-ndidi"
-   ]
-  },
-  {
-   "club": "River Plate",
-   "links": 2,
-   "players": [
-    "enzo-fernandez",
-    "franco-mastantuono"
    ]
   },
   {
@@ -119,35 +225,35 @@
    ]
   },
   {
-   "club": "Club Brugge",
+   "club": "Mallorca",
    "links": 2,
    "players": [
-    "antonio-nusa",
-    "charles-de-ketelaere"
+    "marco-asensio",
+    "lee-kang-in"
    ]
   },
   {
-   "club": "Swansea City",
+   "club": "Middlesbrough",
    "links": 2,
    "players": [
-    "marc-guehi",
-    "morgan-gibbs-white"
+    "morgan-rogers",
+    "marcus-tavernier"
    ]
   },
   {
-   "club": "Girona",
+   "club": "Hertha Berlin",
    "links": 2,
    "players": [
-    "alex-baena",
-    "miguel-gutierrez"
+    "ibrahim-maza",
+    "matheus-cunha"
    ]
   },
   {
-   "club": "PSV Eindhoven",
+   "club": "Atlético-MG",
    "links": 2,
    "players": [
-    "donyell-malen",
-    "xavi-simons"
+    "bremer",
+    "savio"
    ]
   },
   {
@@ -164,6 +270,54 @@
    "players": [
     "aurelien-tchouameni",
     "jules-kounde"
+   ]
+  },
+  {
+   "club": "Blackburn Rovers",
+   "links": 2,
+   "players": [
+    "jan-paul-van-hecke",
+    "adam-wharton"
+   ]
+  },
+  {
+   "club": "KVC Westerlo",
+   "links": 2,
+   "players": [
+    "luka-vuskovic",
+    "maxim-de-cuyper"
+   ]
+  },
+  {
+   "club": "Empoli",
+   "links": 2,
+   "players": [
+    "davide-frattesi",
+    "federico-dimarco"
+   ]
+  },
+  {
+   "club": "FC Sion",
+   "links": 2,
+   "players": [
+    "matheus-cunha",
+    "federico-dimarco"
+   ]
+  },
+  {
+   "club": "St. Pauli",
+   "links": 2,
+   "players": [
+    "omar-marmoush",
+    "viktor-gyokeres"
+   ]
+  },
+  {
+   "club": "AZ Alkmaar",
+   "links": 2,
+   "players": [
+    "vangelis-pavlidis",
+    "milos-kerkez"
    ]
   },
   {
@@ -209,20 +363,6 @@
    ]
   },
   {
-   "club": "Birmingham City",
-   "links": 1,
-   "players": [
-    "jude-bellingham"
-   ]
-  },
-  {
-   "club": "Willem II",
-   "links": 1,
-   "players": [
-    "alexander-isak"
-   ]
-  },
-  {
    "club": "AIK",
    "links": 1,
    "players": [
@@ -251,13 +391,6 @@
    ]
   },
   {
-   "club": "West Ham United",
-   "links": 1,
-   "players": [
-    "declan-rice"
-   ]
-  },
-  {
    "club": "Millwall",
    "links": 1,
    "players": [
@@ -276,13 +409,6 @@
    "links": 1,
    "players": [
     "federico-valverde"
-   ]
-  },
-  {
-   "club": "Dinamo Zagreb",
-   "links": 1,
-   "players": [
-    "josko-gvardiol"
    ]
   },
   {
@@ -349,13 +475,6 @@
    ]
   },
   {
-   "club": "Mallorca",
-   "links": 1,
-   "players": [
-    "marco-asensio"
-   ]
-  },
-  {
    "club": "Legia Warsaw",
    "links": 1,
    "players": [
@@ -398,13 +517,6 @@
    ]
   },
   {
-   "club": "Middlesbrough",
-   "links": 1,
-   "players": [
-    "morgan-rogers"
-   ]
-  },
-  {
    "club": "Blackpool",
    "links": 1,
    "players": [
@@ -440,38 +552,10 @@
    ]
   },
   {
-   "club": "Hertha Berlin",
-   "links": 1,
-   "players": [
-    "ibrahim-maza"
-   ]
-  },
-  {
-   "club": "Atlético-MG",
-   "links": 1,
-   "players": [
-    "bremer"
-   ]
-  },
-  {
-   "club": "Jong PSV",
-   "links": 1,
-   "players": [
-    "donyell-malen"
-   ]
-  },
-  {
    "club": "Queen's Park",
    "links": 1,
    "players": [
     "elliot-anderson"
-   ]
-  },
-  {
-   "club": "Preston North End",
-   "links": 1,
-   "players": [
-    "anthony-gordon"
    ]
   },
   {
@@ -524,13 +608,6 @@
    ]
   },
   {
-   "club": "Jong Ajax",
-   "links": 1,
-   "players": [
-    "jorrel-hato"
-   ]
-  },
-  {
    "club": "Palmeiras",
    "links": 1,
    "players": [
@@ -542,13 +619,6 @@
    "links": 1,
    "players": [
     "pio-esposito"
-   ]
-  },
-  {
-   "club": "Blackburn Rovers",
-   "links": 1,
-   "players": [
-    "jan-paul-van-hecke"
    ]
   },
   {
@@ -591,6 +661,258 @@
    "links": 1,
    "players": [
     "rodrygo"
+   ]
+  },
+  {
+   "club": "KAA Gent",
+   "links": 1,
+   "players": [
+    "jonathan-david"
+   ]
+  },
+  {
+   "club": "Hamburg SV",
+   "links": 1,
+   "players": [
+    "luka-vuskovic"
+   ]
+  },
+  {
+   "club": "Vancouver Whitecaps",
+   "links": 1,
+   "players": [
+    "alphonso-davies"
+   ]
+  },
+  {
+   "club": "Ascoli",
+   "links": 1,
+   "players": [
+    "davide-frattesi"
+   ]
+  },
+  {
+   "club": "Leganés",
+   "links": 1,
+   "players": [
+    "yan-diomande"
+   ]
+  },
+  {
+   "club": "Granada",
+   "links": 1,
+   "players": [
+    "alvaro-carreras"
+   ]
+  },
+  {
+   "club": "Libertad",
+   "links": 1,
+   "players": [
+    "julio-enciso"
+   ]
+  },
+  {
+   "club": "Athletico Paranaense",
+   "links": 1,
+   "players": [
+    "bruno-guimaraes"
+   ]
+  },
+  {
+   "club": "Audax - SP",
+   "links": 1,
+   "players": [
+    "bruno-guimaraes"
+   ]
+  },
+  {
+   "club": "FC Volendam",
+   "links": 1,
+   "players": [
+    "micky-van-de-ven"
+   ]
+  },
+  {
+   "club": "Real Zaragoza",
+   "links": 1,
+   "players": [
+    "giuliano-simeone"
+   ]
+  },
+  {
+   "club": "FC Nordsjælland",
+   "links": 1,
+   "players": [
+    "mohammed-kudus"
+   ]
+  },
+  {
+   "club": "Nantes",
+   "links": 1,
+   "players": [
+    "randal-kolo-muani"
+   ]
+  },
+  {
+   "club": "Corinthians",
+   "links": 1,
+   "players": [
+    "murillo"
+   ]
+  },
+  {
+   "club": "Al Ahli",
+   "links": 1,
+   "players": [
+    "gabri-veiga"
+   ]
+  },
+  {
+   "club": "Anderlecht",
+   "links": 1,
+   "players": [
+    "jeremy-doku"
+   ]
+  },
+  {
+   "club": "Saint-Étienne",
+   "links": 1,
+   "players": [
+    "william-saliba"
+   ]
+  },
+  {
+   "club": "Milton Keynes Dons",
+   "links": 1,
+   "players": [
+    "marcus-tavernier"
+   ]
+  },
+  {
+   "club": "Dynamo Kyiv",
+   "links": 1,
+   "players": [
+    "illia-zabarnyi"
+   ]
+  },
+  {
+   "club": "1. FC Nürnberg",
+   "links": 1,
+   "players": [
+    "can-uzun"
+   ]
+  },
+  {
+   "club": "Hellas Verona",
+   "links": 1,
+   "players": [
+    "federico-dimarco"
+   ]
+  },
+  {
+   "club": "Ludogorets Razgrad",
+   "links": 1,
+   "players": [
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Cruzeiro",
+   "links": 1,
+   "players": [
+    "igor-thiago"
+   ]
+  },
+  {
+   "club": "Queens Park Rangers",
+   "links": 1,
+   "players": [
+    "eberechi-eze"
+   ]
+  },
+  {
+   "club": "Wycombe Wanderers",
+   "links": 1,
+   "players": [
+    "eberechi-eze"
+   ]
+  },
+  {
+   "club": "Olympiacos",
+   "links": 1,
+   "players": [
+    "charalambos-kostoulas"
+   ]
+  },
+  {
+   "club": "VfL Bochum",
+   "links": 1,
+   "players": [
+    "vangelis-pavlidis"
+   ]
+  },
+  {
+   "club": "1. FC Union Berlin",
+   "links": 1,
+   "players": [
+    "nico-schlotterbeck"
+   ]
+  },
+  {
+   "club": "Hannover 96",
+   "links": 1,
+   "players": [
+    "maximilian-beier"
+   ]
+  },
+  {
+   "club": "Salernitana",
+   "links": 1,
+   "players": [
+    "antonio-raimondo"
+   ]
+  },
+  {
+   "club": "Ternana",
+   "links": 1,
+   "players": [
+    "antonio-raimondo"
+   ]
+  },
+  {
+   "club": "Clermont Foot",
+   "links": 1,
+   "players": [
+    "jeremy-jacquet"
+   ]
+  },
+  {
+   "club": "Jong AZ",
+   "links": 1,
+   "players": [
+    "milos-kerkez"
+   ]
+  },
+  {
+   "club": "Stoke City",
+   "links": 1,
+   "players": [
+    "liam-delap"
+   ]
+  },
+  {
+   "club": "Huddersfield Town",
+   "links": 1,
+   "players": [
+    "levi-colwill"
+   ]
+  },
+  {
+   "club": "AJ Auxerre",
+   "links": 1,
+   "players": [
+    "lassine-sinayoko"
    ]
   }
  ]

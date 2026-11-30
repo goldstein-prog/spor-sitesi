@@ -1,27 +1,27 @@
 Alexander Schwolow|1|G|34|Germany|5|0|0|0
-Robin Zentner|27|G|32|Germany|5|0|0|0
+Robin Zentner|27|G|32|Germany|6|0|0|0
 Maximilian Kinzig|40|G|22|Germany|0|0|0|0
 Stefan Bell|16|D|35|Germany|0|0|0|0
-Danny da Costa|21|D|33|Germany|10|4|1|1
+Danny da Costa|21|D|33|Germany|11|5|1|1
 Dominik Kohr|31|D|32|Germany|1|0|0|0
-Silvan Widmer|30|D|33|Switzerland|6|5|0|0
-Stefan Posch|4|D|29|Austria|8|0|0|0
+Silvan Widmer|30|D|33|Switzerland|7|5|0|0
+Stefan Posch|4|D|29|Austria|9|0|0|0
 Phillipp Mwene|2|D|32|Austria|9|0|1|1
-Anthony Caci|19|D|29|France|10|0|3|3
-Kacper Potulski|48|D|19|Poland|10|1|0|0
-Fabio Gruber|3|D|24|Peru|6|0|0|0
+Anthony Caci|19|D|29|France|11|0|4|3
+Kacper Potulski|48|D|19|Poland|11|1|0|0
+Fabio Gruber|3|D|24|Peru|7|0|0|0
 Rael-Tshimbela Nakuzola|47|D|||4|4|0|0
-Lee Jae-Sung|7|M|34|South Korea|8|1|1|1
-Nadiem Amiri|10|M|30|Germany|10|0|0|1
+Lee Jae-Sung|7|M|34|South Korea|9|2|1|1
+Nadiem Amiri|10|M|30|Germany|11|0|0|3
 Lennard Maloney|15|M|27|USA|5|5|0|0
-Eric Martel|5|M|24|Germany|7|6|1|0
-Paul Nebel|8|M|24|Germany|5|3|0|0
+Eric Martel|5|M|24|Germany|8|6|1|0
+Paul Nebel|8|M|24|Germany|6|4|0|0
 Sota Kawasaki|24|M|25|Japan|0|0|0|0
 Otto Ruoppi|20|M|20|Finland|3|3|0|1
-Kaishu Sano|6|M|25|Japan|10|0|0|2
-Sheraldo Becker|23|F|31|Suriname|10|0|2|4
-Phillip Tietz|9|F|29|Germany|10|1|6|0
+Kaishu Sano|6|M|25|Japan|11|0|0|2
+Sheraldo Becker|23|F|31|Suriname|11|0|2|4
+Phillip Tietz|9|F|29|Germany|11|2|7|0
 Silas Katompa-Mvumpa|26|F|28|Congo DR||||
-Ransford-Yeboah Königsdörffer|11|F|25|Ghana|10|9|2|0
-Benedict Hollerbach|17|F|25|Germany|6|6|2|1
+Ransford-Yeboah Königsdörffer|11|F|25|Ghana|11|9|2|0
+Benedict Hollerbach|17|F|25|Germany|7|7|2|1
 Alynho Haïdara|39|F|18|||||
