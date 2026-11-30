@@ -1,0 +1,34 @@
+Eduardo Haesler|1|G|27|Almanya|12|0||
+Sebastian Cibois|23|G|28|Fransa|0|0||
+Lourenço Rodrigues|44|G|19|Portekiz|0|0||
+Wellington Santana|65|G|29|Brezilya|0|0||
+Edney Silva|2|D|22|Brezilya|12|1|1|1
+Jarleysom Amurim|3|D|22|Brezilya|10|2|0|0
+Ítalo Barbosa|4|D|22|Brezilya|7|1|0|0
+Georgii|5|D|22|Rusya|0|0|0|0
+Samuel Bengue|6|D|27|Angola|12|0|1|0
+Joao Almeida|15|M|26|Brezilya|12|0|0|0
+João Reis|17|D|34|Portekiz|12|0|1|1
+Thauan Lara|36|D|22|Brezilya|5|5|0|0
+Marlon Júnior|73|D|21|Portekiz|6|0|0|0
+Dânio Djassi|7|F|20|Gine-Bissau|11|3|1|2
+João Casimiro|8|M|21|Portekiz|11|4|0|0
+Samuel-david Yepie|9|M|24|Fransa|6|2|0|1
+Caleb Okereke|20|M|19|Nijerya|0|0|0|0
+Yanis Rocha|21|M|22|Portekiz|10|7|1|0
+Wermeson Silva|38|M|25|Brezilya|3|3|0|0
+Luis Favero|80|M|23|Brezilya|5|0|0|0
+Yago Gonçalves|81|M|20|Brezilya|0|0|0|0
+Jader |88|F|23|Brezilya|0|0|0|0
+Shoya Nakajima|10|F|32|Japonya|6|1|0|0
+Diogo Cabral|11|F|23|Portekiz|11|6|0|0
+Mamede|18|M|24|Portekiz|9|0|1|2
+Midana Cassamá|19|F|24|Gine|8|6|0|0
+Ericson Filho|25|F|23|Brezilya|4|4|0|0
+Matheus Silva|30|F|21|Brezilya|0|0|0|0
+Pedro Chaverra|42|F|20|Kolombiya|0|0|0|0
+Gonçalo Silva|70|F|23|Portekiz|4|4|0|0
+João Moreira|77|F|21|Brezilya|0|0|0|0
+Paulo Campos|79|F|27|Portekiz|0|0|0|0
+Welinton Santos|93|F|33|Brezilya|12|7|3|0
+Luis Hoffmann|99|F|23|Brezilya|1|1|0|0

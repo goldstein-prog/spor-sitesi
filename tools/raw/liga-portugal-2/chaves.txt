@@ -1,0 +1,38 @@
+João Valido|1|G|26|Portekiz|11|0||
+Rodrigo Nascimento|31|G|30|Brezilya|0|0||
+Luís Rodriguez|61|G|24|Venezuela|0|0||
+Gudzulic|88|G|24|Sırbistan|1|0||
+Thiago Pereira|94|G|22|Portekiz|0|0||
+Antony Forcheney|2|D|21|Panama|4|3|0|0
+Aarón |3|D|27|İspanya|8|1|0|0
+Bruno Rodrigues|4|D|25|Portekiz|4|0|0|0
+Kiko|5|D|27|Portekiz|7|3|0|0
+Ivo Serrano|13|D|26|Meksika|2|2|0|0
+Néstor Razo|14|D|35|Meksika|4|0|0|0
+Léo Alaba|23|D|27|Brezilya|11|0|0|0
+Francisco Borges|25|D|21|Portekiz|0|0|0|0
+Mamadou Tounkara|29|D|24|Fransa|8|3|0|0
+Tiago Simões|33|D|26|Portekiz|5|0|0|1
+Ricardo Alves|34|D|35|Portekiz|8|0|0|0
+Pedro Silva|44|D|21|Portekiz|0|0|0|0
+Ian Campbell|73|D|20|Kanada|0|0|0|0
+Eboudjé|6|M|21|Kamerun|1|0|0|0
+João Teixeira|8|M|32|Portekiz|6|6|0|0
+André Rodrigues|10|F|28|Portekiz|12|1|4|0
+Pedro Pelagio|11|M|26|Portekiz|6|6|0|0
+Dru Yearwood|16|M|26|İngiltere|3|1|0|1
+Gilberto Roa|19|M|26|Meksika|10|1|0|0
+Keyns Abdala|22|M|23|Mozambik|0|0|0|0
+Costinha|30|F|25|Portekiz|8|1|0|0
+Ailson Jr.|42|M|28|Yeşil Burun Adaları|7|0|0|0
+Mohamed Fofana|80|M|21|Fildişi Sahili|6|2|1|0
+Robyn Esajas|7|F|24|Surinam|11|2|0|3
+Marcos Diniz|9|F|23|Brezilya|11|6|2|1
+Roberto|17|F|38|Portekiz|10|6|0|1
+Wilson Tavares|18|F|24|Yeşil Burun Adaları|12|4|2|3
+Junior Mendes|27|F|25|İspanya|4|4|1|0
+Adilio Djaló|45|F|20|Gine-Bissau|0|0|0|0
+Lucas Lima|50|F|19|Portekiz|0|0|0|0
+Divin Muteba|60|F|22|Kongo|1|1|0|0
+Diogo Cardoso|70|M|22|Portekiz|0|0|0|0
+Gabriel Silva|99|F|21|Brezilya|4|4|1|0

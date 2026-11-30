@@ -1,0 +1,31 @@
+Gabriel Souza|1|G|29|Brezilya|1|1||
+Marco Sousa|23|G|31|Portekiz|1|0||
+Brian Araújo|29|G|26|Portekiz|7|0||
+Francisco Wandschneider|99|G|18|Portekiz|0|0||
+Josué|3|D|34|Portekiz|0|0|0|0
+Dylan |4|D|26|MU|11|0|2|0
+Silvério Silva|5|D|30|Portekiz|1|1|0|0
+Luís Rocha|16|D|33|Portekiz|1|1|0|0
+Bruno Faria|22|D|22|Portekiz|10|0|1|0
+Ricardo Miranda|24|D|32|Portekiz|12|0|0|1
+Francisco Almeida|33|D|18|Portekiz|0|0|0|0
+Ricardo Martins|35|D|18|Portekiz|0|0|0|0
+Leonardo Paiva|40|D|18|Portekiz|0|0|0|0
+Guilherme Soares|42|D|25|Portekiz|4|1|1|0
+Francisco Machado|52|D|21|Portekiz|12|0|0|1
+Daniel Santos|60|M|28|Brezilya|8|8|0|2
+António Montez|6|M|25|Portekiz|5|5|0|0
+André Ricardo|10|M|26|Portekiz|4|4|1|0
+Arsénio|12|M|37|Portekiz|12|1|1|2
+Diogo Paulo|20|M|25|Portekiz|12|0|0|0
+Fabinho|27|M|31|Portekiz|12|1|1|0
+Francisco Reis|46|M|18|Portekiz|0|0|0|0
+Miguel Teixeira|88|M|23|Portekiz|9|7|1|1
+Micael Borges|7|F|29|Portekiz|8|3|5|0
+João Silva|9|F|36|Portekiz|12|11|1|0
+Moises Marquez|11|F|25|Venezuela|5|5|0|0
+João Santos|17|F|27|Portekiz|12|2|2|0
+Saliou Djitte|19|F|23|İspanya|12|2|1|0
+Paulité|21|F|26|Portekiz|12|3|0|1
+Manuel Sousa|80|F|19|Portekiz|0|0|0|0
+Iúri Moreira|90|F|22|Portekiz|4|3|1|0

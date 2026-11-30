@@ -1,0 +1,38 @@
+Antonio Alemañ|1|G|23|İspanya|12|0||
+Tim Guillou|12|G|18|Fransa|0|0||
+Aleksandar Vulic|19|G|25|Sırbistan|0|0||
+Pedro Souza|92|G|24|Portekiz|0|0||
+Alexander Geczy|93|G|24|ABD|0|0||
+José Gonzalez|3|D|24|Kosta Rika|0|0|0|0
+Rhyner|4|D|30|İsviçre|9|0|1|0
+Luís Rocha |13|D|40|Portekiz|9|5|0|0
+Bright Godwin|20|D|24|Nijerya|11|0|0|1
+Luis Tobar|26|D|21|Kolombiya|6|1|0|0
+Alfred Mina|33|D|22|Ekvador|1|0|0|0
+José Sampaio|37|D|21|Portekiz|2|2|0|0
+Ricardo Mendes|38|D|20|Portekiz|0|0|0|0
+Ismael Diallo|39|D|29|Fildişi Sahili|0|0|0|0
+Andrea Hristov|55|D|27|Bulgaristan|9|1|2|0
+Jójó|77|D|25|Yeşil Burun Adaları|11|5|0|0
+Miguel Silva|89|D|18|Portekiz|0|0|0|0
+Giovani Bamba|6|M|27|İsviçre|12|0|0|0
+Bastunov|8|M|27|Bulgaristan|12|4|1|0
+Pires|16|M|24|Portekiz|9|1|1|1
+Rodrigo Ramos|21|F|22|Portekiz|4|3|0|0
+Mörschel|24|M|29|DO|9|3|0|2
+Neto|31|M|35|Brezilya|10|7|1|1
+Alexis Tibidi|50|M|23|Fransa|0|0|0|0
+Kouadjo Angan|91|M|19|Fildişi Sahili|0|0|0|0
+Aliou Traore|95|M|25|Fransa|4|1|0|0
+Moustapha Sanogo|98|M|19|Fildişi Sahili|1|1|0|0
+Manuel Alvarez|9|F|26|İspanya|3|1|1|0
+Thio|11|F|27|Fransa|10|7|1|0
+Miguel Tavares|17|F|28|Portekiz|9|5|0|2
+Lucas Vieites|22|F|23|İspanya|0|0|0|0
+Yassin Fortuné|23|F|27|Fransa|11|3|2|1
+Matías Lacava|36|F|24|Venezuela|12|0|3|2
+Cristian Panesso|70|F|27|Kolombiya|1|1|0|0
+Elias Hallak|85|F|21|Venezuela|0|0|0|0
+Augustine Adamu|96|F|19|Nijerya|2|2|0|0
+Karamoko Bamba|97|F|19|Fildişi Sahili|0|0|0|0
+Anthony Carter|99|F|32|Avustralya|9|3|2|0
