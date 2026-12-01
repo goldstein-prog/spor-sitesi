@@ -83,11 +83,11 @@ def tabbar(parts):
     tabs = [("Ana Sayfa", [], "home", sec == ""), *([("Maçlar", ["maclar"], "ball", sec in ("maclar", "mac"))] if HAS_MATCHES else []),
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
-    more = [("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
+    more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
             ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
+    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -404,7 +404,7 @@ def build():
         stats = "".join(f"<div><b>{'-' if v is None else v}</b><small>{k}</small></div>" for k, v in stats)
         near = sorted((x for x in players if x["pos"] == p["pos"] and x is not p), key=lambda x: abs(x["value"] - p["value"]))[:6]
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
-        body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1>
+        body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
 <p>{clink(c)} · {p['age']} yaş · {e(p['nat'])}</p></div>
 <div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
@@ -436,7 +436,7 @@ def build():
         if c.get("stats_note"):
             cnote.append("Kaynakta bu kulübün maç sayıları eksik; oynama süresi ve performans hesaba katılamadı.")
         cnote = "".join(f"<p class='muted'>⚠ {x}</p>" for x in cnote)
-        body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
+        body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><button class='cmpbtn' type='button' data-tur='kulup' data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}' data-kulup='{e('')}'>+ Karşılaştır</button><p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
 <div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(lg['short'])}'de {lg['clubs'].index(c)+1}. sırada</small></div></section>{cnote}
 <div class="cards"><div><b>{len(c['players'])}</b><small>Oyuncu</small></div><div><b>{c['avg_age']}</b><small>Yaş ortalaması</small></div>
 <div><b>{c['foreign']}</b><small>Yabancı</small></div><div><b>{e(top['name'])}</b><small>En değerli oyuncu</small></div></div>{byp}
@@ -459,7 +459,7 @@ def build():
                   [(lg["short"], link("lig", lg["id"])), ("Puan Durumu", None)])
             stp = f"<h2>Puan durumu</h2>{standings_rows(lg, 8)}<a class='more' href='{link('lig', lg['id'], 'puan-durumu')}'>Tam tablo →</a>"
         lyoung = [p for p in lg["players"] if p["age"] <= 21]
-        body = f"""<section class="profile"><div><h1>{lg['flag']} {e(lg['name'])} Piyasa Değerleri</h1><p>{e(lg['country'])} · {len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</p></div>
+        body = f"""<section class="profile"><div><h1>{lg['flag']} {e(lg['name'])} Piyasa Değerleri</h1><button class='cmpbtn' type='button' data-tur='lig' data-slug='{e(lg['id'])}' data-ad='{e(lg['name'])}' data-kulup='{e('')}'>+ Karşılaştır</button><p>{e(lg['country'])} · {len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</p></div>
 <div class="bigval"><small>Toplam Değer</small><b>{fmt(sum(c['total'] for c in lg['clubs']))}</b><small>eklenen kulüplerin toplamı</small></div></section>
 <div class="two"><section class="card"><h2>En değerli oyuncular</h2>{player_table(lg['players'][:15], compact=True)}</section>
 <section class="card"><h2>Kulüp değerleri</h2>{club_table(lg['clubs'], compact=True)}{stp}</section></div>
@@ -497,6 +497,9 @@ def build():
 <p class="muted">Bir oyuncunun değerine itiraz etmek için oyuncu sayfasındaki <b>Bu değere itiraz et</b> bağlantısını da kullanabilirsin; oyuncunun adı forma hazır gelir.</p>
 <section class="card"><h2>Kişisel verilerin</h2><p class="muted">Form Google Formlar üzerinden çalışır ve yanıtlar Google sunucularında saklanır. Adın gerekmez. E-posta adresi isteğe bağlıdır; yazarsan yalnızca sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz ve konu kapanınca silinir. Mesajına kişisel bilgi (telefon, adres vb.) yazmamanı rica ederiz.</p></section>""",
               [("Bize yazın", None)])
+    write(["karsilastir"], "Karşılaştır", "İki oyuncuyu, iki kulübü ya da iki ligi piyasa değeri ve istatistikleriyle yan yana karşılaştırın.",
+          """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
+          [("Karşılaştır", None)])
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
 <p class="muted">Son güncelleme: 1 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
 <section class="card"><h2>Kısaca</h2><p>Kramponomi'de hesap yoktur; adını, e-postanı veya konumunu istemeyiz ve toplamayız. Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>

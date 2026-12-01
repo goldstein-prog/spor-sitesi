@@ -34,3 +34,6 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
 
 ## Onay bekleyen
 - Bölgesel Amatör Lig (beklemede), diğer ülkelerin alt ligleri.
+
+## Eklenenler (2 Ara 2026)
+- **Karşılaştır**: oyuncu-oyuncu, kulüp-kulüp, lig-lig (farklı tür seçilince uyarı); alt bantta seçim; /karsilastir/ sayfası API'den okur.
