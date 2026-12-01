@@ -13,6 +13,7 @@ from datetime import date
 from valuation import value, fmt, POS_NAME
 import kits
 import match_pages
+import club_strength
 import news_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -80,20 +81,16 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 
 # ---------- veri hazırlığı ----------
 leagues = load("leagues.json")
-_cs = load("club_strength.json") if os.path.exists(os.path.join(ROOT, "data", "club_strength.json")) else {"leagues": {}}
 clubs = []
 for lg in leagues:
     d = os.path.join(ROOT, "data/clubs", lg["id"])
     lg["clubs"] = []
-    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        c = load(f"clubs/{lg['id']}/{f}")
-        if not c["players"]:
-            continue  # kadrosu henüz alınmamış kulüp
+    _lc = [load(f"clubs/{lg['id']}/{f}") for f in sorted(os.listdir(d))] if os.path.isdir(d) else []
+    _lc = [c for c in _lc if c["players"]]  # kadrosu henüz alınmamış kulüp hariç
+    _str = club_strength.strengths(lg["id"], _lc)
+    for c in _lc:
         c["league"] = lg
-        _lim = _cs["leagues"].get(lg["id"], {})
-        if _lim.get(c["slug"]):
-            _med = sorted(_lim.values())[len(_lim) // 2] if len(_lim) % 2 else sum(sorted(_lim.values())[len(_lim) // 2 - 1:len(_lim) // 2 + 1]) / 2
-            c["strength"] = round((_lim[c["slug"]] / _med) ** _cs["exponent"], 3)
+        c["strength"] = _str.get(c["slug"], 1.0)
         for p in c["players"]:
             p["value"], p["parts"], p["share"] = value(p, c, lg["base"])
             p["slug"] = slug(p["name"])

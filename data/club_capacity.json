@@ -1,0 +1,114 @@
+{
+ "alanyaspor": {
+  "capacity": 9785,
+  "source": "tr:Alanyaspor"
+ },
+ "amed-sportif-faaliyetler": {
+  "capacity": 33000,
+  "source": "en:Amed S.F.K."
+ },
+ "basaksehir": {
+  "capacity": 17067,
+  "source": "en:İstanbul Başakşehir F.K."
+ },
+ "besiktas": {
+  "capacity": 42684,
+  "source": "en:Beşiktaş J.K."
+ },
+ "caykur-rizespor": {
+  "capacity": 14879,
+  "source": "en:Çaykur Rizespor"
+ },
+ "corum-fk": {
+  "capacity": 15000,
+  "source": "elle: Çorum Şehir Stadyumu"
+ },
+ "erzurumspor-fk": {
+  "capacity": 21374,
+  "source": "en:Erzurumspor F.K."
+ },
+ "eyupspor": {
+  "capacity": 4274,
+  "source": "en:Eyüpspor"
+ },
+ "fenerbahce": {
+  "capacity": 47911,
+  "source": "en:Fenerbahçe S.K. (football)"
+ },
+ "galatasaray": {
+  "capacity": 53387,
+  "source": "en:Galatasaray S.K. (football)"
+ },
+ "gaziantep-fk": {
+  "capacity": 30320,
+  "source": "en:Gaziantep F.K."
+ },
+ "genclerbirligi": {
+  "capacity": 20560,
+  "source": "en:Gençlerbirliği S.K."
+ },
+ "goztepe": {
+  "capacity": 23376,
+  "source": "en:Gürsel Aksel Stadium"
+ },
+ "kasimpasa": {
+  "capacity": 14234,
+  "source": "en:Kasımpaşa S.K."
+ },
+ "kocaelispor": {
+  "capacity": 34829,
+  "source": "en:Kocaelispor"
+ },
+ "konyaspor": {
+  "capacity": 41600,
+  "source": "en:Konyaspor"
+ },
+ "samsunspor": {
+  "capacity": 33919,
+  "source": "en:Samsunspor"
+ },
+ "trabzonspor": {
+  "capacity": 41131,
+  "source": "en:Trabzonspor"
+ },
+ "arsenal": {
+  "capacity": 60704,
+  "source": "en:Arsenal F.C."
+ },
+ "aston-villa": {
+  "capacity": 43205,
+  "source": "en:Aston Villa F.C."
+ },
+ "bournemouth": {
+  "capacity": 12357,
+  "source": "en:AFC Bournemouth"
+ },
+ "brentford": {
+  "capacity": 17250,
+  "source": "en:Brentford F.C."
+ },
+ "brighton": {
+  "capacity": 32176,
+  "source": "en:Brighton & Hove Albion F.C."
+ },
+ "chelsea": {
+  "capacity": 40044,
+  "source": "en:Chelsea F.C."
+ },
+ "coventry-city": {
+  "capacity": 32609,
+  "source": "en:Coventry City F.C."
+ },
+ "crystal-palace": {
+  "capacity": 25194,
+  "source": "en:Crystal Palace F.C."
+ },
+ "everton": {
+  "capacity": 52769,
+  "source": "en:Everton F.C."
+ },
+ "fulham": {
+  "capacity": 28107,
+  "source": "en:Fulham F.C."
+ }
+}

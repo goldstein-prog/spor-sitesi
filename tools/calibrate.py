@@ -44,13 +44,23 @@ def slug(s):
 def main(path):
     vals = json.load(open(path, encoding="utf-8"))["values"]
     k_old = 1.39
+    sys.path.insert(0, ROOT)
+    import club_strength
+    stren = {}
+    for lg in ("premier-lig", "la-liga", "serie-a", "bundesliga", "ligue-1", "liga-portugal", "super-lig"):
+        d = os.path.join(ROOT, "data", "clubs", lg)
+        cl = [json.load(open(os.path.join(d, f), encoding="utf-8")) for f in os.listdir(d)]
+        stren.update(club_strength.strengths(lg, [c for c in cl if c["players"]]))
+    club_of = {}
     idx = {}
     for f in glob.glob(os.path.join(ROOT, "data", "clubs", "*", "*.json")):
         lg = f.split(os.sep)[-2]
         if lg.endswith("-2") or lg.startswith("tff") or lg in ("championship", "laliga-2", "serie-b", "ligue-2"):
             continue
-        for p in json.load(open(f, encoding="utf-8"))["players"]:
+        c = json.load(open(f, encoding="utf-8"))
+        for p in c["players"]:
             idx.setdefault(key(p["name"]), (p["name"], lg))
+            club_of.setdefault(key(p["name"]), c["slug"])
     rows = []
     for n, fee in BEDELLER:
         h = idx.get(key(n))
@@ -60,8 +70,9 @@ def main(path):
             continue
         other = 1.0
         for kk, vv in s["parts"].items():
-            if kk not in ("Lig tabanı", "Seviye"):
+            if kk not in ("Lig tabanı", "Seviye", "Kulüp gücü"):
                 other *= vv
+        other *= stren.get(club_of.get(key(n)), 1.0)
         lvl = math.log(s["parts"]["Seviye"]) / math.log(k_old) + 5
         rows.append((h[1], lvl, math.log(fee / PREMIUM.get(h[1], 1.15)) - math.log(other)))
     leagues = sorted({r[0] for r in rows})
