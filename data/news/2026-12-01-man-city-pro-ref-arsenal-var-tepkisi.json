@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-01-man-city-pro-ref-arsenal-var-tepkisi",
+ "source_id": "50647456",
+ "date": "2026-12-01T07:18:31Z",
+ "league": "premier-lig",
+ "title": "Manchester City, Arsenal maçındaki beş karar için Pro Ref'e mektup yazdı",
+ "lead": "Emirates'teki 2-2'nin ardından Manchester City, hakem kurumu Pro Ref'ten kamuoyu önünde özür beklediğini ve beş pozisyon için açıklama istediğini bildirdi.",
+ "body": [
+  "Arsenal ile Manchester City arasındaki 2-2'lik maçın tartışması dinmiyor. Uzatmanın son saniyelerinde Joško Gvardiol'ün kale yolundaki kafa vuruşu Viktor Gyökeres'in boyun hizasındaki koluna çarptı, ancak hakem John Brooks oyunu devam ettirdi. VAR'daki Darren England, Gyökeres'in kolunun vücuduna yakın olduğu görüşüne katıldı ve Brooks pozisyonu kenardaki ekranda izlemeye çağrılmadı.",
+  "ESPN'e konuşan kaynaklara göre City, Pro Ref'e yazdığı mektupta Gyökeres pozisyonunun yanı sıra dört karar için daha gerekçe istedi: Arsenal'in ikinci golü öncesi Gabriel Magalhães'in Gianluigi Donnarumma'ya müdahalesi, Jurriën Timber ve Bruno Guimarães'in Jérémy Doku'nun saçını çekmesi iddiası ile Max Dowman'ın Marc Guéhi'ye yaptığı faule kart çıkmaması. Pro Ref'in kulüple perde arkasında görüştüğü belirtiliyor. City, maçın hemen ardından yayımladığı açıklamada hakem kararlarından büyük hayal kırıklığı duyduğunu, hem sahadaki karar süreçleri hem de VAR uygulaması için ayrıntılı yanıt beklediğini duyurmuştu. Arsenal teknik direktörü Mikel Arteta ise pozisyonu görmediğini söylemesine rağmen hakemlerin doğru karar verdiğini savundu.",
+  "City cephesini asıl rahatsız eden, eylüldeki derbide City lehine verilen hatalı ofsayt kararından sonra Manchester United'dan saatler içinde özür dilenmiş olması. Teknik direktör Enzo Maresca da maç sonunda bu örneği hatırlatarak aynı muameleyi beklediklerini söyledi. Orta saha Elliot Anderson ise Arsenal'in \"korunduğunu\" söylediği için İngiltere Futbol Federasyonu'ndan disiplin sevki alabilir.",
+  "Beraberlikle Arsenal, ikinci sıradaki City'nin 6 puan önündeki yerini korudu; City kazansaydı fark 3'e inecekti."
+ ],
+ "players": [
+  "viktor-gyokeres",
+  "josko-gvardiol",
+  "gianluigi-donnarumma",
+  "gabriel-magalhaes",
+  "jurrien-timber",
+  "jeremy-doku",
+  "max-dowman",
+  "marc-guehi",
+  "elliot-anderson"
+ ],
+ "clubs": [
+  "manchester-city",
+  "arsenal"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50647456"
+ }
+}
