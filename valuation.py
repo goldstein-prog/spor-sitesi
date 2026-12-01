@@ -7,17 +7,25 @@ Değer (milyon €) = LİG_TABANI x yaş x mevki x süre x performans x seviye
 - süre: kulübündeki en çok oynayan oyuncuya göre oynama payı
 - performans: maç başı gol katkısının mevkinin beklentisine oranı (veri yoksa nötr)
 - kulüp gücü: kulübün resmî ekonomik büyüklüğü (Süper Lig: TFF harcama limiti) / lig ortancası, üssü 0,92; veri yoksa 1
+- milli oyuncu: bu sezon A milli takımda oynadıysa x1,11 (kaynak ESPN; TFF alt liglerinde veri yok)
 - seviye (class, 1-10): oyuncunun kalitesi, geçmişi, milli takım ve itibar.
   Editör (Claude) tarafından belirlenir ve haberlerle güncellenir. 5 = ortalama Süper Lig oyuncusu. Her +1 seviye x1,39.
 
 Kalibrasyon (1 Aralık 2026): seviye çarpanı (1,39) ve üst lig tabanları, 2026 yazında fiilen ödenmiş 35 bonservis
 bedeline en küçük kareler yöntemiyle uydurulmuştur (hedef: değer = bedel / 1,15). Ayrıntı: tools/calibrate.py.
+Kalibrasyon (2 Aralık 2026): 231 ödenmiş bedel (data/fees_2026.json + çapalar; tools/fit.py). Lig içi eğim ~1,0 (sıralama
+doğru); düzeltmeler: lig tabanları (büzülmeli), milli oyuncu x1,11, yaş ve mevki. Birini dışarıda bırakmalı doğrulamada
+RMS 0,629 -> 0,566. Kulüp gücü üssü 0..1,1 arası denendi; en iyisi 0,92 (değişmedi).
 """
 
 
-AGE = {16: .55, 17: .65, 18: .75, 19: .9, 20: 1.0, 21: 1.08, 22: 1.12, 23: 1.12, 24: 1.1, 25: 1.08, 26: 1.05,
-       27: 1.0, 28: .94, 29: .85, 30: .74, 31: .62, 32: .5, 33: .4, 34: .32, 35: .25, 36: .2}
-POS = {"FV": 1.3, "OS": 1.15, "DF": .95, "KL": .75}
+_AGE0 = {16: .55, 17: .65, 18: .75, 19: .9, 20: 1.0, 21: 1.08, 22: 1.12, 23: 1.12, 24: 1.1, 25: 1.08, 26: 1.05,
+         27: 1.0, 28: .94, 29: .85, 30: .74, 31: .62, 32: .5, 33: .4, 34: .32, 35: .25, 36: .2}
+# 2 Ara 2026 kalibrasyonu (231 ödenmiş bedel, sırt regresyonu, dışarıda bırakmalı doğrulama): 20 yaş ve altı x1,14,
+# 21-29 x0,97, 33+ x1,07; mevki: orta saha yukarı, defans aşağı. Ayrıntı: tools/fit.py, tools/calibrate.py.
+AGE = {a: round(v * (1.14 if a <= 20 else .97 if a <= 29 else 1.0 if a <= 32 else 1.07), 3) for a, v in _AGE0.items()}
+POS = {"FV": 1.27, "OS": 1.25, "DF": .88, "KL": .76}
+INTL = 1.11  # bu sezon A milli takımda oynamış oyuncu (ESPN; data/intl.json): aynı lig içinde bedeller ~%11 yüksek
 EXPECTED_GA = {"FV": .55, "OS": .3, "DF": .08, "KL": 0}
 POS_NAME = {"KL": "Kaleci", "DF": "Defans", "OS": "Orta saha", "FV": "Forvet"}
 
@@ -72,6 +80,8 @@ def value(p, club, base):
         "Performans": perf_f(p, club),
         "Seviye": class_f(p["class"]),
     }
+    if p.get("intl"):
+        parts["Milli oyuncu"] = INTL
     if club.get("strength") and club["strength"] != 1.0:
         parts["Kulüp gücü"] = club["strength"]
     v = 1.0

@@ -17,6 +17,9 @@ Liga Portugal 10,1. Transfermarkt değerleri kullanılmaz, sadece ödenen bedell
 Süper Lig kulüp gücü (1 Aralık 2026): 2026-27 Süper Lig transferlerinden (Vikipedi derlemesi, çoğu kulüp açıklamalarına
 dayalı) 47 bonservis; k = 1,39 sabitken log(bedel/1,15) - log(diğer) - (seviye-5)log k = log taban + γ log(limit/ortanca)
 -> taban 0,91, γ 0,92 (ortanca log hata 0,57). Limitler ve üs: data/club_strength.json.
+
+2 Aralık 2026 kalibrasyonu: bu araç yerine tools/fit.py kullanıldı (231 bedel: tools/fees.py ile Vikipedi transfer
+listeleri + BEDELLER + ek çapalar). Hata = log(bedel/1,15) - log(model). Sonuçlar valuation.py başındaki notta.
 """
 import glob, json, math, os, re, sys, unicodedata
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
