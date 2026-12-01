@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "week": 14,
  "rows": [
   {
@@ -63,16 +63,16 @@
    "p": 18
   },
   {
+   "team": "Espanyol",
+   "o": 14,
+   "av": 0,
+   "p": 16
+  },
+  {
    "team": "Osasuna",
    "o": 14,
    "av": -10,
    "p": 16
-  },
-  {
-   "team": "Espanyol",
-   "o": 13,
-   "av": 0,
-   "p": 15
   },
   {
    "team": "Deportivo La Coruña",
@@ -99,15 +99,15 @@
    "p": 13
   },
   {
+   "team": "Getafe",
+   "o": 14,
+   "av": -13,
+   "p": 13
+  },
+  {
    "team": "Levante",
    "o": 14,
    "av": -7,
-   "p": 12
-  },
-  {
-   "team": "Getafe",
-   "o": 13,
-   "av": -13,
    "p": 12
   },
   {
