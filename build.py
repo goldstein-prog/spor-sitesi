@@ -65,6 +65,31 @@ def fb_link(konu=None, ilgili=None):
     return FB["form"] + ("?" + urllib.parse.urlencode(q) if q else "")
 
 
+_ICON = {
+    "home": '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    "ball": '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/>',
+    "cup": '<path d="M7 4h10v4a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>',
+    "news": '<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
+    "more": '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+}
+
+
+def tabbar(parts):
+    """Telefonda alt sekme çubuğu (başparmakla erişim). Masaüstünde gizli; üst menü orada kalır."""
+    sec = parts[0] if parts else ""
+    tabs = [("Ana Sayfa", [], "home", sec == ""), *([("Maçlar", ["maclar"], "ball", sec in ("maclar", "mac"))] if HAS_MATCHES else []),
+            ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
+            *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
+    more = [("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
+            ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else [])]
+    svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
+    links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
+    on_more = sec in ("en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin")
+    sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
+    return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
+            f'<div class="tbsheet">{sheet}</div></details></nav>')
+
+
 def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     rel = "/".join([L, *parts])
     path = os.path.join(OUT, rel, "index.html")
@@ -85,7 +110,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <header><div class="wrap top"><a class="logo" href="{link()}"><img src="{BASE}/assets/logo-light.png" alt="{SN}" width="157" height="55"></a>
 <div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div>{f'<a class="toplink" href="{link("haberler")}">Haberler</a>' if HAS_NEWS else ''}</div>
 <nav class="wrap">{nav}</nav></header>
-<main class="wrap">{bc}{body}</main>
+<main class="wrap">{bc}{body}</main>{tabbar(parts)}
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
 <p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''}</p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
@@ -449,6 +474,8 @@ def build():
                        ("Avrupa ikinci ligleri", [lg for lg in lower if lg["country"] != "Türkiye"])):
         if grp:
             lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
+    write(["ligler"], "Ligler", "Kramponomi'deki tüm ligler: üst ligler, Avrupa ikinci ligleri ve Türkiye alt ligleri.",
+          f"<h1>Ligler</h1><div class='tiles'>{lcards}</div>", [("Ligler", None)])
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>
