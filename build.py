@@ -13,6 +13,8 @@ from datetime import date
 from valuation import value, fmt, POS_NAME
 import kits
 import match_pages
+import club_strength
+import urllib.parse
 import news_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -48,6 +50,46 @@ def link(*parts):
     return f"{BASE}/{L}/" + "".join(p + "/" for p in parts)
 
 
+FB = C.get("feedback")
+
+
+def fb_link(konu=None, ilgili=None):
+    """Geri bildirim formu bağlantısı (Google Formlar; isteğe bağlı önceden doldurulmuş konu/ilgili alanı)."""
+    if not FB:
+        return None
+    q = {"usp": "pp_url"} if (konu or ilgili) else {}
+    if konu:
+        q[FB["entry"]["konu"]] = konu
+    if ilgili:
+        q[FB["entry"]["ilgili"]] = ilgili
+    return FB["form"] + ("?" + urllib.parse.urlencode(q) if q else "")
+
+
+_ICON = {
+    "home": '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    "ball": '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/>',
+    "cup": '<path d="M7 4h10v4a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>',
+    "news": '<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
+    "more": '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+}
+
+
+def tabbar(parts):
+    """Telefonda alt sekme çubuğu (başparmakla erişim). Masaüstünde gizli; üst menü orada kalır."""
+    sec = parts[0] if parts else ""
+    tabs = [("Ana Sayfa", [], "home", sec == ""), *([("Maçlar", ["maclar"], "ball", sec in ("maclar", "mac"))] if HAS_MATCHES else []),
+            ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
+            *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
+    more = [("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
+            ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else [])]
+    svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
+    links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
+    on_more = sec in ("en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin")
+    sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
+    return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
+            f'<div class="tbsheet">{sheet}</div></details></nav>')
+
+
 def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     rel = "/".join([L, *parts])
     path = os.path.join(OUT, rel, "index.html")
@@ -68,9 +110,9 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <header><div class="wrap top"><a class="logo" href="{link()}"><img src="{BASE}/assets/logo-light.png" alt="{SN}" width="157" height="55"></a>
 <div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div>{f'<a class="toplink" href="{link("haberler")}">Haberler</a>' if HAS_NEWS else ''}</div>
 <nav class="wrap">{nav}</nav></header>
-<main class="wrap">{bc}{body}</main>
+<main class="wrap">{bc}{body}</main>{tabbar(parts)}
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
-<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a></p>
+<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''}</p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
 <script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js" defer></script>
 </body></html>""")
@@ -84,11 +126,16 @@ clubs = []
 for lg in leagues:
     d = os.path.join(ROOT, "data/clubs", lg["id"])
     lg["clubs"] = []
-    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        c = load(f"clubs/{lg['id']}/{f}")
-        if not c["players"]:
-            continue  # kadrosu henüz alınmamış kulüp
+    _lc = [load(f"clubs/{lg['id']}/{f}") for f in sorted(os.listdir(d))] if os.path.isdir(d) else []
+    _lc = [c for c in _lc if c["players"]]  # kadrosu henüz alınmamış kulüp hariç
+    _raw = {}
+    for c in _lc:  # kulüp gücü olmadan kadro değeri: göstergeli liglerde çarpanın ne kadar uygulanacağını belirler
+        c["strength"] = 1.0
+        _raw[c["slug"]] = sum(value(p, c, lg["base"])[0] for p in c["players"])
+    _str = club_strength.strengths(lg["id"], _lc, _raw)
+    for c in _lc:
         c["league"] = lg
+        c["strength"] = _str.get(c["slug"], 1.0)
         for p in c["players"]:
             p["value"], p["parts"], p["share"] = value(p, c, lg["base"])
             p["slug"] = slug(p["name"])
@@ -331,7 +378,7 @@ def build():
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1>
 <p>{clink(c)} · {p['age']} yaş · {e(p['nat'])}</p></div>
-<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}</div></section>
+<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
 <div class="two"><section class="card"><h2>Değer geçmişi</h2>{chart(hist.get(p['slug'], []))}</section>
@@ -406,6 +453,16 @@ def build():
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
 
+    if FB:
+        _opts = "".join(f"<a class='fbopt' href='{e(fb_link(k))}' target='_blank' rel='noopener'><b>{k}</b><small>{d}</small></a>" for k, d in [
+            ("Hata bildirimi", "Yanlış kadro, eksik oyuncu, bozuk sayfa"), ("Öneri", "Eklememizi istediğin bir özellik ya da lig"),
+            ("Değer itirazı", "Bir oyuncunun değeri sence yanlışsa"), ("Diğer", "Aklındaki her şey")])
+        write(["bize-yazin"], "Bize Yazın", "Kramponomi'ye hata, öneri veya değer itirazı gönderin.",
+              f"""<h1>Bize yazın</h1><p>Hata mı gördün, bir önerin mi var, bir oyuncunun değeri sence yanlış mı? Konuyu seç, form açılsın. Her mesajı okuyoruz.</p>
+<div class="fbopts">{_opts}</div>
+<p class="muted">Bir oyuncunun değerine itiraz etmek için oyuncu sayfasındaki <b>Bu değere itiraz et</b> bağlantısını da kullanabilirsin; oyuncunun adı forma hazır gelir.</p>
+<section class="card"><h2>Kişisel verilerin</h2><p class="muted">Form Google Formlar üzerinden çalışır ve yanıtlar Google sunucularında saklanır. Adın gerekmez. E-posta adresi isteğe bağlıdır; yazarsan yalnızca sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz ve konu kapanınca silinir. Mesajına kişisel bilgi (telefon, adres vb.) yazmamanı rica ederiz.</p></section>""",
+              [("Bize yazın", None)])
     write(["nasil-hesapliyoruz"], "Piyasa Değerlerini Nasıl Hesaplıyoruz?", "Kramponomi oyuncu değer formülü: lig, yaş, mevki, oynama süresi, performans ve seviye.",
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
 
@@ -417,6 +474,8 @@ def build():
                        ("Avrupa ikinci ligleri", [lg for lg in lower if lg["country"] != "Türkiye"])):
         if grp:
             lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
+    write(["ligler"], "Ligler", "Kramponomi'deki tüm ligler: üst ligler, Avrupa ikinci ligleri ve Türkiye alt ligleri.",
+          f"<h1>Ligler</h1><div class='tiles'>{lcards}</div>", [("Ligler", None)])
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>
@@ -463,6 +522,7 @@ def build():
     json.dump({"version": version, "data_date": TODAY.isoformat() if hasattr(TODAY, "isoformat") else str(TODAY),
                "value_date": str(VALUE_DATE), "next_revalue": C["next_revalue"], "season": C["season"],
                "counts": {"leagues": len(leagues), "clubs": len(clubs), "players": len(players)},
+               "feedback": fb_link(), "feedback_prefill": {"form": FB["form"], **FB["entry"]} if FB else None,
                "files": ["ligler.json", "oyuncular.json", "lig/<id>.json", "kulup/<slug>.json"]},
               open(os.path.join(api, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
@@ -508,7 +568,8 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>
 <div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye</div>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1 · Süper Lig 6,4. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026, 35 transfer). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
+<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
+<li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,1, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,64. Ortanca kulüp için Süper Lig tabanı 0,91. Üs, Süper Lig'de bu yaz ödenmiş 47 bonservis bedeline göre belirlendi. Resmî bütçe verisi olmayan liglerde kulübün büyüklüğünü stat kapasitesi ve puan sırasıyla tahmin ediyoruz (bu gösterge Süper Lig'de resmî limitlerle karşılaştırıldı; TFF alt liglerinde yalnızca puan sırası). Bu liglerde çarpan yalnızca aşağı çeker ve yalnızca görece düşük değerli kulüplere uygulanır: kadro değeri ligin üst çeyreğinde olan kulüpler ×1 kalır; altındakilerde çarpanın etkisi kadro değeri düştükçe artar, ligin en düşük kadrosunda tamamen uygulanır. Böylece küçük kulüplerin değerleri şişmez, kötü bir sezon geçiren büyük kulüp de cezalandırılmaz.</li>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>

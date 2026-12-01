@@ -1,0 +1,1010 @@
+{
+ "alanyaspor": {
+  "capacity": 9785,
+  "source": "tr:Alanyaspor"
+ },
+ "amed-sportif-faaliyetler": {
+  "capacity": 33000,
+  "source": "en:Amed S.F.K."
+ },
+ "basaksehir": {
+  "capacity": 17067,
+  "source": "en:İstanbul Başakşehir F.K."
+ },
+ "besiktas": {
+  "capacity": 42684,
+  "source": "en:Beşiktaş J.K."
+ },
+ "caykur-rizespor": {
+  "capacity": 14879,
+  "source": "en:Çaykur Rizespor"
+ },
+ "corum-fk": {
+  "capacity": 15000,
+  "source": "elle: Çorum Şehir Stadyumu"
+ },
+ "erzurumspor-fk": {
+  "capacity": 21374,
+  "source": "en:Erzurumspor F.K."
+ },
+ "eyupspor": {
+  "capacity": 4274,
+  "source": "en:Eyüpspor"
+ },
+ "fenerbahce": {
+  "capacity": 47911,
+  "source": "en:Fenerbahçe S.K. (football)"
+ },
+ "galatasaray": {
+  "capacity": 53387,
+  "source": "en:Galatasaray S.K. (football)"
+ },
+ "gaziantep-fk": {
+  "capacity": 30320,
+  "source": "en:Gaziantep F.K."
+ },
+ "genclerbirligi": {
+  "capacity": 20560,
+  "source": "en:Gençlerbirliği S.K."
+ },
+ "goztepe": {
+  "capacity": 23376,
+  "source": "en:Gürsel Aksel Stadium"
+ },
+ "kasimpasa": {
+  "capacity": 14234,
+  "source": "en:Kasımpaşa S.K."
+ },
+ "kocaelispor": {
+  "capacity": 34829,
+  "source": "en:Kocaelispor"
+ },
+ "konyaspor": {
+  "capacity": 41600,
+  "source": "en:Konyaspor"
+ },
+ "samsunspor": {
+  "capacity": 33919,
+  "source": "en:Samsunspor"
+ },
+ "trabzonspor": {
+  "capacity": 41131,
+  "source": "en:Trabzonspor"
+ },
+ "arsenal": {
+  "capacity": 60704,
+  "source": "en:Arsenal F.C."
+ },
+ "aston-villa": {
+  "capacity": 43205,
+  "source": "en:Aston Villa F.C."
+ },
+ "bournemouth": {
+  "capacity": 12357,
+  "source": "en:AFC Bournemouth"
+ },
+ "brentford": {
+  "capacity": 17250,
+  "source": "en:Brentford F.C."
+ },
+ "brighton": {
+  "capacity": 32176,
+  "source": "en:Brighton & Hove Albion F.C."
+ },
+ "chelsea": {
+  "capacity": 40044,
+  "source": "en:Chelsea F.C."
+ },
+ "coventry-city": {
+  "capacity": 32609,
+  "source": "en:Coventry City F.C."
+ },
+ "crystal-palace": {
+  "capacity": 25194,
+  "source": "en:Crystal Palace F.C."
+ },
+ "everton": {
+  "capacity": 52769,
+  "source": "en:Everton F.C."
+ },
+ "fulham": {
+  "capacity": 28107,
+  "source": "en:Fulham F.C."
+ },
+ "hull-city": {
+  "capacity": 24983,
+  "source": "en:Hull City A.F.C."
+ },
+ "ipswich-town": {
+  "capacity": 30056,
+  "source": "en:Ipswich Town F.C."
+ },
+ "leeds-united": {
+  "capacity": 37633,
+  "source": "en:Leeds United F.C."
+ },
+ "liverpool": {
+  "capacity": 61276,
+  "source": "en:Liverpool F.C."
+ },
+ "manchester-city": {
+  "capacity": 61038,
+  "source": "en:Manchester City F.C."
+ },
+ "manchester-united": {
+  "capacity": 74158,
+  "source": "en:Manchester United F.C."
+ },
+ "newcastle-united": {
+  "capacity": 52729,
+  "source": "en:Newcastle United F.C."
+ },
+ "nottingham-forest": {
+  "capacity": 31212,
+  "source": "en:Nottingham Forest F.C."
+ },
+ "sunderland": {
+  "capacity": 48095,
+  "source": "en:Sunderland A.F.C."
+ },
+ "tottenham-hotspur": {
+  "capacity": 62850,
+  "source": "en:Tottenham Hotspur F.C."
+ },
+ "alaves": {
+  "capacity": 19840,
+  "source": "en:Deportivo Alavés"
+ },
+ "athletic-club": {
+  "capacity": 53289,
+  "source": "en:Athletic Bilbao"
+ },
+ "atletico-madrid": {
+  "capacity": 70813,
+  "source": "en:Atlético Madrid"
+ },
+ "barcelona": {
+  "capacity": 62652,
+  "source": "en:FC Barcelona"
+ },
+ "celta-vigo": {
+  "capacity": 24870,
+  "source": "en:RC Celta de Vigo"
+ },
+ "deportivo": {
+  "capacity": 32490,
+  "source": "en:Deportivo de A Coruña"
+ },
+ "elche": {
+  "capacity": 33732,
+  "source": "en:Elche CF"
+ },
+ "espanyol": {
+  "capacity": 40000,
+  "source": "en:RCD Espanyol"
+ },
+ "getafe": {
+  "capacity": 16500,
+  "source": "en:Getafe CF"
+ },
+ "levante": {
+  "capacity": 26354,
+  "source": "en:Levante UD"
+ },
+ "malaga": {
+  "capacity": 30044,
+  "source": "en:Málaga CF"
+ },
+ "osasuna": {
+  "capacity": 23516,
+  "source": "en:CA Osasuna"
+ },
+ "racing-santander": {
+  "capacity": 22222,
+  "source": "en:Racing de Santander"
+ },
+ "rayo-vallecano": {
+  "capacity": 14708,
+  "source": "en:Rayo Vallecano"
+ },
+ "real-betis": {
+  "capacity": 70000,
+  "source": "en:Real Betis"
+ },
+ "real-madrid": {
+  "capacity": 83186,
+  "source": "en:Real Madrid CF"
+ },
+ "real-sociedad": {
+  "capacity": 40000,
+  "source": "en:Real Sociedad"
+ },
+ "sevilla": {
+  "capacity": 42714,
+  "source": "en:Sevilla FC"
+ },
+ "valencia": {
+  "capacity": 49430,
+  "source": "en:Valencia CF"
+ },
+ "villarreal": {
+  "capacity": 23008,
+  "source": "en:Villarreal CF"
+ },
+ "atalanta": {
+  "capacity": 23439,
+  "source": "en:Atalanta BC"
+ },
+ "bologna": {
+  "capacity": 36532,
+  "source": "en:Bologna FC 1909"
+ },
+ "cagliari": {
+  "capacity": 16416,
+  "source": "en:Cagliari Calcio"
+ },
+ "como": {
+  "capacity": 13602,
+  "source": "en:Como 1907"
+ },
+ "fiorentina": {
+  "capacity": 43147,
+  "source": "en:ACF Fiorentina"
+ },
+ "frosinone": {
+  "capacity": null,
+  "source": null
+ },
+ "genoa": {
+  "capacity": 33205,
+  "source": "en:Genoa CFC"
+ },
+ "inter": {
+  "capacity": null,
+  "source": null
+ },
+ "juventus": {
+  "capacity": 41507,
+  "source": "en:Juventus FC"
+ },
+ "lazio": {
+  "capacity": 70634,
+  "source": "en:SS Lazio"
+ },
+ "lecce": {
+  "capacity": 31533,
+  "source": "en:US Lecce"
+ },
+ "milan": {
+  "capacity": 75817,
+  "source": "en:AC Milan"
+ },
+ "monza": {
+  "capacity": 17102,
+  "source": "en:AC Monza"
+ },
+ "napoli": {
+  "capacity": 54732,
+  "source": "en:SSC Napoli"
+ },
+ "parma": {
+  "capacity": 27906,
+  "source": "en:Parma Calcio 1913"
+ },
+ "roma": {
+  "capacity": 70634,
+  "source": "en:AS Roma"
+ },
+ "sassuolo": {
+  "capacity": 21584,
+  "source": "en:US Sassuolo Calcio"
+ },
+ "torino": {
+  "capacity": 27958,
+  "source": "en:Torino FC"
+ },
+ "udinese": {
+  "capacity": 25132,
+  "source": "en:Udinese Calcio"
+ },
+ "venezia": {
+  "capacity": 12048,
+  "source": "en:Venezia FC"
+ },
+ "bayer-leverkusen": {
+  "capacity": 30210,
+  "source": "en:Bayer 04 Leverkusen"
+ },
+ "bayern-munich": {
+  "capacity": 33000,
+  "source": "en:Amed S.F.K."
+ },
+ "borussia-dortmund": {
+  "capacity": 81365,
+  "source": "en:Borussia Dortmund"
+ },
+ "borussia-monchengladbach": {
+  "capacity": 54057,
+  "source": "en:Borussia Mönchengladbach"
+ },
+ "eintracht-frankfurt": {
+  "capacity": null,
+  "source": null
+ },
+ "fc-augsburg": {
+  "capacity": 30660,
+  "source": "en:FC Augsburg"
+ },
+ "fc-koln": {
+  "capacity": 50000,
+  "source": "en:1. FC Köln"
+ },
+ "hamburger-sv": {
+  "capacity": 57000,
+  "source": "en:Hamburger SV"
+ },
+ "mainz": {
+  "capacity": 33305,
+  "source": "en:1. FSV Mainz 05"
+ },
+ "rb-leipzig": {
+  "capacity": 47800,
+  "source": "en:RB Leipzig"
+ },
+ "sc-freiburg": {
+  "capacity": 34700,
+  "source": "en:SC Freiburg"
+ },
+ "sc-paderborn": {
+  "capacity": 15000,
+  "source": "en:SC Paderborn 07"
+ },
+ "schalke-04": {
+  "capacity": 62273,
+  "source": "en:FC Schalke 04"
+ },
+ "sv-elversberg": {
+  "capacity": 14221,
+  "source": "en:Waldstadion an der Kaiserlinde"
+ },
+ "tsg-hoffenheim": {
+  "capacity": 30150,
+  "source": "en:TSG 1899 Hoffenheim"
+ },
+ "union-berlin": {
+  "capacity": 22012,
+  "source": "en:1. FC Union Berlin"
+ },
+ "vfb-stuttgart": {
+  "capacity": 10001,
+  "source": "en:VfB Stuttgart II"
+ },
+ "werder-bremen": {
+  "capacity": 42100,
+  "source": "en:SV Werder Bremen"
+ },
+ "angers": {
+  "capacity": null,
+  "source": null
+ },
+ "auxerre": {
+  "capacity": 18541,
+  "source": "en:AJ Auxerre"
+ },
+ "brest": {
+  "capacity": 10169,
+  "source": "en:FC Dynamo Brest"
+ },
+ "le-havre": {
+  "capacity": 25178,
+  "source": "en:Le Havre AC"
+ },
+ "le-mans": {
+  "capacity": 25064,
+  "source": "en:Le Mans FC"
+ },
+ "lens": {
+  "capacity": 38223,
+  "source": "en:RC Lens"
+ },
+ "lille": {
+  "capacity": null,
+  "source": null
+ },
+ "lorient": {
+  "capacity": 18110,
+  "source": "en:FC Lorient"
+ },
+ "lyon": {
+  "capacity": 59186,
+  "source": "en:Olympique Lyonnais"
+ },
+ "marseille": {
+  "capacity": 67394,
+  "source": "en:Olympique de Marseille"
+ },
+ "monaco": {
+  "capacity": 16360,
+  "source": "en:AS Monaco FC"
+ },
+ "nice": {
+  "capacity": 36178,
+  "source": "en:OGC Nice"
+ },
+ "paris-fc": {
+  "capacity": 20000,
+  "source": "en:Paris FC"
+ },
+ "psg": {
+  "capacity": 47929,
+  "source": "en:Paris Saint-Germain FC"
+ },
+ "rennes": {
+  "capacity": 29778,
+  "source": "en:Stade Rennais FC"
+ },
+ "strasbourg": {
+  "capacity": 32300,
+  "source": "en:RC Strasbourg Alsace"
+ },
+ "toulouse": {
+  "capacity": 33150,
+  "source": "en:Toulouse FC"
+ },
+ "troyes": {
+  "capacity": 20400,
+  "source": "en:ES Troyes AC"
+ },
+ "academico-de-viseu": {
+  "capacity": 6912,
+  "source": "en:Académico de Viseu F.C."
+ },
+ "alverca": {
+  "capacity": 6932,
+  "source": "en:F.C. Alverca"
+ },
+ "arouca": {
+  "capacity": 5600,
+  "source": "en:F.C. Arouca"
+ },
+ "benfica": {
+  "capacity": 68100,
+  "source": "en:S.L. Benfica"
+ },
+ "braga": {
+  "capacity": 30286,
+  "source": "en:S.C. Braga"
+ },
+ "casa-pia": {
+  "capacity": 6000,
+  "source": "en:Casa Pia A.C."
+ },
+ "estoril": {
+  "capacity": 5094,
+  "source": "en:G.D. Estoril Praia"
+ },
+ "estrela": {
+  "capacity": null,
+  "source": null
+ },
+ "famalicao": {
+  "capacity": 5186,
+  "source": "en:F.C. Famalicão"
+ },
+ "gil-vicente": {
+  "capacity": 12046,
+  "source": "en:Gil Vicente F.C."
+ },
+ "maritimo": {
+  "capacity": 10600,
+  "source": "en:C.S. Marítimo"
+ },
+ "moreirense": {
+  "capacity": 6150,
+  "source": "en:Moreirense F.C."
+ },
+ "nacional": {
+  "capacity": 38000,
+  "source": "en:Club Nacional de Football"
+ },
+ "porto": {
+  "capacity": 50033,
+  "source": "en:FC Porto"
+ },
+ "rio-ave": {
+  "capacity": 5300,
+  "source": "en:Rio Ave F.C."
+ },
+ "santa-clara": {
+  "capacity": 12500,
+  "source": "en:C.D. Santa Clara"
+ },
+ "sporting-cp": {
+  "capacity": 52095,
+  "source": "en:Sporting CP"
+ },
+ "vitoria-guimaraes": {
+  "capacity": 30029,
+  "source": "en:Vitória S.C."
+ },
+ "birmingham-city": {
+  "capacity": 29409,
+  "source": "en:Birmingham City F.C."
+ },
+ "blackburn-rovers": {
+  "capacity": null,
+  "source": null
+ },
+ "bolton-wanderers": {
+  "capacity": 28723,
+  "source": "en:Bolton Wanderers F.C."
+ },
+ "bristol-city": {
+  "capacity": 27000,
+  "source": "en:Bristol City F.C."
+ },
+ "burnley": {
+  "capacity": 21944,
+  "source": "en:Burnley F.C."
+ },
+ "cardiff-city": {
+  "capacity": 33316,
+  "source": "en:Cardiff City F.C."
+ },
+ "charlton-athletic": {
+  "capacity": 27111,
+  "source": "en:Charlton Athletic F.C."
+ },
+ "derby-county": {
+  "capacity": 33597,
+  "source": "en:Derby County F.C."
+ },
+ "lincoln-city": {
+  "capacity": 11400,
+  "source": "en:Lincoln City F.C."
+ },
+ "middlesbrough": {
+  "capacity": 33746,
+  "source": "en:Middlesbrough F.C."
+ },
+ "millwall": {
+  "capacity": null,
+  "source": null
+ },
+ "norwich-city": {
+  "capacity": 27150,
+  "source": "en:Norwich City F.C."
+ },
+ "portsmouth": {
+  "capacity": 20867,
+  "source": "en:Portsmouth F.C."
+ },
+ "preston-north-end": {
+  "capacity": 23404,
+  "source": "en:Preston North End F.C."
+ },
+ "queens-park-rangers": {
+  "capacity": 18439,
+  "source": "en:Queens Park Rangers F.C."
+ },
+ "sheffield-united": {
+  "capacity": 32050,
+  "source": "en:Sheffield United F.C."
+ },
+ "southampton": {
+  "capacity": 32384,
+  "source": "en:Southampton F.C."
+ },
+ "stoke-city": {
+  "capacity": 30089,
+  "source": "en:Stoke City F.C."
+ },
+ "swansea-city": {
+  "capacity": 21000,
+  "source": "en:Swansea City A.F.C."
+ },
+ "watford": {
+  "capacity": 22200,
+  "source": "en:Watford F.C."
+ },
+ "west-bromwich-albion": {
+  "capacity": 26688,
+  "source": "en:West Bromwich Albion F.C."
+ },
+ "west-ham-united": {
+  "capacity": 62500,
+  "source": "en:West Ham United F.C."
+ },
+ "wolves": {
+  "capacity": 31750,
+  "source": "en:Wolverhampton Wanderers F.C."
+ },
+ "wrexham": {
+  "capacity": null,
+  "source": null
+ },
+ "albacete": {
+  "capacity": 17524,
+  "source": "en:Albacete Balompié"
+ },
+ "almeria": {
+  "capacity": 18311,
+  "source": "en:UD Almería"
+ },
+ "burgos": {
+  "capacity": 12194,
+  "source": "en:Burgos CF"
+ },
+ "cadiz": {
+  "capacity": 20724,
+  "source": "en:Cádiz CF"
+ },
+ "castellon": {
+  "capacity": 15500,
+  "source": "en:CD Castellón"
+ },
+ "cd-sabadell": {
+  "capacity": 11908,
+  "source": "en:CE Sabadell FC"
+ },
+ "ceuta": {
+  "capacity": 6500,
+  "source": "en:AD Ceuta FC"
+ },
+ "cordoba": {
+  "capacity": 21650,
+  "source": "en:Córdoba CF"
+ },
+ "eibar": {
+  "capacity": 8164,
+  "source": "en:SD Eibar"
+ },
+ "eldense": {
+  "capacity": 5776,
+  "source": "en:CD Eldense"
+ },
+ "fc-andorra": {
+  "capacity": 5108,
+  "source": "en:FC Andorra"
+ },
+ "girona": {
+  "capacity": 14624,
+  "source": "en:Girona FC"
+ },
+ "granada": {
+  "capacity": 21600,
+  "source": "en:Granada CF"
+ },
+ "las-palmas": {
+  "capacity": 32400,
+  "source": "en:UD Las Palmas"
+ },
+ "leganes": {
+  "capacity": null,
+  "source": null
+ },
+ "mallorca": {
+  "capacity": 25736,
+  "source": "en:RCD Mallorca"
+ },
+ "rc-celta-fortuna": {
+  "capacity": 24870,
+  "source": "en:RC Celta Fortuna"
+ },
+ "real-oviedo": {
+  "capacity": null,
+  "source": null
+ },
+ "real-sociedad-ii": {
+  "capacity": 83186,
+  "source": "en:Real Madrid CF"
+ },
+ "real-valladolid": {
+  "capacity": 27846,
+  "source": "en:Real Valladolid"
+ },
+ "sporting-gijon": {
+  "capacity": 29371,
+  "source": "en:Sporting de Gijón"
+ },
+ "tenerife": {
+  "capacity": 22824,
+  "source": "en:CD Tenerife"
+ },
+ "arezzo": {
+  "capacity": 13128,
+  "source": "en:SS Arezzo"
+ },
+ "ascoli": {
+  "capacity": 12461,
+  "source": "en:Ascoli Calcio 1898 FC"
+ },
+ "benevento": {
+  "capacity": 16867,
+  "source": "en:Benevento Calcio"
+ },
+ "carrarese": {
+  "capacity": 3520,
+  "source": "en:Carrarese Calcio 1908"
+ },
+ "catanzaro": {
+  "capacity": 14650,
+  "source": "en:US Catanzaro 1929"
+ },
+ "cesena": {
+  "capacity": 20194,
+  "source": "en:Cesena FC"
+ },
+ "cremonese": {
+  "capacity": 15191,
+  "source": "en:US Cremonese"
+ },
+ "empoli": {
+  "capacity": 16800,
+  "source": "en:Empoli FC"
+ },
+ "hellas-verona": {
+  "capacity": 39211,
+  "source": "en:Hellas Verona FC"
+ },
+ "juve-stabia": {
+  "capacity": 7642,
+  "source": "en:SS Juve Stabia"
+ },
+ "mantova": {
+  "capacity": 14884,
+  "source": "en:Mantova 1911"
+ },
+ "modena": {
+  "capacity": 21092,
+  "source": "en:Modena FC 2018"
+ },
+ "padova": {
+  "capacity": null,
+  "source": null
+ },
+ "palermo": {
+  "capacity": null,
+  "source": null
+ },
+ "pisa": {
+  "capacity": 12508,
+  "source": "en:Pisa SC"
+ },
+ "sampdoria": {
+  "capacity": null,
+  "source": null
+ },
+ "sudtirol": {
+  "capacity": 5500,
+  "source": "en:FC Südtirol"
+ },
+ "us-avellino": {
+  "capacity": 26000,
+  "source": "en:US Avellino 1912"
+ },
+ "vicenza": {
+  "capacity": 12000,
+  "source": "en:LR Vicenza"
+ },
+ "virtus-entella": {
+  "capacity": 5535,
+  "source": "en:Virtus Entella"
+ },
+ "arminia-bielefeld": {
+  "capacity": 27332,
+  "source": "en:Arminia Bielefeld"
+ },
+ "dynamo-dresden": {
+  "capacity": 32085,
+  "source": "en:Dynamo Dresden"
+ },
+ "energie-cottbus": {
+  "capacity": 22528,
+  "source": "en:FC Energie Cottbus"
+ },
+ "fc-heidenheim": {
+  "capacity": null,
+  "source": null
+ },
+ "fc-magdeburg": {
+  "capacity": 30098,
+  "source": "en:1. FC Magdeburg"
+ },
+ "fc-nurnberg": {
+  "capacity": 50000,
+  "source": "en:1. FC Nürnberg"
+ },
+ "hannover": {
+  "capacity": null,
+  "source": null
+ },
+ "hertha-berlin": {
+  "capacity": 74475,
+  "source": "en:Hertha BSC"
+ },
+ "holstein-kiel": {
+  "capacity": 15034,
+  "source": "en:Holstein Kiel"
+ },
+ "kaiserslautern": {
+  "capacity": 49327,
+  "source": "en:1. FC Kaiserslautern"
+ },
+ "karlsruher-sc": {
+  "capacity": 33180,
+  "source": "en:Karlsruher SC"
+ },
+ "spvgg-greuther-furth": {
+  "capacity": 3000,
+  "source": "en:SpVgg Greuther Fürth II"
+ },
+ "st-pauli": {
+  "capacity": 29546,
+  "source": "en:FC St. Pauli"
+ },
+ "sv-darmstadt": {
+  "capacity": 17810,
+  "source": "en:SV Darmstadt 98"
+ },
+ "tsv-eintracht-braunschweig": {
+  "capacity": 23325,
+  "source": "en:Eintracht Braunschweig"
+ },
+ "vfl-bochum": {
+  "capacity": 27599,
+  "source": "en:VfL Bochum"
+ },
+ "vfl-osnabruck": {
+  "capacity": null,
+  "source": null
+ },
+ "vfl-wolfsburg": {
+  "capacity": 30000,
+  "source": "en:VfL Wolfsburg"
+ },
+ "annecy": {
+  "capacity": 15714,
+  "source": "en:FC Annecy"
+ },
+ "as-nancy-lorraine": {
+  "capacity": 20087,
+  "source": "en:AS Nancy Lorraine"
+ },
+ "boulogne": {
+  "capacity": 9534,
+  "source": "en:US Boulogne"
+ },
+ "clermont-foot": {
+  "capacity": null,
+  "source": null
+ },
+ "dijon-fco": {
+  "capacity": 15459,
+  "source": "en:Dijon FCO"
+ },
+ "dunkerque": {
+  "capacity": 4933,
+  "source": "en:USL Dunkerque"
+ },
+ "grenoble": {
+  "capacity": 20068,
+  "source": "en:Grenoble Foot 38"
+ },
+ "guingamp": {
+  "capacity": 19033,
+  "source": "en:En Avant Guingamp"
+ },
+ "metz": {
+  "capacity": 28786,
+  "source": "en:FC Metz"
+ },
+ "montpellier": {
+  "capacity": 33556,
+  "source": "en:Montpellier HSC"
+ },
+ "nantes": {
+  "capacity": 35322,
+  "source": "en:FC Nantes"
+ },
+ "pau": {
+  "capacity": 4031,
+  "source": "en:Pau FC"
+ },
+ "red-star-fc": {
+  "capacity": 5600,
+  "source": "en:Red Star FC"
+ },
+ "rodez-aveyron": {
+  "capacity": 5955,
+  "source": "en:Rodez AF"
+ },
+ "saint-etienne": {
+  "capacity": null,
+  "source": null
+ },
+ "sochaux": {
+  "capacity": 20005,
+  "source": "en:FC Sochaux-Montbéliard"
+ },
+ "stade-de-reims": {
+  "capacity": 21029,
+  "source": "en:Stade de Reims"
+ },
+ "stade-laval": {
+  "capacity": 11107,
+  "source": "en:Stade Lavallois"
+ },
+ "academica": {
+  "capacity": 29622,
+  "source": "en:Académica de Coimbra (football)"
+ },
+ "afs": {
+  "capacity": null,
+  "source": null
+ },
+ "amarante": {
+  "capacity": null,
+  "source": null
+ },
+ "benfica-b": {
+  "capacity": 2644,
+  "source": "en:S.L. Benfica B"
+ },
+ "chaves": {
+  "capacity": 8400,
+  "source": "en:G.D. Chaves"
+ },
+ "farense": {
+  "capacity": 7000,
+  "source": "en:S.C. Farense"
+ },
+ "fc-porto-b": {
+  "capacity": 3800,
+  "source": "en:FC Porto B"
+ },
+ "feirense": {
+  "capacity": 5401,
+  "source": "en:C.D. Feirense"
+ },
+ "felgueiras": {
+  "capacity": null,
+  "source": null
+ },
+ "leixoes": {
+  "capacity": 6000,
+  "source": "en:Leixões S.C."
+ },
+ "lusitania-lourosa": {
+  "capacity": 4900,
+  "source": "en:Lusitânia F.C."
+ },
+ "penafiel": {
+  "capacity": 5230,
+  "source": "en:F.C. Penafiel"
+ },
+ "portimonense": {
+  "capacity": 4961,
+  "source": "en:Portimonense S.C."
+ },
+ "sporting-cp-b": {
+  "capacity": 1180,
+  "source": "en:Sporting CP B"
+ },
+ "tondela": {
+  "capacity": 5000,
+  "source": "en:C.D. Tondela"
+ },
+ "torreense": {
+  "capacity": null,
+  "source": null
+ },
+ "uniao-de-leiria": {
+  "capacity": 23888,
+  "source": "en:U.D. Leiria"
+ },
+ "vizela": {
+  "capacity": 6000,
+  "source": "en:F.C. Vizela"
+ }
+}

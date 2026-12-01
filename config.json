@@ -6,5 +6,14 @@
   "season": "2026-27",
   "league": "Trendyol Süper Lig",
   "next_revalue": "Kış transfer dönemi öncesi (Aralık 2026 sonu)",
-  "tagline": "Futbolun ekonomisi"
+  "tagline": "Futbolun ekonomisi",
+  "feedback": {
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSdfUL__jXM8pE65k7zUMYRhwzdBeuEnpvduRgMJGPhy8r8wdg/viewform",
+    "entry": {
+      "konu": "entry.173495605",
+      "ilgili": "entry.1772941323",
+      "mesaj": "entry.5939728",
+      "eposta": "entry.627608134"
+    }
+  }
 }

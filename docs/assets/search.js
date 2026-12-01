@@ -42,3 +42,9 @@ document.querySelectorAll("time.lt[datetime]").forEach(function (t) {
   btn.forEach(function (b) { b.addEventListener("click", function () { i = Math.max(0, Math.min(secs.length - 1, i + +b.dataset.s)); show(); }); });
   nav.hidden = false; show();
 })();
+
+// alt menü: "Daha" penceresi dışına dokununca kapat
+document.addEventListener("click", function (ev) {
+  var d = document.querySelector(".tbmore[open]");
+  if (d && !d.contains(ev.target)) d.removeAttribute("open");
+});

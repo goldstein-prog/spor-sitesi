@@ -6,6 +6,7 @@ Değer (milyon €) = LİG_TABANI x yaş x mevki x süre x performans x seviye
 - mevki: forvet > orta saha > defans > kaleci
 - süre: kulübündeki en çok oynayan oyuncuya göre oynama payı
 - performans: maç başı gol katkısının mevkinin beklentisine oranı (veri yoksa nötr)
+- kulüp gücü: kulübün resmî ekonomik büyüklüğü (Süper Lig: TFF harcama limiti) / lig ortancası, üssü 0,92; veri yoksa 1
 - seviye (class, 1-10): oyuncunun kalitesi, geçmişi, milli takım ve itibar.
   Editör (Claude) tarafından belirlenir ve haberlerle güncellenir. 5 = ortalama Süper Lig oyuncusu. Her +1 seviye x1,39.
 
@@ -69,6 +70,8 @@ def value(p, club, base):
         "Performans": perf_f(p, club),
         "Seviye": class_f(p["class"]),
     }
+    if club.get("strength") and club["strength"] != 1.0:
+        parts["Kulüp gücü"] = club["strength"]
     v = 1.0
     for x in parts.values():
         v *= x

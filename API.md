@@ -6,7 +6,7 @@ Kök: `https://goldstein-prog.github.io/spor-sitesi/api/v1/`
 
 | Dosya | İçerik |
 |---|---|
-| `meta.json` | `version` (verinin parmak izi; değişmediyse yeniden indirmeye gerek yok), `data_date`, `value_date`, `next_revalue`, `season`, `counts` |
+| `meta.json` | `version` (verinin parmak izi; değişmediyse yeniden indirmeye gerek yok), `data_date`, `value_date`, `next_revalue`, `season`, `counts`, `feedback` (geri bildirim formu), `feedback_prefill` (önceden doldurma için form adresi ve alan kimlikleri: konu, ilgili, mesaj, eposta) |
 | `ligler.json` | ligler: `id`, `name`, `short`, `country`, `flag`, `tier` (1 = üst lig), `clubs`, `players` |
 | `lig/<id>.json` | lig bilgisi + `standings` (puan durumu) + `clubs` (kulüp özetleri, kadro değerine göre sıralı) |
 | `kulup/<slug>.json` | kulüp özeti + `squad` (oyuncular, değere göre sıralı) + `source` |
