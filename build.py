@@ -559,8 +559,10 @@ self.addEventListener("fetch", e => {
   if (e.request.method !== "GET" || u.origin !== location.origin) return;
   const fresh = e.request.mode === "navigate" || u.pathname.includes("/api/") || u.pathname.endsWith("index.json");
   if (fresh) {
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; })
-      .catch(() => caches.match(e.request).then(r => r || caches.match(BASE + "/tr/"))));
+    // ağ öncelikli, ama ağ yavaşsa 2,5 sn sonra önbellekteki kopyayı göster (sekme takılmasın)
+    const net = fetch(e.request).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; });
+    const slow = new Promise(res => setTimeout(res, 2500)).then(() => caches.match(e.request)).then(r => r || net);
+    e.respondWith(Promise.race([net, slow]).catch(() => caches.match(e.request).then(r => r || caches.match(BASE + "/tr/"))));
   } else {
     e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(n => { const c = n.clone(); caches.open(V).then(x => x.put(e.request, c)); return n; })));
   }

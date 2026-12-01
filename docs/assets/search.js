@@ -48,3 +48,18 @@ document.addEventListener("click", function (ev) {
   var d = document.querySelector(".tbmore[open]");
   if (d && !d.contains(ev.target)) d.removeAttribute("open");
 });
+
+// alt menü: parmak sekmeye değer değmez sayfayı önceden iste (açılış hızlansın)
+(function () {
+  var done = {};
+  function pre(ev) {
+    var a = ev.target.closest && ev.target.closest(".tabbar a, .tbsheet a");
+    if (!a || done[a.href]) return;
+    done[a.href] = 1;
+    var l = document.createElement("link");
+    l.rel = "prefetch"; l.href = a.href;
+    document.head.appendChild(l);
+  }
+  document.addEventListener("touchstart", pre, { passive: true });
+  document.addEventListener("mouseover", pre);
+})();
