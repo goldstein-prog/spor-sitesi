@@ -5,6 +5,7 @@ Ekonomik büyüklük:
 - resmî bütçe verisi varsa (data/club_strength.json "leagues"; Süper Lig: TFF harcama limitleri) o,
 - yoksa gösterge: kapasite^0,32 / puan sırası^0,63 (data/club_capacity.json + puan durumu). Bu katsayılar Süper Lig'de
   TFF limitleri üzerine uyduruldu (R² 0,64). Kapasitesi bilinmeyen kulübe lig ortancası verilir.
+  Göstergeli liglerde çarpan en fazla 1'dir: yalnızca lig ortancasının altındaki kulüpleri aşağı çeker.
 """
 import json, math, os
 
@@ -45,4 +46,7 @@ def strengths(league_id, clubs):
     if not size:
         return {}
     med = _median(list(size.values()))
-    return {s: round((v / med) ** CS["exponent"], 3) for s, v in size.items()}
+    out = {s: round((v / med) ** CS["exponent"], 3) for s, v in size.items()}
+    if not official:  # gösterge yalnızca aşağı çeker: küçük kulüplerin şişmesini önler, büyükleri ayrıca yükseltmez
+        out = {s: min(1.0, v) for s, v in out.items()}
+    return out
