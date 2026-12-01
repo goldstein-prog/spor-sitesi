@@ -1,8 +1,8 @@
 {
  "slug": "djurgarden",
  "name": "Djurgården",
- "city": "",
- "stadium": "",
+ "city": "Stockholm",
+ "stadium": "Tele2 Arena",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

@@ -1,8 +1,8 @@
 {
  "slug": "gais",
  "name": "GAIS",
- "city": "",
- "stadium": "",
+ "city": "Göteborg",
+ "stadium": "Gamla Ullevi",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

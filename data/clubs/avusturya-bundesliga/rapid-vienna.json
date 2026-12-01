@@ -1,8 +1,8 @@
 {
  "slug": "rapid-vienna",
  "name": "Rapid Vienna",
- "city": "",
- "stadium": "",
+ "city": "Wien",
+ "stadium": "Allianz Stadion",
  "source": "ESPN kadro istatistikleri (aut.1)",
  "updated": "2026-12-01",
  "players": [

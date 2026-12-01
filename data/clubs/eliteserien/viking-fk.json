@@ -1,8 +1,8 @@
 {
  "slug": "viking-fk",
  "name": "Viking FK",
- "city": "",
- "stadium": "",
+ "city": "Stavanger",
+ "stadium": "Lyse Arena",
  "source": "ESPN kadro istatistikleri (nor.1)",
  "updated": "2026-12-01",
  "players": [

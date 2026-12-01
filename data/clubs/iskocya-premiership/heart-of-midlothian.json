@@ -1,8 +1,8 @@
 {
  "slug": "heart-of-midlothian",
  "name": "Heart of Midlothian",
- "city": "",
- "stadium": "",
+ "city": "Edinburgh",
+ "stadium": "Tynecastle Park, Edinburgh",
  "source": "ESPN kadro istatistikleri (sco.1)",
  "updated": "2026-12-01",
  "players": [

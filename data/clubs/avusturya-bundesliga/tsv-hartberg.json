@@ -1,8 +1,8 @@
 {
  "slug": "tsv-hartberg",
  "name": "TSV Hartberg",
- "city": "",
- "stadium": "",
+ "city": "Hartberg",
+ "stadium": "PROfertil ARENA",
  "source": "ESPN kadro istatistikleri (aut.1)",
  "updated": "2026-12-01",
  "players": [

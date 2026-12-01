@@ -1,8 +1,8 @@
 {
  "slug": "kalmar-ff",
  "name": "Kalmar FF",
- "city": "",
- "stadium": "",
+ "city": "Kalmar",
+ "stadium": "Guldfågeln Arena",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

@@ -1,8 +1,8 @@
 {
  "slug": "ik-sirius",
  "name": "IK Sirius",
- "city": "",
- "stadium": "",
+ "city": "Uppsala",
+ "stadium": "Studenternas IP",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

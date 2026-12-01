@@ -1,8 +1,8 @@
 {
  "slug": "dundee-united",
  "name": "Dundee United",
- "city": "",
- "stadium": "",
+ "city": "Dundee",
+ "stadium": "Tannadice Park",
  "source": "ESPN kadro istatistikleri (sco.1)",
  "updated": "2026-12-01",
  "players": [
