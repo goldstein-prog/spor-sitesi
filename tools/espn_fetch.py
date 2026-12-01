@@ -21,7 +21,7 @@ ESPN = {"super-lig": "tur.1", "premier-lig": "eng.1", "la-liga": "esp.1", "serie
         "championship": "eng.2", "laliga-2": "esp.2", "serie-b": "ita.2", "2-bundesliga": "ger.2", "ligue-2": "fra.2"}
 # yeni oyuncuların varsayılan / genç (19 yaş ve altı) seviyesi; listede olmayan lig 5 / 4.5
 DEFAULTS = {"championship": (4.5, 4.0), "2-bundesliga": (4.5, 4.0), "laliga-2": (4.0, 3.5), "serie-b": (4.0, 3.5),
-            "ligue-2": (4.0, 3.5)}
+            "ligue-2": (4.0, 3.5), "liga-portugal-2": (4.0, 3.5)}
 API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 STAND = "https://site.api.espn.com/apis/v2/sports/soccer"
 MAP_FILE = os.path.join(ROOT, "data", "espn_teams.json")

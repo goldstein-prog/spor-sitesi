@@ -1,0 +1,36 @@
+Simão Bertelli|1|G|33|Brezilya|2|0||
+Caio Secco|26|G|35|Brezilya|2|0||
+João Cardoso|47|G|22|Portekiz|0|0||
+Igor Stefanovic|51|G|39|Sırbistan|9|1||
+Fernando Fonseca|2|D|29|Portekiz|7|3|0|0
+Lourenço Henriques|3|D|22|Portekiz|8|2|0|1
+Matheus Costa|4|D|31|Brezilya|12|1|1|0
+Alysson|14|D|24|Brezilya|1|0|0|0
+Simãozinho|15|D|31|Portekiz|8|3|0|1
+SERIF NHAGA|30|D|21|Portekiz|12|5|0|3
+Daniel Nolasco|41|D|21|Brezilya|0|0|0|0
+Semeu Commey|44|D|22|Gana|6|4|0|0
+Hugo Faria|63|D|22|Portekiz|8|3|0|0
+Sean Sankanu|76|D|20|İngiltere|0|0|0|0
+Paulinho|77|D|35|Portekiz|10|2|0|0
+João Silva|80|M|22|Portekiz|4|1|0|0
+ANTÓNIO |83|D|21|Portekiz|0|0|0|0
+Modibo Keita|87|D|22|Mali|0|0|0|0
+Amadú Baldé|6|M|21|Portekiz|10|1|1|0
+Miguel Sousa|8|M|28|Portekiz|6|5|0|0
+Rafael Barbosa|10|M|30|Portekiz|11|1|0|1
+Arthur Velasco|17|M|22|Brezilya|3|3|0|0
+Agustin Armas|21|M|21|İtalya|1|1|0|0
+Cláudio Araújo|22|M|23|Portekiz|12|0|2|2
+Jamerson Nascimento|75|M|20|Brezilya|1|1|0|0
+Moroni Penido|89|M|20|Brezilya|0|0|0|0
+Siaka Bamba|93|D|19|Fildişi Sahili|0|0|0|0
+Salvador Agra|7|F|35|Portekiz|12|3|0|0
+José Bica |9|F|23|Portekiz|9|1|4|1
+Paraizo|33|F|24|Brezilya|12|7|2|0
+Bryan |35|F|31|Honduras|12|1|8|1
+Kaique Santos|71|F|22|Brezilya|5|5|0|0
+Rodrigo Granja|79|F|22|Portekiz|1|1|0|0
+Leandro Oliveira|85|F|21|Brezilya|0|0|0|0
+Rúben Pina|88|F|26|Portekiz|7|4|0|1
+Morufdeen Moshood|99|F|22|Nijerya|2|2|0|0

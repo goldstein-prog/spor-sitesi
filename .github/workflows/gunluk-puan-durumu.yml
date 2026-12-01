@@ -1,10 +1,13 @@
 name: Günlük puan durumu
 
-# Her gece 01:07 (Türkiye, UTC+3) bütün liglerin puan durumunu günceller, siteyi derler ve yayınlar.
+# Günde üç kez (Türkiye saatiyle 01:07, 13:07, 17:07) puan durumlarını ve maç verisini (fikstür, sonuçlar,
+# muhtemel/resmî 11'ler) günceller, siteyi derler ve değişiklik varsa yayınlar.
 # Kadrolar burada güncellenmez (transfer dönemi ve haberlerle elle güncellenir).
 on:
   schedule:
     - cron: "7 22 * * *"
+    - cron: "7 10 * * *"
+    - cron: "7 14 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -25,16 +28,18 @@ jobs:
           python-version: "3.12"
       - name: Puan durumlarını çek
         run: python3 tools/update_standings.py
+      - name: Maç verisini çek
+        run: python3 tools/matches.py
       - name: Siteyi derle
         run: python3 build.py
       - name: Değişiklik varsa gönder
         run: |
-          if git diff --quiet -- data/standings; then
-            echo "Puan durumunda değişiklik yok."
+          if git diff --quiet -- data/standings data/matches; then
+            echo "Puan durumu ve maç verisinde değişiklik yok."
             exit 0
           fi
           git config user.name "kramponomi-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs
-          git commit -m "Günlük puan durumu: $(TZ=Europe/Istanbul date +%Y-%m-%d)"
+          git add data docs tools/raw/matches
+          git commit -m "Puan durumu ve maçlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
           git push

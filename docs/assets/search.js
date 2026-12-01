@@ -19,3 +19,8 @@
   });
   document.addEventListener("click", function (ev) { if (!res.contains(ev.target) && ev.target !== q) res.innerHTML = ""; });
 })();
+// Maç saatleri: sayfa Türkiye saatiyle üretilir; ziyaretçi başka saat dilimindeyse kendi yerel saatine çevrilir.
+document.querySelectorAll("time.lt[datetime]").forEach(function (t) {
+  var d = new Date(t.getAttribute("datetime"));
+  if (!isNaN(d)) t.textContent = d.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
+});

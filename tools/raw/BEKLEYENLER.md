@@ -26,5 +26,5 @@ Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.
 
 ## Avrupa ikinci ligleri (28 Kasım 2026)
 - Championship, LaLiga 2, Serie B, 2. Bundesliga, Ligue 2 yayında (102 kulüp, 2621 oyuncu, kaynak ESPN).
-- Portekiz Liga 2 ESPN'de yok: kaynak araştırılacak (ligaportugal.pt erişilebilir).
+- **Liga Portugal 2**: 30 Kasım 2026'da yayınlandı (18 kulüp, 572 oyuncu). Kaynak: ligaportugal.pt'nin veri sunucusu (ağ izni + bu araca kullanıcı izni gerekir). Çekim yavaştır (oyuncu başına 2 istek, ~45 dk); araç kesintide kaldığı yerden devam eder.
 - Puan durumu bölgeleri (direkt/play-off/düşme): Championship 2/3-6/3, LaLiga 2 2/3-6/4, Serie B 2/3-8/3, 2. Bundesliga 2/3 (baraj)/2, Ligue 2 2/3-5/2.

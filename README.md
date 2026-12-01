@@ -2,7 +2,7 @@
 
 Futbolcu piyasa değerleri, kulüp kadro değerleri, transferler ve puan durumları.
 Şu an: Trendyol Süper Lig (18), Premier Lig (20), La Liga (20), Serie A (20), Bundesliga (18), Ligue 1 (18) ve Liga Portugal (18 kulüp).
-Avrupa ikinci ligleri (ESPN): Championship (24), LaLiga 2 (22), Serie B (20), 2. Bundesliga (18), Ligue 2 (18). Yeni ESPN ligi: `python3 tools/espn_new_league.py <lig>` (kulüp dosyaları, ESPN renkleri, Vikipedi stat/şehir), sonra `espn_fetch.py map/fetch/apply/standings`, seviyeler `tools/second_tiers.py`.
+Avrupa ikinci ligleri (ESPN): Championship (24), LaLiga 2 (22), Serie B (20), 2. Bundesliga (18), Ligue 2 (18); Liga Portugal 2 (18, kaynak Liga Portugal resmî verisi: `tools/lp_fetch.py init|fetch|standings`, sonra `espn_fetch.py apply liga-portugal-2`). Yeni ESPN ligi: `python3 tools/espn_new_league.py <lig>` (kulüp dosyaları, ESPN renkleri, Vikipedi stat/şehir), sonra `espn_fetch.py map/fetch/apply/standings`, seviyeler `tools/second_tiers.py`.
 Türkiye alt ligleri: Trendyol 1. Lig (20 kulüp), Nesine 2. Lig Beyaz (18) ve Kırmızı (17) grup, Nesine 3. Lig 1., 2. ve 3. grup (53 kulüp). Alt ligler ana menüde değil, ana sayfadaki "Alt ligler" bölümünde (`leagues.json` içinde `tier: 2`).
 
 ## Yapı
@@ -46,6 +46,9 @@ python3 tools/tff_fetch.py standings tff-1-lig  # puan durumu
 
 ## Günlük puan durumu (otomatik)
 GitHub Actions (`.github/workflows/gunluk-puan-durumu.yml`) her gece 01:07'de (Türkiye) `tools/update_standings.py` ile 18 ligin puan durumunu çeker, siteyi derler ve değişiklik varsa `main`'e gönderir. Elle çalıştırmak için: Actions sekmesi → Günlük puan durumu → Run workflow. Kadrolar otomatik güncellenmez: transfer dönemlerinde ve fesih/transfer gibi haberlerde elle güncellenir.
+
+## Maçlar
+`python3 tools/matches.py` (ESPN) 7 üst ligin son ve gelecek 8 günlük maçlarını, muhtemel/resmî 11'leri ve formu `data/matches/<lig>.json`'a yazar; `match_pages.py` maç sayfalarını, `match_model.py` kazanma ihtimalini (açık formül, bahis oranı kullanmaz) üretir. Günlük görev günde 3 kez çalıştırır.
 
 ## Veri API ve uygulama
 Site ve uygulama tek kaynaktan beslenir: derleme `docs/api/v1/` altında JSON da üretir, site ayrıca PWA (yüklenebilir, çevrimdışı). Ayrıntı: `API.md`.

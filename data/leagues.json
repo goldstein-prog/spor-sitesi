@@ -243,5 +243,19 @@
    "el": 5,
    "rel": 2
   }
+ },
+ {
+  "id": "liga-portugal-2",
+  "name": "Liga Portugal 2",
+  "short": "Liga Portugal 2",
+  "country": "Portekiz",
+  "flag": "🇵🇹",
+  "base": 0.8,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 3,
+   "rel": 2
+  }
  }
 ]

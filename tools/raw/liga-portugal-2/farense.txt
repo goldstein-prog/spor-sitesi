@@ -1,0 +1,37 @@
+Jakob Tannander|1|G|26|İsveç|2|0||
+Kauã Santos|50|G|20|Brezilya|0|0||
+Fabijan Buntic|97|G|29|Almanya|10|0||
+Lucas D´Ágrella|3|D|21|Portekiz|3|1|0|0
+Rodrigo Borges|5|D|28|Portekiz|4|3|0|0
+Derick Poloni|6|D|33|Brezilya|12|7|5|0
+TONI HERRERO|22|D|25|İspanya|8|0|0|1
+Victor Saraiva|30|D|19|Portekiz|0|0|0|0
+Martim Beijoca|34|D|18|Portekiz|0|0|0|0
+DUARTE FURTADO|35|D|21|Portekiz|0|0|0|0
+BERNARDO ANTUNES|36|D|22|Portekiz|0|0|0|0
+Gonçalo Silva|37|D|35|Portekiz|11|0|3|0
+Matheus Gonçalves|40|D|22|Brezilya|0|0|0|0
+António Vital|41|D|20|Portekiz|0|0|0|0
+Dário Miranda|43|D|23|Portekiz|1|1|0|0
+Zolotic|44|D|33|Bosna-Hersek|11|0|0|1
+Victor Ubong|45|D|20|Nijerya|0|0|0|0
+Alex Pinto|78|D|28|Portekiz|12|0|0|0
+Miguel Menino|8|M|23|Portekiz|9|6|0|1
+Singh|10|M|27|Yeni Zelanda|11|3|1|2
+Joseph Nduquidi|15|M|22|Fransa|10|8|0|0
+Mattheus Oliveira|27|M|32|Brezilya|12|0|2|3
+Cláudio Falcão|29|M|32|Brezilya|11|0|2|0
+GAL KRANJCIC|38|M|20|Slovenya|0|0|0|0
+Rodrigo Emídio|42|M|18|Portekiz|0|0|0|0
+Rafael Teixeira|88|M|20|Portekiz|3|3|0|0
+João Resende|7|F|23|Portekiz|12|0|1|1
+Gabriel Barbosa|9|F|27|Brezilya|9|8|0|0
+Nélson Oliveira|11|F|35|Portekiz|4|0|0|0
+André Candeias|17|F|23|Portekiz|11|0|4|3
+Cuba|18|F|23|Portekiz|8|4|0|0
+Leonardo Oliveira|19|F|21|Portekiz|2|2|0|0
+Enrico Prudêncio|32|F|20|Brezilya|0|0|0|0
+Justian Gusan|46|F|18|Portekiz|0|0|0|0
+Victor Bárbara|70|F|22|Brezilya|6|6|0|0
+João Gastão|89|F|20|Angola|6|4|0|0
+Edi Semedo|99|F|27|Portekiz|4|4|0|0

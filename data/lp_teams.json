@@ -1,0 +1,92 @@
+{
+ "academica": {
+  "id": 647,
+  "external_id": "59",
+  "lp": "Académica"
+ },
+ "afs": {
+  "id": 613,
+  "external_id": "322",
+  "lp": "AFS"
+ },
+ "amarante": {
+  "id": 780,
+  "external_id": "11",
+  "lp": "Amarante FC"
+ },
+ "feirense": {
+  "id": 628,
+  "external_id": "81",
+  "lp": "CD Feirense"
+ },
+ "tondela": {
+  "id": 624,
+  "external_id": "100",
+  "lp": "CD Tondela"
+ },
+ "felgueiras": {
+  "id": 632,
+  "external_id": "142",
+  "lp": "FC Felgueiras"
+ },
+ "penafiel": {
+  "id": 622,
+  "external_id": "156",
+  "lp": "FC Penafiel"
+ },
+ "fc-porto-b": {
+  "id": 639,
+  "external_id": "424",
+  "lp": "FC Porto B"
+ },
+ "vizela": {
+  "id": 627,
+  "external_id": "161",
+  "lp": "FC Vizela"
+ },
+ "chaves": {
+  "id": 633,
+  "external_id": "173",
+  "lp": "GD Chaves"
+ },
+ "lusitania-lourosa": {
+  "id": 642,
+  "external_id": "219",
+  "lp": "L. Lourosa FC"
+ },
+ "leixoes": {
+  "id": 625,
+  "external_id": "217",
+  "lp": "Leixões SC"
+ },
+ "portimonense": {
+  "id": 637,
+  "external_id": "236",
+  "lp": "Portimonense"
+ },
+ "farense": {
+  "id": 621,
+  "external_id": "292",
+  "lp": "SC Farense"
+ },
+ "torreense": {
+  "id": 630,
+  "external_id": "269",
+  "lp": "SCU Torreense"
+ },
+ "benfica-b": {
+  "id": 623,
+  "external_id": "37",
+  "lp": "SL Benfica B"
+ },
+ "sporting-cp-b": {
+  "id": 656,
+  "external_id": "40",
+  "lp": "Sporting CP B"
+ },
+ "uniao-de-leiria": {
+  "id": 629,
+  "external_id": "311",
+  "lp": "U. Leiria"
+ }
+}

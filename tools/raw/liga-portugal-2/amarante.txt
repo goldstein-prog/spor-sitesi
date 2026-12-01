@@ -1,0 +1,27 @@
+Rafael Flores|1|G|23|Portekiz|0|0||
+Diogo Fernandes|51|G|21|Portekiz|0|0||
+Diogo Figueiredo|65|G|25|Portekiz|12|0||
+Gonçalo Cunha|2|D|24|Portekiz|7|0|2|0
+Feliciano|3|D|23|Gine-Bissau|12|0|0|2
+Joao Teixeira|4|D|26|Portekiz|10|0|0|0
+João Ricardo|5|M|25|Portekiz|11|1|0|0
+Guilherme Souza|11|D|33|Brezilya|2|0|0|0
+Oluwatimilehin Adeniyi|12|D|23|Nijerya|1|1|0|0
+Rodrigo Beirão|15|D|23|Portekiz|7|1|0|1
+Diogo Costa|28|D|23|Portekiz|9|2|0|0
+Ian Anjos|36|D|23|Brezilya|9|7|0|0
+Rodrigo Guedes|6|M|25|Portekiz|6|6|0|0
+José Campelo|8|M|30|Brezilya|11|1|0|0
+Rodrigo Carvalho|16|M|21|Portekiz|0|0|0|0
+Ruben Silva|17|M|28|Portekiz|1|1|0|0
+Abdoul Zangre|26|M|29|Burkina Faso|11|2|0|0
+Fernando Gomes|85|M|24|Gine-Bissau|11|1|1|0
+Rúben Alves|88|M|31|Portekiz|10|7|0|0
+Leandro Ferreira|7|F|25|Portekiz|8|3|1|0
+Francisco Oliveira|9|F|24|Portekiz|0|0|0|0
+Edgar Costa|10|F|22|Portekiz|6|0|2|1
+Arome Idache|14|F|24|Nijerya|12|7|0|2
+Luís Machado|20|F|34|Portekiz|9|1|0|1
+Kenneth Ikugar|23|F|26|Nijerya|4|4|0|1
+Bruno Silva|78|M|21|Portekiz|9|2|4|0
+Rúdi Almeida|91|F|21|Portekiz|7|6|1|0

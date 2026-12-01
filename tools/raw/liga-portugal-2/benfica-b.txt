@@ -1,0 +1,66 @@
+Anatoliy Trubin|1|G|25|Ukrayna|0|0||
+Samuel Soares|24|G|24|Portekiz|0|0||
+Diogo Ferreira|50|G|19|Portekiz|8|0||
+Arnas Voitinovicius|51|G|20|Litvanya|3|0||
+Gonçalo Sobral|80|G|20|Portekiz|0|0||
+Leonardo Lopes|90|G|18|Portekiz|0|0||
+Filippo Gaidão|96|G|17|Portekiz|0|0||
+Luiz Xavier|98|G|18|Brezilya|0|0||
+Clément Lenglet|2|D|31|Fransa|0|0|0|0
+Alessandro Circati|3|D|23|Avustralya|0|0|0|0
+Alexander Bah|6|D|28|Danimarka|0|0|0|0
+Samuel Dahl|26|D|23|İsveç|0|0|0|0
+Gabriel Queiroz|33|D|18|Brezilya|9|0|0|0
+Souffian Elkarouani|34|D|26|Fas|0|0|0|0
+Tomás Araújo|44|D|24|Portekiz|0|0|0|0
+João Capucho|52|D|19|Portekiz|9|4|0|0
+João Fonseca|55|D|20|Portekiz|11|0|0|1
+Daniel Banjaqui|58|D|18|Portekiz|3|0|0|0
+João Conceição|61|D|21|Portekiz|0|0|0|0
+José Neto|62|D|18|Portekiz|6|0|0|1
+Guilherme Gaspar|63|D|20|Portekiz|0|0|0|0
+Diogo Rocha|65|D|20|Portekiz|0|0|0|0
+Ricardo Neto|70|D|18|Portekiz|0|0|0|0
+Leandro Martins|75|D|20|Portekiz|2|2|0|0
+Duarte Soares|78|D|19|Portekiz|11|3|0|0
+Nilson Semedo|82|D|18|Portekiz|0|0|0|0
+Kevin Pinto|89|D|20|Portekiz|0|0|0|0
+Diogo Coelho|93|D|17|Portekiz|0|0|0|0
+Rui Silva|94|D|19|Portekiz|8|6|0|0
+Enzo Barrenechea|5|M|25|Arjantin|0|0|0|0
+Fredrik Aursnes|8|M|30|Norveç|0|0|0|0
+Heorhii Sudakov|10|F|24|Ukrayna|0|0|0|0
+Manu|16|M|25|Portekiz|0|0|0|0
+Leandro Barreiro|18|M|26|Lüksemburg|0|0|0|0
+João Palhinha|36|M|31|Portekiz|0|0|0|0
+Nuno Félix|60|M|22|Portekiz|11|1|0|0
+Miguel Figueiredo|73|M|18|Portekiz|6|2|0|0
+Rafael Quintas|76|M|18|Portekiz|9|3|0|0
+Gonçalo Moreira|77|F|20|Portekiz|9|0|4|3
+Martim Ferreira|85|M|20|Portekiz|3|2|0|0
+Isaac Ferreira|86|M|17|Portekiz|0|0|0|0
+Tiago Freitas|88|M|20|Portekiz|9|0|1|1
+Lukebakio|11|F|29|Belçika|0|0|0|0
+Jakub Kaminski|13|F|24|Polonya|0|0|0|0
+Pavlidis|14|F|28|Yunanistan|0|0|0|0
+Schjelderup|21|F|22|Norveç|0|0|0|0
+Jhon Palacios|22|F|22|Kolombiya|0|0|0|0
+Prestianni|25|F|20|Arjantin|0|0|0|0
+Rafael Silva|27|F|33|Portekiz|0|0|0|0
+Claudio Echeverri|30|F|20|Arjantin|0|0|0|0
+Tiago Rodrigues|53|F|17|Portekiz|1|0|0|0
+Francisco Neto|54|F|20|Portekiz|8|3|1|0
+Felipe Lima|56|F|20|Brezilya|4|4|1|0
+Jaden Umeh|57|F|18|İrlanda|0|0|0|0
+Alan Santos|59|F|19|Brezilya|0|0|0|0
+Anisse Saidi|64|F|18|ABD|0|0|0|0
+Federico Coletta|71|M|19|İtalya|2|2|0|0
+Anísio Cabral|72|F|18|Portekiz|5|0|1|0
+Olívio Tomé|74|F|20|Portekiz|10|4|4|1
+Tomás Soares|79|F|18|Portekiz|7|5|1|0
+Stevan Manuel|81|F|18|Portekiz|5|5|0|0
+Osayande Edokpolor|87|F|19|Nijerya|6|4|0|0
+Francisco Silva|91|F|19|Portekiz|11|5|1|0
+Dilan Neves|92|F|18|Portekiz|0|0|0|0
+João Afonso|97|F|19|Portekiz|0|0|0|0
+Eduardo Fernandes|99|F|19|Portekiz|0|0|0|0

@@ -1,0 +1,33 @@
+Miguel Oliveira|1|G|32|Portekiz|12|0||
+Alexei Fedorushchenko|12|G|21|Kolombiya|0|0||
+Eric Huerta|13|G|24|İspanya|0|0||
+Tiago Ribeiro|28|G|20|Portekiz|0|0||
+Iano Silva|2|D|27|Gine-Bissau|10|5|0|0
+Claudio Silva|3|D|26|Portekiz|10|0|0|1
+João Miguel|4|D|33|Portekiz|6|6|0|0
+Jaime Muñoz|5|D|31|İspanya|11|0|0|0
+Adrián Hernández|6|D|24|İspanya|12|0|0|0
+Douglas Torres|7|D|24|Brezilya|9|4|0|0
+Jorge Pérez|14|D|29|İspanya|1|0|0|0
+Martim Alberto|22|D|22|Portekiz|2|0|0|0
+Duarte Oliveira|23|D|21|Portekiz|4|4|0|0
+Gonçalo Negrão|27|D|23|Portekiz|9|1|1|1
+Tiago Lopes|55|D|20|Portekiz|0|0|0|0
+Meireles Injai|61|D|23|Gine-Bissau|0|0|0|0
+Tiago Sampaio|64|D|21|Portekiz|0|0|0|0
+Teddy Alloh|75|D|24|Fransa|6|0|0|0
+Àlex Vallés|8|M|29|İspanya|8|1|0|4
+Pedro Sá|21|M|32|Portekiz|10|0|1|0
+Mairlon Oliveira|38|M|21|Brezilya|4|4|0|0
+Varela|50|M|26|Portekiz|8|5|0|1
+Tomás Teixeira|79|M|20|Portekiz|1|1|0|0
+Carlinhos Augusto|85|M|22|Gine-Bissau|0|0|0|0
+Svensson|9|F|25|İspanya|12|0|7|4
+Antonio Rey|10|F|31|İspanya|12|5|5|3
+Juan Garrido|11|F|23|Kolombiya|7|3|2|2
+João Pinto|17|F|24|Portekiz|12|0|3|1
+Nfanseu Konrad|18|F|21|Kamerun|4|4|0|0
+Nuno Martins|29|F|23|Portekiz|2|2|0|0
+Schutte|33|F|28|Portekiz|12|7|2|2
+João Leal|57|F|21|Portekiz|0|0|0|0
+Cláudio Mendes |99|F|25|İspanya|6|6|2|0

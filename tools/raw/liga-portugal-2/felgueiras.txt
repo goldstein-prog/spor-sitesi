@@ -1,0 +1,45 @@
+Izan Gervais|12|G|19|İspanya|0|0||
+Mateus Pasinato|14|G|34|Brezilya|12|0||
+Felipe Scheibig|25|G|26|Brezilya|0|0||
+Eduardo Esteves|31|G|23|Portekiz|0|0||
+João Pinto|3|D|26|Portekiz|8|1|1|1
+Eduardo Cruz|4|D|21|Brezilya|6|0|1|0
+Afonso Peixoto|5|D|23|Portekiz|5|3|0|0
+Armando Lopes|15|D|27|Portekiz|9|3|0|1
+Filipe Cruz|17|D|24|Portekiz|11|4|0|1
+Samuel Castro|22|D|22|Portekiz|6|1|0|0
+Afonso Freitas|23|D|26|Portekiz|11|2|0|1
+Rampa|24|D|34|Portekiz|3|1|0|0
+Martim Pereira|44|D|19|Portekiz|0|0|0|0
+Bakary Haidara|45|D|21|Fildişi Sahili|0|0|0|0
+Bilal Guennouni|70|D|24|İspanya|8|2|0|2
+Frederico Namora|95|D|28|Portekiz|0|0|0|0
+Henrique Martins|6|M|28|Portekiz|7|3|0|0
+Landinho|8|M|33|Portekiz|8|4|0|0
+Michel Costa|10|M|24|Brezilya|10|3|0|1
+Bernabé Tomás|16|F|21|Angola|7|2|1|0
+Rodrigo Ribeiro|20|M|20|Portekiz|10|5|0|0
+Diogo Batista|21|M|26|Portekiz|0|0|0|0
+Nilton Martins|50|M|19|Yeşil Burun Adaları|0|0|0|0
+Rafa|60|M|20|Portekiz|0|0|0|0
+França|77|M|24|Portekiz|11|0|0|2
+Marco Ribeiro|86|M|21|Portekiz|0|0|0|0
+Martim Duarte|96|M|19|Portekiz|0|0|0|0
+Mario Viondi|7|F|26|İspanya|12|6|3|0
+Tiago Leite|9|F|26|Portekiz|11|3|5|1
+João Costa|11|F|26|Portekiz|1|1|0|0
+João Fernandes|13|F|29|Portekiz|6|4|1|0
+Lucas Duarte|19|F|25|Brezilya|12|3|1|1
+Marcello Cominato|27|F|21|Brezilya|0|0|0|0
+Jovane Camara|30|F|22|Gine-Bissau|0|0|0|0
+David Borges|49|F|21|İsviçre|0|0|0|0
+Luiz Silva|55|F|21|Brezilya|0|0|0|0
+Alexsandro Mendes|57|F|18|Yeşil Burun Adaları|0|0|0|0
+Daniel Azevedo|71|F|20|Portekiz|0|0|0|0
+Sandro Lopes|75|F|18|Yeşil Burun Adaları|0|0|0|0
+Hugo Pinto|79|F|20|Portekiz|0|0|0|0
+Tiago Silva|80|F|24|Portekiz|12|3|2|2
+Enrique Iv|85|F|23|ABD|0|0|0|0
+Adson Santos|87|F|22|Brezilya|4|4|1|0
+Tiago Machado|90|F|22|Portekiz|0|0|0|0
+Moussa Cisse|99|F|21|Fildişi Sahili|0|0|0|0
