@@ -5,7 +5,7 @@
   "short": "Süper Lig",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 2.7,
+  "base": 6.37,
   "zones": {
    "cl": 2,
    "el": 5,
@@ -18,7 +18,7 @@
   "short": "Premier Lig",
   "country": "İngiltere",
   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-  "base": 17.42,
+  "base": 25.28,
   "zones": {
    "cl": 4,
    "el": 5,
@@ -31,7 +31,7 @@
   "short": "La Liga",
   "country": "İspanya",
   "flag": "🇪🇸",
-  "base": 10.01,
+  "base": 18.16,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -44,7 +44,7 @@
   "short": "Serie A",
   "country": "İtalya",
   "flag": "🇮🇹",
-  "base": 10.83,
+  "base": 15.29,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -57,7 +57,7 @@
   "short": "Bundesliga",
   "country": "Almanya",
   "flag": "🇩🇪",
-  "base": 7.9,
+  "base": 14.8,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -70,7 +70,7 @@
   "short": "Ligue 1",
   "country": "Fransa",
   "flag": "🇫🇷",
-  "base": 9.77,
+  "base": 14.74,
   "zones": {
    "cl": 3,
    "el": 5,
@@ -83,7 +83,7 @@
   "short": "Liga Portugal",
   "country": "Portekiz",
   "flag": "🇵🇹",
-  "base": 6.84,
+  "base": 10.07,
   "zones": {
    "cl": 2,
    "el": 4,
@@ -96,7 +96,7 @@
   "short": "1. Lig",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.81,
+  "base": 1.06,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -110,7 +110,7 @@
   "short": "2. Lig Beyaz",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.27,
+  "base": 0.32,
   "tier": 3,
   "zones": {
    "cl": 1,
@@ -124,7 +124,7 @@
   "short": "2. Lig Kırmızı",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.27,
+  "base": 0.32,
   "tier": 3,
   "zones": {
    "cl": 1,
@@ -180,7 +180,7 @@
   "short": "Championship",
   "country": "İngiltere",
   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-  "base": 9.38,
+  "base": 12.14,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -194,7 +194,7 @@
   "short": "LaLiga 2",
   "country": "İspanya",
   "flag": "🇪🇸",
-  "base": 3.64,
+  "base": 5.25,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -208,7 +208,7 @@
   "short": "Serie B",
   "country": "İtalya",
   "flag": "🇮🇹",
-  "base": 3.94,
+  "base": 4.42,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -222,7 +222,7 @@
   "short": "2. Bundesliga",
   "country": "Almanya",
   "flag": "🇩🇪",
-  "base": 3.95,
+  "base": 6.6,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -236,7 +236,7 @@
   "short": "Ligue 2",
   "country": "Fransa",
   "flag": "🇫🇷",
-  "base": 3.91,
+  "base": 4.68,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -250,7 +250,7 @@
   "short": "Liga Portugal 2",
   "country": "Portekiz",
   "flag": "🇵🇹",
-  "base": 1.82,
+  "base": 2.13,
   "tier": 2,
   "zones": {
    "cl": 2,

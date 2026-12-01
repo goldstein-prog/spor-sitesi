@@ -7,7 +7,10 @@ Değer (milyon €) = LİG_TABANI x yaş x mevki x süre x performans x seviye
 - süre: kulübündeki en çok oynayan oyuncuya göre oynama payı
 - performans: maç başı gol katkısının mevkinin beklentisine oranı (veri yoksa nötr)
 - seviye (class, 1-10): oyuncunun kalitesi, geçmişi, milli takım ve itibar.
-  Editör (Claude) tarafından belirlenir ve haberlerle güncellenir. 5 = ortalama Süper Lig oyuncusu.
+  Editör (Claude) tarafından belirlenir ve haberlerle güncellenir. 5 = ortalama Süper Lig oyuncusu. Her +1 seviye x1,39.
+
+Kalibrasyon (1 Aralık 2026): seviye çarpanı (1,39) ve üst lig tabanları, 2026 yazında fiilen ödenmiş 35 bonservis
+bedeline en küçük kareler yöntemiyle uydurulmuştur (hedef: değer = bedel / 1,15). Ayrıntı: tools/calibrate.py.
 """
 
 
@@ -53,7 +56,7 @@ def perf_f(p, club=None):
 
 
 def class_f(c):
-    return 1.75 ** (c - 5)
+    return 1.39 ** (c - 5)
 
 
 def value(p, club, base):
@@ -74,7 +77,7 @@ def value(p, club, base):
     return round_value(v), parts, share
 
 
-SOFT_KNEE, SOFT_SLOPE = 120.0, 0.4  # €120 mn üstünün %40'ı (kalibrasyonla aynı; yeni oyuncular ve --revalue için)
+SOFT_KNEE, SOFT_SLOPE = 150.0, 0.5  # €150 mn üstünün yarısı yansır (en üst yıldızlar gerçek dışı büyümesin)
 
 
 def round_value(v):
