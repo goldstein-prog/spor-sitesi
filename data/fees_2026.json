@@ -1,0 +1,1570 @@
+[
+{
+"player": "Orkun Kökçü",
+"from": "Benfica",
+"to": "Beşiktaş",
+"fee_eur_m": 30.0,
+"page": "tr-sl"
+},
+{
+"player": "Kassoum Ouattara",
+"from": "AS Monaco",
+"to": "Beşiktaş",
+"fee_eur_m": 8.0,
+"page": "tr-sl"
+},
+{
+"player": "İlhan Fakılı",
+"from": "Clermont Foot",
+"to": "Beşiktaş",
+"fee_eur_m": 2.7,
+"page": "tr-sl"
+},
+{
+"player": "Doğan Alemdar",
+"from": "İstanbul Başakşehir",
+"to": "Beşiktaş",
+"fee_eur_m": 2.0,
+"page": "tr-sl"
+},
+{
+"player": "Alexander Nübel",
+"from": "Bayern München",
+"to": "Beşiktaş",
+"fee_eur_m": 6.25,
+"page": "tr-sl"
+},
+{
+"player": "Leandro Trossard",
+"from": "Arsenal",
+"to": "Beşiktaş",
+"fee_eur_m": 18.0,
+"page": "tr-sl"
+},
+{
+"player": "Ümit Akdağ",
+"from": "Alanyaspor",
+"to": "Beşiktaş",
+"fee_eur_m": 7.0,
+"page": "tr-sl"
+},
+{
+"player": "Ernest Muçi",
+"from": "Beşiktaş",
+"to": "Trabzonspor",
+"fee_eur_m": 8.5,
+"page": "tr-sl"
+},
+{
+"player": "Gökhan Sazdağı",
+"from": "Beşiktaş",
+"to": "Çorum",
+"fee_eur_m": 0.2,
+"page": "tr-sl"
+},
+{
+"player": "Felix Uduokhai",
+"from": "Beşiktaş",
+"to": "Union Berlin",
+"fee_eur_m": 1.5,
+"page": "tr-sl"
+},
+{
+"player": "Serdar Saatçı",
+"from": "Trabzonspor",
+"to": "Çorum",
+"fee_eur_m": 0.5,
+"page": "tr-sl"
+},
+{
+"player": "Ylber Ramadani",
+"from": "Lecce",
+"to": "Çorum",
+"fee_eur_m": 1.0,
+"page": "tr-sl"
+},
+{
+"player": "Hrvoje Smolčić",
+"from": "Eintracht Frankfurt",
+"to": "Çorum",
+"fee_eur_m": 1.2,
+"page": "tr-sl"
+},
+{
+"player": "Arif Şimşir",
+"from": "Altınordu",
+"to": "Çorum",
+"fee_eur_m": 0.75,
+"page": "tr-sl"
+},
+{
+"player": "Marcos Felipe",
+"from": "Eyüpspor",
+"to": "Çorum",
+"fee_eur_m": 0.5,
+"page": "tr-sl"
+},
+{
+"player": "Andrei Borza",
+"from": "Rapid Bükreş",
+"to": "Çorum",
+"fee_eur_m": 2.2,
+"page": "tr-sl"
+},
+{
+"player": "Jesús Ramírez",
+"from": "Nacional",
+"to": "Çorum",
+"fee_eur_m": 4.3,
+"page": "tr-sl"
+},
+{
+"player": "Markus Karlsbakk",
+"from": "Lillestrøm",
+"to": "Çorum",
+"fee_eur_m": 1.8,
+"page": "tr-sl"
+},
+{
+"player": "Aleksandros Kiziridis",
+"from": "Hearts",
+"to": "Çorum",
+"fee_eur_m": 1.9,
+"page": "tr-sl"
+},
+{
+"player": "Mohamed Diomandé",
+"from": "Rangers",
+"to": "Çorum",
+"fee_eur_m": 5.25,
+"page": "tr-sl"
+},
+{
+"player": "Ermin Mahmić",
+"from": "Slovan Liberec",
+"to": "Çorum",
+"fee_eur_m": 5.0,
+"page": "tr-sl"
+},
+{
+"player": "Vedat Muriqi",
+"from": "Real Mallorca",
+"to": "Fenerbahçe",
+"fee_eur_m": 15.5,
+"page": "tr-sl"
+},
+{
+"player": "Adem Yeşilyurt",
+"from": "Karşıyaka",
+"to": "Fenerbahçe",
+"fee_eur_m": 0.5,
+"page": "tr-sl"
+},
+{
+"player": "Nathan Aké",
+"from": "Manchester City",
+"to": "Fenerbahçe",
+"fee_eur_m": 8.17,
+"page": "tr-sl"
+},
+{
+"player": "Mason Greenwood",
+"from": "Olympique de Marseille",
+"to": "Fenerbahçe",
+"fee_eur_m": 39.0,
+"page": "tr-sl"
+},
+{
+"player": "Romelu Lukaku",
+"from": "Napoli",
+"to": "Fenerbahçe",
+"fee_eur_m": 6.0,
+"page": "tr-sl"
+},
+{
+"player": "Kojo Peprah Oppong",
+"from": "Nice",
+"to": "Fenerbahçe",
+"fee_eur_m": 12.0,
+"page": "tr-sl"
+},
+{
+"player": "Fred",
+"from": "Fenerbahçe",
+"to": "Atletico Miniero",
+"fee_eur_m": 2.0,
+"page": "tr-sl"
+},
+{
+"player": "Ömer Feyid",
+"from": "Fenerbahçe",
+"to": "Frosinone Calcio",
+"fee_eur_m": 0.5,
+"page": "tr-sl"
+},
+{
+"player": "Sidiki Chérif",
+"from": "Fenerbahçe",
+"to": "Coventry City",
+"fee_eur_m": 24.5,
+"page": "tr-sl"
+},
+{
+"player": "Dominik Livaković",
+"from": "Fenerbahçe",
+"to": "FC Barcelona",
+"fee_eur_m": 2.0,
+"page": "tr-sl"
+},
+{
+"player": "Umut Erdem",
+"from": "Manisa",
+"to": "Galatasaray",
+"fee_eur_m": 0.091,
+"page": "tr-sl"
+},
+{
+"player": "Aleksey Batrakov",
+"from": "Lokomotiv Moskova",
+"to": "Galatasaray",
+"fee_eur_m": 25.0,
+"page": "tr-sl"
+},
+{
+"player": "Rafael Leão",
+"from": "Milan",
+"to": "Galatasaray",
+"fee_eur_m": 38.0,
+"page": "tr-sl"
+},
+{
+"player": "Deniz Gül",
+"from": "Porto",
+"to": "Galatasaray",
+"fee_eur_m": 10.0,
+"page": "tr-sl"
+},
+{
+"player": "Nicolò Zaniolo",
+"from": "Galatasaray",
+"to": "Udinese",
+"fee_eur_m": 5.0,
+"page": "tr-sl"
+},
+{
+"player": "Umut Erdem",
+"from": "Galatasaray",
+"to": "Çaykur Rizespor",
+"fee_eur_m": 0.454,
+"page": "tr-sl"
+},
+{
+"player": "Ali Turap Bülbül",
+"from": "Galatasaray",
+"to": "Amed",
+"fee_eur_m": 0.09,
+"page": "tr-sl"
+},
+{
+"player": "Elson Mendes",
+"from": "Sochaux",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.9,
+"page": "tr-sl"
+},
+{
+"player": "Kenan Kurtović",
+"from": "Mura",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.4,
+"page": "tr-sl"
+},
+{
+"player": "Emirhan Boz",
+"from": "Ayvalıkgücü Belediyespor",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.3,
+"page": "tr-sl"
+},
+{
+"player": "Matei Ilie",
+"from": "Cluj",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.5,
+"page": "tr-sl"
+},
+{
+"player": "Marcus Rafferty",
+"from": "Degerfors",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.9,
+"page": "tr-sl"
+},
+{
+"player": "Ayberk Karapo",
+"from": "Manisa",
+"to": "Kasımpaşa",
+"fee_eur_m": 1.4,
+"page": "tr-sl"
+},
+{
+"player": "Sercan Deniz",
+"from": "Bucaspor 1928",
+"to": "Kasımpaşa",
+"fee_eur_m": 0.3,
+"page": "tr-sl"
+},
+{
+"player": "Thiemoko Diarra",
+"from": "Reims",
+"to": "Kasımpaşa",
+"fee_eur_m": 1.5,
+"page": "tr-sl"
+},
+{
+"player": "Adrian Benedyczak",
+"from": "Parma",
+"to": "Kasımpaşa",
+"fee_eur_m": 4.0,
+"page": "tr-sl"
+},
+{
+"player": "Kévin Mouanga",
+"from": "Lausanne-Sport",
+"to": "Kasımpaşa",
+"fee_eur_m": 2.1,
+"page": "tr-sl"
+},
+{
+"player": "Eric Konaté",
+"from": "Max United",
+"to": "Konyaspor",
+"fee_eur_m": 0.03,
+"page": "tr-sl"
+},
+{
+"player": "Orkun Kökçü",
+"from": "S.L. Benfica",
+"to": "Beşiktaş J.K.",
+"fee_eur_m": 30.0,
+"page": "tr"
+},
+{
+"player": "Sékou Koïta",
+"from": "CSKA Moscow",
+"to": "Gençlerbirliği S.K.",
+"fee_eur_m": 1.6,
+"page": "tr"
+},
+{
+"player": "Sidiki Cherif",
+"from": "Angers SCO",
+"to": "Fenerbahçe S.K.",
+"fee_eur_m": 18.0,
+"page": "tr"
+},
+{
+"player": "Eldor Shomurodov",
+"from": "AS Roma",
+"to": "İstanbul Başakşehir F.K.",
+"fee_eur_m": 2.8,
+"page": "tr"
+},
+{
+"player": "Habib Keïta",
+"from": "Clermont Foot 63",
+"to": "Kocaelispor",
+"fee_eur_m": 0.7,
+"page": "tr"
+},
+{
+"player": "Oleksandr Zubkov",
+"from": "Trabzonspor",
+"to": "AEK Athens F.C.",
+"fee_eur_m": 4.0,
+"page": "tr"
+},
+{
+"player": "Sinclair Armstrong",
+"from": "Bristol City F.C.",
+"to": "Göztepe S.K.",
+"fee_eur_m": 1.75,
+"page": "tr"
+},
+{
+"player": "João Mário",
+"from": "Benfica",
+"to": "Beşiktaş",
+"fee_eur_m": 2.0,
+"page": "tr"
+},
+{
+"player": "Yasin Özcan",
+"from": "Kasımpaşa",
+"to": "Aston Villa",
+"fee_eur_m": 6.763,
+"page": "tr"
+},
+{
+"player": "Logi Tómasson",
+"from": "Strømsgodset",
+"to": "Samsunspor",
+"fee_eur_m": 0.7,
+"page": "tr"
+},
+{
+"player": "Joe Mendes",
+"from": "Braga",
+"to": "Samsunspor",
+"fee_eur_m": 1.2,
+"page": "tr"
+},
+{
+"player": "Archie Brown",
+"from": "Gent",
+"to": "Fenerbahçe",
+"fee_eur_m": 7.0,
+"page": "tr"
+},
+{
+"player": "Derrick Köhn",
+"from": "Galatasaray",
+"to": "Union Berlin",
+"fee_eur_m": 4.0,
+"page": "tr"
+},
+{
+"player": "Wilfried Singo",
+"from": "Monaco",
+"to": "Galatasaray",
+"fee_eur_m": 30.8,
+"page": "tr"
+},
+{
+"player": "Yusuf Akçiçek",
+"from": "Fenerbahçe",
+"to": "Al Hilal",
+"fee_eur_m": 22.0,
+"page": "tr"
+},
+{
+"player": "Kerem Aktürkoğlu",
+"from": "Benfica",
+"to": "Fenerbahçe",
+"fee_eur_m": 22.5,
+"page": "tr"
+},
+{
+"player": "Marco Asensio",
+"from": "Paris Saint-Germain",
+"to": "Fenerbahçe",
+"fee_eur_m": 8.5,
+"page": "tr"
+},
+{
+"player": "Uğurcan Çakır",
+"from": "Trabzonspor",
+"to": "Galatasaray",
+"fee_eur_m": 27.5,
+"page": "tr"
+},
+{
+"player": "Josh Sargent",
+"from": "Norwich City",
+"to": "Toronto FC",
+"fee_eur_m": 17.98,
+"page": "en"
+},
+{
+"player": "Modou Kéba Cissé",
+"from": "LASK",
+"to": "Aston Villa",
+"fee_eur_m": 4.64,
+"page": "en"
+},
+{
+"player": "Costinha",
+"from": "Olympiacos",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 12.76,
+"page": "en"
+},
+{
+"player": "Ewen Jaouen",
+"from": "Reims",
+"to": "Newcastle United",
+"fee_eur_m": 21.46,
+"page": "en"
+},
+{
+"player": "Florentino Luís",
+"from": "Benfica",
+"to": "Burnley",
+"fee_eur_m": 24.128,
+"page": "en"
+},
+{
+"player": "Jannik Schuster",
+"from": "Red Bull Salzburg",
+"to": "Brentford",
+"fee_eur_m": 13.92,
+"page": "en"
+},
+{
+"player": "Zadok Yohanna",
+"from": "AIK",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 24.94,
+"page": "en"
+},
+{
+"player": "Jimmy-Jay Morgan",
+"from": "Chelsea",
+"to": "West Bromwich Albion",
+"fee_eur_m": 4.64,
+"page": "en"
+},
+{
+"player": "Víctor Muñoz",
+"from": "Osasuna",
+"to": "Liverpool",
+"fee_eur_m": 40.02,
+"page": "en"
+},
+{
+"player": "Jan Paul van Hecke",
+"from": "Brighton & Hove Albion",
+"to": "Tottenham Hotspur",
+"fee_eur_m": 60.32,
+"page": "en"
+},
+{
+"player": "Bobby Clark",
+"from": "Red Bull Salzburg",
+"to": "Derby County",
+"fee_eur_m": 6.96,
+"page": "en"
+},
+{
+"player": "Piero Hincapié",
+"from": "Bayer Leverkusen",
+"to": "Arsenal",
+"fee_eur_m": 40.02,
+"page": "en"
+},
+{
+"player": "Rasmus Højlund",
+"from": "Manchester United",
+"to": "Napoli",
+"fee_eur_m": 44.08,
+"page": "en"
+},
+{
+"player": "Donyell Malen",
+"from": "Aston Villa",
+"to": "Roma",
+"fee_eur_m": 25.056,
+"page": "en"
+},
+{
+"player": "Ivor Pandur",
+"from": "Hull City",
+"to": "Rangers",
+"fee_eur_m": 6.96,
+"page": "en"
+},
+{
+"player": "Aidon Shehu",
+"from": "Hull City",
+"to": "Panathinaikos",
+"fee_eur_m": 2.9,
+"page": "en"
+},
+{
+"player": "Pascal Struijk",
+"from": "Leeds United",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 23.2,
+"page": "en"
+},
+{
+"player": "Enzo Barrenechea",
+"from": "Aston Villa",
+"to": "Benfica",
+"fee_eur_m": 12.064,
+"page": "en"
+},
+{
+"player": "Marc Cucurella",
+"from": "Chelsea",
+"to": "Real Madrid",
+"fee_eur_m": 55.1,
+"page": "en"
+},
+{
+"player": "Emmanuel Emegha",
+"from": "Strasbourg",
+"to": "Chelsea",
+"fee_eur_m": 25.52,
+"page": "en"
+},
+{
+"player": "Ethan Galbraith",
+"from": "Swansea City",
+"to": "Stoke City",
+"fee_eur_m": 11.6,
+"page": "en"
+},
+{
+"player": "Anthony Gordon",
+"from": "Newcastle United",
+"to": "Barcelona",
+"fee_eur_m": 80.388,
+"page": "en"
+},
+{
+"player": "Jérémy Jacquet",
+"from": "Rennes",
+"to": "Liverpool",
+"fee_eur_m": 63.8,
+"page": "en"
+},
+{
+"player": "Marco Palestra",
+"from": "Atalanta",
+"to": "Chelsea",
+"fee_eur_m": 49.88,
+"page": "en"
+},
+{
+"player": "Nazariy Rusyn",
+"from": "Sunderland",
+"to": "Karpaty Lviv",
+"fee_eur_m": 0.696,
+"page": "en"
+},
+{
+"player": "Mateus Fernandes",
+"from": "West Ham United",
+"to": "Tottenham Hotspur",
+"fee_eur_m": 98.6,
+"page": "en"
+},
+{
+"player": "Hayden Hackney",
+"from": "Middlesbrough",
+"to": "Everton",
+"fee_eur_m": 18.56,
+"page": "en"
+},
+{
+"player": "Michael Svoboda",
+"from": "Venezia",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 4.988,
+"page": "en"
+},
+{
+"player": "Eliezer Mayenda",
+"from": "Sunderland",
+"to": "Rennes",
+"fee_eur_m": 25.52,
+"page": "en"
+},
+{
+"player": "Bazoumana Touré",
+"from": "TSG Hoffenheim",
+"to": "Newcastle United",
+"fee_eur_m": 48.72,
+"page": "en"
+},
+{
+"player": "Tyrique George",
+"from": "Chelsea",
+"to": "Everton",
+"fee_eur_m": 20.88,
+"page": "en"
+},
+{
+"player": "Merlin Röhl",
+"from": "SC Freiburg",
+"to": "Everton",
+"fee_eur_m": 20.068,
+"page": "en"
+},
+{
+"player": "Sandro Tonali",
+"from": "Newcastle United",
+"to": "Tottenham Hotspur",
+"fee_eur_m": 107.3,
+"page": "en"
+},
+{
+"player": "Jaidon Anthony",
+"from": "Burnley",
+"to": "Brentford",
+"fee_eur_m": 17.4,
+"page": "en"
+},
+{
+"player": "Geovany Quenda",
+"from": "Sporting CP",
+"to": "Chelsea",
+"fee_eur_m": 46.4,
+"page": "en"
+},
+{
+"player": "Sean Steur",
+"from": "Ajax",
+"to": "Newcastle United",
+"fee_eur_m": 26.68,
+"page": "en"
+},
+{
+"player": "Jeremy Monga",
+"from": "Leicester City",
+"to": "Manchester City",
+"fee_eur_m": 11.6,
+"page": "en"
+},
+{
+"player": "Andrey Santos",
+"from": "Chelsea",
+"to": "Manchester United",
+"fee_eur_m": 55.68,
+"page": "en"
+},
+{
+"player": "Álvaro Rodríguez",
+"from": "Elche",
+"to": "Bournemouth",
+"fee_eur_m": 29.812,
+"page": "en"
+},
+{
+"player": "Youri Tielemans",
+"from": "Aston Villa",
+"to": "Manchester United",
+"fee_eur_m": 40.6,
+"page": "en"
+},
+{
+"player": "Luka Vušković",
+"from": "Tottenham Hotspur",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 53.36,
+"page": "en"
+},
+{
+"player": "Lewis Dobbin",
+"from": "Aston Villa",
+"to": "Southampton",
+"fee_eur_m": 10.44,
+"page": "en"
+},
+{
+"player": "Aurèle Amenda",
+"from": "Eintracht Frankfurt",
+"to": "Coventry City",
+"fee_eur_m": 19.72,
+"page": "en"
+},
+{
+"player": "Maxime Estève",
+"from": "Burnley",
+"to": "RB Leipzig",
+"fee_eur_m": 31.668,
+"page": "en"
+},
+{
+"player": "Reigan Heskey",
+"from": "Manchester City",
+"to": "1. FC Köln",
+"fee_eur_m": 9.28,
+"page": "en"
+},
+{
+"player": "Johan Manzambi",
+"from": "SC Freiburg",
+"to": "Aston Villa",
+"fee_eur_m": 60.32,
+"page": "en"
+},
+{
+"player": "Tarik Muharemović",
+"from": "Sassuolo",
+"to": "Leeds United",
+"fee_eur_m": 39.556,
+"page": "en"
+},
+{
+"player": "João Gomes",
+"from": "Wolverhampton Wanderers",
+"to": "Aston Villa",
+"fee_eur_m": 44.08,
+"page": "en"
+},
+{
+"player": "Tynan Thompson",
+"from": "Tottenham Hotspur",
+"to": "Manchester United",
+"fee_eur_m": 9.28,
+"page": "en"
+},
+{
+"player": "Abdul Fatawu",
+"from": "Leicester City",
+"to": "Ipswich Town",
+"fee_eur_m": 23.2,
+"page": "en"
+},
+{
+"player": "Morgan Rogers",
+"from": "Aston Villa",
+"to": "Chelsea",
+"fee_eur_m": 135.72,
+"page": "en"
+},
+{
+"player": "Will Lankshear",
+"from": "Tottenham Hotspur",
+"to": "Middlesbrough",
+"fee_eur_m": 11.6,
+"page": "en"
+},
+{
+"player": "Elliot Anderson",
+"from": "Nottingham Forest",
+"to": "Manchester City",
+"fee_eur_m": 134.56,
+"page": "en"
+},
+{
+"player": "Marko Milovanović",
+"from": "Almería",
+"to": "Portsmouth",
+"fee_eur_m": 3.48,
+"page": "en"
+},
+{
+"player": "Christos Tzolis",
+"from": "Club Brugge",
+"to": "Arsenal",
+"fee_eur_m": 39.44,
+"page": "en"
+},
+{
+"player": "Aladji Bamba",
+"from": "Monaco",
+"to": "Newcastle United",
+"fee_eur_m": 39.44,
+"page": "en"
+},
+{
+"player": "Crysencio Summerville",
+"from": "West Ham United",
+"to": "Al-Hilal",
+"fee_eur_m": 63.8,
+"page": "en"
+},
+{
+"player": "Daizen Maeda",
+"from": "Celtic",
+"to": "Ipswich Town",
+"fee_eur_m": 11.6,
+"page": "en"
+},
+{
+"player": "Maxence Lacroix",
+"from": "Crystal Palace",
+"to": "Chelsea",
+"fee_eur_m": 60.32,
+"page": "en"
+},
+{
+"player": "António Silva",
+"from": "Benfica",
+"to": "Bournemouth",
+"fee_eur_m": 29.812,
+"page": "en"
+},
+{
+"player": "Danny Welbeck",
+"from": "Brighton & Hove Albion",
+"to": "Chelsea",
+"fee_eur_m": 5.8,
+"page": "en"
+},
+{
+"player": "Valentín Barco",
+"from": "Strasbourg",
+"to": "Chelsea",
+"fee_eur_m": 39.44,
+"page": "en"
+},
+{
+"player": "Gonzalo García",
+"from": "Real Madrid",
+"to": "Fulham",
+"fee_eur_m": 39.44,
+"page": "en"
+},
+{
+"player": "Lukáš Horníček",
+"from": "Braga",
+"to": "Newcastle United",
+"fee_eur_m": 29.812,
+"page": "en"
+},
+{
+"player": "Carl Rushworth",
+"from": "Brighton & Hove Albion",
+"to": "Coventry City",
+"fee_eur_m": 25.52,
+"page": "en"
+},
+{
+"player": "Christian Nørgaard",
+"from": "Arsenal",
+"to": "Everton",
+"fee_eur_m": 8.12,
+"page": "en"
+},
+{
+"player": "Konstantinos Tzolakis",
+"from": "Olympiacos",
+"to": "Hull City",
+"fee_eur_m": 23.2,
+"page": "en"
+},
+{
+"player": "James Trafford",
+"from": "Manchester City",
+"to": "Leeds United",
+"fee_eur_m": 52.2,
+"page": "en"
+},
+{
+"player": "Caleb Yirenkyi",
+"from": "Nordsjælland",
+"to": "Coventry City",
+"fee_eur_m": 26.796,
+"page": "en"
+},
+{
+"player": "Bruno Guimarães",
+"from": "Newcastle United",
+"to": "Arsenal",
+"fee_eur_m": 87.0,
+"page": "en"
+},
+{
+"player": "Trevoh Chalobah",
+"from": "Chelsea",
+"to": "Como",
+"fee_eur_m": 29.812,
+"page": "en"
+},
+{
+"player": "Lucas Digne",
+"from": "Aston Villa",
+"to": "Paris Saint-Germain",
+"fee_eur_m": 9.86,
+"page": "en"
+},
+{
+"player": "Manor Solomon",
+"from": "Tottenham Hotspur",
+"to": "West Ham United",
+"fee_eur_m": 5.8,
+"page": "en"
+},
+{
+"player": "Shea Charles",
+"from": "Southampton",
+"to": "Fulham",
+"fee_eur_m": 30.16,
+"page": "en"
+},
+{
+"player": "Ousmane Diomande",
+"from": "Sporting CP",
+"to": "Nottingham Forest",
+"fee_eur_m": 39.44,
+"page": "en"
+},
+{
+"player": "Pep Chavarría",
+"from": "Rayo Vallecano",
+"to": "Chelsea",
+"fee_eur_m": 18.908,
+"page": "en"
+},
+{
+"player": "Gerónimo Rulli",
+"from": "Marseille",
+"to": "Manchester City",
+"fee_eur_m": 1.972,
+"page": "en"
+},
+{
+"player": "Dastan Satpayev",
+"from": "Kairat",
+"to": "Chelsea",
+"fee_eur_m": 3.944,
+"page": "en"
+},
+{
+"player": "Arne Engels",
+"from": "Celtic",
+"to": "West Ham United",
+"fee_eur_m": 25.52,
+"page": "en"
+},
+{
+"player": "Anan Khalaili",
+"from": "Union Saint-Gilloise",
+"to": "Crystal Palace",
+"fee_eur_m": 24.36,
+"page": "en"
+},
+{
+"player": "Cristian Romero",
+"from": "Tottenham Hotspur",
+"to": "Atlético Madrid",
+"fee_eur_m": 39.672,
+"page": "en"
+},
+{
+"player": "Djed Spence",
+"from": "Tottenham Hotspur",
+"to": "Inter Milan",
+"fee_eur_m": 29.696,
+"page": "en"
+},
+{
+"player": "Taiwo Awoniyi",
+"from": "Nottingham Forest",
+"to": "Coventry City",
+"fee_eur_m": 10.44,
+"page": "en"
+},
+{
+"player": "Amar Dedić",
+"from": "Benfica",
+"to": "Newcastle United",
+"fee_eur_m": 34.8,
+"page": "en"
+},
+{
+"player": "Zavier Gozo",
+"from": "Real Salt Lake",
+"to": "Crystal Palace",
+"fee_eur_m": 12.876,
+"page": "en"
+},
+{
+"player": "Rodri",
+"from": "Manchester City",
+"to": "Barcelona",
+"fee_eur_m": 75.4,
+"page": "en"
+},
+{
+"player": "Nico Elvedi",
+"from": "Borussia Mönchengladbach",
+"to": "Leeds United",
+"fee_eur_m": 9.86,
+"page": "en"
+},
+{
+"player": "Tijjani Reijnders",
+"from": "Manchester City",
+"to": "Al-Qadsiah",
+"fee_eur_m": 60.32,
+"page": "en"
+},
+{
+"player": "Matteo Ruggeri",
+"from": "Atlético Madrid",
+"to": "Aston Villa",
+"fee_eur_m": 19.72,
+"page": "en"
+},
+{
+"player": "Zion Suzuki",
+"from": "Parma",
+"to": "Aston Villa",
+"fee_eur_m": 34.8,
+"page": "en"
+},
+{
+"player": "Curtis Jones",
+"from": "Liverpool",
+"to": "Inter Milan",
+"fee_eur_m": 34.8,
+"page": "en"
+},
+{
+"player": "Ezri Konsa",
+"from": "Aston Villa",
+"to": "Arsenal",
+"fee_eur_m": 59.16,
+"page": "en"
+},
+{
+"player": "Jules Ahoka",
+"from": "Antwerp",
+"to": "Sunderland",
+"fee_eur_m": 9.976,
+"page": "en"
+},
+{
+"player": "Carlos Baleba",
+"from": "Brighton & Hove Albion",
+"to": "Manchester United",
+"fee_eur_m": 75.4,
+"page": "en"
+},
+{
+"player": "Omari Kellyman",
+"from": "Chelsea",
+"to": "Strasbourg",
+"fee_eur_m": 5.916,
+"page": "en"
+},
+{
+"player": "Sávio",
+"from": "Manchester City",
+"to": "Tottenham Hotspur",
+"fee_eur_m": 87.0,
+"page": "en"
+},
+{
+"player": "Ayyoub Bouaddi",
+"from": "Lille",
+"to": "Manchester City",
+"fee_eur_m": 94.424,
+"page": "en"
+},
+{
+"player": "Nico González",
+"from": "Manchester City",
+"to": "Newcastle United",
+"fee_eur_m": 60.32,
+"page": "en"
+},
+{
+"player": "Jayden Nelson",
+"from": "Austin FC",
+"to": "Bolton Wanderers",
+"fee_eur_m": 1.902,
+"page": "en"
+},
+{
+"player": "Danny Ormerod",
+"from": "AFC Fylde",
+"to": "Peterborough United",
+"fee_eur_m": 0.696,
+"page": "en"
+},
+{
+"player": "Ethan Pinnock",
+"from": "Brentford",
+"to": "Coventry City",
+"fee_eur_m": 6.96,
+"page": "en"
+},
+{
+"player": "Liam Delap",
+"from": "Chelsea",
+"to": "Nottingham Forest",
+"fee_eur_m": 52.2,
+"page": "en"
+},
+{
+"player": "Stephen Eustáquio",
+"from": "Porto",
+"to": "Swansea City",
+"fee_eur_m": 3.944,
+"page": "en"
+},
+{
+"player": "El Hadji Malick Diouf",
+"from": "West Ham United",
+"to": "Brentford",
+"fee_eur_m": 40.6,
+"page": "en"
+},
+{
+"player": "Nicolas Jackson",
+"from": "Chelsea",
+"to": "Aston Villa",
+"fee_eur_m": 55.1,
+"page": "en"
+},
+{
+"player": "Imrân Louza",
+"from": "Watford",
+"to": "Panathinaikos",
+"fee_eur_m": 8.12,
+"page": "en"
+},
+{
+"player": "James Ward-Prowse",
+"from": "West Ham United",
+"to": "Southampton",
+"fee_eur_m": 1.16,
+"page": "en"
+},
+{
+"player": "Emiliano Martínez",
+"from": "Aston Villa",
+"to": "Chelsea",
+"fee_eur_m": 8.7,
+"page": "en"
+},
+{
+"player": "Matías Orozco",
+"from": "Deportivo Cali",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 4.06,
+"page": "en"
+},
+{
+"player": "Ollie Watkins",
+"from": "Aston Villa",
+"to": "Al-Hilal",
+"fee_eur_m": 59.16,
+"page": "en"
+},
+{
+"player": "Allan",
+"from": "Palmeiras",
+"to": "Manchester City",
+"fee_eur_m": 37.12,
+"page": "en"
+},
+{
+"player": "Bradley Barcola",
+"from": "Paris Saint-Germain",
+"to": "Liverpool",
+"fee_eur_m": 122.96,
+"page": "en"
+},
+{
+"player": "David Datro Fofana",
+"from": "Chelsea",
+"to": "Servette",
+"fee_eur_m": 2.9,
+"page": "en"
+},
+{
+"player": "Daniel Muñoz",
+"from": "Crystal Palace",
+"to": "Nottingham Forest",
+"fee_eur_m": 25.52,
+"page": "en"
+},
+{
+"player": "Rokas Pukštas",
+"from": "Hajduk Split",
+"to": "Middlesbrough",
+"fee_eur_m": 4.988,
+"page": "en"
+},
+{
+"player": "Tosin Adarabioyo",
+"from": "Chelsea",
+"to": "Tottenham Hotspur",
+"fee_eur_m": 11.6,
+"page": "en"
+},
+{
+"player": "Chema Andrés",
+"from": "VfB Stuttgart",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 17.98,
+"page": "en"
+},
+{
+"player": "Ilyas Ansah",
+"from": "Union Berlin",
+"to": "Hull City",
+"fee_eur_m": 14.848,
+"page": "en"
+},
+{
+"player": "Femi Azeez",
+"from": "Millwall",
+"to": "Brighton & Hove Albion",
+"fee_eur_m": 14.5,
+"page": "en"
+},
+{
+"player": "Beto",
+"from": "Everton",
+"to": "Fiorentina",
+"fee_eur_m": 16.936,
+"page": "en"
+},
+{
+"player": "Lucca Brughmans",
+"from": "Genk",
+"to": "Liverpool",
+"fee_eur_m": 34.8,
+"page": "en"
+},
+{
+"player": "Cody Drameh",
+"from": "Hull City",
+"to": "Genoa",
+"fee_eur_m": 3.944,
+"page": "en"
+},
+{
+"player": "Enzo Fernández",
+"from": "Chelsea",
+"to": "Manchester City",
+"fee_eur_m": 145.0,
+"page": "en"
+},
+{
+"player": "Matias Fernandez-Pardo",
+"from": "Lille",
+"to": "Newcastle United",
+"fee_eur_m": 59.624,
+"page": "en"
+},
+{
+"player": "Zian Flemming",
+"from": "Burnley",
+"to": "Ipswich Town",
+"fee_eur_m": 23.2,
+"page": "en"
+},
+{
+"player": "Malick Fofana",
+"from": "Lyon",
+"to": "Sunderland",
+"fee_eur_m": 34.8,
+"page": "en"
+},
+{
+"player": "Marc Guiu",
+"from": "Chelsea",
+"to": "RB Leipzig",
+"fee_eur_m": 16.936,
+"page": "en"
+},
+{
+"player": "Taylor Harwood-Bellis",
+"from": "Southampton",
+"to": "Aston Villa",
+"fee_eur_m": 29.0,
+"page": "en"
+},
+{
+"player": "Tim Iroegbunam",
+"from": "Everton",
+"to": "Hull City",
+"fee_eur_m": 15.08,
+"page": "en"
+},
+{
+"player": "Gabriel Jesus",
+"from": "Arsenal",
+"to": "Barcelona",
+"fee_eur_m": 9.976,
+"page": "en"
+},
+{
+"player": "Ibrahim Mbaye",
+"from": "Paris Saint-Germain",
+"to": "Aston Villa",
+"fee_eur_m": 54.52,
+"page": "en"
+},
+{
+"player": "Christos Mouzakitis",
+"from": "Olympiacos",
+"to": "Hull City",
+"fee_eur_m": 15.08,
+"page": "en"
+},
+{
+"player": "Iliman Ndiaye",
+"from": "Everton",
+"to": "Manchester City",
+"fee_eur_m": 69.6,
+"page": "en"
+},
+{
+"player": "Brooke Norton-Cuffy",
+"from": "Genoa",
+"to": "Hull City",
+"fee_eur_m": 13.92,
+"page": "en"
+},
+{
+"player": "Callum O'Hare",
+"from": "Sheffield United",
+"to": "Wrexham",
+"fee_eur_m": 7.54,
+"page": "en"
+},
+{
+"player": "Brayann Pereira",
+"from": "NEC",
+"to": "West Bromwich Albion",
+"fee_eur_m": 1.16,
+"page": "en"
+},
+{
+"player": "Fábio Vieira",
+"from": "Arsenal",
+"to": "Hamburger SV",
+"fee_eur_m": 9.976,
+"page": "en"
+},
+{
+"player": "Deivid Washington",
+"from": "Chelsea",
+"to": "Strasborug",
+"fee_eur_m": 7.958,
+"page": "en"
+},
+{
+"player": "Jérémie Boga",
+"from": "Nice",
+"to": "Juventus",
+"fee_eur_m": 4.8,
+"page": "it"
+},
+{
+"player": "Jeff Ekhator",
+"from": "Genoa",
+"to": "Juventus",
+"fee_eur_m": 16.4,
+"page": "it"
+},
+{
+"player": "Kerim Alajbegović",
+"from": "Bayer Leverkusen",
+"to": "Juventus",
+"fee_eur_m": 32.0,
+"page": "it"
+},
+{
+"player": "Randal Kolo Muani",
+"from": "Paris Saint-Germain",
+"to": "Juventus",
+"fee_eur_m": 41.2,
+"page": "it"
+},
+{
+"player": "Jhon Lucumí",
+"from": "Bologna",
+"to": "Juventus",
+"fee_eur_m": 20.1,
+"page": "it"
+},
+{
+"player": "Luis Palma",
+"from": "Celtic",
+"to": "Lech Poznań",
+"fee_eur_m": 4.06,
+"page": "sco"
+},
+{
+"player": "Billy Koumetio",
+"from": "Dundee",
+"to": "Charlton Athletic",
+"fee_eur_m": 0.58,
+"page": "sco"
+},
+{
+"player": "Jack Butland",
+"from": "Rangers",
+"to": "Hull City",
+"fee_eur_m": 3.48,
+"page": "sco"
+},
+{
+"player": "Luke Graham",
+"from": "Dundee",
+"to": "Stoke City",
+"fee_eur_m": 2.32,
+"page": "sco"
+},
+{
+"player": "Elijah Just",
+"from": "Motherwell",
+"to": "Swansea City",
+"fee_eur_m": 5.8,
+"page": "sco"
+},
+{
+"player": "Vanja Dragojević",
+"from": "FK Partizan",
+"to": "Rangers",
+"fee_eur_m": 5.336,
+"page": "sco"
+},
+{
+"player": "Kasper Høgh",
+"from": "Bodø/Glimt",
+"to": "Celtic",
+"fee_eur_m": 12.76,
+"page": "sco"
+},
+{
+"player": "Oliver Antman",
+"from": "Rangers",
+"to": "Anderlecht",
+"fee_eur_m": 5.22,
+"page": "sco"
+},
+{
+"player": "Olwethu Makhanya",
+"from": "Philadelphia Union",
+"to": "Rangers",
+"fee_eur_m": 3.48,
+"page": "sco"
+},
+{
+"player": "Daisuke Yokota",
+"from": "Hannover",
+"to": "Rangers",
+"fee_eur_m": 3.19,
+"page": "sco"
+},
+{
+"player": "Alexandros Kyziridis",
+"from": "Heart of Midlothian",
+"to": "Çorum",
+"fee_eur_m": 1.972,
+"page": "sco"
+},
+{
+"player": "Mohamed Diomande",
+"from": "Rangers",
+"to": "Çorum",
+"fee_eur_m": 5.22,
+"page": "sco"
+},
+{
+"player": "Kim Min-su",
+"from": "Girona",
+"to": "Rangers",
+"fee_eur_m": 9.86,
+"page": "sco"
+},
+{
+"player": "Kevin Kelsy",
+"from": "Portland Timbers",
+"to": "Rangers",
+"fee_eur_m": 10.44,
+"page": "sco"
+}
+]
