@@ -5110,5 +5110,745 @@
     9
    ]
   ]
+ },
+ "thierno-barry": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Everton",
+    2
+   ],
+   [
+    "Villarreal",
+    1
+   ],
+   [
+    "FC Basel",
+    2
+   ]
+  ]
+ },
+ "ibrahima-konate": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Real Madrid",
+    1
+   ],
+   [
+    "Liverpool",
+    5
+   ],
+   [
+    "RB Leipzig",
+    4
+   ],
+   [
+    "Sochaux",
+    1
+   ]
+  ]
+ },
+ "karim-adeyemi": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Barcelona",
+    1
+   ],
+   [
+    "Borussia Dortmund",
+    4
+   ],
+   [
+    "RB Salzburg",
+    3
+   ]
+  ]
+ },
+ "martin-zubimendi": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Arsenal",
+    2
+   ],
+   [
+    "Real Sociedad",
+    7
+   ]
+  ]
+ },
+ "maximo-perrone": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Como",
+    3
+   ],
+   [
+    "Las Palmas",
+    1
+   ],
+   [
+    "Manchester City",
+    2
+   ],
+   [
+    "Vélez Sarsfield",
+    1
+   ]
+  ]
+ },
+ "strahinja-pavlovic": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "AC Milan",
+    3
+   ],
+   [
+    "RB Salzburg",
+    2
+   ],
+   [
+    "FC Basel",
+    1
+   ],
+   [
+    "AS Monaco",
+    2
+   ],
+   [
+    "Cercle Brugge KSV",
+    1
+   ],
+   [
+    "Partizan Belgrade",
+    1
+   ]
+  ]
+ },
+ "rodrigo-mora": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "AS Roma",
+    1
+   ],
+   [
+    "FC Porto",
+    3
+   ]
+  ]
+ },
+ "romulo": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "RB Leipzig",
+    2
+   ],
+   [
+    "Goztepe",
+    1
+   ],
+   [
+    "Athletico Paranaense",
+    3
+   ]
+  ]
+ },
+ "ederson": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Atalanta",
+    5
+   ],
+   [
+    "Salernitana",
+    1
+   ],
+   [
+    "Fortaleza",
+    1
+   ],
+   [
+    "Corinthians",
+    1
+   ],
+   [
+    "Cruzeiro",
+    2
+   ]
+  ]
+ },
+ "sven-botman": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Newcastle United",
+    5
+   ],
+   [
+    "Lille",
+    2
+   ],
+   [
+    "Heerenveen",
+    1
+   ],
+   [
+    "Jong Ajax",
+    1
+   ],
+   [
+    "Ajax Amsterdam",
+    2
+   ]
+  ]
+ },
+ "rayan": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "AFC Bournemouth",
+    2
+   ],
+   [
+    "Vasco da Gama",
+    4
+   ]
+  ]
+ },
+ "dan-ndoye": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Nottingham Forest",
+    2
+   ],
+   [
+    "Bologna",
+    2
+   ],
+   [
+    "FC Basel",
+    3
+   ],
+   [
+    "Nice",
+    2
+   ],
+   [
+    "Lausanne Sports",
+    1
+   ]
+  ]
+ },
+ "luka-sucic": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Real Sociedad",
+    3
+   ],
+   [
+    "RB Salzburg",
+    4
+   ]
+  ]
+ },
+ "sergio-camello": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Rayo Vallecano",
+    5
+   ],
+   [
+    "Mirandés",
+    1
+   ],
+   [
+    "Atlético de Madrid",
+    4
+   ]
+  ]
+ },
+ "gavi": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Barcelona",
+    6
+   ]
+  ]
+ },
+ "petar-sucic": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Internazionale",
+    2
+   ],
+   [
+    "Dinamo Zagreb",
+    2
+   ],
+   [
+    "Zrinjski Mostar",
+    1
+   ]
+  ]
+ },
+ "francisco-conceicao": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Juventus",
+    3
+   ],
+   [
+    "FC Porto",
+    3
+   ],
+   [
+    "Ajax Amsterdam",
+    1
+   ],
+   [
+    "Jong Ajax",
+    1
+   ]
+  ]
+ },
+ "marc-pubill": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Atlético de Madrid",
+    2
+   ],
+   [
+    "Almería",
+    2
+   ],
+   [
+    "Levante",
+    2
+   ]
+  ]
+ },
+ "ezechiel-banzuzi": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "RB Leipzig",
+    2
+   ],
+   [
+    "Oud-Heverlee Leuven",
+    2
+   ],
+   [
+    "NAC Breda",
+    2
+   ]
+  ]
+ },
+ "ezequiel-fernandez": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Bayer Leverkusen",
+    2
+   ],
+   [
+    "Al Qadsiah",
+    1
+   ],
+   [
+    "Boca Juniors",
+    2
+   ]
+  ]
+ },
+ "patrik-schick": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Bayer Leverkusen",
+    7
+   ],
+   [
+    "RB Leipzig",
+    1
+   ],
+   [
+    "AS Roma",
+    3
+   ],
+   [
+    "Sampdoria",
+    1
+   ],
+   [
+    "Sparta Prague",
+    1
+   ]
+  ]
+ },
+ "amar-dedic": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Newcastle United",
+    1
+   ],
+   [
+    "Benfica",
+    2
+   ],
+   [
+    "Marseille",
+    1
+   ],
+   [
+    "RB Salzburg",
+    4
+   ],
+   [
+    "Wolfsberger",
+    1
+   ]
+  ]
+ },
+ "tarik-muharemovic": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Leeds United",
+    1
+   ],
+   [
+    "Sassuolo",
+    2
+   ],
+   [
+    "Juventus",
+    1
+   ],
+   [
+    "Wolfsberger",
+    1
+   ]
+  ]
+ },
+ "gianluca-prestianni": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Benfica",
+    4
+   ],
+   [
+    "Vélez Sarsfield",
+    2
+   ]
+  ]
+ },
+ "fabian-rieder": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "FC Augsburg",
+    2
+   ],
+   [
+    "Stade Rennais",
+    2
+   ],
+   [
+    "VfB Stuttgart",
+    1
+   ],
+   [
+    "Young Boys",
+    4
+   ]
+  ]
+ },
+ "iliman-ndiaye": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Manchester City",
+    1
+   ],
+   [
+    "Everton",
+    3
+   ],
+   [
+    "Marseille",
+    1
+   ],
+   [
+    "Sheffield United",
+    3
+   ],
+   [
+    "Boreham Wood",
+    1
+   ]
+  ]
+ },
+ "ronald-araujo": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Liverpool",
+    1
+   ],
+   [
+    "Barcelona",
+    7
+   ],
+   [
+    "Boston River",
+    1
+   ]
+  ]
+ },
+ "victor-munoz": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Liverpool",
+    1
+   ],
+   [
+    "Osasuna",
+    1
+   ],
+   [
+    "Real Madrid",
+    2
+   ]
+  ]
+ },
+ "romeo-lavia": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Chelsea",
+    4
+   ],
+   [
+    "Southampton",
+    2
+   ],
+   [
+    "Manchester City",
+    1
+   ]
+  ]
+ },
+ "yann-bisseck": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Internazionale",
+    4
+   ],
+   [
+    "AGF",
+    2
+   ],
+   [
+    "Roda JC Kerkrade",
+    1
+   ],
+   [
+    "Holstein Kiel",
+    1
+   ],
+   [
+    "FC Cologne",
+    1
+   ]
+  ]
+ },
+ "david-hancko": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Atlético de Madrid",
+    2
+   ],
+   [
+    "Feyenoord Rotterdam",
+    3
+   ],
+   [
+    "Sparta Prague",
+    3
+   ],
+   [
+    "Fiorentina",
+    2
+   ]
+  ]
+ },
+ "yankuba-minteh": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brighton & Hove Albion",
+    3
+   ],
+   [
+    "Feyenoord Rotterdam",
+    1
+   ],
+   [
+    "Odense Boldklub",
+    1
+   ]
+  ]
+ },
+ "niccolo-pisilli": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "AS Roma",
+    5
+   ]
+  ]
+ },
+ "kenneth-taylor": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Lazio",
+    2
+   ],
+   [
+    "Ajax Amsterdam",
+    7
+   ],
+   [
+    "Jong Ajax",
+    4
+   ]
+  ]
+ },
+ "gustav-isaksen": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Lazio",
+    4
+   ],
+   [
+    "FC Midtjylland",
+    5
+   ]
+  ]
+ },
+ "keane-lewis-potter": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brentford",
+    5
+   ],
+   [
+    "Hull City",
+    4
+   ]
+  ]
+ },
+ "mikel-oyarzabal": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Real Sociedad",
+    12
+   ]
+  ]
+ },
+ "takefusa-kubo": {
+  "d": "2026-12-01",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Real Sociedad",
+    5
+   ],
+   [
+    "Mallorca",
+    2
+   ],
+   [
+    "Villarreal",
+    1
+   ],
+   [
+    "Getafe",
+    1
+   ],
+   [
+    "Real Madrid",
+    1
+   ],
+   [
+    "FC Tokyo",
+    3
+   ],
+   [
+    "Yokohama F. Marinos",
+    1
+   ]
+  ]
  }
 }
