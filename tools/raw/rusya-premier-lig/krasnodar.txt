@@ -1,0 +1,33 @@
+Stanislav Agkatsev|1|G|24|Russia|16|0|0|0
+Aleksandr Koryakin|16|G|24|Russia|0|0|0|0
+Andrey Karpenko|34|G|18|Russia|0|0|0|0
+Arseniy Urbin|86|G||||||
+Dmitriy Shalenko|39|G|||0|0|0|0
+Sergei Petrov|98|D|35|Russia|7|6|0|0
+Lucas Olaza|15|D|32|Uruguay|15|0|3|2
+Jubal|5|D|33|Brazil|16|0|3|0
+Vitor Tormena|3|D|30|Brazil|12|0|0|0
+Ilya Vakhanla|40|D|25|Russia|15|1|0|2
+Valentin Paltsev|17|D|25|Russia|11|9|0|0
+Artem Khmarin|59|D|19|Russia|1|1|0|0
+Maizon Rodríguez|2|D|23|Uruguay|5|1|0|1
+Stepan Sadchikov|30|D|18|Russia||||
+Bogdan Selasi Kudzawu|84|D||||||
+Nikita Zakarlyuka|50|D||||||
+Magomed Ozdoev|21|M|34|Russia|15|15|0|0
+Douglas|8|M|29|Brazil|12|1|0|1
+Daniil Utkin|47|M|27|Russia|15|8|1|0
+Aleksandr Chernikov|53|M|26|Russia|15|1|0|0
+Christian|18|M|25|Brazil|14|1|3|4
+Nikita Krivtsov|88|M|24|Russia|4|0|3|1
+Kevin Pina|6|M|29|Cape Verde Islands|15|8|0|1
+Batxi|11|M|28|Angola|16|1|5|3
+Efim Burkin|27|M|18|Russia|1|1|0|0
+Andrey Polevoy|60|M||||||
+Jhon Córdoba|9|M|26|Colombia|12|1|7|1
+Juan Manuel Boselli|23|F|27|Uruguay|11|8|2|1
+Dmitry Vorobyev|10|F|29|Russia|14|3|0|3
+Elder Guseynov|29|F|18|Russia|0|0|0|0
+Artem Dryakhlov|70|F||||||
+Daniel Hambardzumov|74|F||||||
+Oleg Semizarov|75|F||||||

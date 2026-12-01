@@ -1,0 +1,31 @@
+Georgios Athanasiadis|33|G|33|Greece|12|0|0|0
+Panagiotis Tsintotas|16|G|33|Greece|0|0|0|0
+Georgios Karakasidis|1|G|21|Greece|0|0|0|0
+Daniel Muñoz|23|D|20|Spain|1|1|0|0
+Praxitelis Vouros|2|D|31|Greece|12|0|0|1
+Iñigo|21|D|32|Spain|12|0|0|0
+Rasmus Lauritsen|44|D|30|Denmark|2|0|0|0
+Sofian Chakla|4|D|33|Morocco|9|6|1|0
+Giorgos Giannoutsos|94|D|28|Greece|1|1|0|0
+Carles Soria|30|D|30|Spain|12|0|0|4
+Yohan Roche|69|D|29|Benin|7|0|0|0
+Nanu|31|D|32|Guinea-Bissau|12|1|2|2
+Kylian Kaïboué|22|D|28|France|5|1|0|0
+Rob Nizet|18|D|24|Belgium|11|3|1|0
+Vitor Meer|3|D|22|Brazil|6|4|0|0
+Panagiotis Panagiotidis|20|D|28|Greece|0|0|0|0
+Jakub Hromada|14|M|30|Slovakia|4|3|0|1
+Édgar Yoel Bárcenas|10|M|33|Panama|4|1|1|0
+Ivi|11|M|32|Spain|10|2|3|2
+Nemanja Radoja|8|M|33|Serbia|7|2|0|0
+Marco Krainz|27|M|29|Austria|12|7|1|1
+Vasilis Sourlis|90|M|24|Greece|11|0|0|0
+Orestis Tsintonis|5|M|27|Greece||||
+Nikos Anastasiadis|17|M|||3|3|0|0
+Stratos Tachmetzidis|25|M||||||
+Carlos Rodríguez Moreno|6|M|||3|3|0|0
+Xande Silva|12|F|29|Portugal|6|4|0|0
+Kristian Kushta|9|F|28|Albania|5|4|1|0
+Elvir Koljic|7|F|31|Bosnia and Herzegovina|6|3|0|0
+Pedro Marques|43|F|28|Portugal|10|3|3|1
+Adam Žulevič|97|F|||4|2|3|0

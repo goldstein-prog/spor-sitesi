@@ -1,0 +1,33 @@
+Sam Johnstone|26|G|33|England|7|0|0|0
+Ross Doohan|31|G|28|Scotland|0|0|0|0
+Viljami Sinisalo|1|G|25|Finland|8|0|0|0
+Kieran Tierney|63|D|29|Scotland|13|1|1|5
+Cameron Carter-Vickers|20|D|28|USA|11|1|0|0
+Anthony Ralston|56|D|28|Scotland|1|1|0|0
+Auston Trusty|6|D|28|USA|8|2|0|0
+Jordan Lotomba|3|D|28|Switzerland|1|1|0|0
+Liam Scales|5|D|28|Republic of Ireland|13|0|3|1
+Dane Murray|47|D|23|Scotland|7|2|0|1
+Alistair Johnston|2|D|28|Canada|3|1|0|0
+Landon Emenalo|12|D|18|England|2|2|0|0
+Colby Donovan|51|D|20|Scotland|15|2|0|0
+Callum McGregor|42|M|33|Scotland|14|0|1|0
+James Forrest|49|M|35|Scotland|12|11|0|0
+Alex Oxlade-Chamberlain|21|M|33|England|8|3|1|0
+Luke McCowan|14|M|28|Scotland|8|5|2|0
+Oliver Sørensen|18|M|24|Denmark|5|4|0|0
+Mika Baur|22|M|22|Germany|11|1|1|0
+Joel Van Den Berg|35|M|19|Netherlands|1|1|0|0
+Sean Mcardle|33|M|19|Scotland||||
+Joseph Haney|61|M|17|Scotland||||
+Liam Kennedy|62|M||Scotland|0|0|0|0
+Jota|7|F|27|Portugal|7|5|0|1
+Kasper Høgh|9|F|25|Denmark|10|3|3|3
+Benjamin Nygren|8|F|25|Sweden|13|2|6|3
+Haissem Hassan|23|F|24|Egypt|10|4|0|1
+Sebastian Tounekti|17|F|24|Tunisia|10|8|0|0
+Yang Hyun-Jun|13|F|24|South Korea|8|1|2|1
+Callum Osmand|19|F|21|Wales|8|4|2|0
+Camilo Durán|11|F|24|Colombia|15|1|9|6
+Shim Mheuka|29|F|19|England|8|8|0|0
+Lucas Clearie|62|F||Scotland||||

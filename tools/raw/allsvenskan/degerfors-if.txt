@@ -1,0 +1,25 @@
+Matvei Igonen|38|G|30|Estonia|30|0|0|1
+Willie Jakobsson|1|G|24|Sweden|0|0|0|0
+Liam Karlsson|25|G||Sweden|0|0|0|0
+Sebastian Ohlsson|7|D|33|Sweden|28|5|1|0
+Daniel Sundgren|6|D|36|Sweden|23|3|1|3
+Nasiru Moro|15|D|30|Ghana|9|4|1|0
+Ahmad Faqa|2|D|23|Syria|16|1|0|0
+Juhani Pikkarainen|5|D|28|Finland|6|0|1|1
+Nikolai Skuseth|3|D|22|Norway|18|0|0|1
+Jesús Hernández|28|D|22|Spain|3|2|0|0
+Leo Robertson||D|19|Sweden||||
+Samba Diatara|18|D|22|Senegal|29|5|1|1
+Bilal Hussein|8|M|26|Sweden|22|3|0|1
+Nahom Netabay|22|M|32|Sweden|27|2|2|3
+Kazper Karlsson|4|M|21|Sweden|21|0|0|0
+Robin Dzabic|23|M|25|Sweden|16|6|0|1
+Elias Barsoum|20|M|24|Sweden|27|10|0|2
+Gideon Yaw|13|M|19|Ghana|22|8|1|0
+Filip Thomas Tärnler|30|M|||0|0|0|0
+Ludvig Fritzson|14|F|31|Sweden|28|9|2|0
+Armann Taranis|17|F|25|Denmark|25|13|3|0
+Noel Milleskog|10|F|24|Sweden|11|1|0|0
+Dijan Vukojevic|11|F|31|Sweden|30|10|5|3
+Alexander Berisson|21|F|17|Sweden|2|2|0|0
+Karim Boutera|9|F|||12|7|0|0

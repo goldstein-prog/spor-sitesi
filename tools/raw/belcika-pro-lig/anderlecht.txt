@@ -1,0 +1,33 @@
+Colin Coosemans|26|G|34|Belgium|13|0|0|1
+Justin Heekeren|32|G|26|Germany|0|0|0|0
+Michiel Haentjens|66|G|20|Belgium|0|0|0|0
+Mattis Seghers|33|G|17|Belgium|0|0|0|0
+Ludwig Augustinsson|6|D|32|Sweden|12|0|0|0
+Léo Pétrot|27|D|29|France|13|0|0|1
+Oleg Reabciuk|5|D|28|Moldova|1|0|0|0
+Giulian Biancone|4|D|26|France|10|0|0|0
+Andrew Omobamidele|12|D|24|Republic of Ireland|4|2|0|0
+Killian Sardella|54|D|24|Belgium|1|1|0|0
+Lucas Hey|3|D|23|Denmark||||
+Ilay Camara|7|D|23|Senegal||||
+Zoumana Keita|2|D|21|Germany|0|0|0|0
+Ali Maamar|79|D|21|Morocco|13|1|0|2
+Kaïs Houdoussi Barry|50|D|||2|0|0|0
+Enric Llansana|24|M|25|Netherlands|8|2|0|0
+Marco Kana|55|M|24|Belgium|11|4|0|0
+Thelo Aasgaard|19|M|24|Norway|8|5|1|0
+Ilias Koutsoupias|30|M|25|Greece|6|1|0|1
+Mario Stroeykens|29|M|22|Belgium|6|1|1|0
+Amane Romeo|8|M|23||1|1|0|0
+Lukás Ambros|18|M|22|Czechia|11|1|1|1
+Tristan Degreef|83|M|21|Belgium|5|2|0|0
+Joshua-Williame Nga Kana|61|M|17|Belgium|4|1|1|0
+Noa Cobiella|53|M|17|Belgium|5|4|0|0
+Noah Kalonji|68|M|17|Belgium|2|2|0|0
+Adriano Bertaccini|91|F|26|Belgium|7|7|3|0
+Oliver Antman|11|F|25|Finland|10|7|0|1
+Danylo Sikan|14|F|25|Ukraine|12|3|1|0
+Marten Winkler|10|F|24|Germany|9|4|2|0
+Mihajlo Cvetkovic|9|F|19|Serbia|12|4|3|1
+Tawfik Bentayeb|21|F|24|Morocco|9|4|3|1
+Jayden Onia-Seke|49|F|17|Belgium|5|2|0|0

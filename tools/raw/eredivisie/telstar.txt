@@ -1,0 +1,26 @@
+Ronald Koeman|1|G|31|Netherlands|14|0|2|0
+Daan Reiziger|20|G|25|Netherlands|0|0|0|0
+Finn Mulder|13|G|18|Netherlands|0|0|0|0
+Marvin Peersman|43|D|35|Belgium|14|0|0|0
+Jeff Hardeveld|2|D|31|Netherlands|11|4|0|0
+Nigel Ogidi Nwankwo|15|D|28|Netherlands|0|0|0|0
+Gabi Caschili|18|D|23|Netherlands|8|3|0|0
+Sem Valk|16|D|24|Netherlands|12|0|1|1
+Abdelnour Soualhia|4|D|25|France|14|0|3|1
+Gerald Alders|3|D|21|Netherlands|10|1|0|0
+Rojendro Oudsten|28|D|19|Suriname|7|7|0|0
+Tyrone Owusu|10|M|27|Netherlands|13|0|5|1
+Nils Rossen|17|M|22|Netherlands|14|0|0|0
+Prince Aning|5|M|22|Netherlands|6|6|0|0
+Harrie Kuster|14|M|21|Netherlands|7|7|0|0
+Isaiah Ahmed|6|M|20||6|3|0|0
+Noach Shenkman|23|M|20|Netherlands|10|6|1|2
+Patrick Brouwer|27|F|25|Netherlands|13|0|3|3
+Ar'jany Martha|42|F|23|Curaçao|9|3|1|1
+Rui Mendes|7|F|27|Portugal|11|3|1|0
+Emirhan Demircan|8|F|21|Türkiye|10|7|0|0
+Nökkvi Thórisson|11|F|27|Iceland|10|2|1|1
+Fofin Turay|21|F|22|Netherlands|2|2|0|0
+Jelani Seedorf|9|F|21|Netherlands|11|6|0|0
+Fabiano Rust|19|F|21|Netherlands|2|2|0|0
+Amine Mahdar|28|F|||0|0|0|0

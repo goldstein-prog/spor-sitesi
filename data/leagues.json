@@ -257,5 +257,140 @@
    "el": 3,
    "rel": 2
   }
+ },
+ {
+  "id": "eredivisie",
+  "name": "Eredivisie",
+  "short": "Eredivisie",
+  "country": "Hollanda",
+  "flag": "🇳🇱",
+  "base": 6.8,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 2,
+   "el": 4,
+   "rel": 2
+  },
+  "base_src": "bedel"
+ },
+ {
+  "id": "belcika-pro-lig",
+  "name": "Belçika Pro Lig",
+  "short": "Belçika",
+  "country": "Belçika",
+  "flag": "🇧🇪",
+  "base": 5.2,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "bedel"
+ },
+ {
+  "id": "iskocya-premiership",
+  "name": "İskoçya Premiership",
+  "short": "İskoçya",
+  "country": "İskoçya",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "base": 4.0,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 1
+  },
+  "base_src": "bedel"
+ },
+ {
+  "id": "avusturya-bundesliga",
+  "name": "Avusturya Bundesliga",
+  "short": "Avusturya",
+  "country": "Avusturya",
+  "flag": "🇦🇹",
+  "base": 3.5,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 1
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "yunanistan-super-lig",
+  "name": "Yunanistan Süper Lig",
+  "short": "Yunanistan",
+  "country": "Yunanistan",
+  "flag": "🇬🇷",
+  "base": 4.0,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "danimarka-superliga",
+  "name": "Danimarka Superliga",
+  "short": "Danimarka",
+  "country": "Danimarka",
+  "flag": "🇩🇰",
+  "base": 4.2,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "eliteserien",
+  "name": "Norveç Eliteserien",
+  "short": "Norveç",
+  "country": "Norveç",
+  "flag": "🇳🇴",
+  "base": 3.3,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "allsvenskan",
+  "name": "İsveç Allsvenskan",
+  "short": "İsveç",
+  "country": "İsveç",
+  "flag": "🇸🇪",
+  "base": 3.1,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "rusya-premier-lig",
+  "name": "Rusya Premier Ligi",
+  "short": "Rusya",
+  "country": "Rusya",
+  "flag": "🇷🇺",
+  "base": 5.0,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  },
+  "base_src": "tahmin"
  }
 ]

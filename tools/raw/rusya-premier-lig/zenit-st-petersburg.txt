@@ -1,0 +1,34 @@
+Denis Adamov|16|G|28|Russia|11|0|0|0
+Daniil Odoevskiy|71|G|23|Russia|0|0|0|0
+Bogdan Moskvichev|57|G|22|Russia|5|0|0|0
+Maksim Zaytsev|96|G|||0|0|0|0
+Douglas Santos|3|D|32|Brazil|12|5|1|1
+Vyacheslav Karavaev|15|D|31|Russia|4|4|0|0
+Nino|33|D|29|Brazil|13|1|0|0
+Nuraly Alip|28|D|26|Kazakhstan|13|6|0|0
+Igor Diveev|78|D|27|Russia|11|1|0|0
+Kevin Andrade|25|D|27|Colombia|15|10|1|0
+Sergey Volkov|82|D|24|Russia|1|1|0|0
+Gustavo Mantuan|31|D|25|Brazil|15|0|1|0
+Román Vega|66|D|22|Argentina|13|5|0|0
+Kirill Obonin|47|D|20|Russia||||
+Stanislav Karelin|63|D||||||
+Dmitri Shumikhin|72|D||||||
+Timofey Khotulev|76|D||||||
+Maksim Sergeev|95|D||||||
+Aleksandr Erokhin|21|M|37|Russia|3|3|0|0
+Wilmar Barrios|5|M|33|Colombia|16|0|0|0
+Wendel|8|M|29|Brazil|8|3|0|1
+Maksim Glushenkov|10|M|27|Russia|15|0|12|5
+Luiz Henrique|11|M|25|Brazil|14|3|5|1
+Jhonatan|14|M|24|Brazil|13|5|2|1
+Artem Karpukas|93|M|24|Russia|12|1|1|4
+Daniil Kondakov|61|M|18|Russia|8|7|0|0
+Bogdan Levandovskiy|75|M||||||
+Amir Musaev|38|M|||3|3|0|0
+Aleksandr Sobolev|7|F|29|Russia|15|1|10|4
+Felipe|9|F|22|Brazil|15|12|2|0
+Pedro Henrique|20|F|20|Brazil|15|3|0|7
+Vadim Shilov|51|F|18|Russia|0|0|0|0
+Ivan Shatalov|42|F||||||
+Yaroslav Vladimirov|65|F||||||

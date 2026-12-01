@@ -1,0 +1,27 @@
+Michael Lansing|1|G|32|USA|11|0|0|0
+Adrian Sæther|12|G|25|Norway|17|0|0|0
+Dan Peter Ulvestad|5|D|37|Norway|25|1|0|0
+John Kitolano|25|D|27|Norway|8|2|0|0
+Max Normann Williamsen|17|D|23|Norway|16|8|0|0
+Isak Aalberg|35|D|21|Norway|0|0|0|0
+Marius Elvius|59|D|24|Denmark|10|0|2|1
+Anders Börset|2|D|20|Norway|4|4|0|0
+Haakon Haugen|22|D|19|Norway|16|10|1|0
+Frederik Flex|3|D|22|Denmark|20|7|0|0
+Júlíus Júlíusson|4|D|22|Iceland|26|4|0|0
+Heidar Magnus Kjønnøy Sjølie||D||||||
+Sander Svendsen|7|M|29|Norway|13|1|1|1
+Tobias Hammer Svendsen|23|M|27|Norway|23|20|1|0
+Jesper Isaksen|6|M|27|Norway|24|6|0|2
+Heine Gikling Bruseth|10|M|22|Norway|25|1|0|3
+Eron Isufi|8|G|22|Kosovo|0|0|0|0
+David Tufekcic|16|M|22|Norway|9|5|3|0
+Wilfred Igor|20|M|21|Nigeria|25|4|1|2
+Syver Skeide|14|M|22|Norway|19|8|0|1
+Aksel Brattøy|38|M|19|Norway|0|0|0|0
+Eirik Nyland||M|19|Norway||||
+Zymer Bytyqi|11|F|30|Kosovo|10|1|2|5
+Leander Alvheim|19|F|22|Norway|26|3|13|1
+Gustav Christensen|24|F|22|Denmark|11|3|1|1
+Adrian Rønning|27|F|20|Norway|27|17|1|2
+Nikolai Finset|39|F|||0|0|0|0

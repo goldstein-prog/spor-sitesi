@@ -1,0 +1,35 @@
+Vitaly Gudiev|88|G|31|Russia|16|0|0|0
+Ignat Terekhovskiy|32|G|20|Russia|0|0|0|0
+Matvey Bezrogov|16|G||||||
+Roman Volochay|98|G|||0|0|0|0
+Ionut Nedelcearu|24|D|30|Romania|6|2|0|0
+João Escoval|26|D|29|Portugal|14|0|0|0
+Roberto Fernández|21|D|27|Bolivia|15|2|1|2
+Marat Bokoev|19|D|25|Russia|13|1|0|0
+Yomar Rocha|2|D|23|Bolivia|11|7|1|1
+Vyacheslav Bardybakhin|13|D|24|Russia|14|1|0|1
+Marat Khametov|72|D|||0|0|0|0
+Egor Vedernikov|47|D|||0|0|0|0
+Stefan Loncar|15|M|30|Montenegro|15|0|2|1
+Khetag Khosonov|80|M|28|Russia|14|10|0|0
+Kristijan Bistrovic|8|M|28|Croatia|15|4|1|0
+Konstantin Maradishvili|22|M|26|Russia|13|2|1|1
+Yuri Zheleznov|14|M|24|Russia|3|2|0|0
+Aleksa Durasovic|5|M|23|Serbia|3|0|0|0
+Karlen Hovhannisyan|6|M|21|Armenia|9|4|1|0
+Maksim Boldyrev|91|M|22|Russia|8|8|1|0
+Artem Sidorenko|17|M|19|Russia|1|1|0|0
+Nikita Bazilevskiy|81|M|20|Russia|5|5|0|0
+Denis Popenkov|89|M|20|Russia|5|2|0|0
+Kevin Arévalo|10|M|20|Uruguay|8|4|1|0
+Nikita Platon|67|M|||0|0|0|0
+Slobodan Tedic|9|F|26|Serbia|13|2|0|2
+Milutin Vidosavljevic|55|F|25|Serbia|2|2|0|0
+Gilson Benchimol|7|F|24|Cape Verde Islands|12|2|4|2
+Artem Shumanskiy|99|F|22|Belarus|9|3|2|1
+Eduardo Fernandes Rodrigues De Souza|11|F|24|Brazil|13|7|1|1
+Dmitri Pestryakov|71|F|19|Russia|6|1|0|1
+Arseni Dmitriev|69|F|19|Russia|7|2|1|0
+Ruslan Metkalov|51|F|||0|0|0|0
+Nazar Makeev|39|F|||0|0|0|0
+Maksim Kholodov|33|F|||0|0|0|0

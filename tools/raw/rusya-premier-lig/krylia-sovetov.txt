@@ -1,0 +1,32 @@
+Sergey Pesjakov|30|G|37|Russia|8|0|0|0
+Yevgeni Frolov|39|G|38|Russia|0|0|0|0
+Nikita Kokarev|80|G|23|Russia|8|0|0|0
+Sergey Bozhin|47|D|32|Russia|16|0|0|0
+Nikita Chernov|23|D|30|Russia|14|0|2|0
+Thomas Galdámes|3|D|28|Chile|3|3|0|0
+Dani Fernández|72|D|29|Spain|9|6|0|0
+Nikolai Rasskazov|15|D|28|Russia|14|1|0|0
+Kirill Pechenin|2|D|29|Belarus|16|0|0|1
+Alois Oroz|5|D|26|Croatia|13|10|1|0
+Yuri Gorshkov|4|D|27|Russia|13|1|0|3
+Ivan Lepskiy|18|D|21|Russia|0|0|0|0
+Arseni Abzalilov|35|D|||0|0|0|0
+Dmitri Filippov|75|D||||||
+Emin Eskerov|92|D||||||
+Ilzat Akhmetov|97|M|28|Russia|5|5|0|0
+Amar Rahmanovic|11|M|32|Bosnia and Herzegovina|15|3|5|0
+Jimmy Marín|26|M|29|Costa Rica|0|0|0|0
+Martin Kramaric|10|M|29|Slovenia|11|3|3|1
+Fernando Costanza|22|M|28|Brazil|15|0|0|0
+Denis Makarov|77|M|28|Russia|10|7|0|0
+Mihajlo Banjac|7|M|27|Serbia|10|5|0|1
+Maksim Vityugov|8|M|28|Russia|16|2|1|1
+Kirill Stolbov|20|M|22|Russia|10|7|1|0
+Islam Chesnokov|17|M|27|Kazakhstan|9|6|0|0
+Nikita Saltykov|14|M|22|Russia|8|2|0|2
+Danila Savelyev|59|M|18|Russia||||
+Denis Malikov|78|M|||0|0|0|0
+Shodibek Sharipov|70|M|||0|0|0|0
+Vladislav Shitov|73|F|23|Russia|12|9|1|2
+Kazbek Mukailov|67|F|19|Russia|8|8|1|1
+Petr Salasin|76|F|||0|0|0|0

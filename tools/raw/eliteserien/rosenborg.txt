@@ -1,0 +1,31 @@
+Leopold Wahlstedt|1|G|27|Sweden|28|0|0|0
+Rasmus Sandberg|12|G|25|Norway|0|0|0|0
+Haakon Ingdal Sørum|24|G|20|Norway|0|0|0|0
+David Amdam||G||||||
+Jonas Svensson|22|D|33|Norway|20|3|2|2
+Aslak Witry|16|D|30|Norway|23|6|2|2
+Adrian Pereira|19|D|27|Norway|19|6|2|1
+Jonas Mortensen|15|D|25|Denmark|20|15|1|0
+Tomas Nemcik|21|D|25|Slovakia|24|0|0|0
+Mikkel Konradsen Ceïde|4|D|25|Norway|20|0|0|0
+Mark Mampasi|23|D|23|Congo|5|4|0|0
+Tobias Solheim|3|D|21|Norway|20|10|0|1
+Hakon Volden|5|D|19|Norway|6|3|0|0
+Ulrik Hald-Hernes|26|D|17|Norway|0|0|0|0
+Boye Skøre Hedman||D||||||
+Iver Fossum|8|M|30|Norway|17|8|3|1
+Ole Selnaes|10|M|32|Norway|24|2|2|8
+Simen Bolkan Nordli|7|M|26|Norway|15|4|4|0
+Mathias Kjølø|6|M|25|Norway|10|6|0|0
+Johan Bakke|25|M|22|Norway|8|5|0|0
+Mads Bomholt|17|M|20|Denmark|27|0|3|7
+Elias Slørdal|28|M|18|Norway|0|0|0|0
+Alexander Borgersen|20|M|17|Norway|0|0|0|0
+Dino Islamovic|9|F|32|Montenegro|13|9|2|0
+Emil Konradsen Ceïde|35|F|25|Norway|28|1|7|8
+Dávid Duris|29|F|27|Slovakia|20|11|1|0
+Noah Sahsah|11|F|21|Denmark|22|7|6|1
+Jesper Reitan-Sunde|14|F|20|Norway|13|13|0|0
+Amin Chiakha|18|F|20|Algeria|27|1|20|4
+Daniel Thorstensen|57|F|19|Norway||||
+Maciej Soboczynski|30|F|||7|6|0|0

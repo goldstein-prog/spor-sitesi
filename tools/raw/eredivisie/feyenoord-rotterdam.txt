@@ -1,0 +1,33 @@
+Liam Bossin|39|G|30||0|0|0|0
+Florian Kastenmeier|33|G|29|Germany|1|0|0|0
+Tjark Ernst|1|G|23|Germany|13|0|0|0
+Mannou Berger|37|G|22|Netherlands|0|0|0|0
+Bart Nieuwkoop|2|D|30|Netherlands||||
+Jerry St. Juste|6|D|30|Netherlands|9|0|0|0
+Mats Deijl|20|D|29|Netherlands|2|2|0|0
+Gijs Smal|5|D|29|Netherlands|0|0|0|0
+Tsuyoshi Watanabe|4|D|29|Japan|12|1|0|0
+Javi López|16|D|24|Spain|10|5|1|0
+Thomas Beelen|3|D|25|Netherlands||||
+Jordan Bos|15|D|24|Australia||||
+Mika Mármol|35|D|25|Spain|14|0|0|1
+Givairo Read|26|D|20|Netherlands|14|0|1|5
+Tijme Wessels|32|D|||1|1|0|0
+Dani Slory|65|D|||0|0|0|0
+Charles Vanhoutte|34|M|28|Belgium|14|1|0|1
+Sem Steijn|14|M|25|Netherlands|7|6|3|1
+Jakub Moder|7|M|27|Poland|1|1|0|0
+Oussama Targhaline|28|M|24|Morocco|12|3|0|1
+Luciano Valente|10|M|23|Netherlands|14|1|6|2
+Thijs Kraaijeveld|24|M|19|Netherlands|10|6|0|0
+Gjivai Zechiël|8|M|22|Netherlands|14|0|5|4
+Tobias van den Elshout|22|M|19|Netherlands|7|7|0|0
+Theodoris Deligiannidis|50|M|||1|1|0|0
+Reiss Nelson|17|F|26|England|3|2|0|0
+Gonçalo Borges|11|F|25|Portugal|2|2|0|0
+Anis Hadj Moussa|23|F|24|Algeria|12|0|7|2
+Nacho Ferri|19|F|22|Spain|13|3|6|3
+Gaoussou Diarra|27|F|24|Mali|9|3|2|1
+Jivayno Zinhagel|36|F|17|Netherlands|2|2|1|0
+Shaqueel Van Persie|49|F|20|Netherlands|9|9|0|0
+Jerayno Schaken|57|F|17|Netherlands|3|2|1|1

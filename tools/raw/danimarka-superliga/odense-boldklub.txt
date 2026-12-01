@@ -1,0 +1,30 @@
+Martin Hansen|1|G|36|Denmark|1|0|0|0
+Viljar Myhra|16|G|30|Norway|15|0|0|0
+Marcus Eskildsen|27|G|18|Denmark|0|0|0|0
+Magnus Andersen|28|M|27|Denmark|15|4|0|1
+Ulrik Jenssen|5|D|30|Norway|13|10|0|0
+Adam Sorensen|3|D|26|Denmark|10|6|0|0
+Peter Therkildsen|2|D|28|Denmark|6|3|0|0
+James Gomez|29|D|25|Gambia|11|2|0|0
+Mikkel Rakneberg|24|D|24|Norway|5|4|0|0
+Marcus Mccoy|15|D|21|Denmark|16|0|0|0
+Julian Pauli|4|D|21|Germany|9|1|1|0
+Julius Berthel Askou|13|D|20|Denmark|15|1|0|1
+Adam Amrani|25|D|18|Denmark|0|0|0|0
+William Martin|23|M|19|Denmark||||
+Fredrik Ulvestad|6|M|34|Norway|8|1|0|0
+Rasmus Falk Jensen|8|M|34|Denmark|14|3|1|0
+Anssi Suhonen|10|M|25|Finland|6|5|0|0
+Ismahila Ouédraogo|22|M|27|Burkina Faso|14|1|0|0
+Noah Lassen|40|M|19|Denmark|0|0|0|0
+Nikolaj Juul-Sandberg|19|M|20|Denmark|11|7|0|0
+Vitus Friis|21|M|19|Denmark|0|0|0|0
+Noah Manata|44|M|17|Denmark|0|0|0|0
+Jay-Roy Grot|31|F|28|Suriname|4|4|0|0
+Jann-Fiete Arp|7|F|26|Germany|13|2|4|0
+Alex Ahl-Holmström|18|F|27|Sweden|10|6|2|2
+Christian Gammelgaard|14|F|23|Denmark|12|4|2|0
+Topi Keskinen|9|F|23|Finland|16|3|2|5
+Jona Niemiec|11|F|25|Germany|2|1|0|0
+Noah Ganaus|17|F|25|Germany|16|2|4|1
+Lasse Legolas|26|F|19|Denmark|2|2|0|0

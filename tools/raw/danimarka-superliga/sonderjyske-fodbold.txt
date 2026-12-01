@@ -1,0 +1,32 @@
+Nikolaj Flo|1|G|31|Denmark|2|0|0|0
+Marcus Bundgaard Sorensen|16|G|25|Denmark|8|0|0|1
+Nick Shinton|24|G|25|Belgium|6|0|0|0
+Berkant Bayrak|27|G|||0|0|0|0
+Alexander Munksgaard|3|D|28|Denmark|12|0|1|1
+Stefan Velkov|21|D|29|Bulgaria|8|1|1|1
+Maxime Soulas|12|D|27|France|16|0|0|1
+Chidiebube Duru|23|D|27|Nigeria|9|0|0|0
+Tobias Klysner|20|D|25|Denmark|4|3|0|0
+Dalton Wilkins|13|D|27|New Zealand|7|4|1|1
+Runar Sigurgeirsson|21|D|26|Iceland||||
+Brynjar Bjarnason|25|D|26|Iceland|8|3|1|0
+Gustav Wagner|30|D|21|Denmark|3|2|0|0
+Pachanga Kristensen|19|D|19|Denmark|11|3|0|1
+Andreas Oggesen|22|M|32|Denmark|12|9|0|0
+Mohamed Haidara|8|M|21|Guinea|16|0|6|0
+Rasmus Hjorth Vinderslev|6|M|29|Denmark|7|1|0|0
+Jacob Christensen|33|M|25|Denmark|10|6|0|2
+Teodor Haltvik|14|M|26|Norway|6|5|1|0
+Sefer Emini|7|M|26||12|3|0|2
+Mathias Olesen|10|M|25|Luxembourg|9|1|0|3
+Anders Pedersen|28|M|21|Denmark|9|4|2|0
+Elias Hjort-Pedersen|36|M||Denmark|0|0|0|0
+Anders Hoeg|17|M|20|Denmark|12|4|0|1
+Enis Zeqiri|34|M|||1|1|0|0
+Osaze De Rosario|11|F|25|Guyana|10|0|3|3
+Lirim Kjamili|15|F|28|Albania|5|4|0|0
+Matthew Hoppe|9|F|25|USA|11|7|0|0
+Bubacarr Tambedou||F|24|Gambia|8|7|1|0
+Ismaïl Seydi|31|F|25|France|14|4|2|1
+David Frimpong|32|F|21|Ghana|4|2|0|0
+Omran Khattar|18|F|17|Denmark|0|0|0|0

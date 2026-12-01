@@ -1,0 +1,30 @@
+Niclas Thiede|23|G|27|Germany|0|0|0|0
+Kilian Nikiema|1|G|23|Burkina Faso|14|0|0|0
+Sem Eekhout|12|G|20|Netherlands|0|0|0|0
+Caleb Kramer|20|G|20|Netherlands|0|0|0|0
+Sékou Sylla|18|F|27|Guinea|13|6|1|0
+Matteo Waem|4|D|26|Belgium|12|2|0|0
+Jonas Jensen-Abbew|5|D|24|Denmark|10|4|0|0
+Pascal Mulder|3|D|27|Netherlands|14|0|0|0
+Milan Hokke|15|D|23|Netherlands|13|1|0|1
+Lasse Wilhelm|22|D|23|Germany|6|4|0|0
+Othniël Raterink|2|D|20|Netherlands|11|5|0|0
+Illaijh De Ruijter|10|D|20|Netherlands|6|4|0|0
+Sanyika Bergtop|35|D|19|Netherlands|0|0|0|0
+Alejandro Pozo|24|M|27|Spain|3|2|0|0
+Jan Zamburek|8|M|25|Czechia|7|3|0|0
+Jalen Hawkins|17|M|25|USA|11|4|0|1
+Mylian Jimenez|14|M|23|Netherlands|5|1|0|0
+Juho Kilo|25|M|24|Finland|14|0|2|3
+Finn De Bruin|16|M|22|Netherlands|4|2|0|1
+Matej Sin|33|M|22|Czechia|7|2|1|0
+Dani Van Loenen|32|M|19|Netherlands|0|0|0|0
+Alexander Veselov|29|M|||0|0|0|0
+Daryl van Mieghem|7|F|36|Netherlands|14|7|1|0
+Nigel Thomas|27|F|25|Curaçao|10|2|4|1
+Cameron Peupion|21|F|24|Australia|4|4|0|2
+Evan Rottier|11|F|24|Netherlands|14|1|3|5
+Bárány Donát|77|F|26|Hungary|5|5|1|0
+Luka Reischl|19|F|22|Austria|2|2|0|0
+Yannick Eduardo|46|F|20|Czechia|13|0|5|2
+Jesse Bal|9|F|20|Netherlands|13|10|1|0

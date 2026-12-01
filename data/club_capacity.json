@@ -1006,5 +1006,73 @@
  "vizela": {
   "capacity": 6000,
   "source": "en:F.C. Vizela"
+ },
+ "ado-den-haag": {
+  "capacity": 15000,
+  "source": "en:ADO Den Haag"
+ },
+ "az-alkmaar": {
+  "capacity": 19500,
+  "source": "en:AZ Alkmaar"
+ },
+ "ajax-amsterdam": {
+  "capacity": 55865,
+  "source": "en:AFC Ajax"
+ },
+ "excelsior": {
+  "capacity": 4500,
+  "source": "en:Excelsior Rotterdam"
+ },
+ "fc-groningen": {
+  "capacity": 22550,
+  "source": "en:FC Groningen"
+ },
+ "fc-twente": {
+  "capacity": 30205,
+  "source": "en:FC Twente"
+ },
+ "fc-utrecht": {
+  "capacity": 23750,
+  "source": "en:FC Utrecht"
+ },
+ "feyenoord-rotterdam": {
+  "capacity": 4500,
+  "source": "en:Excelsior Rotterdam"
+ },
+ "fortuna-sittard": {
+  "capacity": 12500,
+  "source": "en:Fortuna Sittard"
+ },
+ "go-ahead-eagles": {
+  "capacity": 10400,
+  "source": "en:Go Ahead Eagles"
+ },
+ "heerenveen": {
+  "capacity": 26100,
+  "source": "en:SC Heerenveen"
+ },
+ "nec-nijmegen": {
+  "capacity": 12650,
+  "source": "en:NEC Nijmegen"
+ },
+ "pec-zwolle": {
+  "capacity": 14000,
+  "source": "en:PEC Zwolle"
+ },
+ "psv-eindhoven": {
+  "capacity": 35000,
+  "source": "en:PSV Eindhoven"
+ },
+ "sc-cambuur": {
+  "capacity": 15000,
+  "source": "en:SC Cambuur"
+ },
+ "telstar": {
+  "capacity": 6000,
+  "source": "en:SC Telstar"
+ },
+ "willem-ii": {
+  "capacity": 15220,
+  "source": "en:Willem II Tilburg"
  }
 }

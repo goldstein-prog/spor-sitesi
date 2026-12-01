@@ -1,0 +1,30 @@
+Gonzalo Crettaz|1|G|26|Argentina|12|0|0|0
+Nikolas Polster|12|G|24|Austria|3|1|0|0
+Joep Geneste|38|G|19|Netherlands|0|0|0|0
+Freek Entius|36|G|20|Netherlands|0|0|0|0
+Bram Nuytinck|17|D|36|Netherlands|5|2|0|0
+Perr Schuurs|4|D|27|Netherlands|8|4|2|2
+Philippe Sandler|3|D|29|Netherlands|4|3|0|0
+Mitchel Bakker|5|D|26|Netherlands|6|3|0|1
+Ahmetcan Kaplan|22|D|23|Türkiye|7|1|0|0
+Deveron Fonville|24|D|23|Curaçao|10|0|0|1
+Tobias Storm|21|D|22|Denmark|12|3|0|0
+Gabi Brás|73|D|22|Portugal|7|2|0|0
+Almugera Kabar|66|D|20|Germany|4|2|0|0
+Yassin Moslih|42|D|19|Netherlands|0|0|0|0
+Tjaronn Chery|9|M|38|Suriname|12|0|4|2
+Dennis Geiger|18|M|28|Germany|7|4|0|1
+Jamiro Monteiro|35|M|33|Cape Verde Islands|12|5|0|0
+Darko Nejasmic|6|M|27|Croatia|12|0|1|1
+Willum Thór Willumsson|11|M|28|Iceland|9|7|1|1
+Isak Hansen-Aarøen|8|M|22|Norway|2|0|0|0
+Noé Lebreton|20|M|22|France|14|2|2|0
+Sam De Laat|26|M|20|Netherlands||||
+Merijn Van De Wiel|37|M|20|Netherlands|0|0|0|0
+Dusan Tadic|10|F|38|Serbia|10|0|2|1
+Bryan Linssen|30|F|36|Netherlands|13|2|2|0
+Kaj Sierhuis|14|F|28|Netherlands|8|6|2|0
+Kevin Kers|34|F|20|Netherlands|9|2|2|0
+Clement Bischoff|99|F|20|Denmark|12|3|1|1
+Ayodele Thomas|77|F|19|Netherlands|4|2|0|0
+Adam Tahaui|19|F|21|Netherlands|10|6|2|0

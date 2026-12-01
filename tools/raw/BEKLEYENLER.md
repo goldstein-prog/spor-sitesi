@@ -28,3 +28,11 @@ Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.
 - Championship, LaLiga 2, Serie B, 2. Bundesliga, Ligue 2 yayında (102 kulüp, 2621 oyuncu, kaynak ESPN).
 - **Liga Portugal 2**: 30 Kasım 2026'da yayınlandı (18 kulüp, 572 oyuncu). Kaynak: ligaportugal.pt'nin veri sunucusu (ağ izni + bu araca kullanıcı izni gerekir). Çekim yavaştır (oyuncu başına 2 istek, ~45 dk); araç kesintide kaldığı yerden devam eder.
 - Puan durumu bölgeleri (direkt/play-off/düşme): Championship 2/3-6/3, LaLiga 2 2/3-6/4, Serie B 2/3-8/3, 2. Bundesliga 2/3 (baraj)/2, Ligue 2 2/3-5/2.
+
+## Diğer Avrupa ligleri (1 Aralık 2026)
+- Yayında (ESPN, 2026-27 / 2026 sezonu): Eredivisie, Belçika Pro Lig, İskoçya Premiership, Avusturya Bundesliga, Yunanistan Süper Lig, Danimarka Superliga, Norveç Eliteserien, İsveç Allsvenskan, Rusya Premier Ligi (129 kulüp, 3385 oyuncu).
+- Kulüp kademeleri: `tools/europe_tiers.py` (büyük kulüplere +0,5/+1 seviye). `espn_fetch.py apply` sonrası yeniden çalıştırılmalı (yeni oyuncular varsayılan seviyeyle gelir).
+- Tabanlar: Eredivisie/Belçika/İskoçya ödenen bedellerden; Rusya, Yunanistan, Danimarka, Avusturya, Norveç, İsveç **tahmin** (bkz. yöntem sayfası). Kalibrasyon bedelleri: Sano, Mijnans, Marcos Leonardo, Caio Henrique, Nacho Ferri, Lammers (Eredivisie); Durosinmi, Antman (Belçika); Høgh, Durán (İskoçya); Felipe Augusto (Rusya, tek bedel, kullanılmadı); Balbo, Matoshi (Avusturya); Slisz (Danimarka).
+- Stat/şehir/kapasite Vikipedi'den yavaş doluyor (`tools/espn_new_league.py fill <lig>`); kapasite olmadan kulüp gücü yalnızca puan sırasıyla.
+- **Bekleyen**: İsviçre, Romanya, Kıbrıs (ESPN geçen sezon verisi veriyor), Polonya, Çekya, Hırvatistan, Sırbistan, Ukrayna, Macaristan, Bulgaristan (ESPN'de yok) — başka kaynak gerekiyor. İsrail kullanıcı kararıyla eklenmiyor.
+- Not: oyuncu adresleri ø/æ harflerini düşürüyor (ör. "kasper-hgh"); mevcut adresleri bozmamak için değiştirilmedi.

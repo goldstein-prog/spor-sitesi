@@ -1,0 +1,90 @@
+{
+ "updated": "2026-12-01",
+ "week": 12,
+ "rows": [
+  {
+   "team": "Panathinaikos",
+   "o": 12,
+   "av": 23,
+   "p": 33
+  },
+  {
+   "team": "Olympiacos",
+   "o": 12,
+   "av": 17,
+   "p": 29
+  },
+  {
+   "team": "AEK Athens",
+   "o": 11,
+   "av": 19,
+   "p": 26
+  },
+  {
+   "team": "PAOK",
+   "o": 12,
+   "av": 9,
+   "p": 22
+  },
+  {
+   "team": "Aris",
+   "o": 12,
+   "av": -2,
+   "p": 22
+  },
+  {
+   "team": "OFI Crete",
+   "o": 12,
+   "av": 1,
+   "p": 20
+  },
+  {
+   "team": "Kifisia",
+   "o": 12,
+   "av": -4,
+   "p": 15
+  },
+  {
+   "team": "Iraklis",
+   "o": 12,
+   "av": -4,
+   "p": 13
+  },
+  {
+   "team": "Kalamata",
+   "o": 12,
+   "av": -5,
+   "p": 13
+  },
+  {
+   "team": "Panetolikos",
+   "o": 12,
+   "av": -14,
+   "p": 12
+  },
+  {
+   "team": "Asteras Tripoli",
+   "o": 12,
+   "av": -10,
+   "p": 8
+  },
+  {
+   "team": "Atromitos",
+   "o": 11,
+   "av": -7,
+   "p": 7
+  },
+  {
+   "team": "Levadiakos",
+   "o": 12,
+   "av": -10,
+   "p": 7
+  },
+  {
+   "team": "Volos NFC",
+   "o": 12,
+   "av": -13,
+   "p": 1
+  }
+ ]
+}

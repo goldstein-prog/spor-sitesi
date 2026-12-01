@@ -1,0 +1,31 @@
+Evgeny Latyshonok|1|G|28|Russia|15|0|0|0
+Ivan Kukushkin|81|G|24|Russia|0|0|0|0
+Egor Lyubakov|44|G|27|Russia|0|0|0|0
+Fahd Moufi|18|D|30|Morocco|11|8|1|0
+Oleksandr Filin|25|D|30|Russia||||
+Eldar Civic|77|D|30|Bosnia and Herzegovina|10|3|1|0
+Mingiyan Beveev|22|D|31|Russia|16|0|0|0
+Loris Mouyokolo|24|D|25|France|11|0|1|0
+Nathan Gassama|4|D|25|Mali|15|1|0|2
+Eduardo Anderson|21|D|25|Panama|15|1|0|0
+Ilya Kirsch|3|D|22|Russia|1|1|0|0
+Mikhail Ryadno|68|D|21|Russia|8|6|0|1
+Maksim Shnaptsev|19|D|22|Russia|3|1|0|0
+Sergey Varatynov|2|D|23|Russia|14|1|1|1
+Osman Gasanbekov|64|D|22|Russia|0|0|0|0
+Nikita Bokov|43|D||||||
+German Iva|98|D|||0|0|0|0
+Ilya Petrov|10|M|31|Russia|9|3|1|0
+Stefan Kovač|14|M|27|Serbia|1|1|0|0
+Aymane Mourid|5|M|26|Morocco|10|0|1|2
+Konstantin Shiltsov|7|M|24|Russia|12|4|0|1
+Maksim Petrov|73|M|25|Russia|16|5|1|1
+Andrey Mendel|8|M|31|Russia|14|1|1|0
+Ivan Belikov|26|M|22|Russia|16|13|1|0
+Vladislav Pospelov|42|M|20|Russia|13|10|0|2
+Eldzhat Mamedov|57|M|||0|0|0|0
+Egor Golenkov|69|F|27|Russia|7|4|2|0
+Chinonso Offor|9|F|26|Nigeria|10|4|2|0
+Brayan Gil|91|F|25|El Salvador|15|7|5|1
+Ilya Porokhov|11|F|25|Russia|3|3|0|0
+Timofey Timofeev|59|F||||||

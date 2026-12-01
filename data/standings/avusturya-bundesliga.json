@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-01",
+ "week": 14,
+ "rows": [
+  {
+   "team": "Rapid Vienna",
+   "o": 14,
+   "av": 34,
+   "p": 39
+  },
+  {
+   "team": "RB Salzburg",
+   "o": 14,
+   "av": 23,
+   "p": 31
+  },
+  {
+   "team": "LASK Linz",
+   "o": 14,
+   "av": 16,
+   "p": 29
+  },
+  {
+   "team": "TSV Hartberg",
+   "o": 14,
+   "av": 3,
+   "p": 21
+  },
+  {
+   "team": "SV Josko Ried",
+   "o": 14,
+   "av": 0,
+   "p": 20
+  },
+  {
+   "team": "SK Sturm Graz",
+   "o": 14,
+   "av": 3,
+   "p": 19
+  },
+  {
+   "team": "SC Rheindorf Altach",
+   "o": 14,
+   "av": -7,
+   "p": 16
+  },
+  {
+   "team": "WSG Swarovski Tirol",
+   "o": 14,
+   "av": -3,
+   "p": 16
+  },
+  {
+   "team": "Austria Vienna",
+   "o": 14,
+   "av": -8,
+   "p": 14
+  },
+  {
+   "team": "Austria Lustenau",
+   "o": 14,
+   "av": -15,
+   "p": 14
+  },
+  {
+   "team": "Grazer AK",
+   "o": 14,
+   "av": -24,
+   "p": 10
+  },
+  {
+   "team": "Wolfsberger",
+   "o": 14,
+   "av": -22,
+   "p": 6
+  }
+ ]
+}

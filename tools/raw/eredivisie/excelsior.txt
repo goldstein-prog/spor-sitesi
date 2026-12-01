@@ -1,0 +1,26 @@
+Stijn van Gassel|1|G|30|Netherlands|14|0|0|1
+Celton Biai|16|G|26|Guinea-Bissau|0|0|0|0
+Tijmen Holla|40|G|20|Netherlands|0|0|0|0
+Simon Janssen|15|D|26|Netherlands|12|4|0|3
+Casper Widell|4|D|23|Sweden|14|1|2|0
+Rick Meissen|3|D|24|Netherlands|14|0|1|0
+Jan Plug|14|D|21|Netherlands|14|0|0|0
+Osman Turay|22|D|18|Germany|3|3|0|0
+Marlon Van De Wetering|25|D|19|Jamaica||||
+Lennard Hartjes|20|M|23|Netherlands|14|0|1|0
+Noah Naujoks|10|M|24|Netherlands|7|1|2|0
+Ágúst Þorsteinsson|30|M|21|Iceland|11|1|0|3
+Daniel Van Vianen|6|M|23|Netherlands|7|2|0|0
+Irakli Yegoian|8|M|22|Georgia|14|0|4|5
+Valentin Sulzbacher|18|M|21|Austria|6|6|1|0
+Guilliano Cairo|24|M|20|Netherlands|2|2|0|0
+Yacqub Hassan Muse Finey|23|M|||2|2|0|0
+Quinten Kraaivanger|34|M|||0|0|0|0
+Alireza Jahanbakhsh|11|F|33|Iran|10|10|0|0
+David Garden|19|F|22|Netherlands|12|3|3|0
+Mario Dominguez|9|F|17|Spain|9|6|1|0
+Nesto Groen|28|F|22|Netherlands|8|6|1|0
+Kasey Bos|12|F|22|Australia|10|4|0|0
+Eric Da Silva Moreira|2|F|20|Germany|10|4|0|0
+Ilano Silva Timas|21|F|24|Netherlands|8|6|0|1
+Aymen Sliti|7|F|20|Netherlands|14|2|4|2

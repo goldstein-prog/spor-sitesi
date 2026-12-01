@@ -1,0 +1,30 @@
+Hervé Koffi|12|G|30|Burkina Faso|12|0|0|1
+Vic Chambaere|1|G|23|Belgium|1|0|0|0
+Keo Boets|71|G|22|Belgium|0|0|0|0
+Giorgi Kavlashvili|18|G|19|Georgia|0|0|0|0
+Kevin Mac Allister|5|D|29|Argentina|6|0|1|0
+Ross Sykes|26|D|27|England|5|2|1|1
+Nikki Havenaar|55|D|31|Japan|9|3|0|1
+Louis Patris|27|D|25|Belgium|13|0|3|2
+Ondrej Kricfalusi|80|D|22|Czechia|7|2|0|0
+Nohim Chibani|4|D|23|France|6|1|0|0
+Denzel De Roeve|21|D|22|Belgium|11|10|2|1
+Dennis Egel|33|D|21|Germany|1|1|0|0
+Daniel Tshilanda|43|D|20|Belgium||||
+Massiré Sylla|29|D|21|Senegal|11|0|1|0
+Rob Schoofs|17|M|32|Belgium|8|6|1|2
+Darius Olaru|28|M|28|Romania|6|4|1|0
+Anouar Ait El Hadj|10|M|24|Belgium|1|1|0|0
+Adem Zorgane|8|M|26|Algeria|11|3|1|1
+Ivan Pavlic|14|M|25|Belgium|1|1|0|0
+Guilherme Smith|11|M|23|Brazil|13|1|2|1
+Besfort Zeneli|23|M|24|Sweden|13|1|2|6
+Kamiel Van De Perre|6|M|22|Belgium|13|0|1|1
+Sekou Keita|32|F|29|Guinea|1|1|0|0
+Kevin Rodríguez|13|F|26|Ecuador|7|3|1|1
+Raul Florucz|30|F|25|Austria|13|6|5|0
+Mateo Biondic|9|F|23|Germany|7|1|2|4
+Relebohile Mofokeng|38|F|22|South Africa|12|4|5|2
+Dylan Aquino|20|F|21|Argentina|4|3|0|0
+Youssef Hamoutahar|39|F|20|Belgium|0|0|0|0
+Ilan Henri Hurtevent|25|F|||4|4|1|1

@@ -1,0 +1,28 @@
+Jordan Smith|13|G|31|England|0|0|0|0
+Raphael Sallinger|1|G|30|Austria|15|0|0|0
+Freddie Owens|35|G|21|Scotland|0|0|0|0
+Alex Williams|12|D|21|Wales|4|1|0|0
+Grant Hanley|4|D|35|Scotland|6|2|0|1
+Jordan Obita|21|D|32|Uganda|6|2|0|0
+Jason Kerr|6|D|29|Scotland|15|0|0|0
+Felix Passlack|25|D|28|Germany|12|1|0|2
+Rocky Bushiri|33|D|27|Congo DR||||
+Jack Iredale|15|D|30|Australia|7|1|0|0
+Marko Ivezic|5|D|24|Serbia|8|0|1|0
+K. Megwa|27|D|22|England|3|1|0|0
+Callum Wright|23|M|26|England|11|6|3|1
+Joe Newell|11|M|33|England|8|2|0|2
+Nicky Cadden|19|M|30|Scotland|8|6|2|0
+Jamie McGrath|17|M|30|Republic of Ireland|12|2|1|0
+Rabbi Matondo|39|M|26|Wales|8|8|0|0
+Josh Mulligan|8|M|24|Scotland|15|0|0|1
+Azeem Abdulai|47|M|23|Scotland|4|3|0|0
+Miguel Chaiwa|14|M|22|Zambia|15|3|0|2
+Jacob Devaney|24|M|19|England|7|3|0|0
+Zach Bruce|34|M|19|Scotland|0|0|0|0
+Martin Boyle|10|F|33|Australia|13|2|4|0
+Thibault Klidje|18|F|25|Togo|13|7|1|0
+Nathan Lowe|9|F|21|England|8|4|1|1
+Adam Major|3|F|21|England|9|1|1|0
+Owen Elding|7|F|20|England|12|3|2|1
+Ante Suto|22|F|26|Australia|10|7|0|0

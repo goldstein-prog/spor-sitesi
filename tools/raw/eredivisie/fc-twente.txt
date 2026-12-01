@@ -1,0 +1,29 @@
+Remko Pasveer|22|G|43|Netherlands|0|0|0|0
+Lars Unnerstall|1|G|36|Germany|6|0|0|0
+Joel Drommel|16|G|30|Netherlands|8|0|0|2
+Yannick Gerritsen|31|G|20|Netherlands|0|0|0|0
+Robin Pröpper|3|D|33|Netherlands|14|1|2|0
+Bart van Rooij|28|D|25|Netherlands|14|0|0|1
+Max Bruns|38|D|24|Netherlands|6|1|0|1
+Stav Lemkin|23|D|23|Israel|2|2|0|0
+Aske Adelgaard|29|D|23|Denmark|11|0|0|1
+Michal Rosiak|2|D|21|Poland|2|2|0|0
+Krzysztof Kurowski|24|D|20|Poland|1|1|0|0
+Ruud Nijstad|4|D|18|Netherlands|13|0|1|0
+Jip Meilink|39|D|||0|0|0|0
+Thomas van den Belt|20|M|25|Netherlands|12|10|1|1
+Ramiz Zerrouki|6|M|28|Algeria|14|0|2|1
+Kristian Hlynsson|14|M|22|Iceland|7|5|0|1
+Daouda Weidmann|8|M|23|France|12|1|3|2
+Gijs Besselink|41|M|22|Netherlands|0|0|0|0
+Jordy Bawuah|18|M|20|Belgium|4|4|1|0
+Benjamin Nagel|26|M|19|Netherlands|0|0|0|0
+Nigel Groenewald|36|M|19|Netherlands|0|0|0|0
+Wout Weghorst|9|F|34|Netherlands|14|0|9|3
+Marko Pjaca|7|F|31|Croatia|14|8|3|0
+Naci Ünüvar|37|F|23|Türkiye|0|0|0|0
+Daan Rots|11|F|25|Netherlands|13|3|3|1
+Younes Taha|10|F|24|Morocco|13|2|2|3
+Filip Thorvaldsen|17|F|20|Norway|6|5|0|0
+Lucas Vennegoor Of Hesselink|25|F|20|Netherlands|10|10|1|0
+Sondre Ørjasaeter|27|F|23|Norway|13|0|3|7

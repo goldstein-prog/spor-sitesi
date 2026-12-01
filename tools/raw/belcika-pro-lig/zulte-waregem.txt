@@ -1,0 +1,28 @@
+Louis Bostyn|1|G|33|Belgium|7|0|0|0
+Brent Gabriel|13|G|27|Belgium|7|1|0|0
+Florian Van Bever|41|G||||||
+Laurent Lemoine|4|D|28|Belgium|11|0|0|0
+Jakob Kiilerich|5|D|26|Denmark|13|0|0|0
+Salim Diakite|23|D|26|Mali|3|1|0|0
+Wilguens Paugain|12|D|25|Haiti|2|0|0|0
+Yannick Cappelle|55|D|23|Belgium|12|0|0|1
+Benoit De Jaegere|45|D|22|Belgium|4|1|0|0
+Youssoupha Mbodji|15|D|22|Senegal|7|5|0|0
+Mouhamed Sall|24|D|19|Senegal|0|0|0|0
+Ousseynou Niang|22|M|25|Senegal|6|3|0|0
+Serxho Ujka|36|M|28|Albania|12|9|1|0
+Marley Aké|11|M|25|France|13|0|1|0
+Dirk Asare|40|M|22|Belgium|1|1|0|0
+Enrique Lofolomo|6|M|26|Germany|13|0|0|0
+István Átrok|21|M|20|Hungary|13|6|4|0
+Thomas Claes|8|M|22|Belgium|13|1|1|0
+Niko Horvat|19|M|18|Croatia|0|0|0|0
+Franz Tangala|49|M|21|Belgium|10|3|0|0
+Tuur Dierickx|52|M|19|Belgium|0|0|0|0
+Tristan Panduro|25|M|18|Denmark|1|1|0|0
+Malick Mbaye|10|F|22|Senegal|10|6|1|1
+Nikola Mituljikic|7|F|23|Serbia|4|4|0|0
+Anosike Ementa|18|F|24|Denmark|13|0|2|6
+Akpa Chukwu Hemsley|90|F|21|Belgium|7|7|1|0
+Tobias Hedl|20|F|23|Austria|13|3|5|3
+Kewan Vemba|53|F|21|Belgium|1|1|0|0

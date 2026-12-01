@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-01",
+ "week": 16,
+ "rows": [
+  {
+   "team": "FC Midtjylland",
+   "o": 16,
+   "av": 14,
+   "p": 36
+  },
+  {
+   "team": "F.C. København",
+   "o": 16,
+   "av": 12,
+   "p": 33
+  },
+  {
+   "team": "Viborg FF",
+   "o": 16,
+   "av": 11,
+   "p": 30
+  },
+  {
+   "team": "FC Nordsjælland",
+   "o": 16,
+   "av": 12,
+   "p": 26
+  },
+  {
+   "team": "Brøndby IF",
+   "o": 16,
+   "av": 0,
+   "p": 23
+  },
+  {
+   "team": "Odense Boldklub",
+   "o": 16,
+   "av": -1,
+   "p": 23
+  },
+  {
+   "team": "AGF",
+   "o": 16,
+   "av": 2,
+   "p": 21
+  },
+  {
+   "team": "AC Horsens",
+   "o": 16,
+   "av": 1,
+   "p": 19
+  },
+  {
+   "team": "Silkeborg IF",
+   "o": 16,
+   "av": -11,
+   "p": 15
+  },
+  {
+   "team": "Randers FC",
+   "o": 16,
+   "av": -12,
+   "p": 15
+  },
+  {
+   "team": "Lyngby Boldklub",
+   "o": 16,
+   "av": -13,
+   "p": 11
+  },
+  {
+   "team": "Sønderjyske Fodbold",
+   "o": 16,
+   "av": -15,
+   "p": 10
+  }
+ ]
+}

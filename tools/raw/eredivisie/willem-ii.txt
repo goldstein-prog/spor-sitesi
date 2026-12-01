@@ -1,0 +1,35 @@
+Wouter van der Steen|21|G|36|Netherlands|1|1|0|0
+Thomas Didillon|1|G|31|France|2|0|0|0
+Maxime Delanghe|26|G|25|Belgium|10|0|0|0
+Karst De Leeuw|31|G|22|Netherlands|2|0|0|0
+Tygo Kotte|41|G|19|Netherlands|0|0|0|0
+Hidde ter Avest|5|D|29|Netherlands|13|1|1|2
+Alessandro Ciranni|2|D|30|Belgium|7|5|1|0
+Justin Hoogma|4|D|28|Netherlands|3|0|0|0
+Nathan Tjoe-A-On|24|D|24|Indonesia|13|0|0|2
+Maxim Dekker|23|D|22|Netherlands|11|1|0|0
+Finn Stam|3|D|23|Netherlands|14|1|0|0
+Mats Lemmens|83|D|24|Belgium|13|9|0|0
+Amine Et-Taibi|15|D|23|Morocco|5|5|0|0
+Jens Mathijsen|14|D|19|Netherlands|0|0|0|0
+Tonny Vilhena|52|M|31|Netherlands|11|2|1|0
+Vito van Crooij|32|M|30|Netherlands|8|1|0|2
+Jari Schuurman|10|M|29|Netherlands|2|2|0|0
+Calvin Twigt|6|M|23|Netherlands|11|0|1|1
+Amine Lachkar|34|M|23|Netherlands||||
+Kasper Boogaard|8|M|20|Netherlands|9|3|0|0
+Thijs Muller|20|M|19|Netherlands||||
+Anass Zarrouk|18|M|20|Netherlands|6|3|1|0
+Per Van Loon|22|M|21|Netherlands|9|5|0|0
+Uriel Van Aalst|19|M|20|Netherlands|13|0|2|2
+Julian Van Esdonk|48|M|20|Netherlands|1|1|0|0
+Sebas Wermenbol|45|M|||0|0|0|0
+Ismael Mouhoul|49|M|||1|1|0|0
+Divano Iglesias|40|M|||1|1|0|0
+Thomas Verheydt|28|F|34|Netherlands|9|9|1|0
+Devin Haen|9|F|22|Netherlands|14|0|4|1
+Jaden Slory|7|F|21|Netherlands|12|2|1|0
+Chido Obi|17|F|19|Denmark|6|6|0|0
+Eser Gürbüz|50|F|19|Netherlands|10|4|0|0
+Armin Culum|11|F|23|Sweden|1|1|0|0
+Luca Maal|44|F|||0|0|0|0

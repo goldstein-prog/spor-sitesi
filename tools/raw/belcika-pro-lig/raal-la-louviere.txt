@@ -1,0 +1,29 @@
+Marcos Peano|21|G|28|Argentina|13|0|0|1
+Tiago Pereira|16|G|20|Luxembourg||||
+Théo Radelet|91|G|19|Belgium|1|1|0|0
+Lucas Monteiro|71|G|21|Portugal||||
+Shaquil Delos|18|D|27|France|11|1|0|1
+Thierry Lutonda|5|D|26|Belgium|12|4|0|0
+Wagane Faye|4|D|33|Senegal|10|0|0|1
+Mehdi Boukamir|44|D|22|Morocco|4|2|0|0
+Yllan Okou|99|D|23|France|9|0|0|0
+Djibril Lamego|25|D|23|France|10|2|0|1
+Nolan Gillot|3|D|24|France|9|3|3|0
+Siad Gourville|22|D|26|France|5|2|0|0
+Salomon Patrick Amougou Nkoa|33|D|27|Cameroon|8|1|0|0
+Marius Courcoul|29|D|19|France|11|1|0|2
+Manu Verbruggen||D||||||
+Bryan Soumaré|28|M|27|France|0|0|0|0
+Ismaila Coulibaly|48|M|25|Mali|12|1|0|0
+Mátyás Kovács|7|M|23|Hungary|9|6|0|0
+Anas Tajaouart|78|M|21|Morocco|11|6|0|1
+Joël Ito|23|M|28|Belgium|5|3|0|0
+Noah Makembo|20|M|19|Belgium|0|0|0|0
+Mame Ndiaga Wade|10|M|||12|4|0|1
+Timéo Kerckhofs|19|M||||||
+Mouhamed Belkheir|14|F|27|Algeria||||
+Zsombor Gruber|30|F|22|Hungary|12|6|0|3
+Elias Filet|9|F|24|France|13|6|2|1
+Mustapha Ubandoma|11|F|22|Nigeria|13|0|8|0
+Quentin Benaets|43|F|23|Belgium|1|1|0|0
+Léandro Rousseau|90|F|||10|8|2|0

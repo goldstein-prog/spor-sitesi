@@ -1,0 +1,30 @@
+Jasper Schendelaar|1|G|26|Netherlands|14|0|0|0
+Duke Verduin|41|G|23|Netherlands|0|0|0|0
+Tom De Graaff|16|G|21|Netherlands|0|0|0|0
+Len Bakker|48|G|20|Netherlands|0|0|0|0
+Nick Viergever|24|D|37|Netherlands|14|0|1|0
+Sherel Floranus|2|D|28|Curaçao|7|1|0|0
+Simon Graves|28|D|27|Denmark|13|0|0|1
+Tijs Velthuis|4|D|24|Netherlands|9|8|0|0
+Olivier Aertssen|3|D|22|Netherlands|14|1|0|0
+Damian Van Der Haar|33|D|22|Netherlands|12|4|0|2
+Dylan Ruward|42|D|21|Netherlands|0|0|0|0
+Jan Bürger|6|D|19|Germany|8|7|0|0
+Milan Westerhuis|39|D|||0|0|0|0
+Torben Bos|43|D|||0|0|0|0
+Ryan Thomas|30|M|31|New Zealand|12|0|0|0
+Odysseus Velanas|18|M|28|Netherlands|6|5|0|0
+Thijs Oosting|25|M|26|Netherlands|13|4|2|2
+Filip Yavorov Krastev|50|M|25|Bulgaria||||
+Tobias Sommer|8|M|25|Denmark|13|1|0|1
+Nick Fichtinger|34|M|22|Netherlands|6|2|0|0
+Gabriel Reiziger|20|M|21|Netherlands|8|8|0|0
+Givaro Rahajaän|38|M|18|Netherlands|0|0|0|0
+Jadiel Pereira Da Gama|26|M|16|Netherlands|0|0|0|0
+Gilles Van Der Wal|37|M|18|Netherlands|7|3|0|0
+Younes Namli|7|F|32|Denmark|4|0|0|1
+Koen Kostons|10|F|27|Netherlands|10|2|4|0
+Sydney van Hooijdonk|17|F|26|Netherlands|10|4|3|1
+Elias Sörensen|9|F|27|Denmark|10|7|2|0
+Dylan Mbayo|11|F|25|Belgium|14|0|3|4
+Ibrahim Cissoko|22|F|23|Netherlands|12|5|2|1
