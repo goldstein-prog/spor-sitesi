@@ -12,7 +12,11 @@ yani varsayılan seviyedeki oyuncu üst ligin tipik oyuncusuyla aynı oranda de�
 
 1 Aralık 2026 kalibrasyonu: 2026 yazında ödenen 35 bedel (aşağıdaki BEDELLER; kaynaklar commit mesajında ve PR #4'te)
 -> k = 1,39 (eski 1,75); tabanlar: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 ·
-Liga Portugal 10,1 · Süper Lig 6,4. Transfermarkt değerleri kullanılmaz, sadece ödenen bedeller.
+Liga Portugal 10,1. Transfermarkt değerleri kullanılmaz, sadece ödenen bedeller.
+
+Süper Lig kulüp gücü (1 Aralık 2026): 2026-27 Süper Lig transferlerinden (Vikipedi derlemesi, çoğu kulüp açıklamalarına
+dayalı) 47 bonservis; k = 1,39 sabitken log(bedel/1,15) - log(diğer) - (seviye-5)log k = log taban + γ log(limit/ortanca)
+-> taban 0,91, γ 0,92 (ortanca log hata 0,57). Limitler ve üs: data/club_strength.json.
 """
 import glob, json, math, os, re, sys, unicodedata
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))

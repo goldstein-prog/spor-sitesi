@@ -1,0 +1,26 @@
+{
+ "_not": "Kulüp gücü çarpanı için resmî ekonomik büyüklük verisi. Çarpan = (kulüp değeri / lig ortancası) ^ üs. super-lig: TFF 2026-27 ilk devre harcama limitleri (TL, kaynak TFF; Vikipedi '2026-27 Süper Lig transferleri' derlemesi). Üs, 47 gerçek bonservis bedeline uydurulmuştur (tools/calibrate.py).",
+ "exponent": 0.92,
+ "leagues": {
+  "super-lig": {
+   "galatasaray": 9006596835,
+   "fenerbahce": 6330032702,
+   "besiktas": 4123397974,
+   "trabzonspor": 2530783285,
+   "caykur-rizespor": 1817301750,
+   "samsunspor": 1124529320,
+   "konyaspor": 1101846407,
+   "basaksehir": 1099918616,
+   "kocaelispor": 953682308,
+   "erzurumspor-fk": 893261956,
+   "corum-fk": 893261956,
+   "amed-sportif-faaliyetler": 893261956,
+   "gaziantep-fk": 817925936,
+   "genclerbirligi": 805716149,
+   "eyupspor": 801174603,
+   "goztepe": 678239611,
+   "kasimpasa": 647958968,
+   "alanyaspor": 571608883
+  }
+ }
+}

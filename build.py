@@ -80,6 +80,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 
 # ---------- veri hazırlığı ----------
 leagues = load("leagues.json")
+_cs = load("club_strength.json") if os.path.exists(os.path.join(ROOT, "data", "club_strength.json")) else {"leagues": {}}
 clubs = []
 for lg in leagues:
     d = os.path.join(ROOT, "data/clubs", lg["id"])
@@ -89,6 +90,10 @@ for lg in leagues:
         if not c["players"]:
             continue  # kadrosu henüz alınmamış kulüp
         c["league"] = lg
+        _lim = _cs["leagues"].get(lg["id"], {})
+        if _lim.get(c["slug"]):
+            _med = sorted(_lim.values())[len(_lim) // 2] if len(_lim) % 2 else sum(sorted(_lim.values())[len(_lim) // 2 - 1:len(_lim) // 2 + 1]) / 2
+            c["strength"] = round((_lim[c["slug"]] / _med) ** _cs["exponent"], 3)
         for p in c["players"]:
             p["value"], p["parts"], p["share"] = value(p, c, lg["base"])
             p["slug"] = slug(p["name"])
@@ -508,7 +513,8 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>
 <div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye</div>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1 · Süper Lig 6,4. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026, 35 transfer). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
+<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
+<li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,3, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,66. Ortanca kulüp için Süper Lig tabanı 0,91. Üs, Süper Lig'de bu yaz ödenmiş 47 bonservis bedeline göre belirlendi. Diğer liglerde bu çarpan için resmî veri eklendikçe uygulanacak.</li>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>
