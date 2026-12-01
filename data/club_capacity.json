@@ -270,5 +270,85 @@
  "lazio": {
   "capacity": 70634,
   "source": "en:SS Lazio"
+ },
+ "lecce": {
+  "capacity": 31533,
+  "source": "en:US Lecce"
+ },
+ "milan": {
+  "capacity": 75817,
+  "source": "en:AC Milan"
+ },
+ "monza": {
+  "capacity": 17102,
+  "source": "en:AC Monza"
+ },
+ "napoli": {
+  "capacity": 54732,
+  "source": "en:SSC Napoli"
+ },
+ "parma": {
+  "capacity": 27906,
+  "source": "en:Parma Calcio 1913"
+ },
+ "roma": {
+  "capacity": 70634,
+  "source": "en:AS Roma"
+ },
+ "sassuolo": {
+  "capacity": 21584,
+  "source": "en:US Sassuolo Calcio"
+ },
+ "torino": {
+  "capacity": 27958,
+  "source": "en:Torino FC"
+ },
+ "udinese": {
+  "capacity": 25132,
+  "source": "en:Udinese Calcio"
+ },
+ "venezia": {
+  "capacity": 12048,
+  "source": "en:Venezia FC"
+ },
+ "bayer-leverkusen": {
+  "capacity": 30210,
+  "source": "en:Bayer 04 Leverkusen"
+ },
+ "bayern-munich": {
+  "capacity": 33000,
+  "source": "en:Amed S.F.K."
+ },
+ "borussia-dortmund": {
+  "capacity": 81365,
+  "source": "en:Borussia Dortmund"
+ },
+ "borussia-monchengladbach": {
+  "capacity": 54057,
+  "source": "en:Borussia Mönchengladbach"
+ },
+ "eintracht-frankfurt": {
+  "capacity": null,
+  "source": null
+ },
+ "fc-augsburg": {
+  "capacity": 30660,
+  "source": "en:FC Augsburg"
+ },
+ "fc-koln": {
+  "capacity": 50000,
+  "source": "en:1. FC Köln"
+ },
+ "hamburger-sv": {
+  "capacity": 57000,
+  "source": "en:Hamburger SV"
+ },
+ "mainz": {
+  "capacity": 33305,
+  "source": "en:1. FSV Mainz 05"
+ },
+ "rb-leipzig": {
+  "capacity": 47800,
+  "source": "en:RB Leipzig"
  }
 }
