@@ -14,6 +14,7 @@ from valuation import value, fmt, POS_NAME
 import kits
 import match_pages
 import club_strength
+import urllib.parse
 import news_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -49,6 +50,21 @@ def link(*parts):
     return f"{BASE}/{L}/" + "".join(p + "/" for p in parts)
 
 
+FB = C.get("feedback")
+
+
+def fb_link(konu=None, ilgili=None):
+    """Geri bildirim formu bağlantısı (Google Formlar; isteğe bağlı önceden doldurulmuş konu/ilgili alanı)."""
+    if not FB:
+        return None
+    q = {"usp": "pp_url"} if (konu or ilgili) else {}
+    if konu:
+        q[FB["entry"]["konu"]] = konu
+    if ilgili:
+        q[FB["entry"]["ilgili"]] = ilgili
+    return FB["form"] + ("?" + urllib.parse.urlencode(q) if q else "")
+
+
 def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     rel = "/".join([L, *parts])
     path = os.path.join(OUT, rel, "index.html")
@@ -71,7 +87,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <nav class="wrap">{nav}</nav></header>
 <main class="wrap">{bc}{body}</main>
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
-<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a></p>
+<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''}</p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
 <script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js" defer></script>
 </body></html>""")
@@ -337,7 +353,7 @@ def build():
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1>
 <p>{clink(c)} · {p['age']} yaş · {e(p['nat'])}</p></div>
-<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}</div></section>
+<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
 <div class="two"><section class="card"><h2>Değer geçmişi</h2>{chart(hist.get(p['slug'], []))}</section>
@@ -412,6 +428,16 @@ def build():
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
 
+    if FB:
+        _opts = "".join(f"<a class='fbopt' href='{e(fb_link(k))}' target='_blank' rel='noopener'><b>{k}</b><small>{d}</small></a>" for k, d in [
+            ("Hata bildirimi", "Yanlış kadro, eksik oyuncu, bozuk sayfa"), ("Öneri", "Eklememizi istediğin bir özellik ya da lig"),
+            ("Değer itirazı", "Bir oyuncunun değeri sence yanlışsa"), ("Diğer", "Aklındaki her şey")])
+        write(["bize-yazin"], "Bize Yazın", "Kramponomi'ye hata, öneri veya değer itirazı gönderin.",
+              f"""<h1>Bize yazın</h1><p>Hata mı gördün, bir önerin mi var, bir oyuncunun değeri sence yanlış mı? Konuyu seç, form açılsın. Her mesajı okuyoruz.</p>
+<div class="fbopts">{_opts}</div>
+<p class="muted">Bir oyuncunun değerine itiraz etmek için oyuncu sayfasındaki <b>Bu değere itiraz et</b> bağlantısını da kullanabilirsin; oyuncunun adı forma hazır gelir.</p>
+<section class="card"><h2>Kişisel verilerin</h2><p class="muted">Form Google Formlar üzerinden çalışır ve yanıtlar Google sunucularında saklanır. Adın gerekmez. E-posta adresi isteğe bağlıdır; yazarsan yalnızca sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz ve konu kapanınca silinir. Mesajına kişisel bilgi (telefon, adres vb.) yazmamanı rica ederiz.</p></section>""",
+              [("Bize yazın", None)])
     write(["nasil-hesapliyoruz"], "Piyasa Değerlerini Nasıl Hesaplıyoruz?", "Kramponomi oyuncu değer formülü: lig, yaş, mevki, oynama süresi, performans ve seviye.",
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
 
@@ -469,6 +495,7 @@ def build():
     json.dump({"version": version, "data_date": TODAY.isoformat() if hasattr(TODAY, "isoformat") else str(TODAY),
                "value_date": str(VALUE_DATE), "next_revalue": C["next_revalue"], "season": C["season"],
                "counts": {"leagues": len(leagues), "clubs": len(clubs), "players": len(players)},
+               "feedback": fb_link(), "feedback_prefill": {"form": FB["form"], **FB["entry"]} if FB else None,
                "files": ["ligler.json", "oyuncular.json", "lig/<id>.json", "kulup/<slug>.json"]},
               open(os.path.join(api, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
