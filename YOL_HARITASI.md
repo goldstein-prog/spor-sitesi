@@ -4,14 +4,18 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
 
 ## Kramponomi
 1. **Değer düzeltmesi**: göreli küçük kulüplerin şişmesini önle (kulüp gücü göstergesi, yalnızca aşağı çeker). *Sürüyor.*
-2. **Arayüz güncellemesi**: canlı bakarak birlikte düzenleme (yazı tipi, renkler, boşluklar).
+2. **Geri bildirim**: sitede/uygulamada "Bize yazın" sayfası (sunucusuz: form hizmeti veya e-posta). KVKK aydınlatma notu eklenir.
+3. **Arayüz güncellemesi**: canlı bakarak birlikte düzenleme (yazı tipi, renkler, boşluklar).
    - Tıklamalı menüleri ekranın altına taşı (telefonda başparmakla erişilen alt sekme çubuğu).
-3. **Fantezi lig oyunu (araştırma)**: TFF Fantezi Lig benzeri bir oyun yapılabilir mi araştırılacak.
+4. **Fantezi lig oyunu (araştırma)**: TFF Fantezi Lig benzeri bir oyun yapılabilir mi araştırılacak.
    - Kramponomi değerleriyle kadro kurma / bütçe fikri; kendi kurallarımız ve tasarımımız (TFF'nin adı, logosu, görünümü kullanılmaz).
    - Sunucu şimdilik yok: oyun sunucusuz kurgulanacak. Kadro telefonda/tarayıcıda saklanır, puanlar sitenin günlük güncellenen verisinden hesaplanır. Hesap, ortak sıralama ve arkadaş ligleri sunucu gerektirir; sonraya kalır.
    - Araştırılacak: puanlama için gereken veri (gol, asist, kart, dakika) kaynaklarımızda var mı; ödül verilmeyecek (yasal yük olmasın).
-4. **Mobil uygulama**: mağazaya konacak sürüm, siteyle aynı kaynaktan (API) beslenir. En son aşama.
-   - **Gelir modeli: freemium.** Uygulama ücretsiz ve reklamlı; tek seferlik uygulama içi satın almayla reklamsız sürüm.
+5. **Mobil uygulama**: mağazaya konacak sürüm, siteyle aynı kaynaktan (API) beslenir. En son aşama.
+   - **Gelir modeli: freemium.** Uygulama ücretsiz ve reklamlı.
+     - **Şimdi: tek seferlik satın alma** — tek özelliği reklamları kaldırmak.
+     - **Sonra: abonelik** — sunucu gerektiren / sürekli hizmetler gelince: bildirimler, forum, fantezi lig kozmetikleri (ileride çeşitlenecek). Abonelikte reklamsız kullanım da dahil.
+     - Tek seferlik alım yapmış kullanıcı abonelik özelliklerini isterse kırılmaz: geri bildirimden yazdığında Play promosyon koduyla ücretsiz abonelik süresi verilir.
    - Reklam: uygulamada AdMob, sitede AdSense (trafik oluşunca). Reklamlar yazıları/bilgileri kapatmayacak.
    - **Reklam kuralları (kullanıcının şartı: kullanıcı sürekli reklam görmez, bilgi kapatılmaz)**:
      1. **Açılış tam ekranı**: en fazla **4 saatte bir**. İlk kurulumdaki ilk açılışta yok; uygulamaya geri dönüşlerde 4 saat dolmadıkça yok; kapatma düğmesi net.

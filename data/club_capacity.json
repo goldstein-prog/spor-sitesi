@@ -470,5 +470,45 @@
  "benfica": {
   "capacity": 68100,
   "source": "en:S.L. Benfica"
+ },
+ "braga": {
+  "capacity": 30286,
+  "source": "en:S.C. Braga"
+ },
+ "casa-pia": {
+  "capacity": 6000,
+  "source": "en:Casa Pia A.C."
+ },
+ "estoril": {
+  "capacity": 5094,
+  "source": "en:G.D. Estoril Praia"
+ },
+ "estrela": {
+  "capacity": null,
+  "source": null
+ },
+ "famalicao": {
+  "capacity": 5186,
+  "source": "en:F.C. Famalicão"
+ },
+ "gil-vicente": {
+  "capacity": 12046,
+  "source": "en:Gil Vicente F.C."
+ },
+ "maritimo": {
+  "capacity": 10600,
+  "source": "en:C.S. Marítimo"
+ },
+ "moreirense": {
+  "capacity": 6150,
+  "source": "en:Moreirense F.C."
+ },
+ "nacional": {
+  "capacity": 38000,
+  "source": "en:Club Nacional de Football"
+ },
+ "porto": {
+  "capacity": 50033,
+  "source": "en:FC Porto"
  }
 }
