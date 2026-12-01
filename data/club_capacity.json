@@ -110,5 +110,125 @@
  "fulham": {
   "capacity": 28107,
   "source": "en:Fulham F.C."
+ },
+ "hull-city": {
+  "capacity": 24983,
+  "source": "en:Hull City A.F.C."
+ },
+ "ipswich-town": {
+  "capacity": 30056,
+  "source": "en:Ipswich Town F.C."
+ },
+ "leeds-united": {
+  "capacity": 37633,
+  "source": "en:Leeds United F.C."
+ },
+ "liverpool": {
+  "capacity": 61276,
+  "source": "en:Liverpool F.C."
+ },
+ "manchester-city": {
+  "capacity": 61038,
+  "source": "en:Manchester City F.C."
+ },
+ "manchester-united": {
+  "capacity": 74158,
+  "source": "en:Manchester United F.C."
+ },
+ "newcastle-united": {
+  "capacity": 52729,
+  "source": "en:Newcastle United F.C."
+ },
+ "nottingham-forest": {
+  "capacity": 31212,
+  "source": "en:Nottingham Forest F.C."
+ },
+ "sunderland": {
+  "capacity": 48095,
+  "source": "en:Sunderland A.F.C."
+ },
+ "tottenham-hotspur": {
+  "capacity": 62850,
+  "source": "en:Tottenham Hotspur F.C."
+ },
+ "alaves": {
+  "capacity": 19840,
+  "source": "en:Deportivo Alavés"
+ },
+ "athletic-club": {
+  "capacity": 53289,
+  "source": "en:Athletic Bilbao"
+ },
+ "atletico-madrid": {
+  "capacity": 70813,
+  "source": "en:Atlético Madrid"
+ },
+ "barcelona": {
+  "capacity": 62652,
+  "source": "en:FC Barcelona"
+ },
+ "celta-vigo": {
+  "capacity": 24870,
+  "source": "en:RC Celta de Vigo"
+ },
+ "deportivo": {
+  "capacity": 32490,
+  "source": "en:Deportivo de A Coruña"
+ },
+ "elche": {
+  "capacity": 33732,
+  "source": "en:Elche CF"
+ },
+ "espanyol": {
+  "capacity": 40000,
+  "source": "en:RCD Espanyol"
+ },
+ "getafe": {
+  "capacity": 16500,
+  "source": "en:Getafe CF"
+ },
+ "levante": {
+  "capacity": 26354,
+  "source": "en:Levante UD"
+ },
+ "malaga": {
+  "capacity": 30044,
+  "source": "en:Málaga CF"
+ },
+ "osasuna": {
+  "capacity": 23516,
+  "source": "en:CA Osasuna"
+ },
+ "racing-santander": {
+  "capacity": 22222,
+  "source": "en:Racing de Santander"
+ },
+ "rayo-vallecano": {
+  "capacity": 14708,
+  "source": "en:Rayo Vallecano"
+ },
+ "real-betis": {
+  "capacity": 70000,
+  "source": "en:Real Betis"
+ },
+ "real-madrid": {
+  "capacity": 83186,
+  "source": "en:Real Madrid CF"
+ },
+ "real-sociedad": {
+  "capacity": 40000,
+  "source": "en:Real Sociedad"
+ },
+ "sevilla": {
+  "capacity": 42714,
+  "source": "en:Sevilla FC"
+ },
+ "valencia": {
+  "capacity": 49430,
+  "source": "en:Valencia CF"
+ },
+ "villarreal": {
+  "capacity": 23008,
+  "source": "en:Villarreal CF"
  }
 }
