@@ -13,11 +13,13 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
 4. **Mobil uygulama**: mağazaya konacak sürüm, siteyle aynı kaynaktan (API) beslenir. En son aşama.
    - **Gelir modeli: freemium.** Uygulama ücretsiz ve reklamlı; tek seferlik uygulama içi satın almayla reklamsız sürüm.
    - Reklam: uygulamada AdMob, sitede AdSense (trafik oluşunca). Reklamlar yazıları/bilgileri kapatmayacak.
-   - **Yerleşim (kullanıcının tasarımı)**:
-     - Açılışta tam ekran reklam (AdMob "uygulama açılış" biçimi). Kurallar: ilk kurulumdaki ilk açılışta gösterme, sıklık sınırı (ör. 4 saatte bir), uygulamaya geri dönüşte arka arkaya çıkmasın, kapatma düğmesi net.
-     - Kaydırdıkça içerik arasında ekranın ~1/3'ü kadar reklam kutusu (orta dikdörtgen / yerel reklam). Kurallar: bir ekranda en fazla bir tane, içerik her zaman reklamdan fazla, tıklanabilir öğelerin (oyuncu satırı, düğme) hemen yanına konmaz, "Reklam" etiketi görünür.
-     - Gösterim, reklamın en az yarısı 1 saniye ekranda kalınca sayılır; aşağı kaydırma gösterim artırır ama sıklık abartılırsa reklam başına kazanç düşer ve politika uyarısı riski doğar.
-     - Sitede: mobil web'de giriş öncesi geri sayımlı tam ekran yasak (Better Ads); bunun yerine sayfa geçişlerinde Google'ın "vignette" tam ekranı ve içerik arası kutular.
+   - **Reklam kuralları (kullanıcının şartı: kullanıcı sürekli reklam görmez, bilgi kapatılmaz)**:
+     1. **Açılış tam ekranı**: en fazla **4 saatte bir**. İlk kurulumdaki ilk açılışta yok; uygulamaya geri dönüşlerde 4 saat dolmadıkça yok; kapatma düğmesi net.
+     2. **Üst/alt küçük reklam şeridi**: ekranın tamamı değil, küçük bir şerit (uyarlanabilir banner, ~50-60 px yüksekliğinde). Sabit durmaz; sayfayla birlikte kayar, aşağı inildikçe yukarı çıkıp kaybolur. Alt menü çubuğunun üstüne/yanına yapışık konmaz (yanlışlıkla tıklama).
+     3. **Bilgi arası reklam**: yalnızca yeterince içerik okunduktan sonra. Başlangıç ölçüsü **~1000 kelime** (haber/yöntem gibi yazılarda); liste sayfalarında (kadro, puan durumu, maçlar) karşılığı **yaklaşık 3 ekran boyu** içerik. Sayfada bu kadar içerik yoksa bilgi arası reklam hiç çıkmaz. Eşik canlı veriye göre artırılıp azaltılabilir (tek bir ayardan).
+     4. Her reklamda görünür "Reklam" etiketi; reklam bir ekranda en fazla bir tane; tıklanabilir öğelerin dibine konmaz; içerik her zaman reklamdan fazla.
+     5. Reklamsız sürüm satın alınınca hepsi kalkar.
+     6. Sitede: girişte geri sayımlı tam ekran yok (Better Ads); tam ekran yalnızca sayfa geçişinde (Google vignette), aynı 4 saat sınırıyla; şerit ve bilgi arası kurallar aynı.
    - Gerekirse lisanslı veri sağlayıcı (reklamlı yayına geçmeden önce karar).
    - "Reklamsız" satın alma mağazanın kendi ödeme sistemiyle (Google Play Billing / Apple uygulama içi satın alma); sunucu gerekmez, satın alma mağaza hesabına bağlı kalır, cihaz değişince geri yüklenir. Mağaza payı küçük geliştiricide %15.
    - KVKK/GDPR: kişiselleştirilmiş reklam için onay ekranı; iOS'ta izleme izni (ATT). Gizlilik politikası sayfası gerekecek.

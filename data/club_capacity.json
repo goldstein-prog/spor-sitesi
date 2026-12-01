@@ -350,5 +350,45 @@
  "rb-leipzig": {
   "capacity": 47800,
   "source": "en:RB Leipzig"
+ },
+ "sc-freiburg": {
+  "capacity": 34700,
+  "source": "en:SC Freiburg"
+ },
+ "sc-paderborn": {
+  "capacity": 15000,
+  "source": "en:SC Paderborn 07"
+ },
+ "schalke-04": {
+  "capacity": 62273,
+  "source": "en:FC Schalke 04"
+ },
+ "sv-elversberg": {
+  "capacity": 14221,
+  "source": "en:Waldstadion an der Kaiserlinde"
+ },
+ "tsg-hoffenheim": {
+  "capacity": 30150,
+  "source": "en:TSG 1899 Hoffenheim"
+ },
+ "union-berlin": {
+  "capacity": 22012,
+  "source": "en:1. FC Union Berlin"
+ },
+ "vfb-stuttgart": {
+  "capacity": 10001,
+  "source": "en:VfB Stuttgart II"
+ },
+ "werder-bremen": {
+  "capacity": 42100,
+  "source": "en:SV Werder Bremen"
+ },
+ "angers": {
+  "capacity": null,
+  "source": null
+ },
+ "auxerre": {
+  "capacity": 18541,
+  "source": "en:AJ Auxerre"
  }
 }
