@@ -33,9 +33,9 @@
 },
 {
 "d": "2026-12-01",
-"v": 69.0,
+"v": 78.0,
 "club": "galatasaray",
-"r": "Kalibrasyon: formül gerçek bonservis bedellerine göre güncellendi (seviye çarpanı 1,39, yeni lig tabanları, kulüp gücü, defans performans düzeltmesi)"
+"r": "Kalibrasyon: seviye editör kademesine geri alındı (formül sonucu)"
 }
 ],
 "christian-pulisic": [
