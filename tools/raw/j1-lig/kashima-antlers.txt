@@ -1,0 +1,37 @@
+Yuji Kajikawa|29|G|35|Japan|3|0|0|0
+Taiki Yamada|21|G|24|Japan|0|0|0|0
+Tomoki Hayakawa|1|G|27|Japan|16|0|0|0
+Haruto Fujii|31|G|23|Japan||||
+Naomichi Ueda|55|D|32|Japan|16|0|1|1
+Ryuta Koike|25|D|31|Japan|6|4|0|0
+Koki Anzai|2|D|31|Japan|11|2|1|1
+Rikuto Hirose|37|D|31|Japan|9|2|0|1
+Kim Tae-Hyeon|3|D|26|South Korea|7|1|0|0
+Ikuma Sekigawa|5|D|26|Japan|9|0|0|0
+Keisuke Tsukui|23|D|22|Japan|13|4|0|1
+Haruto Matsumoto|32|D|20|Japan|4|4|0|0
+Kaito Chida|4|D|32|Japan|1|0|0|0
+Anthony Motosuna|35|D|17|Japan|1|1|0|0
+Yugo Okawa|28|D|19|Japan|0|0|0|0
+Koki Kurahashi|45|D|17|Japan||||
+Sho Omori|19|D|27|Japan|1|0|0|0
+Yuwa Fukuoka|43|D||||||
+Gaku Shibasaki|10|M|34|Japan|16|10|0|2
+Kento Misao|6|M|30|Japan|16|7|0|1
+Matheus Bueno|8|M|28|Brazil|16|2|1|0
+Yuta Higuchi|14|M|30|Japan|2|0|0|0
+Yuta Matsumura|27|M|25|Japan|16|4|2|3
+Daigo Hirashima|44|M|18|Japan|0|0|0|0
+Haruki Hayashi|24|M|22|Japan|12|8|0|1
+Sora Iwatsuchi|46|M|17|Japan||||
+Shu Takisawa|48|M||||||
+Rui Onuki|42|M|||0|0|0|0
+Élber|17|F|34|Brazil|9|2|3|2
+Léo Pereira|9|F|31|Brazil|14|0|13|0
+Aleksandar Cavric|77|F|32|Slovakia|16|13|7|1
+Yuma Suzuki|40|F|30|Japan|15|2|1|5
+Yan|18|F|28|Brazil|4|2|0|2
+Kyosuke Tagawa|11|F|27|Japan|2|2|0|0
+Homare Tokuda|34|F|19|Japan|10|7|1|0
+Minato Yoshida|30|F|18|Japan|10|5|0|0
+Eito Takaki|47|F|17|Japan||||

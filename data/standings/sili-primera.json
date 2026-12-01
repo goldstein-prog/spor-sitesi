@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-01",
+ "week": 29,
+ "rows": [
+  {
+   "team": "Colo Colo",
+   "o": 29,
+   "av": 32,
+   "p": 65
+  },
+  {
+   "team": "Universidad de Chile",
+   "o": 29,
+   "av": 30,
+   "p": 57
+  },
+  {
+   "team": "Universidad Católica",
+   "o": 29,
+   "av": 17,
+   "p": 52
+  },
+  {
+   "team": "Coquimbo Unido",
+   "o": 29,
+   "av": 6,
+   "p": 44
+  },
+  {
+   "team": "Everton CD",
+   "o": 29,
+   "av": 7,
+   "p": 41
+  },
+  {
+   "team": "La Serena",
+   "o": 29,
+   "av": -1,
+   "p": 41
+  },
+  {
+   "team": "Ñublense",
+   "o": 29,
+   "av": -7,
+   "p": 41
+  },
+  {
+   "team": "Deportes Limache",
+   "o": 29,
+   "av": 5,
+   "p": 40
+  },
+  {
+   "team": "Deportes Concepcion",
+   "o": 29,
+   "av": -4,
+   "p": 39
+  },
+  {
+   "team": "Palestino",
+   "o": 29,
+   "av": -1,
+   "p": 38
+  },
+  {
+   "team": "Huachipato",
+   "o": 29,
+   "av": -7,
+   "p": 37
+  },
+  {
+   "team": "Audax Italiano",
+   "o": 29,
+   "av": -8,
+   "p": 33
+  },
+  {
+   "team": "O'Higgins",
+   "o": 29,
+   "av": -11,
+   "p": 32
+  },
+  {
+   "team": "Cobresal",
+   "o": 29,
+   "av": -12,
+   "p": 30
+  },
+  {
+   "team": "Unión La Calera",
+   "o": 29,
+   "av": -17,
+   "p": 30
+  },
+  {
+   "team": "Universidad de Concepción",
+   "o": 29,
+   "av": -29,
+   "p": 26
+  }
+ ]
+}

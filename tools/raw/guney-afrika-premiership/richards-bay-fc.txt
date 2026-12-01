@@ -1,0 +1,46 @@
+Ian Otieno|1|G|33|Kenya|6|0|0|0
+Siphesihle Mtshali|32|G||South Africa|2|0|0|0
+Nhlakanipho Ngcobo|16|G|||2|0|0|0
+Thembela Sikhakhane|5|D|33|South Africa|8|0|0|0
+Thabani Zuke|8|D|28|South Africa||||
+Kitso Mangolo|12|D|27|Botswana||||
+Austin Dube|99|D|34|South Africa||||
+Tshepo Wilson Mabua|72|D|32|South Africa||||
+Simphiwe Mcineka|25|D|30|South Africa|9|0|1|0
+Baggio Nashixwa|45|D|24|Namibia|5|0|1|0
+Siyabonga Gumede|24|D||South Africa|3|0|0|0
+Thabisa Ndelu|35|D|21|South Africa|1|1|0|0
+Samkelo Jali|2|D|26|South Africa|2|0|0|0
+Sbani Khumalo|3|D|24|South Africa|6|1|0|0
+Sanele Zulu|44|D|21|South Africa||||
+Banele Nomvete|43|D||South Africa||||
+Mnqobi Mzobe|55|D||South Africa||||
+Siphesihle Kunene|29|D|22|South Africa|0|0|0|0
+Mehluleli Thamsanqa Ndelu|40|D|||5|1|1|1
+Sphamandla Gwele|37|D|||7|1|0|0
+Siyethemba Sithebe Mnguni||M|33|South Africa||||
+Sanele Barns|30|M|29|South Africa|8|1|0|0
+Lwandile Mabuya|22|M|26|South Africa|8|0|1|0
+Sazi Gumbi|12|M|26|South Africa|2|0|0|0
+Thulani Gumede|17|M|25|South Africa|5|0|0|0
+Philani Sithebe|21|M|24|South Africa|2|2|0|0
+Lindokuhle Zikhali|8|M|21|South Africa|8|4|0|0
+Wandile Ngema|33|M||South Africa|6|6|0|0
+Asimbonge Mdunge|13|M||South Africa|0|0|0|0
+Khayelihle Mncube|6|M||South Africa|0|0|0|0
+Olwethu Nzimande|46|M||South Africa||||
+Nkosiyethu Mkhabela|49|M||South Africa|1|0|0|0
+Siyabonga Nzama|19|M|23|South Africa|8|5|0|0
+Ntokozo Nzama|15|M||South Africa|0|0|0|0
+Sanele Simelane|53|M||South Africa|1|1|0|0
+Sithembiso Makhaye|42|M||South Africa||||
+Frank Mhango|7|F|34|Malawi||||
+Moses Mthembu|20|F|25|South Africa|10|0|1|4
+Ntlonelo Bomelo|9|F|21|South Africa|2|2|0|0
+Lundi Mahala|14|F|23|South Africa|8|8|0|0
+Olwethu Mbambo|31|F||South Africa|2|1|0|0
+Luyanda Khumalo|77|F||South Africa|8|1|1|0
+Joel Madondo||F|28|Uganda||||
+Khayalethu Ndlangamandla|67|F||South Africa||||
+Nqaba Xulu|27|F|||10|0|6|0
+Wandile Ngidi|26|F|||1|1|0|0

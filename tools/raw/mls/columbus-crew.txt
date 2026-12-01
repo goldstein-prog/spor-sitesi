@@ -1,0 +1,32 @@
+Evan Bush|24|G|40|USA|0|0|0|0
+Nicholas Hagen|1|G|30|Guatemala|0|0|0|0
+Patrick Schulte|28|G|25|USA|36|0|0|0
+Luke Pruter|54|G|25|USA|0|0|0|0
+Stanislav Lapkes|41|G|20|Belarus||||
+Rudy Camacho|4|D|35|France|19|1|0|0
+Steven Moreira|31|D|32|Cape Verde Islands|35|4|0|5
+Eric Bailly|3|D|32|Ivory Coast|7|5|0|0
+Brooks Lennon|11|D|29|USA|14|8|1|0
+Malte Amundsen|18|D|28|Denmark|31|1|2|3
+Andrés Herrera|2|D|28|Argentina|25|15|0|1
+Mohamed Farsi|23|D|26|Algeria|24|4|2|5
+Cesar Ruvalcaba|12|D|25|USA|7|4|0|0
+Tristan Brown|22|D|19|USA|0|0|0|0
+Santiago Rodríguez|8|M|26|Uruguay|14|0|4|7
+André Gomes|20|M|33|Portugal|27|9|1|1
+Amar Sejdic|14|M|30|USA|7|6|0|0
+Brais Méndez|10|M|29|Spain|16|4|6|4
+Dylan Chambost|7|M|29|France|32|9|0|9
+Sean Zawadzki|25|M|26|USA|36|0|1|1
+Laurtaro Giaccone|26|M|25|Argentina|8|6|0|0
+Johann Chirinos|40|M|21|Honduras||||
+Sékou Tidiany Bangoura|17|M|24|Guinea|24|15|1|0
+Taha Habroune|16|M|20|USA|35|5|6|5
+Tarun Karumanchi|50|M|||13|6|0|0
+Josef Martínez|77|F|33|Venezuela|14|7|1|1
+Jamal Thiaré|19|F|33|Senegal|19|16|2|0
+Wessam Abou Ali|9|F|27|Palestine|7|0|5|1
+Gonzalo Tapia|33|F|30|Chile|13|5|8|2
+Anass Zaroury|21|F|26|Morocco|10|0|3|2
+Chase Adams|46|F|18|USA|6|3|1|0
+Kevin Gbamblé|39|F|19||1|1|0|0

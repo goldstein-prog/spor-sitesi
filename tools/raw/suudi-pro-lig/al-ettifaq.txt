@@ -1,0 +1,34 @@
+Marek Rodák|1|G|29|Slovakia|6|0|0|0
+Ahmad Al-Harbi|23|G|32|Saudi Arabia|0|0|0|0
+Turki Baaljawsh|92|G|23|Saudi Arabia|7|0|0|0
+Hawswi|22|G|25|Saudi Arabia|0|0|0|0
+Pedro Henrique|5|D|31|Brazil|6|0|0|0
+Jack Hendry|4|D|31|Scotland|12|0|1|0
+Abdullah Madu|3|D|33|Saudi Arabia|4|4|0|0
+Madallah Al-Olayan|33|D|32|Saudi Arabia|11|3|0|0
+Abdullah Khateeb|70|D|31|Saudi Arabia|13|1|2|1
+Meshal Sibyani|87|D|25|Saudi Arabia|3|3|0|0
+Meshal Alaeli|13|D|22|Saudi Arabia|12|7|0|1
+Radhi Al-Otaibi|61|D|26|Saudi Arabia|10|0|0|1
+Marzouq Tambakti|78|D|23|Saudi Arabia|2|2|0|0
+Álvaro Medrán|10|M|32|Spain|10|2|3|3
+Ondrej Duda|11|M|31|Slovakia|11|0|1|1
+Bersant Celina|43|M|30|Kosovo|13|4|3|2
+Abdoulaye Kanté|42|M|26|France|8|0|0|1
+Riyadh Sharahili|26|M|33|Saudi Arabia|0|0|0|0
+Abdulelah Hawsawi|77|M|25|Saudi Arabia|6|6|0|0
+Yasir Shammari|58|M|22|Saudi Arabia|13|5|0|1
+Rayane Messi|80|M|19|France|7|4|1|0
+Mohammed Alkadi|16|M|20|Saudi Arabia||||
+Moussa Dembélé|9|F|30|France|10|2|3|0
+Jordan Larsson|17|F|29|Sweden|9|3|1|0
+Khalid Al-Ghannam|7|F|26|Saudi Arabia|13|7|2|0
+Talal Haji||F|19|Saudi Arabia||||
+Matija Gluscevic|71|F|22|Serbia|6|3|0|0
+Abdullah Al Bishi|14|F|19|Saudi Arabia|1|1|0|0
+Turki Al Madani|39|F|19|Saudi Arabia|1|1|0|0
+Jalal Al Salem|24|F|21|Saudi Arabia||||
+Abdulhakim Maghfori|20|F|20|Saudi Arabia||||
+Abdullah Al Ghamdi|29|F|21|Saudi Arabia|4|2|0|1
+Sultan Ali Harun|99|F|20|Saudi Arabia|6|2|1|0
+Ali Mohsen Abdullah Al Essa|88|F|||0|0|0|0

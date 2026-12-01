@@ -1,0 +1,35 @@
+Rodrigo Rey|33|G|35|Argentina|0|0|0|0
+Santiago Mele||G|29|Uruguay|2|0|0|0
+Joaquín Blázquez|1|G|25|Argentina|0|0|0|0
+Santiago Arias|4|D|34|Colombia|1|0|0|0
+Leonardo Godoy|29|D|31|Argentina|2|1|0|0
+Sebastián Valdez|36|M|31|Bolivia|2|0|1|0
+Franco Calderon||D|28|Argentina|1|1|0|0
+Nahuel Banegas||D|30|Argentina|2|0|0|0
+Juan Fedorco|13|D|26|Argentina|1|1|0|0
+Facundo Zabala|22|D|27|Argentina|1|1|0|0
+Jonathan De Irastorza|3|D|21|Argentina|0|0|0|0
+Gonzalo Bordón|31|D|21|Argentina||||
+Fernando Closter|21|D|18|Argentina|0|0|0|0
+Joshua Velárdez||D|20|Paraguay|0|0|0|0
+Juan Migue Arrayago|35|D|||2|0|0|0
+Ramiro Martino|39|D|||4|3|0|0
+Iván Marcone|23|M|36|Argentina|2|0|0|0
+Luciano Cabral|10|M|31|Chile|0|0|0|0
+Mateo Pérez|16|M|20|Argentina|2|0|0|0
+Ruben Martinez|32|M|22|Argentina|0|0|0|0
+Tomás Parmo|30|M|18|Argentina|0|0|0|0
+Lautaro Millán|14|M|21|Chile|1|1|0|0
+Joel Medina|37|M|19|Argentina|0|0|0|0
+Josias Palais|24|M|20|Argentina|2|0|0|1
+Matheo Machuca||M|17|Argentina|1|0|0|0
+Facundo Lionel Cruz|20|M|||2|2|0|0
+Maximiliano Meza|8|F|33|Argentina|2|0|2|0
+Chimy Ávila||F|32|Argentina|1|0|0|0
+Iván Morales||G|22|Spain|1|1|0|0
+Imanol Machuca|15|F|26|Malaysia|0|0|0|0
+Santiago Montiel|7|F|26|Argentina|2|0|0|0
+Matías Abaldo|19|F|22|Uruguay|2|2|0|0
+Simón Bodnar|51|F|19|Hungary|0|0|0|0
+Horacio Junco||F|21|Argentina|1|1|0|0
+Felipe Tempone|34|F|20|Argentina|2|0|0|0

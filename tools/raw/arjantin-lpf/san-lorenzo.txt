@@ -1,0 +1,40 @@
+José Devecchi|25|G|31|Argentina|0|0|0|0
+Facundo Altamira|20|F|25|Argentina|0|0|0|0
+Mateo Clemente|1|G|24|Argentina||||
+Daniel Herrera|36|D|22|Argentina|0|0|0|0
+Emiliano Amor|19|D|31|Syria|12|0|0|0
+Danilo Arboleda|2|D|31|Colombia|13|0|0|1
+Gastón Hernández|23|D|28|Argentina|9|0|0|0
+Guzmán Corujo|16|D|30|Uruguay|1|1|0|0
+Franco Lorenzón|42|D|25|Argentina|3|0|0|0
+Ezequiel Herrera|32|D|23|Argentina|1|0|0|0
+Mathías De Ritis|6|D|23|Uruguay|1|0|0|0
+Oscar Arias|30|D|21|Argentina|2|0|0|0
+Alejo Cordoba|35|D|22|Argentina|0|0|0|0
+Ramiro Pedroza|53|D|19|Argentina||||
+Teo Rodríguez|3|D|21|Argentina|0|0|0|0
+Nicolás Blanco|54|D|19|Argentina|3|1|0|0
+Gustavo Romero|61|M|21|Argentina|0|0|0|0
+Nicolas Tripichio|24|M|30|Argentina|1|0|0|0
+Juan Ignacio Álvarez|22|M|29|Argentina|6|2|0|0
+Nahuel Barrios|28|M|28|Argentina|1|0|0|1
+Carlos Insaurralde|8|M|27|Argentina|1|0|0|0
+Facundo Farías|38|M|24|Argentina|1|0|0|0
+Gonzalo Abrego|26|M|26|Argentina|0|0|0|0
+Gonzalo Alassia|62|M|22|Argentina|4|0|0|0
+Martin Rio|27|M|25|Argentina|7|5|0|0
+Mauricio Cardillo|15|M|23|Argentina|3|2|0|0
+Uriel Ojeda|39|M|18|Argentina|1|1|0|0
+Juan Rattalino|13|M|22|Argentina|1|0|0|0
+Ignacio Perruzzi|5|M|21|Argentina|1|1|0|0
+Facundo Gulli|10|M|21|Argentina|1|1|0|1
+Ignacio Zaballa|47|M|20|Argentina|1|1|0|0
+Ezequiel Cerutti|7|F|34|Argentina|7|1|0|0
+Diego Herazo|18|F|30|Colombia|1|1|0|0
+Gustavo Del Prete|21|F|30|Argentina|8|8|0|0
+Alexis Cuello|9|F|26|Argentina|15|0|2|0
+Rodrigo Auzmendi|29|F|25|Argentina|1|0|1|0
+Thiago Perugini|37|F|21|Argentina|1|1|0|0
+Agustín Ladstatter|14|F|21|Argentina|0|0|0|0
+Branco Salinardi|22|F|19|Argentina|0|0|0|0
+Enzo Alan Salas|44|F|||4|4|0|1

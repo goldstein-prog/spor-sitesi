@@ -1,0 +1,48 @@
+Weverton|1|G|38|Brazil|34|0|0|1
+Gabriel Grando|12|G|26|Brazil|2|0|0|0
+Thiago Stallbaum|24|G|23|Brazil|1|0|0|0
+João Victor Castelo|51|G|20|Brazil||||
+Gabriel Menegon|31|G|18|Brazil|1|1|0|0
+Caio Paulista|38|D|28|Brazil|18|11|0|0
+Wálter Kannemann|4|D|35|Argentina|11|3|1|0
+Marcos Rocha|14|D|37|Brazil|7|4|0|0
+Fabián Balbuena|2|D|35|Paraguay|13|1|1|0
+João Pedro|18|D|30|Brazil|13|5|0|0
+Marlon|23|D|29|Brazil|17|0|2|1
+Wagner Leonardo|3|D|27|Brazil|11|2|0|0
+Gustavo Martins|53|D|24|Brazil|26|3|3|2
+Diego Caito|27|D|22|Brazil|12|2|1|0
+Wallace|82|D|21|Brazil|15|0|2|1
+Pedro Gabriel|54|D|19|Brazil|17|3|0|1
+Luis Eduardo|43|D|18|Brazil|2|0|0|0
+Vitor Ramon|32|D|18|Brazil|1|1|0|0
+Vagner|52|D|18|Brazil||||
+Emanuel Mariano|58|D|18|Brazil|0|0|0|0
+Danilo Barbosa|15|M|30|Brazil|10|6|0|0
+Dodi|17|M|30|Brazil|14|7|0|0
+Filip Krovinovic|10|M|31|Croatia|12|5|0|0
+Mathías Villasanti|20|M|29|Paraguay|17|0|1|0
+Juan Nardoni|5|M|24|Argentina|18|4|1|1
+Erick Noriega|19|M|25|Peru|27|3|1|1
+Riquelme Freitas|65|M|20|Brazil|3|3|0|0
+Tiaguinho|39|M|18|Brazil|1|1|0|0
+Bernardo Zortea|50|M|19|Brazil|5|4|0|0
+Jeferson Forneck|40|M|19|Brazil|1|1|0|0
+Roger|47|M|18|Brazil|2|2|0|0
+João Borne|48|M|18|Brazil|0|0|0|0
+Danillo|55|M|18|Brazil||||
+Harlley|59|M|18|Brazil||||
+Artur Junior|60|M|20|Brazil||||
+Lago Menezes|61|M|18|Brazil||||
+Adrielson|64|M|18|Brazil||||
+Cristian Pavón|7|F|30|Argentina|32|3|3|4
+Martin Braithwaite|22|F|35|Denmark|27|21|2|0
+Jovane Cabral|77|F|28|Cape Verde Islands|8|4|1|1
+Carlos Vinícius|95|F|31|Brazil|35|2|11|2
+Francis Amuzu|9|F|27|Ghana|32|6|4|4
+José Enamorado|99|F|27|Colombia|30|18|0|3
+Mateus Tetê|21|F|26|Brazil|28|14|2|1
+Matheus Nascimento|30|F|22|Brazil|3|3|0|0
+Lucca|49|F|18|Brazil||||
+Benjamin|57|F|17|Brazil||||
+Fellipe Magalhães|62|F|19|Brazil||||

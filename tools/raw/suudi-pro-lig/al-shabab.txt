@@ -1,0 +1,34 @@
+Mory Diaw|1|G|33|Senegal|9|0|0|0
+Abdulaziz Rahma|23|G|24|Saudi Arabia|0|0|0|0
+Mohammed Al Mahasna|33|G|29|Saudi Arabia|3|0|0|0
+Mohammed Al-Otaibi|60|G|19|Saudi Arabia||||
+Tin Jedvaj|4|D|31|Croatia|11|0|0|0
+Mamadou Barry|3|D|21|Senegal|10|1|0|0
+Ali Al-Bulayhi|55|D|37|Saudi Arabia|5|1|2|0
+Mohammed Essa Harbush|38|D|23|Saudi Arabia||||
+Ali Makki|5|D|27|Saudi Arabia|1|1|0|0
+Abdullah Al Hawsawi|27|D|30|Saudi Arabia|4|3|0|0
+Dhari Al Anazi|21|D|26|Saudi Arabia|10|1|0|0
+Mohammed Al Shwirekh|2|D|29|Saudi Arabia|3|3|0|0
+Mohammed Al Thani|17|D|29|Saudi Arabia|12|1|0|0
+Lazar Stojanovic|15|D|21|Serbia|1|1|0|0
+Yazeed Al Dosari|56|D|18|Saudi Arabia|1|1|0|0
+Sultan|34|D|23|Saudi Arabia|3|2|0|0
+Yannick Carrasco|10|M|33|Belgium|9|0|6|1
+Thomas Partey|18|M|33|Ghana|3|1|0|0
+Josh Brownhill|8|M|30|England|12|0|4|2
+Ali Al-Asmari|40|M|29|Saudi Arabia|7|5|0|0
+Yacine Adli|29|M|26|France|12|0|0|3
+Awad Al Nashri|6|M|24|Saudi Arabia|3|2|0|0
+Talal Riyadh Al Shubili||M|21|Saudi Arabia||||
+Adel Abbas Qasem|35|M|||1|1|0|0
+Muqrin Abanumay|66|M|||0|0|0|0
+Roger Martínez|9|F|32|Colombia|11|0|3|2
+Daniel Podence|11|F|31|Portugal|7|0|0|1
+Abdulrahman Al-Obud|24|F|31|Saudi Arabia|6|5|0|0
+Abdullah Saeed|37|F|23|Saudi Arabia|9|6|1|0
+Ricardo Mathias|49|F|20|Brazil|6|0|4|1
+Murad Khadari|97|F|23|Saudi Arabia|1|1|0|0
+Hammam Al-Hammami|22|F|22|Saudi Arabia|8|2|1|0
+Hamad Al-Khorayef|99|F|21|Saudi Arabia|1|1|0|0
+Abdulaziz Hadhood|74|F|21|Saudi Arabia|0|0|0|0

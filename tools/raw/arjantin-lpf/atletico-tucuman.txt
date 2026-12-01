@@ -1,0 +1,34 @@
+Tomás Durso|25|G|27|Argentina|0|0|0|0
+Luis Ingolotti|1|G|26|Argentina|16|0|0|1
+Patricio Albornoz|12|G|26|Argentina||||
+Leonel Di Plácido|24|D|32|Argentina|14|2|0|1
+Juan Infante|32|D|30|Argentina|8|3|0|1
+Gabriel Compagnucci|28|D|35|Argentina|10|10|0|1
+Gastón Suso|20|D|35|Argentina|16|0|0|0
+Juan Rodríguez|17|D|32|Argentina|1|0|2|0
+Maxi Villa|3|D|29|Uruguay|7|3|1|0
+Gianluca Ferrari|6|D|29|Argentina|2|0|0|1
+Ignacio Galván|21|D|24|Argentina|11|1|0|0
+Moisés Brandán|16|D|26|Argentina||||
+Clever Ferreira|26|D|23|Paraguay|14|0|2|1
+Luciano Vallejo|36|D|22|Argentina|15|0|1|0
+Ramiro Paunero|2|D|21|Argentina|3|2|0|0
+Julián Fernández|5|M|31|Argentina|11|6|0|0
+Martín Benítez|7|M|32|Argentina|3|2|1|0
+Ezequiel Ham|8|M|32|Syria|4|4|0|0
+Renzo Tesuri|11|M|30|Argentina|16|1|0|0
+Ezequil Godoy|37|M|23|Argentina|0|0|0|0
+Kevin Ortíz|45|M|26|Argentina|4|4|0|0
+Mauro Carrizo|34|M|20|Argentina|0|0|0|0
+Lautaro Godoy|31|M|23|Argentina|16|0|2|4
+Leonel Vega|19|M|22|Argentina|12|0|0|0
+Tomás Jung|4|M|||0|0|0|0
+Pedro Canelo|14|F|34|Argentina|9|7|2|0
+Leandro Díaz|9|F|34|Argentina|9|0|2|1
+Ramiro Ruiz Rodriguez|18|F|26|Argentina|14|6|3|3
+Nicolás Laméndola|23|F|27|Argentina|14|2|1|1
+Franco Albanell|10|F|24|Uruguay|15|1|0|0
+Facundo Pimienta|22|F|23|Argentina|3|2|0|0
+Manuel Brondo|30|F|24|Argentina|9|7|0|0
+Carlos Abeldano|35|F|21|Argentina|9|3|1|0
+Rodrigo Granillo|27|F|20|Argentina|6|6|0|0

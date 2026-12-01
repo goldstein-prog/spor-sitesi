@@ -1,0 +1,28 @@
+Lara Sharma|72|G|27|India|0|0|0|0
+Bob Jackson|45|G|22|India|6|0|0|0
+Lionel Rymmei|33|G|21|India|0|0|0|0
+Sandesh Jhingan|3|D|33|India|6|0|0|0
+Udanta Singh|21|D|30|India|5|0|0|0
+Álex Zalaya|15|D|28|Spain|6|0|0|0
+Akash Sangwan|27|D|31|India|1|0|0|1
+Nim Dorjee Tamang|29|D|31|India|0|0|0|0
+Ronney Kharbudon|35|D|23|India|5|1|0|0
+Saveme Tariang|25|D|23|India|0|0|0|0
+Sitroy Carvalho|41|D|21|India|4|4|0|0
+Rudra Ved|47|D|26|India|0|0|0|0
+Akash Singh Konsam|48|D|||6|2|0|0
+Wesley D'Sa|18|D|||0|0|0|0
+Alejandro Vallejo|5|M|34|Spain|6|0|1|0
+Franchu|28|M|28|Argentina|5|0|2|1
+Haobam Tomba Singh|8|M|22|India|6|1|0|0
+Harsh Patre|23|M|23|India|1|1|0|0
+Vellington Fernandes|46|M|23|India|0|0|0|0
+Muhammed Nemil|44|M|24|India|6|1|2|2
+Prachit Vishwas|22|M|20|India|4|1|0|0
+Mervin Domnic Fernandes||M|||0|0|0|0
+Shawn Franxer Fernandes|25|M|||1|1|0|0
+Christian Borrego|9|F|30|Spain|6|1|3|0
+Isak Vanlalruatfela|19|F|25|India|6|4|0|3
+Kc Malsawmsanga|77|F|21|India|5|3|0|0
+Haodamlian Vaiphei|40|F|||4|4|0|0
+Jorge Ortíz Mendoza|7|F|||3|2|0|0

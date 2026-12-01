@@ -1,0 +1,32 @@
+Ignacio González|1|G|36|Chile|25|0|0|0
+Esteban Kirkman|25|G|24|Chile|4|0|0|0
+Isaac Esquenazi|12|G|22|Chile|0|0|0|0
+Exequiel Bustamante|34|G|18|Chile||||
+Óscar Opazo|2|D|36|Chile|10|2|0|0
+Vicente Fernández|15|D|27|Chile|21|9|0|1
+Diego Oyarzún|24|D|33|Chile|27|0|0|1
+Ramiro González|5|D|36|Argentina|6|3|0|0
+Nicolás Baeza|14|D|29|Chile|24|7|2|3
+Hugo Magallanes|4|D|29|Uruguay|19|2|1|0
+Vicente Vega|19|D|22|Chile|5|1|0|0
+Valentín Vidal|37|D|22|Chile|18|3|0|0
+Martín Guzmán|23|D|22|Chile|1|1|0|0
+Joaquin Moya|7|M|32|Chile|28|1|0|0
+Benjamín Berrios|21|M|28|Chile|25|0|0|1
+Alan Medina|10|M|28|Uruguay|28|0|12|3
+Lucas Soto|8|M|23|Chile|23|6|3|2
+Josue Ovalle|20|M|26|Chile|14|8|3|1
+Jose Hernandez|26|M|19|Chile|1|1|0|0
+Amaro Leon|28|M|19|Chile|4|4|0|0
+Ricardo Rebolledo|16|M|19|Chile|1|1|0|0
+Santiago Nicolás Reinoso Narváez|27|M|||0|0|0|0
+Cristian Palacios|30|F|36|Uruguay|21|12|4|1
+Sebastián Sosa|33|F|32|Uruguay||||
+Cristopher Barrera|17|F|28|Chile|6|3|0|0
+Julián Alfaro|9|F|25|Chile|25|5|5|4
+Braian Martínez|29|F|27|Argentina|27|16|2|3
+Emiliano Ramos|11|F|21|Chile|29|11|1|3
+Gustavo Charrupi|6|F|22|Colombia|12|11|0|0
+Nicolás Montiel|40|F|21|Argentina|19|5|8|1
+Jhonny Jesús Gómez Ochoa|18|F|||0|0|0|0
+Bastián Ismael Tapia Gomes|29|F|||2|2|0|0

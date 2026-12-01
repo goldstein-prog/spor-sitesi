@@ -1,0 +1,35 @@
+Federico Gomes|28|G|22|Argentina|0|0|0|0
+Matias Mansilla|21|G|30|Argentina|2|0|0|0
+Lucas Meuli|40|G|25|Argentina|0|0|0|0
+Agustín Chávez|41|G|21|Argentina|0|0|0|0
+Bruno Pittón|12|D|33|Argentina|10|8|0|1
+Juan Pintado|15|D|29|Uruguay|13|7|0|2
+Tobías Rubio|27|D|22|Argentina|0|0|0|0
+Juan Ludueña|26|D|23|Argentina|2|0|0|0
+Matías Rocha|4|D|25|Uruguay|6|1|0|0
+Lautaro Vargas|35|D|21|Argentina|2|0|0|0
+Mateo Aimar|36|D|20|Argentina|0|0|0|0
+Tomás Fagioli|44|D|21|Argentina|4|0|0|0
+Ignacio Isla|33|D|||3|1|0|0
+Nazareno Garcia Fazzi|32|D|||1|1|0|0
+Lucas Santiago|18|D|||14|0|0|2
+Augusto Solari|23|M|34|Argentina|2|2|0|0
+Lucas Menossi|5|M|34|Argentina|2|2|0|0
+Franco Fragapane|7|M|33|Argentina|1|1|0|0
+Víctor Malcorra||M|39|Argentina|1|0|0|0
+Braian Cuello|22|M|29|Argentina|2|0|1|0
+Mauro Luna Diale||M|27|Argentina|13|7|0|1
+Julián Palacios|20|M|27|Argentina|2|0|0|1
+Joaquín Mosqueira|17|M|22|Argentina|12|1|1|1
+Santino Vera|29|M|20|Argentina|1|1|0|0
+Emilio Giaccone|43|M|21|Argentina|0|0|0|0
+Santiago Grella|46|M|21|Argentina|0|0|0|0
+Mateo Peresutti|34|M|||6|4|0|0
+Lucas Cacciabue|16|M|||0|0|0|0
+Marcelo Estigarribia|19|F|31|Argentina|2|0|0|0
+Cristian Tarragona|25|F|35|Argentina|2|0|1|0
+Eric Ramírez||F|30|Argentina|1|1|0|0
+Ricardo Solbes|45|F|20|Argentina|0|0|0|0
+José Vanetta||F|25|Argentina||||
+Misael Aguirre|31|F|19|Argentina|11|7|1|0
+Valentín Jesús Cerrudo|38|F|||2|2|0|0

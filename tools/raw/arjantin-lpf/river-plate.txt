@@ -1,0 +1,41 @@
+Ezequiel Centuríon|33|G|29|Argentina|0|0|0|0
+Santiago Beltrán|41|G|22|Argentina|2|0|0|0
+Franco Jaroszewicz|42|G|19|Argentina|0|0|0|0
+Nicolás Otamendi|30|D|38|Argentina|2|0|0|0
+Marcos Acuña|21|D|35|Argentina|2|1|0|0
+Juan Portillo|5|D|26|Argentina|1|1|0|0
+Giovanni González|20|D|32|Uruguay|1|0|0|0
+Lucas Martínez Quarta|28|D|30|Argentina|0|0|0|0
+Gonzalo Montiel|29|D|29|Argentina|1|0|1|0
+Francisco Ortega|3|D|27|Argentina|2|1|0|0
+Tobías Palacio|2|D|20|Argentina|0|0|0|0
+Lautaruo Rivero|13|D|23|Argentina|2|0|0|0
+Lucas Obregón|40|D|20|Argentina||||
+Facundo González|31|D|20|Argentina|0|0|0|0
+Ángel Susano|48|D|19|Argentina||||
+Lucas Flores|46|D|19|Argentina||||
+Thiago Salvatierra|53|D|18|Argentina||||
+Benjamín Rodríguez|35|D|||0|0|0|0
+Juan Meza|24|M|18|Argentina|2|2|0|0
+Mauro Arambarri|8|M|31|Uruguay|0|0|0|0
+Fausto Vera|15|M|26|Argentina|4|0|0|0
+Thiago Almada|23|M|25|Argentina|2|0|2|0
+Lucas Beltrán|18|M|25|Argentina|2|1|0|0
+Aníbal Moreno|6|M|27|Argentina|4|0|0|1
+Tomás Galván|26|M|26|Argentina|2|0|0|0
+Thiago Acosta|37|M|21|Argentina||||
+Santiago Espíndola|27|M|18|Argentina|2|0|0|0
+Jonathan Spiff|52|M|19|Argentina||||
+Lucas Silva|44|M|19|Argentina|2|2|0|0
+Valentín Lucero|43|M|20|Argentina|1|1|0|0
+Maximiliano Antonio Soria|45|M||||||
+Elias Carlos Nuñez|34|M|||0|0|0|0
+Alexis González||F|21|Argentina|2|2|0|0
+Sebastián Driussi|9|F|30|Argentina|2|1|0|0
+Ángel Correa|10|F|31|Argentina|2|0|0|0
+Rafael Borré|19|F|31|Colombia|0|0|0|0
+Agustín Ruberto|32|F|20|Argentina|4|2|0|0
+Tobías Andrada|50|F|19|Argentina|2|0|1|1
+Felipe Esquivel|47|F|18|Argentina|0|0|0|0
+Lautaro Pereyra|25|F|18|Argentina|0|0|0|0
+Tobias Goytia||F|17|Argentina||||

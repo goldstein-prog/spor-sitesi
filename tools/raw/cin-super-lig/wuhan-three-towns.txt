@@ -1,0 +1,33 @@
+Fang Jingqi|22|G|33||21|0|0|0
+Guo Jiayu|31|G|22||8|0|0|0
+He Jianqiu|1|G|20|||||
+Zihao Li|55|G|||0|0|0|0
+Li Ang|11|D|33|China PR|12|1|1|0
+He Guan|2|D|33|Türkiye|26|0|1|1
+Chen Zhechao|15|D|31|China PR|20|9|1|0
+Liu Yiming|19|D|31|China PR|10|8|0|0
+Shenyuan Li|5|D|29|China PR|11|10|0|0
+Ming Tian|23|D|31|China PR|25|2|0|1
+Xu Haofeng|4|D|27|China PR|14|0|0|1
+Denny Wang Yi|28|D|28||6|5|0|0
+Yu Tianle|35|D|21||3|2|0|0
+Wang Kang|37|D|20||13|4|0|1
+Zhang Xiaobin|18|M|33|China PR|11|2|0|0
+Liu Binbin|33|M|33|China PR|4|4|0|0
+Gustavo Sauer|7|M|33|Brazil|26|0|8|6
+Zheng Kaimu|13|M|34|China PR|13|8|0|0
+Zhong Jinbao|30|M|32|China PR|6|6|0|0
+Wei Long|6|M|31||18|18|0|2
+Jinxian Wang|8|M|30|China PR|24|12|2|0
+Adriano|20|M|27|Brazil|27|0|0|2
+Liao Chengjian|12|M|33|China PR|21|5|0|0
+Min Zixi|16|M|21||3|3|0|0
+Xiong Jizheng|21|M|21||22|8|1|0
+Zihao Xia|27|M|21||0|0|0|0
+Halit Abdugheni|17|M|20||1|1|0|0
+Xu Zhengpeng|54|M|17|||||
+Jhonder Cádiz|29|F|31|Venezuela|29|2|21|6
+Antoine Leautey|50|F|30|France|11|4|2|3
+Zheng Haoqian|9|F|28||13|4|0|1
+Kilian Bevis|10|F|28|Guadeloupe|24|3|7|5
+Jiang Lixun|24|F|20||11|6|0|0

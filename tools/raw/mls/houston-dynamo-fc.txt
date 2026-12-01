@@ -1,0 +1,27 @@
+Jonathan Bond|31|G|33|England|36|0|0|0
+Jimmy Maurer|1|G|38|USA|1|1|0|0
+Blake Gillingham|26|G|24|USA|1|1|0|0
+Logan Erb|35|G|22|USA|0|0|0|0
+Antônio Carlos|3|D|33|Brazil|22|3|0|0
+Marcelo Saracchi|4|D|28|Uruguay|6|5|0|0
+Franco Negri|21|D|31|Argentina|24|6|1|0
+Lucas Halter|5|D|26|Brazil|24|0|2|0
+Felipe Andrade|36|D|24|Brazil|25|3|1|1
+Reese Miller|27|D|22|USA||||
+Chibuike Ukaegbu|38|D|19|USA|0|0|0|0
+Agustín Resch|34|D|24|Argentina|29|6|1|0
+Vinicius Rodrigues Da Silva|33|D|20|Brazil|0|0|0|0
+Héctor Herrera|16|M|36|Mexico|32|11|3|2
+Duane Holmes|14|M|32|USA|24|16|0|0
+Diadie Samassekou|18|M|30|Mali|27|12|0|0
+Agustín Bouzat|30|M|32|Argentina|31|11|2|3
+Artur|6|M|30|Brazil|29|3|0|1
+Mateusz Bogusz|19|M|25|Poland|35|1|9|5
+Matthew Arana|22|M|16|Mexico|8|8|0|0
+Gilberto Rivera|37|M|22|USA|0|0|0|0
+Guilherme Augusto|20|F|31|Brazil|33|1|16|10
+Lyle Foster|9|F|26|South Africa|10|2|2|0
+Ibrahim Aliyu|24|F|24|Nigeria|28|19|2|0
+Duncan McGuire|23|F|25|USA|22|16|2|1
+Lawrence Ennali|11|F|24|Germany|36|4|3|4
+Nelson Quiñones|7|F|24|Colombia||||

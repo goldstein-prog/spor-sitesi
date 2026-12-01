@@ -1,0 +1,30 @@
+Andre Blake|18|G|36|Jamaica|32|0|0|0
+George Marks|31|G|27|USA|0|0|0|0
+Andrew Rick|76|G|20|USA|5|1|0|0
+Kai Wagner|27|D|29|Germany|21|0|0|6
+Nathan Harriel|26|D|25|USA|36|0|1|3
+Japhet Sery|5|D|26|Denmark|15|3|1|0
+Rafael Uzcátegui|40|D|22|Venezuela|0|0|0|0
+Frankie Westfield|39|D|20|USA|32|1|0|9
+Neil Pierre|44|D|19|USA|20|1|5|0
+Philippe Ndinga Ossibadjouo|20|D|21|Congo|6|3|0|0
+Finn Sundstrom|66|D|20|USA|2|1|0|0
+Jordan Griffin|68|D|18|USA|1|1|0|0
+Geiner Martínez|2|D|23|Colombia|7|3|0|0
+Alejandro Bedoya|11|M|39|USA|20|19|0|3
+Indiana Vassilev|19|M|25|USA|35|5|4|6
+Jesús Bueno|8|M|27|Venezuela|26|16|1|3
+Jeremy Rafanello|14|M|26|USA|5|3|0|0
+Ben Bender|16|M|25|USA|15|9|1|2
+Quinn Sullivan|33|M|22|USA|21|13|2|8
+Jovan Lukic|4|M|24|Serbia|34|3|0|4
+Danley Jean Jacques|21|M|26|Haiti|32|1|4|4
+Cavan Sullivan|6|M|17|USA|31|8|9|11
+Kellan Leblanc|47|M|18|USA|0|0|0|0
+Milan Iloski|10|F|27|USA|33|1|20|6
+Bruno Damiani|9|F|24|Uruguay|35|2|13|4
+Augustin Anello|28|F|24|USA|19|16|1|1
+Sal Olivas|55|F|20|USA|1|1|0|0
+Ezekiel Alladoh|23|F|21|Ghana|29|21|1|1
+Stas Korzeniowski||F|23|USA|6|5|0|1
+Malik Jakupovic|51|F|17|USA|14|13|1|0

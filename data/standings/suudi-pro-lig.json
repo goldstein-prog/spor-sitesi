@@ -1,0 +1,114 @@
+{
+ "updated": "2026-12-01",
+ "week": 13,
+ "rows": [
+  {
+   "team": "Al Hilal",
+   "o": 12,
+   "av": 25,
+   "p": 33
+  },
+  {
+   "team": "Al Qadsiah",
+   "o": 13,
+   "av": 22,
+   "p": 31
+  },
+  {
+   "team": "Al Nassr",
+   "o": 13,
+   "av": 16,
+   "p": 31
+  },
+  {
+   "team": "Al Ahli",
+   "o": 13,
+   "av": 13,
+   "p": 27
+  },
+  {
+   "team": "Al Ittihad",
+   "o": 12,
+   "av": 11,
+   "p": 27
+  },
+  {
+   "team": "Neom SC",
+   "o": 13,
+   "av": 7,
+   "p": 22
+  },
+  {
+   "team": "Al Ettifaq",
+   "o": 13,
+   "av": -1,
+   "p": 19
+  },
+  {
+   "team": "Al Shabab",
+   "o": 12,
+   "av": 6,
+   "p": 17
+  },
+  {
+   "team": "Al Diriyah",
+   "o": 13,
+   "av": -3,
+   "p": 16
+  },
+  {
+   "team": "Al Khaleej",
+   "o": 13,
+   "av": -6,
+   "p": 15
+  },
+  {
+   "team": "Al Kholood",
+   "o": 12,
+   "av": -8,
+   "p": 15
+  },
+  {
+   "team": "Al Riyadh",
+   "o": 12,
+   "av": -15,
+   "p": 12
+  },
+  {
+   "team": "Al Fayha",
+   "o": 13,
+   "av": -6,
+   "p": 11
+  },
+  {
+   "team": "Al Faisaly",
+   "o": 13,
+   "av": -11,
+   "p": 11
+  },
+  {
+   "team": "Al Hazem",
+   "o": 13,
+   "av": -7,
+   "p": 10
+  },
+  {
+   "team": "Al Fateh",
+   "o": 13,
+   "av": -14,
+   "p": 9
+  },
+  {
+   "team": "Al Taawoun",
+   "o": 13,
+   "av": -16,
+   "p": 5
+  },
+  {
+   "team": "Abha",
+   "o": 12,
+   "av": -13,
+   "p": 3
+  }
+ ]
+}

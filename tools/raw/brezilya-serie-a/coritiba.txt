@@ -1,0 +1,44 @@
+Gabriel Leite|87|G|38|Brazil|0|0|0|0
+Keiller|13|G|30|Brazil|0|0|0|0
+Pedro Rangel|22|G|26|Brazil|19|1|0|0
+Benassi|67|G|22|Brazil|0|0|0|0
+Pedro Luccas|1|G|22|Brazil|19|0|0|0
+Maicon|3|D|38|Brazil|16|3|0|0
+Rodrigo Moledo|4|D|39|Brazil|10|7|3|0
+Tinga|2|D|33|Brazil|25|4|2|3
+Fabricio Bustos|14|D|30|Argentina|6|3|0|0
+Bruno Melo|26|D|34|Brazil|34|0|1|2
+Jacy Maranhão|55|D|29|Brazil|32|3|1|0
+Felipe Jonatan|6|D|28|Brazil|21|13|0|0
+Tiago|23|D|22|Brazil|32|5|4|1
+Rodrigo|66|D|23|Brazil|5|5|0|0
+Guilherme Aquino|15|D|22|Brazil||||
+Lucas Taverna|86|D|19|Brazil|4|3|0|0
+Gabriel Ibson Evangelista Da Silva|14|D|||0|0|0|0
+Vitor Gabriel Boteon Martinelli|34|D|||0|0|0|0
+Sebastián Gómez|19|M|30|Colombia|33|0|0|1
+Josué Pesqueira|10|M|36|Portugal|34|2|2|11
+Thiago Santos|21|M|37|Brazil|28|6|0|0
+Richard|25|M|32|Brazil|4|4|0|0
+Nicolás Fonseca|5|M|28|Uruguay|9|3|0|0
+Gustavo|39|M|24|Brazil|4|4|0|0
+Thiago Azaf|9|M|19|Brazil||||
+Tissi|50|M|19|Brazil|11|9|0|0
+Alejandro Ararat|15|M|20|Colombia|0|0|0|0
+Paulo Roberto|18|M|21|Brazil|15|12|2|1
+Miguel Silva||M|19|Brazil||||
+Khensane|30|M|17|Brazil|0|0|0|0
+Keno|20|F|37|Brazil|7|7|0|0
+Pedro Rocha|32|F|32|Brazil|36|0|9|1
+Breno|77|F|30|Brazil|33|6|9|2
+Rodrigo Rodrigues|99|F|30|Brazil|3|3|0|0
+Brian Ocampo|17|F|27|Uruguay|6|6|0|0
+Fabinho|28|F|27|Brazil|12|10|1|1
+Vini Paulista|36|F|25|Brazil|30|23|0|0
+Joaquín Lavega|7|F|21|Uruguay|33|12|5|2
+Renato Marques|78|F|22|Brazil|7|6|0|0
+Lucas Ronier|11|F|22|Brazil|18|1|1|2
+Éberth||F|23|Brazil||||
+Matheus Dias|80|F|19|Brazil||||
+Crepaldi|37|F|19|Brazil|0|0|0|0
+David Alves|33|F|18|Brazil|1|1|0|0

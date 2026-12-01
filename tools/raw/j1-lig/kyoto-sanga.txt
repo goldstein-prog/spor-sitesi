@@ -1,0 +1,42 @@
+Kentaro Kakoi|21|G|35|Japan|0|0|0|0
+Akira Fantini|36|G|28|Japan||||
+Halls|90|G|27|Brazil|12|0|0|1
+Masaaki Murakami|94|G|34|Japan|0|0|0|0
+Gakuji Ota|1|G|35|Japan|5|1|0|0
+Kei Kondo|47|G||||||
+Henrique|34|D|29|Brazil|1|0|0|0
+Yoshinori Suzuki|50|D|34|Japan|16|1|0|0
+Yusuke Ishida|40|D|24|Japan|7|1|0|0
+Takaaki Shichi|62|D|32|Japan|6|1|0|1
+Hisashi Appiah Tawiah|5|D|28|Japan|8|3|0|1
+Kodai Nagata|15|D|24|Japan|12|4|0|0
+Weverton|43|D|23|Brazil|8|1|0|0
+Ren Kato|26|D|26|Japan|7|3|0|1
+Sota Yamamoto|33|D|22|Japan|1|1|0|0
+Kohei Mihara|45|D||||||
+Takuji Yonemoto|8|M|35|Japan|1|1|0|0
+Ryosuke Yamanaka|60|M|33|Japan|3|3|0|1
+Masaya Okugawa|7|M|30|Japan|4|4|0|1
+Mitsuki Saito|32|M|27|Japan|3|1|0|0
+Shimpei Fukuoka|10|M|26|Japan|12|2|0|1
+Temma Matsuda|18|M|31|Japan|6|5|0|0
+Fuchi Honda|99|M|25|Japan|6|6|0|0
+Ryuma Nakano|48|M|24|Japan|12|2|2|1
+Taiyo Hiraoka|16|M|24|Japan|0|0|0|0
+João Pedro Mendes|6|M|27|Brazil|14|2|1|0
+Haruki Arai|77|M|28|Japan|16|1|5|3
+Kyo Sato|44|M|26|Japan|15|0|0|1
+Yoon Sung-Jun|25|M|19||12|3|1|1
+Thiago|14|M|24|Brazil|0|0|0|0
+Hiroto Morooka|24|M|||8|4|0|0
+Kiyoto Aihara|46|M||||||
+Shun Nagasawa|93|F|38|Japan|10|10|0|1
+Marco Túlio|11|F|28|Brazil|5|4|0|1
+Papagaio|9|F|27|Brazil|14|1|10|4
+Takumi Kato|23|F|27|Japan|9|7|2|1
+Sora Hiraga|31|F|21|Japan||||
+Alex Negueba|17|F|25|Brazil|11|4|3|0
+Everton Maceió|38|F|23|Brazil|8|5|0|0
+Ko Sakai|29|F|19|Japan|1|0|0|0
+David|19|F|18|Brazil|2|2|0|0
+Haruto Tatsukawa|41|F|19|Japan||||

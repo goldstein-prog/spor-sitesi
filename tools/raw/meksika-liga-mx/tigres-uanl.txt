@@ -1,0 +1,37 @@
+Nahuel Guzmán|1|G|40|Argentina|17|0|0|0
+Carlos Rodríguez|25|G|37|Mexico|0|0|0|0
+Antonio Carrera|13|G|22|USA||||
+Diego Ramírez|200|M|34|Argentina|1|1|0|0
+Francisco Reyes|2|D|28|Mexico|3|2|0|0
+Osvaldo Rodríguez|35|D|30|Mexico||||
+Alan Franco|15|D|30|Argentina|14|1|0|0
+Jesús Angulo|27|D|28|Mexico||||
+Marco Farfan|3|D|28|USA||||
+Vladimir Loroña|32|D|28|Mexico|13|6|0|0
+Rafael Guerrero|33|D|23|Mexico|11|3|0|0
+Jesús Garza|14|D|26|Mexico|15|3|0|0
+Joaquim|28|D|27|Brazil|14|2|0|2
+Fernando Ordóñez|26|D|25|Mexico|3|2|0|0
+Israel Aceves|184|D|21|Mexico|0|0|0|0
+Marcelo Salinas Villarreal|193|D|||0|0|0|0
+Juan Pablo Vigón|6|M|35|Mexico|6|5|0|0
+Marcelo Flores|20|M|23|Canada||||
+Fernando Gorriarán|8|M|32|Uruguay|15|0|1|2
+Mauro Laínez|19|M|30|Mexico|13|3|0|0
+Juan Brunetta|11|M|29|Argentina|16|0|10|4
+Diego Lainez|16|M|26|Mexico|16|2|0|1
+Rômulo|23|M|26|Brazil|10|0|0|0
+César Araujo|5|M|25|Uruguay|14|5|0|0
+Henrique Simeone Koifman|34|M|19|Mexico|4|1|0|0
+Isac Galván|198|M|21|Mexico|4|3|0|1
+Ángel Eduardo Ramírez García|197|M|||0|0|0|0
+Edgar Joshimar Villavicencio Ávila|192|M|||1|1|0|0
+Rodrigo Aguirre|17|F|32|Uruguay|15|5|3|1
+Guillermo Martínez|22|F|31|Mexico|7|2|2|0
+Ricardo Monreal|21|F|25|Mexico|10|7|0|0
+Emiliano Gomez|9|F|25|Uruguay|9|4|0|1
+Ozziel Herrera|77|F|25|Mexico|13|8|1|0
+Diego Sánchez|30|F|21|Mexico|15|5|1|0
+Antonio De María Y Campos|205|F|22|Mexico|2|2|0|0
+Jaidyn Contreras|29|F|19|USA|1|1|0|0
+Emmir José Ángel Pérez Gutiérrez|206|F|||0|0|0|0

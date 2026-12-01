@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-01",
+ "week": 5,
+ "rows": [
+  {
+   "team": "Macarthur FC",
+   "o": 6,
+   "av": 3,
+   "p": 11
+  },
+  {
+   "team": "Wellington Phoenix",
+   "o": 5,
+   "av": 5,
+   "p": 10
+  },
+  {
+   "team": "Auckland FC",
+   "o": 6,
+   "av": 0,
+   "p": 9
+  },
+  {
+   "team": "Western Sydney Wanderers FC",
+   "o": 5,
+   "av": 4,
+   "p": 8
+  },
+  {
+   "team": "Sydney FC",
+   "o": 5,
+   "av": 3,
+   "p": 8
+  },
+  {
+   "team": "Brisbane Roar FC",
+   "o": 4,
+   "av": 2,
+   "p": 8
+  },
+  {
+   "team": "Perth Glory FC",
+   "o": 5,
+   "av": 3,
+   "p": 7
+  },
+  {
+   "team": "Melbourne City FC",
+   "o": 5,
+   "av": -2,
+   "p": 7
+  },
+  {
+   "team": "Melbourne Victory",
+   "o": 5,
+   "av": -1,
+   "p": 4
+  },
+  {
+   "team": "Central Coast Mariners FC",
+   "o": 6,
+   "av": -6,
+   "p": 3
+  },
+  {
+   "team": "Newcastle Jets",
+   "o": 4,
+   "av": -4,
+   "p": 2
+  },
+  {
+   "team": "Adelaide United FC",
+   "o": 4,
+   "av": -7,
+   "p": 1
+  }
+ ]
+}

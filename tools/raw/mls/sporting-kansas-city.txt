@@ -1,0 +1,32 @@
+Stefan Cleveland|30|G|32|USA|25|0|0|0
+John Pulskamp|1|G|25|USA|9|0|0|0
+Jack Kortkamp|12|G|18|USA|0|0|0|0
+Alexander Cunningham|42|D|19|USA|0|0|0|0
+Ian James|2|D|18|USA|18|8|0|0
+Emir Karic|18|D|29|Austria|20|2|0|2
+Zorhan Bassong|22|D|27|Canada|19|5|0|1
+Jansen Miller|15|D|24|USA|20|5|1|0
+Jayden Reid|99|G|18|Scotland|22|10|0|0
+Moisés Mosquera|3|D|25|Colombia|8|1|0|1
+Ethan Bartlow|23|D|26|USA|11|2|0|0
+Or Blorian|5|D|26|Israel|8|0|0|0
+Justin Reynolds|13|D|22|USA|17|6|1|2
+Diego Borges|57|D|21|Brazil|3|1|0|0
+Wyatt Meyer|28|D|25|USA|28|3|1|0
+Jacob Bartlett|16|D|21|USA|28|15|2|0
+Pierre Lurot|41|D|24|France|0|0|0|0
+Lasse Berg Johnsen|4|M|27|Norway|25|2|1|4
+Jacob Davis|8|M|24|USA|26|4|0|3
+Owen Wolff|33|M|21|USA|6|4|0|1
+Johann Ortiz|76|M|19|El Salvador|0|0|0|0
+Shane Donovan|88|M|19|USA|1|1|0|0
+Zamir Loyo Reynaga|61|M|15|USA|0|0|0|0
+Kwaku Agyabeng|20|M|20|Ghana|23|9|0|1
+Shapi Suleymanov|93|F|26|Russia|26|13|1|1
+Calvin Harris|14|F|26|England|32|6|4|6
+Capita|7|F|24|Angola|22|2|2|1
+Rúben Ismael|24|M|27|Portugal|9|7|0|0
+André Luiz|11|F|24|Brazil|13|1|8|3
+Stephen Afrifa|17|F|25|Canada|29|18|4|3
+Taylor Calheira|19|F|24|USA|26|9|5|2
+Seymour Reid|29|F|18|Jamaica|8|7|0|1

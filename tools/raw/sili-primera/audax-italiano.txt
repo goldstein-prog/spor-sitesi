@@ -1,0 +1,37 @@
+Tomás Ahumada|1|G|25|Chile|29|0|0|1
+Pedro Garrido|25|G|23|Chile|0|0|0|0
+Cristóbal Piña|12|G|19|Chile|0|0|0|0
+Marcelo Ortiz|29|D|32|Argentina|24|2|1|1
+Raimundo Rebolledo|35|D|29|Chile|20|1|0|0
+Enzo Ferrario|13|D|26|Chile|24|0|1|0
+Cristóbal Muñoz|5|D|27|Chile||||
+Felipe Salomoni|3|D|23|Argentina|12|1|2|0
+Diego Monreal|14|D|24|Chile|11|8|0|0
+Martín Vicente Jiménez Salinas|20|D|18|Chile|11|7|0|0
+Martín González|3|D|19|Chile||||
+Tomás Cayuqueo|15|D|20|Chile||||
+Tomás González|36|D|16|Chile||||
+Ítalo Pastén|37|D||||||
+Martín Alonso Huamán Cereceda|42|D|||0|0|0|0
+Cesar Pinares|19|M|35|Chile|13|0|3|3
+Mario Sandoval|6|M|35|Chile|17|13|0|0
+Marco Collao Ramos|8|M|28|Chile|24|5|1|0
+Ariel Uribe|30|M|27|Chile|9|8|0|0
+Oliver Rojas|16|M|26|Chile|12|7|0|0
+Federico Mateos|28|M|33|Argentina|26|6|2|1
+Bryan Soto|32|M|25|Chile|5|0|0|0
+Nicolás Aedo|18|M|25|Chile|10|2|0|2
+Paolo Guajardo|7|M|23|Chile|26|8|0|3
+Byron Torres|26|M|21|Chile||||
+Favian Loyola|17|M|21|Chile|15|13|0|0
+Martín Valdes|22|M|20|Chile|1|0|0|0
+Tomás Leyton|38|M|20|Chile|0|0|0|0
+Vicente Zenteno|2|M|19|Chile|10|4|1|0
+Nicolás Orellana|24|F|31|Chile|5|3|0|0
+Franco Troyansky|11|F|29|Argentina|27|8|5|0
+Diego Coelho|9|F|31|Uruguay|27|14|3|1
+Michael Fuentes|27|F|28|Chile|22|9|4|0
+Rodrigo Cabral|10|F|26|Argentina|11|6|1|0
+Damián Pizarro|22|F|21|Chile|6|6|0|0
+Giovani Chiaverano|21|F|21|Argentina|26|7|6|3
+Damian Jara|34|F|18|Chile||||

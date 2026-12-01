@@ -1512,5 +1512,945 @@
    "id": "2533",
    "espn": "Zenit St Petersburg"
   }
+ },
+ "mls": {
+  "atlanta-united-fc": {
+   "id": "18418",
+   "espn": "Atlanta United FC"
+  },
+  "austin-fc": {
+   "id": "20906",
+   "espn": "Austin FC"
+  },
+  "cf-montreal": {
+   "id": "9720",
+   "espn": "CF Montréal"
+  },
+  "charlotte-fc": {
+   "id": "21300",
+   "espn": "Charlotte FC"
+  },
+  "chicago-fire-fc": {
+   "id": "182",
+   "espn": "Chicago Fire FC"
+  },
+  "colorado-rapids": {
+   "id": "184",
+   "espn": "Colorado Rapids"
+  },
+  "columbus-crew": {
+   "id": "183",
+   "espn": "Columbus Crew"
+  },
+  "dc-united": {
+   "id": "193",
+   "espn": "D.C. United"
+  },
+  "fc-cincinnati": {
+   "id": "18267",
+   "espn": "FC Cincinnati"
+  },
+  "fc-dallas": {
+   "id": "185",
+   "espn": "FC Dallas"
+  },
+  "houston-dynamo-fc": {
+   "id": "6077",
+   "espn": "Houston Dynamo FC"
+  },
+  "inter-miami-cf": {
+   "id": "20232",
+   "espn": "Inter Miami CF"
+  },
+  "la-galaxy": {
+   "id": "187",
+   "espn": "LA Galaxy"
+  },
+  "lafc": {
+   "id": "18966",
+   "espn": "LAFC"
+  },
+  "minnesota-united-fc": {
+   "id": "17362",
+   "espn": "Minnesota United FC"
+  },
+  "nashville-sc": {
+   "id": "18986",
+   "espn": "Nashville SC"
+  },
+  "new-england-revolution": {
+   "id": "189",
+   "espn": "New England Revolution"
+  },
+  "new-york-city-fc": {
+   "id": "17606",
+   "espn": "New York City FC"
+  },
+  "orlando-city-sc": {
+   "id": "12011",
+   "espn": "Orlando City SC"
+  },
+  "philadelphia-union": {
+   "id": "10739",
+   "espn": "Philadelphia Union"
+  },
+  "portland-timbers": {
+   "id": "9723",
+   "espn": "Portland Timbers"
+  },
+  "real-salt-lake": {
+   "id": "4771",
+   "espn": "Real Salt Lake"
+  },
+  "red-bull-new-york": {
+   "id": "190",
+   "espn": "Red Bull New York"
+  },
+  "san-diego-fc": {
+   "id": "22529",
+   "espn": "San Diego FC"
+  },
+  "san-jose-earthquakes": {
+   "id": "191",
+   "espn": "San Jose Earthquakes"
+  },
+  "seattle-sounders-fc": {
+   "id": "9726",
+   "espn": "Seattle Sounders FC"
+  },
+  "sporting-kansas-city": {
+   "id": "186",
+   "espn": "Sporting Kansas City"
+  },
+  "st-louis-city-sc": {
+   "id": "21812",
+   "espn": "St. Louis CITY SC"
+  },
+  "toronto-fc": {
+   "id": "7318",
+   "espn": "Toronto FC"
+  },
+  "vancouver-whitecaps": {
+   "id": "9727",
+   "espn": "Vancouver Whitecaps"
+  }
+ },
+ "brezilya-serie-a": {
+  "athletico-pr": {
+   "id": "3458",
+   "espn": "Athletico-PR"
+  },
+  "atletico-mg": {
+   "id": "7632",
+   "espn": "Atlético-MG"
+  },
+  "bahia": {
+   "id": "9967",
+   "espn": "Bahia"
+  },
+  "botafogo": {
+   "id": "6086",
+   "espn": "Botafogo"
+  },
+  "chapecoense": {
+   "id": "9318",
+   "espn": "Chapecoense"
+  },
+  "corinthians": {
+   "id": "874",
+   "espn": "Corinthians"
+  },
+  "coritiba": {
+   "id": "3456",
+   "espn": "Coritiba"
+  },
+  "cruzeiro": {
+   "id": "2022",
+   "espn": "Cruzeiro"
+  },
+  "flamengo": {
+   "id": "819",
+   "espn": "Flamengo"
+  },
+  "fluminense": {
+   "id": "3445",
+   "espn": "Fluminense"
+  },
+  "gremio": {
+   "id": "6273",
+   "espn": "Grêmio"
+  },
+  "internacional": {
+   "id": "1936",
+   "espn": "Internacional"
+  },
+  "mirassol": {
+   "id": "9169",
+   "espn": "Mirassol"
+  },
+  "palmeiras": {
+   "id": "2029",
+   "espn": "Palmeiras"
+  },
+  "red-bull-bragantino": {
+   "id": "6079",
+   "espn": "Red Bull Bragantino"
+  },
+  "remo": {
+   "id": "4936",
+   "espn": "Remo"
+  },
+  "santos": {
+   "id": "2674",
+   "espn": "Santos"
+  },
+  "sao-paulo": {
+   "id": "2026",
+   "espn": "São Paulo"
+  },
+  "vasco-da-gama": {
+   "id": "3454",
+   "espn": "Vasco da Gama"
+  },
+  "vitoria": {
+   "id": "3457",
+   "espn": "Vitória"
+  }
+ },
+ "arjantin-lpf": {
+  "aldosivi": {
+   "id": "9739",
+   "espn": "Aldosivi"
+  },
+  "argentinos-juniors": {
+   "id": "3",
+   "espn": "Argentinos Juniors"
+  },
+  "atletico-tucuman": {
+   "id": "9785",
+   "espn": "Atlético Tucumán"
+  },
+  "banfield": {
+   "id": "235",
+   "espn": "Banfield"
+  },
+  "barracas-central": {
+   "id": "10060",
+   "espn": "Barracas Central"
+  },
+  "belgrano-cordoba": {
+   "id": "4",
+   "espn": "Belgrano (Córdoba)"
+  },
+  "boca-juniors": {
+   "id": "5",
+   "espn": "Boca Juniors"
+  },
+  "central-cordoba-santiago-del-estero": {
+   "id": "11989",
+   "espn": "Central Córdoba (Santiago del Estero)"
+  },
+  "defensa-y-justicia": {
+   "id": "8950",
+   "espn": "Defensa y Justicia"
+  },
+  "deportivo-riestra": {
+   "id": "17702",
+   "espn": "Deportivo Riestra"
+  },
+  "estudiantes-de-la-plata": {
+   "id": "8",
+   "espn": "Estudiantes de La Plata"
+  },
+  "estudiantes-de-rio-cuarto": {
+   "id": "19685",
+   "espn": "Estudiantes de Río Cuarto"
+  },
+  "gimnasia-la-plata": {
+   "id": "9",
+   "espn": "Gimnasia La Plata"
+  },
+  "gimnasia-mendoza": {
+   "id": "11972",
+   "espn": "Gimnasia (Mendoza)"
+  },
+  "huracan": {
+   "id": "10",
+   "espn": "Huracán"
+  },
+  "independiente": {
+   "id": "11",
+   "espn": "Independiente"
+  },
+  "independiente-rivadavia": {
+   "id": "9744",
+   "espn": "Independiente Rivadavia"
+  },
+  "instituto-cordoba": {
+   "id": "2975",
+   "espn": "Instituto (Córdoba)"
+  },
+  "lanus": {
+   "id": "12",
+   "espn": "Lanús"
+  },
+  "newells-old-boys": {
+   "id": "14",
+   "espn": "Newell's Old Boys"
+  },
+  "platense": {
+   "id": "7764",
+   "espn": "Platense"
+  },
+  "racing-club": {
+   "id": "15",
+   "espn": "Racing Club"
+  },
+  "river-plate": {
+   "id": "16",
+   "espn": "River Plate"
+  },
+  "rosario-central": {
+   "id": "17",
+   "espn": "Rosario Central"
+  },
+  "san-lorenzo": {
+   "id": "18",
+   "espn": "San Lorenzo"
+  },
+  "sarmiento-junin": {
+   "id": "10158",
+   "espn": "Sarmiento (Junín)"
+  },
+  "talleres-cordoba": {
+   "id": "19",
+   "espn": "Talleres (Córdoba)"
+  },
+  "tigre": {
+   "id": "7767",
+   "espn": "Tigre"
+  },
+  "union-santa-fe": {
+   "id": "20",
+   "espn": "Unión (Santa Fe)"
+  },
+  "velez-sarsfield": {
+   "id": "21",
+   "espn": "Vélez Sarsfield"
+  }
+ },
+ "meksika-liga-mx": {
+  "america": {
+   "id": "227",
+   "espn": "América"
+  },
+  "atlante": {
+   "id": "226",
+   "espn": "Atlante"
+  },
+  "atlas": {
+   "id": "216",
+   "espn": "Atlas"
+  },
+  "atletico-de-san-luis": {
+   "id": "15720",
+   "espn": "Atlético de San Luis"
+  },
+  "cruz-azul": {
+   "id": "218",
+   "espn": "Cruz Azul"
+  },
+  "fc-juarez": {
+   "id": "17851",
+   "espn": "FC Juárez"
+  },
+  "guadalajara": {
+   "id": "219",
+   "espn": "Guadalajara"
+  },
+  "leon": {
+   "id": "228",
+   "espn": "León"
+  },
+  "monterrey": {
+   "id": "220",
+   "espn": "Monterrey"
+  },
+  "necaxa": {
+   "id": "229",
+   "espn": "Necaxa"
+  },
+  "pachuca": {
+   "id": "234",
+   "espn": "Pachuca"
+  },
+  "puebla": {
+   "id": "231",
+   "espn": "Puebla"
+  },
+  "pumas-unam": {
+   "id": "233",
+   "espn": "Pumas UNAM"
+  },
+  "queretaro": {
+   "id": "222",
+   "espn": "Querétaro"
+  },
+  "tigres-uanl": {
+   "id": "232",
+   "espn": "Tigres UANL"
+  },
+  "tijuana": {
+   "id": "10125",
+   "espn": "Tijuana"
+  },
+  "toluca": {
+   "id": "223",
+   "espn": "Toluca"
+  },
+  "santos-laguna": {
+   "id": "225",
+   "espn": "Santos"
+  }
+ },
+ "kolombiya-primera-a": {
+  "aguilas-doradas": {
+   "id": "9762",
+   "espn": "Águilas Doradas"
+  },
+  "alianza-fc": {
+   "id": "9761",
+   "espn": "Alianza FC"
+  },
+  "america-de-cali": {
+   "id": "8109",
+   "espn": "América de Cali"
+  },
+  "atletico-bucaramanga": {
+   "id": "6137",
+   "espn": "Atlético Bucaramanga"
+  },
+  "atletico-junior": {
+   "id": "4815",
+   "espn": "Atlético Junior"
+  },
+  "atletico-nacional": {
+   "id": "5264",
+   "espn": "Atlético Nacional"
+  },
+  "boyaca-chico-fc": {
+   "id": "5480",
+   "espn": "Boyacá Chicó FC"
+  },
+  "cucuta-deportivo": {
+   "id": "6101",
+   "espn": "Cúcuta Deportivo"
+  },
+  "deportes-tolima": {
+   "id": "5489",
+   "espn": "Deportes Tolima"
+  },
+  "deportivo-cali": {
+   "id": "2672",
+   "espn": "Deportivo Cali"
+  },
+  "deportivo-pasto": {
+   "id": "5485",
+   "espn": "Deportivo Pasto"
+  },
+  "deportivo-pereira": {
+   "id": "5486",
+   "espn": "Deportivo Pereira"
+  },
+  "fortaleza-ceif": {
+   "id": "4928",
+   "espn": "Fortaleza CEIF"
+  },
+  "independiente-medellin": {
+   "id": "2690",
+   "espn": "Independiente Medellín"
+  },
+  "independiente-santa-fe": {
+   "id": "5488",
+   "espn": "Independiente Santa Fe"
+  },
+  "internacional-de-bogota": {
+   "id": "7445",
+   "espn": "Internacional de Bogotá"
+  },
+  "jaguares-de-cordoba": {
+   "id": "10309",
+   "espn": "Jaguares de Córdoba"
+  },
+  "llaneros-fc": {
+   "id": "7915",
+   "espn": "Llaneros FC"
+  },
+  "millonarios": {
+   "id": "5484",
+   "espn": "Millonarios"
+  },
+  "once-caldas": {
+   "id": "2919",
+   "espn": "Once Caldas"
+  }
+ },
+ "sili-primera": {
+  "audax-italiano": {
+   "id": "4138",
+   "espn": "Audax Italiano"
+  },
+  "cobresal": {
+   "id": "4133",
+   "espn": "Cobresal"
+  },
+  "colo-colo": {
+   "id": "2688",
+   "espn": "Colo Colo"
+  },
+  "coquimbo-unido": {
+   "id": "8186",
+   "espn": "Coquimbo Unido"
+  },
+  "deportes-concepcion": {
+   "id": "8110",
+   "espn": "Deportes Concepcion"
+  },
+  "deportes-limache": {
+   "id": "19195",
+   "espn": "Deportes Limache"
+  },
+  "everton-cd": {
+   "id": "4129",
+   "espn": "Everton CD"
+  },
+  "huachipato": {
+   "id": "4134",
+   "espn": "Huachipato"
+  },
+  "la-serena": {
+   "id": "4137",
+   "espn": "La Serena"
+  },
+  "nublense": {
+   "id": "7427",
+   "espn": "Ñublense"
+  },
+  "ohiggins": {
+   "id": "6072",
+   "espn": "O'Higgins"
+  },
+  "palestino": {
+   "id": "4422",
+   "espn": "Palestino"
+  },
+  "union-la-calera": {
+   "id": "10144",
+   "espn": "Unión La Calera"
+  },
+  "universidad-catolica": {
+   "id": "885",
+   "espn": "Universidad Católica"
+  },
+  "universidad-de-chile": {
+   "id": "4139",
+   "espn": "Universidad de Chile"
+  },
+  "universidad-de-concepcion": {
+   "id": "5362",
+   "espn": "Universidad de Concepción"
+  }
+ },
+ "suudi-pro-lig": {
+  "abha": {
+   "id": "21833",
+   "espn": "Abha"
+  },
+  "al-ahli": {
+   "id": "8346",
+   "espn": "Al Ahli"
+  },
+  "al-diriyah": {
+   "id": "131746",
+   "espn": "Al Diriyah"
+  },
+  "al-ettifaq": {
+   "id": "8363",
+   "espn": "Al Ettifaq"
+  },
+  "al-faisaly": {
+   "id": "21446",
+   "espn": "Al Faisaly"
+  },
+  "al-fateh": {
+   "id": "13033",
+   "espn": "Al Fateh"
+  },
+  "al-fayha": {
+   "id": "21827",
+   "espn": "Al Fayha"
+  },
+  "al-hazem": {
+   "id": "21964",
+   "espn": "Al Hazem"
+  },
+  "al-hilal": {
+   "id": "929",
+   "espn": "Al Hilal"
+  },
+  "al-ittihad": {
+   "id": "2276",
+   "espn": "Al Ittihad"
+  },
+  "al-khaleej": {
+   "id": "21829",
+   "espn": "Al Khaleej"
+  },
+  "al-kholood": {
+   "id": "22028",
+   "espn": "Al Kholood"
+  },
+  "al-nassr": {
+   "id": "817",
+   "espn": "Al Nassr"
+  },
+  "al-qadsiah": {
+   "id": "22022",
+   "espn": "Al Qadsiah"
+  },
+  "al-riyadh": {
+   "id": "21965",
+   "espn": "Al Riyadh"
+  },
+  "al-shabab": {
+   "id": "793",
+   "espn": "Al Shabab"
+  },
+  "al-taawoun": {
+   "id": "18459",
+   "espn": "Al Taawoun"
+  },
+  "neom-sc": {
+   "id": "130899",
+   "espn": "Neom SC"
+  }
+ },
+ "j1-lig": {
+  "avispa-fukuoka": {
+   "id": "7107",
+   "espn": "Avispa Fukuoka"
+  },
+  "cerezo-osaka": {
+   "id": "7109",
+   "espn": "Cerezo Osaka"
+  },
+  "fagiano-okayama": {
+   "id": "22522",
+   "espn": "Fagiano Okayama"
+  },
+  "fc-tokyo": {
+   "id": "3384",
+   "espn": "FC Tokyo"
+  },
+  "gamba-osaka": {
+   "id": "7102",
+   "espn": "Gamba Osaka"
+  },
+  "jef-united-ichihara-chiba": {
+   "id": "7111",
+   "espn": "JEF United Ichihara-Chiba"
+  },
+  "kashima-antlers": {
+   "id": "7115",
+   "espn": "Kashima Antlers"
+  },
+  "kashiwa-reysol": {
+   "id": "7476",
+   "espn": "Kashiwa Reysol"
+  },
+  "kawasaki-frontale": {
+   "id": "7112",
+   "espn": "Kawasaki Frontale"
+  },
+  "kyoto-sanga": {
+   "id": "21361",
+   "espn": "Kyoto Sanga"
+  },
+  "machida-zelvia": {
+   "id": "22167",
+   "espn": "Machida Zelvia"
+  },
+  "mito-hollyhock": {
+   "id": "131701",
+   "espn": "Mito Hollyhock"
+  },
+  "nagoya-grampus": {
+   "id": "7108",
+   "espn": "Nagoya Grampus"
+  },
+  "sanfrecce-hiroshima": {
+   "id": "7114",
+   "espn": "Sanfrecce Hiroshima"
+  },
+  "shimizu-s-pulse": {
+   "id": "7104",
+   "espn": "Shimizu S-Pulse"
+  },
+  "tokyo-verdy": {
+   "id": "3393",
+   "espn": "Tokyo Verdy 1969"
+  },
+  "urawa-red-diamonds": {
+   "id": "3385",
+   "espn": "Urawa Red Diamonds"
+  },
+  "v-varen-nagasaki": {
+   "id": "19001",
+   "espn": "V-Varen Nagasaki"
+  },
+  "vissel-kobe": {
+   "id": "7477",
+   "espn": "Vissel Kobe"
+  },
+  "yokohama-f-marinos": {
+   "id": "7116",
+   "espn": "Yokohama F. Marinos"
+  }
+ },
+ "cin-super-lig": {
+  "beijing-guoan": {
+   "id": "2052",
+   "espn": "Beijing Guoan"
+  },
+  "chengdu-rongcheng": {
+   "id": "21355",
+   "espn": "Chengdu Rongcheng"
+  },
+  "chongqing-tonglianglong": {
+   "id": "131704",
+   "espn": "Chongqing Tonglianglong"
+  },
+  "dalian-yingbo": {
+   "id": "22537",
+   "espn": "Dalian Yingbo"
+  },
+  "henan": {
+   "id": "8240",
+   "espn": "Henan"
+  },
+  "liaoning-tieren": {
+   "id": "131705",
+   "espn": "Liaoning Tieren"
+  },
+  "qingdao-hainiu": {
+   "id": "21910",
+   "espn": "Qingdao Hainiu"
+  },
+  "qingdao-west-coast": {
+   "id": "22198",
+   "espn": "Qingdao West Coast"
+  },
+  "shandong-taishan": {
+   "id": "7521",
+   "espn": "Shandong Taishan"
+  },
+  "shanghai-port-fc": {
+   "id": "15515",
+   "espn": "Shanghai Port FC"
+  },
+  "shanghai-shenhua-fc": {
+   "id": "977",
+   "espn": "Shanghai Shenhua FC"
+  },
+  "shenzhen-xinpengcheng": {
+   "id": "22199",
+   "espn": "Shenzhen Xinpengcheng"
+  },
+  "tianjin-jinmen-tiger": {
+   "id": "8239",
+   "espn": "Tianjin Jinmen Tiger"
+  },
+  "wuhan-three-towns": {
+   "id": "21506",
+   "espn": "Wuhan Three Towns"
+  },
+  "yunnan-yukun": {
+   "id": "22536",
+   "espn": "Yunnan Yukun"
+  },
+  "zhejiang-professional-fc": {
+   "id": "18203",
+   "espn": "Zhejiang Professional FC"
+  }
+ },
+ "a-league": {
+  "adelaide-united-fc": {
+   "id": "5321",
+   "espn": "Adelaide United FC"
+  },
+  "auckland-fc": {
+   "id": "22344",
+   "espn": "Auckland FC"
+  },
+  "brisbane-roar-fc": {
+   "id": "5326",
+   "espn": "Brisbane Roar FC"
+  },
+  "central-coast-mariners-fc": {
+   "id": "5325",
+   "espn": "Central Coast Mariners FC"
+  },
+  "macarthur-fc": {
+   "id": "19340",
+   "espn": "Macarthur FC"
+  },
+  "melbourne-city-fc": {
+   "id": "11143",
+   "espn": "Melbourne City FC"
+  },
+  "melbourne-victory": {
+   "id": "5328",
+   "espn": "Melbourne Victory"
+  },
+  "newcastle-jets": {
+   "id": "5323",
+   "espn": "Newcastle Jets"
+  },
+  "perth-glory-fc": {
+   "id": "5322",
+   "espn": "Perth Glory FC"
+  },
+  "sydney-fc": {
+   "id": "5327",
+   "espn": "Sydney FC"
+  },
+  "wellington-phoenix": {
+   "id": "8352",
+   "espn": "Wellington Phoenix"
+  },
+  "western-sydney-wanderers-fc": {
+   "id": "13696",
+   "espn": "Western Sydney Wanderers FC"
+  }
+ },
+ "hindistan-super-lig": {
+  "bengaluru-fc": {
+   "id": "18851",
+   "espn": "Bengaluru FC"
+  },
+  "chennaiyin-fc": {
+   "id": "18000",
+   "espn": "Chennaiyin FC"
+  },
+  "churchill-brothers": {
+   "id": "8896",
+   "espn": "Churchill Brothers"
+  },
+  "east-bengal-fc": {
+   "id": "8897",
+   "espn": "East Bengal FC"
+  },
+  "fc-goa": {
+   "id": "18003",
+   "espn": "FC GOA"
+  },
+  "inter-kashi": {
+   "id": "22069",
+   "espn": "Inter Kashi"
+  },
+  "kerala-blasters-fc": {
+   "id": "17997",
+   "espn": "Kerala Blasters FC"
+  },
+  "mohun-bagan-super-giant": {
+   "id": "20774",
+   "espn": "Mohun Bagan Super Giant"
+  },
+  "mumbai-city-fc": {
+   "id": "18002",
+   "espn": "Mumbai City FC"
+  },
+  "northeast-united-fc": {
+   "id": "18004",
+   "espn": "NorthEast United FC"
+  },
+  "odisha-fc": {
+   "id": "17998",
+   "espn": "Odisha FC"
+  },
+  "punjab-fc": {
+   "id": "18894",
+   "espn": "Punjab FC"
+  },
+  "sporting-club-delhi": {
+   "id": "131703",
+   "espn": "Sporting Club Delhi"
+  }
+ },
+ "guney-afrika-premiership": {
+  "amazulu": {
+   "id": "7079",
+   "espn": "AmaZulu"
+  },
+  "chippa-united": {
+   "id": "11913",
+   "espn": "Chippa United"
+  },
+  "durban-city": {
+   "id": "22348",
+   "espn": "Durban City"
+  },
+  "golden-arrows": {
+   "id": "7077",
+   "espn": "Golden Arrows"
+  },
+  "kaizer-chiefs": {
+   "id": "7081",
+   "espn": "Kaizer Chiefs"
+  },
+  "kruger-united": {
+   "id": "22350",
+   "espn": "Kruger United"
+  },
+  "mamelodi-sundowns": {
+   "id": "7084",
+   "espn": "Mamelodi Sundowns"
+  },
+  "marumo-gallants": {
+   "id": "13317",
+   "espn": "Marumo Gallants"
+  },
+  "milford-fc": {
+   "id": "21990",
+   "espn": "Milford FC"
+  },
+  "orlando-pirates": {
+   "id": "7085",
+   "espn": "Orlando Pirates"
+  },
+  "polokwane-city-fc": {
+   "id": "7099",
+   "espn": "Polokwane City FC"
+  },
+  "richards-bay-fc": {
+   "id": "18825",
+   "espn": "Richards Bay FC"
+  },
+  "sekhukhune-united-fc": {
+   "id": "20814",
+   "espn": "Sekhukhune United FC"
+  },
+  "siwelele": {
+   "id": "131361",
+   "espn": "Siwelele"
+  },
+  "stellenbosch": {
+   "id": "18615",
+   "espn": "Stellenbosch"
+  },
+  "ts-galaxy-fc": {
+   "id": "19298",
+   "espn": "TS Galaxy FC"
+  }
  }
 }

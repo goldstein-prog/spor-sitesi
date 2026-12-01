@@ -1,0 +1,34 @@
+Jean|1|G|31|Brazil|31|0|0|0
+Juan Pablo Montoya|12|G|28|Colombia|5|1|0|0
+Alejandro Benítez|37|G|19|Colombia|0|0|0|0
+Nicolás Hernández|22|D|28|Colombia|16|0|0|1
+Brayan Correa|16|D|22|Colombia|5|3|0|1
+Dany Rosero|3|D|33|Colombia|20|2|4|0
+Marlon Torres|2|M|24|Colombia|27|4|0|0
+Cristian Tovar|24|D|28|Colombia|26|6|2|0
+Omar Bertel|30|D|30|Colombia|36|5|0|2
+Brayan Córdoba|44|D|27|Colombia|5|3|0|0
+Marcos Mina|14|D|27|Colombia|19|12|1|2
+Mateo Castillo Márquez|13|D|23|Colombia|25|3|2|0
+Duván Starlin Mina Aponzá|32|D|||0|0|0|0
+Rafael Carrascal|15|M|34|Colombia|39|1|1|9
+Yhorman Hurtado|26|M|29|Colombia|6|0|0|0
+Yeison Guzmán|10|M|28|Colombia|39|2|20|7
+Edson Tortolero|77|M|28|Venezuela|11|4|1|0
+Yani Quintero|18|M|24|Colombia|19|9|2|0
+Josen Escobar|5|M|21|Colombia|37|3|2|4
+José Cavadía|6|M|21|Colombia|19|10|0|0
+Juan Aponzá|31|M|18|Colombia|2|2|0|0
+Camilo Amu|29|M|18|Colombia|2|1|0|0
+Johán Balanta|33|M|18|Colombia|0|0|0|0
+Adrián Ramos|20|F|40|Colombia|18|14|3|0
+Jhon Murillo|7|F|31|Venezuela|25|10|3|3
+Jorge Valencia|9|F|30|Ecuador|26|14|4|0
+Jhon Palacios|19|F|21|Colombia|33|14|3|2
+Luis Quiñones|23|F|35|Colombia|19|2|3|7
+Tomás Ángel|21|F|23|Colombia|31|3|7|2
+Yojan Garcés||F|20|Colombia|7|7|0|0
+Jan Lucumí|17|F|22|Colombia|29|14|1|1
+Jhordy Camacho|36|F|20|Colombia|2|2|0|0
+Frand Carabalí|34|F||||||
+Samuel Alejandro Granja Borrero|35|F|||0|0|0|0

@@ -2184,5 +2184,1065 @@
   "#cf010e",
   "#0093ec",
   "duz"
+ ],
+ "atlanta-united-fc": [
+  "#9d2235",
+  "#aa9767",
+  "duz"
+ ],
+ "austin-fc": [
+  "#00b140",
+  "#000000",
+  "duz"
+ ],
+ "cf-montreal": [
+  "#003da6",
+  "#c1c5c8",
+  "duz"
+ ],
+ "charlotte-fc": [
+  "#0085ca",
+  "#000000",
+  "duz"
+ ],
+ "chicago-fire-fc": [
+  "#7ccdef",
+  "#ff0000",
+  "duz"
+ ],
+ "colorado-rapids": [
+  "#8a2432",
+  "#8ab7e9",
+  "duz"
+ ],
+ "columbus-crew": [
+  "#000000",
+  "#fedd00",
+  "duz"
+ ],
+ "dc-united": [
+  "#000000",
+  "#d61018",
+  "duz"
+ ],
+ "fc-cincinnati": [
+  "#003087",
+  "#fe5000",
+  "duz"
+ ],
+ "fc-dallas": [
+  "#c6093b",
+  "#001f5b",
+  "duz"
+ ],
+ "houston-dynamo-fc": [
+  "#ff6b00",
+  "#101820",
+  "duz"
+ ],
+ "inter-miami-cf": [
+  "#231f20",
+  "#f7b5cd",
+  "duz"
+ ],
+ "la-galaxy": [
+  "#00235d",
+  "#ffffff",
+  "duz"
+ ],
+ "lafc": [
+  "#000000",
+  "#c7a36f",
+  "duz"
+ ],
+ "minnesota-united-fc": [
+  "#000000",
+  "#9bcde4",
+  "duz"
+ ],
+ "nashville-sc": [
+  "#ece83a",
+  "#1f1646",
+  "duz"
+ ],
+ "new-england-revolution": [
+  "#022166",
+  "#ce0e2d",
+  "duz"
+ ],
+ "new-york-city-fc": [
+  "#9fd2ff",
+  "#000229",
+  "duz"
+ ],
+ "orlando-city-sc": [
+  "#60269e",
+  "#f0d283",
+  "duz"
+ ],
+ "philadelphia-union": [
+  "#051f31",
+  "#e0d0a6",
+  "duz"
+ ],
+ "portland-timbers": [
+  "#2c5234",
+  "#c99700",
+  "duz"
+ ],
+ "real-salt-lake": [
+  "#a32035",
+  "#daa900",
+  "duz"
+ ],
+ "red-bull-new-york": [
+  "#ba0c2f",
+  "#ffc72c",
+  "duz"
+ ],
+ "san-diego-fc": [
+  "#697a7c",
+  "#f89e1a",
+  "duz"
+ ],
+ "san-jose-earthquakes": [
+  "#003da6",
+  "#ffffff",
+  "duz"
+ ],
+ "seattle-sounders-fc": [
+  "#2dc84d",
+  "#0033a0",
+  "duz"
+ ],
+ "sporting-kansas-city": [
+  "#a7c6ed",
+  "#0a2240",
+  "duz"
+ ],
+ "st-louis-city-sc": [
+  "#ec1458",
+  "#001544",
+  "duz"
+ ],
+ "tbd-away": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "tbd-home": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "toronto-fc": [
+  "#aa182c",
+  "#a2a9ad",
+  "duz"
+ ],
+ "vancouver-whitecaps": [
+  "#ffffff",
+  "#12284c",
+  "duz"
+ ],
+ "athletico-pr": [
+  "#d80518",
+  "#c60000",
+  "duz"
+ ],
+ "atletico-mg": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "bahia": [
+  "#c60000",
+  "#0093ec",
+  "duz"
+ ],
+ "botafogo": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "chapecoense": [
+  "#417505",
+  "#fafafc",
+  "duz"
+ ],
+ "corinthians": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "coritiba": [
+  "#417505",
+  "#fafafc",
+  "duz"
+ ],
+ "cruzeiro": [
+  "#0093ec",
+  "#fafafc",
+  "duz"
+ ],
+ "flamengo": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "fluminense": [
+  "#7e0202",
+  "#417505",
+  "duz"
+ ],
+ "gremio": [
+  "#0093ec",
+  "#000000",
+  "duz"
+ ],
+ "internacional": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "mirassol": [
+  "#fedc00",
+  "#417505",
+  "duz"
+ ],
+ "palmeiras": [
+  "#417505",
+  "#fafafc",
+  "duz"
+ ],
+ "red-bull-bragantino": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "remo": [
+  "#265891",
+  "#fafafa",
+  "duz"
+ ],
+ "santos": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "sao-paulo": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "vasco-da-gama": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "vitoria": [
+  "#c6101c",
+  "#c60000",
+  "duz"
+ ],
+ "aldosivi": [
+  "#288a00",
+  "#ffff00",
+  "duz"
+ ],
+ "argentinos-juniors": [
+  "#c60000",
+  "#0060f0",
+  "duz"
+ ],
+ "atletico-tucuman": [
+  "#0093ec",
+  "#c60000",
+  "duz"
+ ],
+ "banfield": [
+  "#288a00",
+  "#1a1a1a",
+  "duz"
+ ],
+ "belgrano-cordoba": [
+  "#0060f0",
+  "#1a1a1a",
+  "duz"
+ ],
+ "boca-juniors": [
+  "#fcb000",
+  "#0060f0",
+  "duz"
+ ],
+ "central-cordoba-santiago-del-estero": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "defensa-y-justicia": [
+  "#ffff00",
+  "#288a00",
+  "duz"
+ ],
+ "deportivo-riestra": [
+  "#212121",
+  "#c60000",
+  "duz"
+ ],
+ "estudiantes-de-la-plata": [
+  "#c60000",
+  "#288a00",
+  "duz"
+ ],
+ "estudiantes-de-rio-cuarto": [
+  "#008bd0",
+  "#000000",
+  "duz"
+ ],
+ "gimnasia-mendoza": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "gimnasia-la-plata": [
+  "#288a00",
+  "#0060f0",
+  "duz"
+ ],
+ "huracan": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "independiente": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "independiente-rivadavia": [
+  "#000061",
+  "#000000",
+  "duz"
+ ],
+ "instituto-cordoba": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "lanus": [
+  "#9f0000",
+  "#1a1a1a",
+  "duz"
+ ],
+ "newells-old-boys": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "racing-club": [
+  "#409fff",
+  "#000000",
+  "duz"
+ ],
+ "river-plate": [
+  "#c60000",
+  "#792dcd",
+  "duz"
+ ],
+ "rosario-central": [
+  "#ffff00",
+  "#792dcd",
+  "duz"
+ ],
+ "san-lorenzo": [
+  "#0060f0",
+  "#c60000",
+  "duz"
+ ],
+ "sarmiento-junin": [
+  "#288a00",
+  "#000000",
+  "duz"
+ ],
+ "tigre": [
+  "#c60000",
+  "#792dcd",
+  "duz"
+ ],
+ "union-santa-fe": [
+  "#c60000",
+  "#000000",
+  "duz"
+ ],
+ "velez-sarsfield": [
+  "#0070b0",
+  "#c60000",
+  "duz"
+ ],
+ "america": [
+  "#ffff91",
+  "#001c58",
+  "duz"
+ ],
+ "atlas": [
+  "#ef0107",
+  "#e1e1e1",
+  "duz"
+ ],
+ "atletico-de-san-luis": [
+  "#ef0107",
+  "#dfa829",
+  "duz"
+ ],
+ "cruz-azul": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-juarez": [
+  "#89f442",
+  "#ffffff",
+  "duz"
+ ],
+ "guadalajara": [
+  "#ef0107",
+  "#104e8a",
+  "duz"
+ ],
+ "leon": [
+  "#008000",
+  "#fff61b",
+  "duz"
+ ],
+ "monterrey": [
+  "#001c58",
+  "#ffffff",
+  "duz"
+ ],
+ "necaxa": [
+  "#ef0107",
+  "#000000",
+  "duz"
+ ],
+ "pachuca": [
+  "#001c58",
+  "#02b0d0",
+  "duz"
+ ],
+ "puebla": [
+  "#ffffff",
+  "#0032a8",
+  "duz"
+ ],
+ "pumas-unam": [
+  "#ffffff",
+  "#060040",
+  "duz"
+ ],
+ "queretaro": [
+  "#212121",
+  "#02b0d0",
+  "duz"
+ ],
+ "tigres-uanl": [
+  "#ffd011",
+  "#0000ff",
+  "duz"
+ ],
+ "tijuana": [
+  "#ef0107",
+  "#e1e1e1",
+  "duz"
+ ],
+ "toluca": [
+  "#ef0107",
+  "#ffffff",
+  "duz"
+ ],
+ "alianza-fc": [
+  "#000000",
+  "#ffff00",
+  "duz"
+ ],
+ "america-de-cali": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "atletico-bucaramanga": [
+  "#212121",
+  "#000000",
+  "duz"
+ ],
+ "atletico-junior": [
+  "#c60000",
+  "#000055",
+  "duz"
+ ],
+ "atletico-nacional": [
+  "#06933c",
+  "#000000",
+  "duz"
+ ],
+ "boyaca-chico-fc": [
+  "#0202db",
+  "#000000",
+  "duz"
+ ],
+ "cucuta-deportivo": [
+  "#320101",
+  "#ff0000",
+  "duz"
+ ],
+ "deportes-tolima": [
+  "#5b0528",
+  "#000000",
+  "duz"
+ ],
+ "deportivo-cali": [
+  "#046d04",
+  "#000000",
+  "duz"
+ ],
+ "deportivo-pasto": [
+  "#fc0100",
+  "#000000",
+  "duz"
+ ],
+ "deportivo-pereira": [
+  "#ffff00",
+  "#ff0000",
+  "duz"
+ ],
+ "fortaleza-ceif": [
+  "#dc0000",
+  "#265891",
+  "duz"
+ ],
+ "independiente-medellin": [
+  "#d70000",
+  "#000000",
+  "duz"
+ ],
+ "independiente-santa-fe": [
+  "#e33439",
+  "#fafafc",
+  "duz"
+ ],
+ "internacional-de-bogota": [
+  "#c5a065",
+  "#000000",
+  "duz"
+ ],
+ "jaguares-de-cordoba": [
+  "#329bd4",
+  "#c60000",
+  "duz"
+ ],
+ "millonarios": [
+  "#0202db",
+  "#000000",
+  "duz"
+ ],
+ "once-caldas": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "aguilas-doradas": [
+  "#ffff00",
+  "#000000",
+  "duz"
+ ],
+ "audax-italiano": [
+  "#046904",
+  "#000000",
+  "duz"
+ ],
+ "colo-colo": [
+  "#050505",
+  "#000000",
+  "duz"
+ ],
+ "coquimbo-unido": [
+  "#000000",
+  "#fbe805",
+  "duz"
+ ],
+ "deportes-concepcion": [
+  "#800080",
+  "#ffffff",
+  "duz"
+ ],
+ "deportes-limache": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "everton-cd": [
+  "#212121",
+  "#000000",
+  "duz"
+ ],
+ "huachipato": [
+  "#023396",
+  "#000000",
+  "duz"
+ ],
+ "ohiggins": [
+  "#517ab7",
+  "#000000",
+  "duz"
+ ],
+ "palestino": [
+  "#2a1b07",
+  "#000000",
+  "duz"
+ ],
+ "universidad-catolica": [
+  "#0a4f8d",
+  "#000000",
+  "duz"
+ ],
+ "universidad-de-chile": [
+  "#0232cc",
+  "#000000",
+  "duz"
+ ],
+ "universidad-de-concepcion": [
+  "#0c4da2",
+  "#fbe805",
+  "duz"
+ ],
+ "union-la-calera": [
+  "#fd0000",
+  "#000000",
+  "duz"
+ ],
+ "abha": [
+  "#aed6f1",
+  "#0d47a1",
+  "duz"
+ ],
+ "al-ahli": [
+  "#078543",
+  "#193b67",
+  "duz"
+ ],
+ "al-ettifaq": [
+  "#00b32c",
+  "#e40010",
+  "duz"
+ ],
+ "al-faisaly": [
+  "#70111c",
+  "#ffffff",
+  "duz"
+ ],
+ "al-fateh": [
+  "#26ba09",
+  "#0999ba",
+  "duz"
+ ],
+ "al-fayha": [
+  "#fa8228",
+  "#0000ff",
+  "duz"
+ ],
+ "al-hazem": [
+  "#ffd700",
+  "#cccccc",
+  "duz"
+ ],
+ "al-hilal": [
+  "#1c31ce",
+  "#e3e4ed",
+  "duz"
+ ],
+ "al-ittihad": [
+  "#ffff00",
+  "#000000",
+  "duz"
+ ],
+ "al-khaleej": [
+  "#196f3d",
+  "#ffee58",
+  "duz"
+ ],
+ "al-kholood": [
+  "#008000",
+  "#c60000",
+  "duz"
+ ],
+ "al-nassr": [
+  "#f7f316",
+  "#1c31ce",
+  "duz"
+ ],
+ "al-qadsiah": [
+  "#ffd700",
+  "#c60000",
+  "duz"
+ ],
+ "al-riyadh": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "al-shabab": [
+  "#ffac1c",
+  "#ffffff",
+  "duz"
+ ],
+ "al-taawoun": [
+  "#eef209",
+  "#000000",
+  "duz"
+ ],
+ "neom-sc": [
+  "#259eee",
+  "#ff9300",
+  "duz"
+ ],
+ "cerezo-osaka": [
+  "#ffc0cb",
+  "#ffffff",
+  "duz"
+ ],
+ "fagiano-okayama": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "gamba-osaka": [
+  "#0105bc",
+  "#ffffff",
+  "duz"
+ ],
+ "jef-united-ichihara-chiba": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "kashima-antlers": [
+  "#ef0107",
+  "#060040",
+  "duz"
+ ],
+ "kawasaki-frontale": [
+  "#b0d5fc",
+  "#a8a003",
+  "duz"
+ ],
+ "kyoto-sanga": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "machida-zelvia": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "mito-hollyhock": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "nagoya-grampus": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "sanfrecce-hiroshima": [
+  "#69519f",
+  "#f9bed4",
+  "duz"
+ ],
+ "shimizu-s-pulse": [
+  "#ed561d",
+  "#eebe21",
+  "duz"
+ ],
+ "urawa-red-diamonds": [
+  "#e5370b",
+  "#000000",
+  "duz"
+ ],
+ "v-varen-nagasaki": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "beijing-guoan": [
+  "#02a300",
+  "#fff212",
+  "duz"
+ ],
+ "chengdu-rongcheng": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "chongqing-tonglianglong": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "dalian-yingbo": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "liaoning-tieren": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "qingdao-hainiu": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "qingdao-west-coast": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "shanghai-port-fc": [
+  "#c60000",
+  "#fcfcfc",
+  "duz"
+ ],
+ "shenzhen-xinpengcheng": [
+  "#000000",
+  "#fafafc",
+  "duz"
+ ],
+ "wuhan-three-towns": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "yunnan-yukun": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "zhejiang-professional-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "adelaide-united-fc": [
+  "#ea413c",
+  "#ffffff",
+  "duz"
+ ],
+ "auckland-fc": [
+  "#000000",
+  "#0900ff",
+  "duz"
+ ],
+ "brisbane-roar-fc": [
+  "#f5a12d",
+  "#d3d3d3",
+  "duz"
+ ],
+ "central-coast-mariners-fc": [
+  "#f5fe05",
+  "#104c94",
+  "duz"
+ ],
+ "macarthur-fc": [
+  "#dbc242",
+  "#000000",
+  "duz"
+ ],
+ "melbourne-city-fc": [
+  "#87cefa",
+  "#fafafc",
+  "duz"
+ ],
+ "melbourne-victory": [
+  "#104c94",
+  "#d3d3d3",
+  "duz"
+ ],
+ "newcastle-jets": [
+  "#0000dd",
+  "#ffffff",
+  "duz"
+ ],
+ "perth-glory-fc": [
+  "#562d84",
+  "#ffffff",
+  "duz"
+ ],
+ "sydney-fc": [
+  "#87cefa",
+  "#fafafc",
+  "duz"
+ ],
+ "wellington-phoenix": [
+  "#f5fe05",
+  "#000000",
+  "duz"
+ ],
+ "western-sydney-wanderers-fc": [
+  "#c60000",
+  "#c9b177",
+  "duz"
+ ],
+ "bengaluru-fc": [
+  "#0000fd",
+  "#c60000",
+  "duz"
+ ],
+ "chennaiyin-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "churchill-brothers": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "east-bengal-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-goa": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "inter-kashi": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "kerala-blasters-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "mohun-bagan-super-giant": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "mumbai-city-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "northeast-united-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "odisha-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "punjab-fc": [
+  "#8f171a",
+  "#ffc80b",
+  "duz"
+ ],
+ "sporting-club-delhi": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "amazulu": [
+  "#228b22",
+  "#000000",
+  "duz"
+ ],
+ "chippa-united": [
+  "#7999d1",
+  "#4d8bd4",
+  "duz"
+ ],
+ "durban-city": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "golden-arrows": [
+  "#008000",
+  "#ffd700",
+  "duz"
+ ],
+ "kaizer-chiefs": [
+  "#ffcc00",
+  "#300089",
+  "duz"
+ ],
+ "kruger-united": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "mamelodi-sundowns": [
+  "#ffd700",
+  "#228b22",
+  "duz"
+ ],
+ "marumo-gallants": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "milford-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "orlando-pirates": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "polokwane-city-fc": [
+  "#ff7f00",
+  "#00ffff",
+  "duz"
+ ],
+ "richards-bay-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "sekhukhune-united-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "siwelele": [
+  "#057932",
+  "#ffffff",
+  "duz"
+ ],
+ "stellenbosch": [
+  "#a11b1b",
+  "#fee515",
+  "duz"
+ ],
+ "ts-galaxy-fc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "santos-laguna": [
+  "#00843d",
+  "#ffffff",
+  "duz"
  ]
 }

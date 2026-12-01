@@ -1,0 +1,58 @@
+Léo Jardim|1|G|31|Brazil|37|0|0|0
+Daniel Fuzato|13|G|29|Brazil|0|0|0|0
+Phillipe Gabriel|40|G|20|Brazil||||
+Pablo|37|G|23|Brazil|0|0|0|0
+Marcão|79|G|20|Brazil||||
+José Luis Rodríguez|2|D|29|Uruguay|28|11|3|5
+Paulo Henrique|96|D|30|Brazil|24|4|0|2
+Carlos Cuesta|46|D|27|Colombia|16|0|0|1
+Gabriel Pereira|55|D|26|Brazil|5|0|1|0
+Lucas Piton|6|D|26|Italy|24|9|0|1
+Riquelme||D|24|Brazil||||
+Lucas Freitas|43|D|25|Brazil|6|3|1|0
+Alan Saldivia|4|D|24|Uruguay|18|1|0|1
+Cuiabano|66|D|23|Brazil|27|5|1|4
+Robert|30|D|23|Brazil|34|0|1|0
+Paulinho|29|D|22|Brazil|0|0|0|0
+Alison|54|D|19|Brazil||||
+Walace|64|D|21|Brazil|0|0|0|0
+Melim|81|D|18|Brazil||||
+Riquelme Avellar|82|D|20|Brazil|2|2|0|0
+Breno Vereza|87|D|19|Brazil||||
+Bruno André|80|D|19|Brazil|0|0|0|0
+Jotavve Fonseca|60|D|21|Brazil|2|1|0|0
+Wanyson Nogueira|63|D|20|Brazil||||
+Breno Sales|91|D|17|Brazil||||
+Jair|8|M|32|Brazil|12|7|0|0
+Tchê Tchê|3|M|34|Brazil|23|5|2|0
+Thiago Mendes|23|M|34|Brazil|33|1|6|1
+Santiago Sosa|5|M|27|Argentina|14|2|0|0
+Nuno Moreira|17|M|27|Portugal|23|11|1|1
+Alan Lescano|22|M|25|Argentina|12|1|4|0
+Matheus Carvalho|85|M|24|Brazil|0|0|0|0
+Cauan Barros|88|M|22|Brazil|19|4|3|0
+Euder|70|M|21|Brazil||||
+Lukas Zuccarello|86|M|19|Brazil|1|1|0|0
+Guilherme Estrella||M|21|Brazil|0|0|0|0
+Ramon Rique|83|M|19|Brazil|12|11|1|2
+Gustavo Guimarães|50|M|20|Brazil||||
+Lucca Guima|62|M|20|Brazil||||
+Léo Félix|65|M|18|Brazil||||
+Samuel de Jesus|67|M|20|Brazil||||
+David|7|F|31|Brazil|26|13|4|2
+Claudio Spinelli|77|F|29|Argentina|18|11|1|0
+Brenner|20|F|26|Brazil|23|14|1|2
+Facundo Colidio|9|F|26|Argentina|15|2|4|3
+Marino Hinestroza|18|F|24|Colombia|21|17|2|0
+Bruno Duarte|19|F|30|Brazil|12|3|5|2
+Adson|28|F|26|Brazil|17|8|0|0
+Loide|45|F|26|Angola|2|2|0|2
+Andrés Gómez|11|F|24|Colombia|33|2|5|4
+Johan Rojas|10|F|24|Colombia|18|8|0|1
+Bruno Lopes|72|F|19|Brazil|1|1|0|0
+Andrey Fernandes|74|F|18|Brazil|1|1|0|0
+Anderson Felix|84|F|19|Brazil||||
+Diego Minete|90|F|17|Brazil||||
+Alex Bruno|61|F|18|Brazil||||
+João Vitor||F|18|Brazil|3|3|0|0
+Luiz Lócio|55|F|20|Brazil||||

@@ -1,0 +1,40 @@
+Andrés Mosquera|1|G|35|Colombia|33|0|0|0
+Weibmar Asprilla|12|G|27|Colombia|14|2|0|0
+Juan Espitia|31|G|26|Colombia|0|0|0|0
+Carlos Nemocón|33|G|18|Colombia|0|0|0|0
+Emiliano Contreras|30|G||||||
+Emanuel Olivera|18|D|36|Argentina|41|3|4|0
+Christian Mafla|32|D|33|Colombia|30|2|2|2
+Víctor Moreno|3|M|21|Spain|34|2|2|1
+Helibelton Palacios|13|D|33|Colombia|38|2|1|2
+Jeison Angulo|24|D|30|Colombia|15|6|0|1
+Mateo Puerta|4|D|29|Colombia|17|3|0|1
+Yilmar Velázquez|20|D|27|Colombia|13|2|0|0
+Iván Scarpeta|15|D|30|Colombia|22|5|1|0
+Jean Carlos Caicedo|43|D|||0|0|0|0
+Alexis Zapata|10|M|31|Colombia|35|24|2|2
+Daniel Torres|16|M|37|Colombia|40|7|0|3
+Andrés Amaya|49|M|25|Colombia|10|5|2|1
+Ewil Murillo|21|M|26|Colombia|13|6|0|0
+Emerson Rodríguez|25|M|26|Colombia|14|5|3|1
+Marlon Balanta|34|M|18|Colombia|2|0|0|0
+Jhojan Zúñiga|42|M|19|Colombia|0|0|0|0
+Cristhian Portocarrero|39|M|19|Colombia|2|2|0|0
+Andrés Felipe González|44|M||||||
+Thomas Castillo|48|M||||||
+Hugo Rodallega|11|F|41|Colombia|44|10|18|3
+Johan Torres|7|F|23|Colombia|40|11|1|0
+Omar Fernández|8|F|33|Colombia|34|12|5|8
+Jimmy Martínez|38|M|29|Chile|0|0|0|0
+Jáder Obrian|77|F|31|Colombia|28|15|1|1
+Nahuel Bustos|19|F|28|Argentina|38|20|11|5
+Maximiliano Lovera|17|F|27|Argentina|23|15|0|3
+Franco Fagundez|9|M|27|Uruguay|34|13|11|8
+Luis Palacios|14|F|25|Colombia|40|15|3|1
+Kilian Toscano|6|F|22|Colombia|35|16|0|0
+Martín Palacios|40|F|19|Colombia|2|2|0|0
+Yan Vega|41|F|21|Colombia||||
+Jhon Wilis Tenorio Arizala|36|F|||0|0|0|0
+Mike Díaz|47|F||||||
+Juan Diego Rodríguez Obando|46|F||||||
+Jacob Gómez Barreiro|45|F||||||

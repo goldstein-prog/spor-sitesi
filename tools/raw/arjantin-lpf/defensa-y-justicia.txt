@@ -1,0 +1,35 @@
+Lautaro Amade|36|G|26|Argentina|0|0|0|0
+Matias Borgogno|1|G|28|Argentina|1|0|0|0
+Damián Fernández|29|D|25|Argentina|1|0|0|0
+Fernando Román|3|D|25|Paraguay|0|0|0|0
+Héctor Martínez|21|D|27|Spain|1|0|0|0
+Lucas Souto|33|D|28|Argentina|1|0|0|0
+Esteban Lucero|2|D|21|Argentina|2|0|0|0
+Nazareno Roselli|32|D|20|Argentina|0|0|0|0
+Mateo López|13|D|18|Argentina|0|0|0|0
+Demian Domínguez||D|20|Argentina|1|0|0|0
+Valentín Loza|28|D|19|Argentina|14|3|0|2
+Ezequiel Burdin Márquez|6|D|||0|0|0|0
+Julián López|55|M|26|Argentina|0|0|0|0
+Éver Banega|11|M|38|Argentina|10|7|0|0
+David Barbona|19|M|31|Argentina|1|0|0|0
+César Pérez|8|M|24|Chile|1|0|0|0
+Domingo Blanco|27|M|31|Argentina|0|0|0|0
+Máximo Rodríguez|40|M|21|Argentina|3|0|0|0
+Santiago Sosa|15|M|27|Argentina|1|0|0|0
+Aaron Molinas|10|M|26|Argentina|1|1|0|0
+Ayrton Portillo|16|M|26|Argentina|1|1|0|0
+Nicolás Palavecino||M|23|Argentina|0|0|0|0
+Maximiliano Porcel|22|M|20|Argentina|1|1|0|0
+Mateo Aguiar|23|M|19|Argentina|0|0|0|0
+Máximo Jonás Cabrera|44|M|||0|0|0|0
+Thiago Lionel Martínez|45|M|||1|1|0|0
+Leandro Miguel Fernandez|9|F|35|Argentina|1|0|0|0
+Juan Gutiérrez|24|F|24|Uruguay|1|0|0|0
+Agustin Hausch|17|F|23|Argentina|1|1|0|0
+Tomás Pérez|7|M|21|Argentina|0|0|0|0
+Jeremías Lucco|26|F|20|Argentina|1|0|0|0
+Tiziano Perrota|11|F|20|Argentina|1|1|0|0
+Alan Coria|31|F|19|Argentina|4|3|0|0
+Ramiro Gagliardi|41|F|||1|1|0|0
+Emiliano Cantero|43|F|||0|0|0|0

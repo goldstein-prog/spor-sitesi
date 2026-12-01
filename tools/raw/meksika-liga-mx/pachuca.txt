@@ -1,0 +1,33 @@
+Carlos Moreno|25|G|28|Mexico|19|0|1|0
+Jose Eulogio Téllez|31|G|22|Mexico|0|0|0|0
+Juan Román Ramírez Hernández|191|G||||||
+Eduardo Bauermann|4|D|30|Brazil|18|0|2|0
+Francisco Venegas|15|D|28|Mexico|17|0|1|0
+Sergio Barreto|2|D|27|Argentina|18|0|0|2
+Mauricio Isais|6|D|25|Mexico|17|14|0|0
+Pedro Budib|32|D|22|Mexico|4|3|0|0
+Jorge Berlanga|13|D|23|Mexico|10|1|0|1
+Carlos Sánchez|14|D|24|Mexico|9|3|0|2
+Edwin Soto|195|D|19|Mexico|0|0|0|0
+Ulises Natanael Martínez Reynoso|221|D|||1|1|0|0
+Rodolfo Pizarro|7|M|32|Mexico|18|5|0|4
+Kenedy|29|M|30|Brazil|14|6|2|1
+Christian Rivera|16|M|30|Colombia|18|0|0|0
+Andrés Arroyo|28|M|24|Colombia|2|2|0|0
+Alan Bautista|26|M|24|Mexico|18|4|3|0
+Sebastian Santos|12|M|23|Mexico|10|8|0|0
+Sergio Rodríguez|30|M|22|Mexico|7|1|0|0
+Thomas Alexander Contreras Hernández|206|M|||1|1|0|0
+Marco Aarón Fava Carrillo|217|M|||0|0|0|0
+Ángel Eduardo Padilla González|205|M|||0|0|0|0
+Ángel López Bustamante|186|M|||0|0|0|0
+Salomón Rondón|23|F|37|Venezuela|19|0|18|4
+Javier Vallejo|21|F|22|Argentina|19|9|0|3
+Oussama Idrissi|11|F|30|Morocco|18|1|5|5
+Illian Hernandez|19|F|26|Mexico|1|1|0|0
+Adrián Alcaraz|9|F|27|Paraguay|13|13|0|0
+Alexéi Domínguez|8|F|21|Mexico|3|3|0|0
+Gael Álvarez|187|F|20|Mexico|7|7|0|0
+Cristóbal Hernández|211|F|19|Mexico|6|6|0|0
+Jonatan Ramirez||F|19|Mexico||||
+Ian Josué Zavala Osorio|207|F|||3|2|0|0

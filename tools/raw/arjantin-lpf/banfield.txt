@@ -1,0 +1,34 @@
+Diego Rodríguez|50|G|37|Argentina|10|0|0|0
+Joaquín Molina|31|G|22|Argentina||||
+Gino Santilli|25|G|25|Argentina|2|0|0|0
+Nehuén Paz||D|33|Argentina|1|1|0|0
+Juan Alfaro|4|M|27|Argentina|8|1|0|0
+Lautaro Cano|19|D|24|Argentina|3|0|0|0
+Nicolás Meriano|6|D|26|Argentina|16|0|0|0
+Renzo Malanca|37|D|23|Argentina|3|1|0|1
+Luis Abraham|27|D|28|Syria|15|1|0|0
+Santiago Daniele|34|D|21|Argentina|12|0|1|0
+Brandon Oviedo|13|D|21|Argentina|11|1|0|0
+Marcos López|12|D|20|Argentina|1|0|0|0
+Mateo Mendizabal|26|D|17|Argentina|0|0|0|0
+Jhon Arteaga|70|M|27|Colombia|0|0|0|0
+Favio Álvarez|11|M|33|Argentina|7|4|0|0
+Neyder Moreno|33|M|29|Colombia|2|2|0|0
+Santiago López Garcia|24|M|28|Argentina|14|6|0|1
+Ignacio Pais|35|M|26|Argentina|9|5|0|0
+Lautaro Villegas|21|F|30|Argentina|7|5|0|0
+Tomás Adoryan|20|M|25|Armenia|14|1|2|2
+Lucas Palavecino|23|M|23|Argentina|3|3|0|0
+Federico Medina|18|M|22|Argentina|12|3|0|0
+Lautaro Gómez|10|M|23|Argentina|13|4|3|1
+Santiago Esquivel|15|M|22|Argentina|13|4|0|1
+Isaías Bladimir Gutiérrez|29|M|||0|0|0|0
+David Salazar|40|F|24|Argentina|14|4|1|3
+Adrián Balboa|9|F|32|Uruguay|8|0|2|1
+Federico Anselmo|30|F|32|Argentina|6|6|0|0
+Thomas Rodriguez|77|F|30|Chile|1|1|0|0
+Alexander Machado|22|F|24|Uruguay|9|3|2|0
+Matías Hernández|28|F|21|Argentina|0|0|0|0
+Lisandro Piñero|7|F|19|Argentina|13|10|0|1
+Valentín González|32|F|21|Argentina|0|0|0|0
+Jeremiah Ezekiel Acosta Bobadilla|16|F|||2|2|0|0

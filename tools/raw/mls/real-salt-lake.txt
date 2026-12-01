@@ -1,0 +1,42 @@
+Rafael|1|G|36|Brazil|36|0|0|0
+Mason Stajduhar|31|G|28|USA|1|0|0|0
+Max Kerkvliet|24|G|21|USA|0|0|0|0
+Luis Rivera|37|D|19|USA||||
+Juan Arias|21|D|22|Colombia|8|1|0|0
+DeAndre Yedlin|2|D|33|USA|26|6|0|2
+Justen Glad|15|D|29|USA|17|3|0|2
+Alexandros Katranis|98|D|28|Greece|17|8|0|2
+Samuel Junqua|29|D|30|USA|24|11|0|2
+Philip Quinton|26|D|27|USA|33|4|0|2
+Kobi Henry|3|D|22|USA|15|1|0|0
+Lukas Engel|4|D|27|Denmark|18|2|1|0
+Luc de Fougerolles|44|D|21|Canada|10|2|1|2
+Gio Villa|41|D|18|USA||||
+Ruben Messalles|77|D|24|USA|0|0|0|0
+Linkon Ream|88|D|||0|0|0|0
+Diego Luna|10|M|23|USA|18|5|5|5
+Stijn Spierings|6|M|30|Netherlands|28|4|1|1
+Juan Manuel Sanabria|8|M|26|Uruguay|32|4|2|8
+Emeka Eneli|14|M|27|USA|1|1|0|0
+Griffin Dillon|27|M|23|USA|10|6|0|0
+Zach Booth|23|M|22|USA|19|12|2|0
+Noel Caliskan|92|M|26|Germany|37|2|1|9
+Liam O'Gara|76|M|22|USA|1|1|0|0
+Luca Moisa|34|M|18|USA|7|0|0|1
+Colin Guske|25|M|19|USA|9|6|0|0
+Owen Anderson|30|M|19|USA|1|1|0|0
+Antonio Riquelme|38|M|18|Chile|0|0|0|0
+Dušan Žagar|28|M|||0|0|0|0
+Saba Lobjanidze|12|F|31|Georgia|22|10|4|5
+Taylor Booth|18|F|25|USA|3|3|0|0
+Morgan Guilavogui|9|F|28|Guinea|30|4|6|10
+Jason Shokalook|13|F|24|USA|4|3|0|0
+Jesús Barea|36|F|24|Spain|3|3|0|0
+Ariath Piol|19|F|22|Australia|10|8|1|0
+Dominik Marczuk|11|F|23|Poland|22|10|2|1
+Chance Cowell|32|F|18|USA||||
+Omar Marquez|40|F|18|Mexico||||
+Aiden Hezarkhani|39|F|19|USA|30|16|3|1
+Lineker Rodrigues|70|F|24|Brazil|11|8|0|1
+Van Parker|33|F|17|Canada||||
+Sergi Solans|22|F|23|Spain|35|4|15|5

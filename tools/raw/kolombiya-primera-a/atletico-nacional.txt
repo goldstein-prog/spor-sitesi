@@ -1,0 +1,36 @@
+Franco Armani|34|G|40|Argentina|19|0|0|0
+Edimer Zea|44|G|19|Colombia|0|0|0|0
+William Tesillo|16|D|36|Colombia|34|2|3|2
+Milton Casco|20|D|38|Argentina|31|2|2|2
+Andrés Reyes|15|D|27|Colombia|10|0|1|0
+Andres Román|6|D|31|Colombia|39|3|4|2
+César Haydar|4|D|25|Colombia|25|4|0|1
+Yaicar Perlaza|27|D|23|Colombia|8|2|0|1
+Robinson García|36|D|21|Colombia|2|1|0|0
+Andrés Marín|26|D|19|Colombia|17|8|0|1
+Neider Parra|3|D|21|Colombia|19|2|0|2
+Jhan Carlos Moreno Córdoba|38|D|||0|0|0|0
+Jhoan Quesada|40|D|||0|0|0|0
+James Rodríguez|23|M|35|Colombia|13|5|0|4
+Edwin Cardona|10|M|33|Colombia|37|16|10|4
+Mateus Uribe|8|M|35|Colombia|35|11|2|1
+Jorman Campuzano|21|M|30|Colombia|33|4|1|2
+Juan Zapata|80|M|26|Colombia|29|11|1|1
+Kevin Parra|30|M|23|Colombia|8|5|1|1
+Samuel Velásquez|33|M|23|Colombia|23|7|0|2
+Elías Cabrera|22|M|23|Argentina|16|5|3|2
+Elkin Rivero|14|M|20|Colombia|3|2|0|0
+Matias Lozano|35|M|18|Colombia|4|3|1|0
+Xavi Rios|31|M|20|Colombia|12|7|0|0
+Simón Rojas|28|M|17|Colombia|2|0|0|0
+Andrés Sarmiento|29|F|28|Colombia|42|15|11|8
+Alfredo Morelos|9|F|30|Colombia|37|8|18|6
+Cristian Arango|17|F|31|Colombia|24|15|2|1
+Marlos Moreno|7|F|30|Colombia|35|20|7|2
+Ian Poveda-Ocampo|99|F|26|Colombia|8|4|2|2
+Juan Manuel Rengifo|19|F|21|Colombia|39|10|8|9
+Nicolás Rodríguez|13|F|22|Colombia|28|10|0|6
+Juan Rosa|24|F|19|Colombia|7|7|1|0
+Emanuel Benitez|32|F|||10|7|1|0
+José Rafael Escorcia De La Cruz|36|F|||5|3|1|1
+Edwin Fernelis Echeverría Muñoz|39|F|||1|1|0|0

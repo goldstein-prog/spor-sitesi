@@ -1,0 +1,34 @@
+Ibrahim Zaid|23|G|36|Saudi Arabia|7|0|0|0
+Bruno Varela|14|G|32|Cape Verde Islands||||
+Jindrich Stanek|36|G|30|Czechia|6|0|0|0
+Majed Al Ghamdi|33|G|28|Saudi Arabia|0|0|0|0
+Yazan Al Ruwaili|1|G|21|Saudi Arabia|0|0|0|0
+Mohamed Amine Ben Hamida|3|D|30|Tunisia|11|2|0|0
+Ahmed Al-Nakhli|27|D|24|Saudi Arabia|11|3|1|2
+Abdullah Al-Shanqiti|13|D|27|Saudi Arabia|4|2|0|0
+Mohammed Issa|5|D|24|Saudi Arabia|7|6|0|0
+Abdurahman Al-Dakheel|34|D|30|Saudi Arabia|11|0|0|0
+Farhan Al-Azmi|12|D|31|Saudi Arabia|1|1|0|0
+Abdulaziz Al-Harbi|82|D|23|Saudi Arabia|3|0|0|0
+Sultan Tanker|4|D|28|Saudi Arabia|12|1|0|0
+Saud Al Rashed|2|D|28|Saudi Arabia|9|0|0|1
+Khalid Al Subaie|77|D|27|Saudi Arabia||||
+Jaser Muneer Shleaah Ateeq|95|D|||3|3|0|0
+Amir Sayoud|10|M|36|Algeria|8|5|1|2
+Sofiane Bendebka|28|M|34|Algeria|11|0|3|1
+Mory Konaté|8|M|33|Guinea|8|5|0|0
+Abdulaziz Aldhuwayhi|22|M|26|Saudi Arabia|9|1|3|0
+Bonheur Mugisha|17|M|26|Rwanda|13|0|1|0
+Ahmed Al-Shamrani|70|M|24|Saudi Arabia|12|7|1|1
+Ayman Al Hujaili|98|M|28|Saudi Arabia|1|1|0|0
+Hassan Idris|90|M|21|Saudi Arabia||||
+Aboubacar Bah|24|M|21|Guinea|13|0|1|0
+Elton Acolatse|7|F|31|Netherlands|5|0|0|1
+Afimico Pululu|9|F|27|Angola|10|0|2|1
+Waleed Al Shanqiti|11|F|32|Saudi Arabia|7|7|0|0
+Nawaf Al Bishri|20|F|20|Saudi Arabia||||
+Aboubacar Diakite|29|F|19|Mali|9|6|1|0
+Abdulrazzaq Awaji|30|F|19|Saudi Arabia||||
+Amadou Bamba Dieng|21|F|21|Senegal|1|1|0|0
+Khalid Faisal Hasan Abduljawad|88|F|||1|1|0|0
+Mohammed Turki Al Hamdani|77|F|||13|11|0|0

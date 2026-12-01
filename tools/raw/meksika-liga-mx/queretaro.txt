@@ -1,0 +1,32 @@
+Guillermo Allison|25|G|36|Mexico|16|0|0|0
+José Hernández|1|G|29|Mexico|2|1|0|0
+Juan Pablo Barriga Santillan|196|G||||||
+Diego Reyes|13|D|34|Mexico|16|0|0|0
+Paulo Victor|12|D|25|Brazil|16|7|0|0
+Carlos Villanueva|15|D|32|Mexico|12|9|0|0
+Daniel Parra|27|D|27|Mexico|16|0|0|1
+Lucas Abascia|2|D|30|Argentina|16|0|0|0
+Bayron Duarte|24|D|23|Colombia|15|3|0|1
+Julian Alcocer Zaragoza|201|D|||0|0|0|0
+Maximiliano Coronado Olascoaga|250|D|||0|0|0|0
+Enzo Giménez|16|M|28|Paraguay|17|2|1|2
+Erik Dueñas|18|M|22|Mexico|4|4|0|0
+Carlo García|4|M|25|Spain|17|0|1|1
+Santiago Homenchenko|5|M|23|Uruguay|13|1|5|2
+Alejandro Alcala|20|M|21|Mexico|10|8|0|1
+Waldo Madrid|29|M|23|Mexico|9|9|0|0
+Juan Eduardo Robles|23|M|23|Mexico|1|1|0|0
+Bernardo Parra|8|M|21|Mexico|10|7|0|0
+Jesús Arellano|28|M|21|Mexico|5|3|0|0
+Darío Rodríguez||M|19|Mexico||||
+Juan Carlos Martínez Jr.|30|M|||6|6|0|0
+Sergio John Garcia Brothers|199|M|||0|0|0|0
+Denilson Muñoz|17|M|||9|4|1|0
+Joaquín Yael Cruz Sosa|197|M|||0|0|0|0
+Emiliano Guerrero Ramírez|241|M|||0|0|0|0
+Edison David Gruezo Castillo|183|M|||1|1|0|0
+Eduardo Pérez|26|F|33|Mexico|6|6|0|0
+Mateo Coronel|11|F|28|Argentina|16|1|4|3
+Ali Avila|9|F|23|Mexico|17|0|7|0
+Iker Benito|7|F|24|Spain|13|5|1|3
+Claudio Robles||F|20|Mexico|0|0|0|0

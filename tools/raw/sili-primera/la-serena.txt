@@ -1,0 +1,39 @@
+Federico Lanzillota|1|G|34|Argentina|14|0|0|0
+Eryin Sanhueza|22|G|30|Chile|1|1|0|0
+José Tapia|31|G|24|Chile|15|0|0|0
+Ignacio Sáez|38|G|21|Chile|0|0|0|0
+Maximo Andres Hernandez Riquelme|12|G|||0|0|0|0
+Rafael Delgado|33|D|36|Argentina|26|4|1|1
+Matías Pinto|29|D|22|Chile|11|9|1|2
+Andrés Zanini|2|D|29|Argentina|9|1|0|0
+Lucas Alarcón|5|D|26|Chile|20|1|1|1
+Bruno Gutiérrez|21|D|24|Chile|26|5|1|2
+Joaquín Gutierrez|16|D|24|Chile|20|11|0|0
+Ian Rasso|34|D|26|Argentina|14|0|0|0
+Yahir Salazar|17|D|21|Chile|22|3|0|0
+Fernando Dinamarca|26|D|22|Chile|17|7|0|0
+Matías Pérez|3|D|21|Chile|4|3|0|0
+Gonzalo Escalante|8|M|33|Argentina|24|3|2|1
+Sebastián Díaz|6|G|23|Argentina|22|10|1|0
+Felipe Chamorro|14|M|25|Chile|27|3|7|3
+Francis Mac Allister|4|M|31|Argentina|25|1|0|0
+Matías Marín|23|M|26|Chile|25|9|7|0
+Joan Orellana|28|M|21|Chile|5|4|0|0
+Martin Zepeda|35|M|20|Chile||||
+Cristóbal Sepúlveda|27|M|18|Chile|2|2|0|0
+Milovan Velásquez|20|M|19|Chile|7|7|0|0
+Cristian Michea||M||Chile||||
+Vicente Cisternas||M||Chile||||
+Agustín Nicolás Bitancurt|37|M|||0|0|0|0
+Diego Rubio|11|F|33|Chile|25|7|5|4
+Ángelo Henríquez|9|F|32|Chile|15|7|3|1
+Nicolás Stefanelli|34|F|32|Argentina|10|6|2|0
+Jeisson Vargas|10|F|29|Chile|29|0|9|8
+Alexander Oroz|7|F|23|Chile|9|7|0|0
+Fabricio Diaz|24|F|20|Argentina|1|1|0|0
+Bastián Contreras|15|F|21|Chile|6|5|0|0
+Ángel Carvajal|30|F|20|Chile|0|0|0|0
+Bastian Sandoval|19|F|18|Chile|3|3|0|0
+Gonzalo Figueroa|2|F|26|Argentina|8|3|3|2
+Gabriel Roco|18|F||||||
+Benjamin Contreras|36|F||||||

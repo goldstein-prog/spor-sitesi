@@ -1,0 +1,29 @@
+Trey Muse|25|G|27|USA|0|0|0|0
+James Pantemis|41|G|29|Canada|36|0|0|0
+Hunter Sulte|26|G|24|USA|0|0|0|0
+Ian Smith|23|D|24|USA|27|23|0|1
+Eric Miller|15|D|33|USA|6|1|0|0
+Joel Waterman|2|D|30|Canada|12|1|0|0
+Ronald Hernández|12|D|29|Venezuela|13|1|0|0
+Brandon Bye|5|D|31|USA|20|1|1|3
+Kamal Miller|4|D|29|Canada|29|5|1|0
+Juan Mosquera|29|D|24|Colombia|3|2|1|1
+Zac McGraw|18|D|29|Canada|0|0|0|0
+Finn Surman|20|D|23|New Zealand|31|1|1|1
+Alex Bonetig|6|D|24|Australia|8|1|1|0
+Sawyer Jura|16|D|20|USA|0|0|0|0
+Diego Chará|21|M|40|Colombia|29|14|0|1
+Joao Ortiz|80|M|30|Ecuador|23|14|0|2
+José Caicedo|30|M|24|Colombia|25|7|1|0
+Cole Bassett|17|M|25|USA|30|4|3|7
+Jimer Fory|27|M|24|Colombia|34|1|0|6
+David Da Costa|10|M|25|Portugal|32|0|7|10
+Eric Izoita|73|M|19|USA|11|5|1|3
+Vincent Janssen|14|F|32|Netherlands|16|6|5|3
+Ariel Lassiter|7|F|32|Costa Rica|30|11|8|5
+Omir Fernández|22|F|27|USA|14|11|0|0
+Kristoffer Velde|99|F|27|Norway|35|1|12|9
+Alexander Aravena|28|F|24|Chile|25|21|2|2
+Antony|11|F|25|Brazil|27|11|3|2
+Noah Santos|37|F|19|USA|0|0|0|0
+Gage Guerra|88|F|23|USA|12|8|2|3

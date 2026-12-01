@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-01",
+ "week": 30,
+ "rows": [
+  {
+   "team": "Dalian Yingbo",
+   "o": 30,
+   "av": 5,
+   "p": 52
+  },
+  {
+   "team": "Chengdu Rongcheng",
+   "o": 30,
+   "av": 15,
+   "p": 52
+  },
+  {
+   "team": "Beijing Guoan",
+   "o": 30,
+   "av": 22,
+   "p": 50
+  },
+  {
+   "team": "Shandong Taishan",
+   "o": 30,
+   "av": 11,
+   "p": 47
+  },
+  {
+   "team": "Shanghai Port FC",
+   "o": 30,
+   "av": 19,
+   "p": 45
+  },
+  {
+   "team": "Yunnan Yukun",
+   "o": 30,
+   "av": -2,
+   "p": 43
+  },
+  {
+   "team": "Shanghai Shenhua FC",
+   "o": 30,
+   "av": 17,
+   "p": 40
+  },
+  {
+   "team": "Qingdao West Coast",
+   "o": 30,
+   "av": -10,
+   "p": 39
+  },
+  {
+   "team": "Zhejiang Professional FC",
+   "o": 30,
+   "av": 1,
+   "p": 37
+  },
+  {
+   "team": "Chongqing Tonglianglong",
+   "o": 30,
+   "av": -4,
+   "p": 36
+  },
+  {
+   "team": "Shenzhen Xinpengcheng",
+   "o": 30,
+   "av": -12,
+   "p": 33
+  },
+  {
+   "team": "Tianjin Jinmen Tiger",
+   "o": 30,
+   "av": 2,
+   "p": 31
+  },
+  {
+   "team": "Liaoning Tieren",
+   "o": 30,
+   "av": -16,
+   "p": 29
+  },
+  {
+   "team": "Henan",
+   "o": 30,
+   "av": -8,
+   "p": 28
+  },
+  {
+   "team": "Wuhan Three Towns",
+   "o": 30,
+   "av": -12,
+   "p": 22
+  },
+  {
+   "team": "Qingdao Hainiu",
+   "o": 30,
+   "av": -28,
+   "p": 15
+  }
+ ]
+}

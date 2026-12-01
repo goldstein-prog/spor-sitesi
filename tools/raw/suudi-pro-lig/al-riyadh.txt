@@ -1,0 +1,33 @@
+Milan Borjan|82|G|39|Canada|12|0|0|0
+Emad Fidaa|97|G|29|Saudi Arabia|0|0|0|0
+Jan Petek|28|G|20|Slovenia|0|0|0|0
+Rodrigo Abascal|26|D|32|Uruguay|11|0|1|1
+Abdullah Hassuna|17|D|29|Saudi Arabia||||
+Mohammed Alkhaibari|67|D|24|Saudi Arabia|7|0|0|0
+Hussain Salem|23|D|29|Saudi Arabia|6|2|0|0
+Sulaiman Hazazi|12|D|23|Saudi Arabia|8|0|0|1
+Hossam Majrashi|5|D|23|Saudi Arabia|7|1|0|0
+Osama Zaid Abdulaziz Al Bowardi|13|D|27|Saudi Arabia|3|3|0|0
+Yasser Al Musa|3|D|23|Saudi Arabia|0|0|0|0
+Essam Bahri|14|D|21|Saudi Arabia|8|4|0|0
+Sultan Alessa|2|D|21|Saudi Arabia|9|1|0|0
+Awad Dahal|32|D|21|Saudi Arabia|3|0|0|0
+Trézéguet|7|M|32|Egypt|10|1|2|1
+Tozé|20|M|33|Portugal||||
+Victor Lekhal|22|M|32|Algeria|10|0|0|0
+Yahya Alshehri|88|M|36|Saudi Arabia||||
+Abdul Keita|6|M|26|Ivory Coast|9|0|1|0
+Bernard Mensah|43|M|32|Ghana|9|0|2|2
+Majed Al Qahtani|66|M|21|Saudi Arabia||||
+Fahad Al Jayzani|79|M|22|Saudi Arabia|10|3|0|1
+Hussain Al Shurafaa|19|M|24|Saudi Arabia|8|5|0|0
+Salman Matar|29|M|21|Saudi Arabia|1|1|0|0
+Faisal Al Subhi|16|M|27|Saudi Arabia|2|2|0|0
+Cheikh Mbacke Modou Fall|96|M|||1|1|0|0
+Abdulilah Al Tale|24|M|||2|2|0|0
+Teddy Okou|10|F|28|France|12|0|4|0
+Hassan Hashim Al Ali|11|F|24|Saudi Arabia|12|8|0|0
+Leandro Antunes|77|F|29|Portugal|6|0|1|1
+Battal Al Harthi|20|F|21|Saudi Arabia|1|1|0|0
+Hussain Al Raqwani|17|F|21|Saudi Arabia|5|5|0|0
+Luca Ramirez|32|F|20|Argentina||||

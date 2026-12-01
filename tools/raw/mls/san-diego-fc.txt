@@ -1,0 +1,30 @@
+CJ dos Santos|1|G|26|Cape Verde Islands|14|0|0|0
+Pablo Sisniega|13|G|31|Mexico|6|0|0|0
+Marcus Ryu Alstrup|16|G|22|Denmark|0|0|0|0
+Duran Ferree|18|G|20|USA|16|2|0|0
+Christopher McVey|97|D|29|Sweden|29|7|1|0
+Sam Vines|23|D|27|USA|2|2|0|0
+Dagur Thórhallsson|3|D|26|Iceland|11|4|0|0
+Ian Murphy|32|D|26|USA|11|1|0|0
+William Kumado|2|D|24|Ghana|2|2|0|0
+Oscar Verhoeven|33|D|20|USA|29|7|0|2
+Kieran Sargeant|5|D|23|USA|25|3|1|1
+Ian Pilcher|25|D|23|USA|11|7|0|0
+Osvald Søe|17|D|21|Denmark|6|1|0|0
+Aníbal Godoy|20|M|36|Panama|30|8|1|2
+Emmanuel Boateng|24|M|32|Ghana|0|0|0|0
+Jeppe Tverskov|6|M|33|Denmark|28|6|0|4
+Onni Valakari|8|M|27|Finland|32|5|5|9
+Gabriel Pirani|12|M|24|Brazil|14|4|4|0
+Elias Achouri|99|M|27|Tunisia|11|2|2|1
+David Vazquez|19|M|20|USA|22|11|3|2
+Pedro Soma|15|M|20|USA|11|5|1|2
+Manu Duah|26|M|21|Ghana|33|1|0|1
+David Evra Mimbang Nyangono|36|M|||4|4|0|0
+Cédric Bakambu|94|F|35|Congo DR|9|5|5|1
+Marcus Ingvartsen|7|F|30|Denmark|30|7|12|5
+Amahl Pellegrino|90|F|36|Tanzania|24|13|3|1
+Anders Dreyer|10|F|28|Denmark|33|1|14|14
+Alex Mighten|77|F|24|England|13|7|0|2
+Alejandro Alvarado Jr.|70|F|23|USA|25|15|1|1
+Bryan Zamblé|14|F|18||13|10|2|0

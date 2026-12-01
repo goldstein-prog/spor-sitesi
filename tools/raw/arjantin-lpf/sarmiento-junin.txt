@@ -1,0 +1,35 @@
+Iván Arboleda|1|G|30|Colombia|2|0|0|0
+Thyago Ayala|12|G|25|Argentina|14|0|0|1
+Juan Insaurralde|2|D|42|Argentina|15|0|0|0
+Nicolás Pasquini|77|D|35|Argentina|3|1|0|0
+Lucas Suarez|3|D|31|Argentina|15|0|1|0
+Joel Godoy|39|D|21|Argentina|0|0|0|0
+Renzo Orihuela|44|D|25|Uruguay|15|1|1|0
+Gastón Arturia|6|D|27|Argentina|8|7|0|0
+Juan Manuel Cabrera|4|D|26|Argentina|0|0|0|0
+Thiago Santamaría|29|D|23|Argentina|6|2|0|0
+Ulises Giménez|20|D|20|Argentina|1|1|0|0
+Jeremías Vallejos|17|D|23|Argentina||||
+Agustín Seyral|34|D|21|Argentina|11|3|0|0
+Agustín Andrés Méndez|37|D|||0|0|0|0
+Mauricio Martínez|16|M|33|Argentina|14|2|2|0
+Manuel Garcia|5|M|27|Argentina|6|3|1|0
+Yair Arismendi|26|M|28|Argentina|0|0|0|0
+Agustín Nadruz|17|M|30|Uruguay|2|2|0|0
+Cristian Zabala|15|M|28|Argentina|14|0|0|2
+Carlos Villalba|25|M|28|Argentina|11|3|1|0
+Gabriel Díaz|33|M|26|Argentina|6|3|0|0
+Julian Contrera|19|M|23|Argentina|11|1|1|1
+Osmar Giménez|18|M|19|Paraguay|0|0|0|0
+Julián Mavilla|21|M|26|Argentina|0|0|0|0
+Elián Giménez|23|M|22|Argentina|12|6|0|0
+Jhon Rentería|10|M|21|Colombia|6|3|1|1
+Facundo Alaggia|35|M|21|Argentina|0|0|0|0
+Roque Martín Maisterra|36|M|||0|0|0|0
+Diego Churín|9|F|37|Argentina|8|8|0|0
+Jonathan Herrera|24|F|35|Argentina|16|7|2|1
+Pablo Magnin|7|F|36|Argentina|7|5|0|1
+Junior Marabel|27|F|28|Paraguay|16|0|8|2
+Gastón González|22|F|25|Argentina|16|14|1|1
+Santiago Salle|8|F|22|Argentina|15|2|0|0
+Brandon Márquez|40|F|21|Argentina|0|0|0|0

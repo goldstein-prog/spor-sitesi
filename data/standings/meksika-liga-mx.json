@@ -1,0 +1,114 @@
+{
+ "updated": "2026-12-01",
+ "week": 17,
+ "rows": [
+  {
+   "team": "Guadalajara",
+   "o": 17,
+   "av": 12,
+   "p": 33
+  },
+  {
+   "team": "Cruz Azul",
+   "o": 17,
+   "av": 10,
+   "p": 32
+  },
+  {
+   "team": "América",
+   "o": 17,
+   "av": 14,
+   "p": 30
+  },
+  {
+   "team": "Atlas",
+   "o": 17,
+   "av": -3,
+   "p": 28
+  },
+  {
+   "team": "Toluca",
+   "o": 17,
+   "av": 12,
+   "p": 27
+  },
+  {
+   "team": "Monterrey",
+   "o": 17,
+   "av": 4,
+   "p": 27
+  },
+  {
+   "team": "León",
+   "o": 17,
+   "av": 3,
+   "p": 26
+  },
+  {
+   "team": "Pachuca",
+   "o": 17,
+   "av": 11,
+   "p": 25
+  },
+  {
+   "team": "Tijuana",
+   "o": 17,
+   "av": 4,
+   "p": 25
+  },
+  {
+   "team": "Santos Laguna",
+   "o": 17,
+   "av": 2,
+   "p": 25
+  },
+  {
+   "team": "Pumas UNAM",
+   "o": 17,
+   "av": -4,
+   "p": 21
+  },
+  {
+   "team": "Querétaro",
+   "o": 17,
+   "av": -6,
+   "p": 21
+  },
+  {
+   "team": "Puebla",
+   "o": 17,
+   "av": -4,
+   "p": 20
+  },
+  {
+   "team": "Atlético de San Luis",
+   "o": 17,
+   "av": -5,
+   "p": 20
+  },
+  {
+   "team": "Tigres UANL",
+   "o": 17,
+   "av": -7,
+   "p": 18
+  },
+  {
+   "team": "Necaxa",
+   "o": 17,
+   "av": -11,
+   "p": 14
+  },
+  {
+   "team": "Atlante",
+   "o": 17,
+   "av": -11,
+   "p": 14
+  },
+  {
+   "team": "FC Juárez",
+   "o": 17,
+   "av": -21,
+   "p": 12
+  }
+ ]
+}

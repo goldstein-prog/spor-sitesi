@@ -1,0 +1,30 @@
+Ahan Prakash|32|G|22|India|0|0|0|0
+Ashish Sibi|89|G|25|India|2|0|0|0
+Rehenesh Thumbirumbu Paramba|23|G|||4|0|0|0
+Lazar Cirkovic|4|D|34|Serbia|4|1|0|0
+Hmingthan Mawia|3|D|26|India|6|0|0|0
+Sahil Panwar|36|D|26|India|2|1|0|0
+Akash Mishra|31|D|25|India|6|0|0|0
+Bijay Chhetri|17|D|25|India|3|0|0|0
+Dhruv Alva|2|D|24|India|0|0|0|0
+Amandeep Vrish Bhan|18|D||||||
+Carlos Javier Delgado Rodríguez|5|D|||5|0|0|0
+Nathan Asher Rodrigues|27|D|||1|1|0|0
+Sergio Llamas|8|M|33|Spain|6|0|1|0
+Brandon Fernandes|10|M|32|India|5|2|0|0
+Lalnuntluanga Bawitlung|14|M|27|India|5|3|0|0
+Supratim Das|24|M|21|India|1|1|0|0
+Zothanpuia|45|M|21|India|6|1|1|0
+Ishaan Shishodia|21|M|21|India||||
+Sheikh Aadil|39|M|21|India|0|0|0|0
+Franklin Robin Nazareth|16|M||||||
+Hadrian Benavenuto Dos Santos|11|M|||2|1|0|0
+Leandro Otormín|20|F|30|Uruguay|3|0|1|0
+Farukh Choudhary|7|F|30|India|6|5|0|0
+Vikram Partap Singh|6|F|24|India|1|0|0|0
+Noufal|92|F|26|India|6|0|0|2
+Muhammad Ajsal|22|F|23|India|5|3|1|0
+Hridaya Jain|19|F|20|India|6|3|0|0
+Wilmar Jordán Gil|9|F|||4|3|0|0
+Yuvraj Sandeep Kadam|49|F|||2|2|0|0
+Luka Majcen|99|F|||2|0|0|0

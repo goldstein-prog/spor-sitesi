@@ -1,0 +1,45 @@
+Cássio|1|G|39|Brazil|5|0|0|0
+Otávio Costa|81|G|20|Brazil|24|0|0|0
+Leó Aragão|41|G|24|Brazil|0|0|0|0
+Marcelo|24|G|20|Brazil|0|0|0|0
+Vitor Lamounier|51|G|19|Brazil|0|0|0|0
+Fagner|23|D|37|Brazil|24|6|0|4
+Lucas Villalba|25|D|32|Argentina|20|5|1|2
+William|12|D|31|Brazil|19|4|0|1
+Fabrício Bruno|15|D|30|Brazil|32|4|1|0
+Gabriel Rojas|27|D|29|Argentina|13|1|0|0
+Matías Viña|6|D|29|Uruguay|7|7|0|0
+João Marcelo|43|D|26|Brazil|17|3|2|0
+Jonathan Jesus|34|D|22|Brazil|25|1|0|0
+Nicolas Pontes|42|D|20|Brazil||||
+Kauã Moraes Silva|2|D|20|Brazil|12|6|2|1
+Vitor Hugo|64|D|18|Brazil|0|0|0|0
+Gustavo Alves|54|D|19|Brazil|1|1|0|0
+Gustavo Carvalho|60|D|19|Brazil||||
+Kelvin Coutinho|84|D|20|Brazil|0|0|0|0
+Lucas Romero|29|M|32|Argentina|25|1|2|4
+Lucas Silva|16|M|33|Brazil|20|14|0|1
+Gerson|11|M|29|Brazil|32|2|0|4
+Matheus Pereira|10|M|30|Brazil|33|2|11|7
+Matheus Henrique|8|M|28|Brazil|34|19|1|1
+Neyser Villareal|22|M|21|Colombia|17|9|3|1
+Rhuan Gabriel|40|M|20|Brazil|1|1|0|0
+Alessandro|50|M|19|Brazil||||
+Zé Lucas|5|M|18|Brazil|16|4|2|0
+Felipe Morais|38|M|18|Brazil|7|3|1|0
+Eduardo Pape|58|M|17|Brazil||||
+André Balbino|55|M|19|Brazil||||
+Wanderson|94|F|32|Brazil|20|18|2|0
+Luciano Rodríguez|97|F|23|Uruguay|7|6|0|2
+Bruno Rodrigues|9|F|29|Brazil|22|14|2|3
+Luis Sinisterra|17|F|27|Colombia|8|4|1|0
+Kaio Jorge|19|F|24|Brazil|29|2|15|2
+Gabriel Pec|77|F|25|Brazil|1|0|0|0
+Marquinhos|7|F|23|Brazil|5|2|0|0
+Wesley Ribeiro|20|F|21|Brazil|10|9|2|0
+Keny Arroyo|99|F|20|Ecuador|29|7|4|7
+João Costa|67|F|21|Portugal|6|3|0|0
+Kaique Kenji|70|F|20|Brazil|11|8|1|0
+Pietro Tavares|79|F|17|Brazil||||
+Rayan Lelis|57|F|19|Brazil|0|0|0|0
+Danilo Gimenes|59|F|19|Brazil||||

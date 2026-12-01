@@ -1,0 +1,34 @@
+Dayne St. Clair|97|G|29|Canada|30|0|0|0
+Luis Barraza|13|G|30|USA|0|0|0|0
+Rocco Ríos Novo|34|G|24|Argentina|6|0|0|0
+Sergio Reguilón|3|D|29|Spain|21|3|1|1
+Facundo Mura|4|D|27|Argentina|28|16|0|0
+Maximiliano Falcón|37|D|29|Uruguay|19|3|0|0
+Micael|16|D|26|Brazil|27|0|1|0
+Gonzalo Luján|2|D|25|Argentina|26|5|1|0
+Ian Fray|17|D|24|Jamaica|28|6|2|2
+Israel Boatwright|62|D|21|Dominican Republic||||
+Tyler Hall|26|D|20|USA||||
+Cesar Abadia-Reda|76|D|20|USA|5|5|0|0
+Daniel Sumalla|70|D|19|USA|0|0|0|0
+Fricio Caicedo|15|D|18|Ecuador|8|2|0|0
+Casemiro|5|M|34|Brazil|20|0|3|1
+Rodrigo De Paul|7|M|32|Argentina|31|0|6|16
+Santiago Morales|20|D|25|Argentina|3|2|0|0
+David Ayala|22|M|24|Argentina|17|8|0|1
+Matías Galarza|80|M|24|Paraguay|11|4|0|0
+Telasco Segovia|8|M|23|Venezuela|32|6|3|12
+Yannick Bright|42|M|25|Italy|27|3|0|2
+Ian Urkidi|55|M|19|USA|0|0|0|0
+Preston Plambeck|59|M|20|USA|6|6|1|0
+Alexander Shaw|88|M|18|USA|9|9|1|0
+Lionel Messi|10|F|39|Argentina|33|2|26|16
+Luis Suárez|9|F|39|Uruguay|32|6|17|10
+Germán Berterame|19|F|28|Mexico|32|3|10|9
+Tadeo Allende|21|F|27|Argentina|9|5|0|0
+Lovens Delinois|54|F|22|Haiti|2|2|0|0
+Riquelme|11|F|20|Brazil|8|5|1|0
+Mateo Silvetti|24|F|20|Argentina|14|4|3|4
+Idoh Zeltzer-Zubida|47|F|21|USA|0|0|0|0
+Dániel Pintér|56|F|19|USA|14|10|1|0
+Diego Rey|52|F|20|USA|0|0|0|0

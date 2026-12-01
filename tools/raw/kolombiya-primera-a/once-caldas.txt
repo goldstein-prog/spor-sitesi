@@ -1,0 +1,29 @@
+Mathías González|25|F|21|Venezuela|0|0|0|0
+Joan Parra|99|G|26|Colombia|42|0|0|1
+Jesús Camargo||G|28|Venezuela|1|0|0|0
+Juan Gallego|25|G|22|Colombia|0|0|0|0
+Jorge Cardona|2|D|27|Colombia|36|2|2|0
+Juan Castano|16|D|28|Colombia|22|3|0|0
+Andrés Correa|3|D|32|Colombia|14|2|0|1
+Juan Patiño|33|D|28|Colombia|20|4|0|1
+Daniel Londoño|30|D|31|Colombia|22|1|0|1
+Jáider Riquett|18|D|36|Colombia|8|1|0|0
+Efraín Navarro|4|D|27|Colombia|7|7|0|0
+Juan David Cuesta|22|D|29|Colombia|42|0|0|9
+Hian Rincon|39|D|19|Colombia|0|0|0|0
+Juan Pablo Nieto|5|M|33|Colombia|16|6|0|0
+Andrés Roa|20|M|33|Colombia|30|12|2|4
+Andres Colorado|23|M|28|Colombia|21|1|1|2
+Jaime Alvarado Hoyos|15|M|27|Colombia|25|11|0|1
+Jader Quiñónes|42|M|25|Colombia|40|16|0|1
+Tomas García|19|M|20|Colombia|7|7|0|0
+Mateo Zuleta|28|M|24|Colombia|30|21|3|0
+Jefry Zapata|14|M|26|Colombia|41|7|13|3
+Rafael Acuña|36|M|20|Colombia|1|1|0|0
+Jorman Beltran|31|M|27|Colombia|2|2|0|0
+Daniel Alejandro Marmolejo Tejada|6|M|||1|1|0|0
+Dayro Moreno|17|F|41|Colombia|41|15|17|1
+Michael Barrios|7|F|35|Colombia|32|6|4|3
+Luis Gómez|9|F|27|Colombia|39|10|5|3
+Edwin Torres|29|F|29|Colombia|21|17|1|0
+Helieyker Guzman|21|F|19|Colombia|19|15|1|0

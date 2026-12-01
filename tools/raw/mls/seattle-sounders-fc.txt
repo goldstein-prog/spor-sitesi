@@ -1,0 +1,32 @@
+Stefan Frei|24|G|40|USA|0|0|0|0
+Andy Thomas|26|G|28|USA|35|0|0|0
+Max Anchor|50|G|22|Canada|0|0|0|0
+Kim Kee-Hee|20|D|37|South Korea|10|4|0|0
+Yeimar Gómez|28|D|34|Colombia|8|3|0|0
+Nouhou Tolo|5|D|29|Cameroon|35|1|0|1
+Jackson Ragen|25|D|28|USA|27|2|0|1
+Alex Roldan|16|D|30|El Salvador|29|5|0|0
+Antino Lopez|35|D|24|USA|12|4|0|0
+Ryan Sailor|4|D|28|USA|2|0|0|0
+Mark O'Neill|40|D|24|USA||||
+Stuart Hawkins|39|D|20|USA|18|6|1|0
+Gallatin Sandnes|53|D|18|USA|1|1|0|0
+Albert Rusnák|11|M|32|Slovakia|34|5|6|15
+Cristian Roldan|7|M|31|USA|27|3|5|4
+Hassani Dotson|31|M|29|USA|27|8|3|2
+Peter Kingston|45|M|25|USA|26|16|0|1
+Caden Clark|8|M|23|USA|7|5|1|0
+Kalani Kossa-Rienzi|85|M|24|USA|33|10|3|1
+Snyder Brunell|37|M|19|USA|34|15|0|1
+Sebastian Gomez|90|M|20|USA|22|13|4|3
+Charlie Gaffney|84|M|23|USA|1|1|0|0
+Edson Carli|30|M|19|USA|1|0|0|0
+Paul Arriola|17|F|31|USA|26|18|3|3
+Jordan Morris|13|F|32|USA|25|8|3|4
+Dejan Joveljic|9|F|27|Serbia|12|0|5|0
+Jesús Ferreira|27|F|25|USA|26|7|2|5
+Paul Rothrock|14|F|27|USA|24|5|5|1
+Daniel Musovski|19|F|31|USA|22|9|2|1
+Pedro de la Vega|10|F|25|Argentina||||
+Rafael Jauregui|42|F|21|USA|1|1|0|0
+Mark Bronnik|81|F|20|USA|1|1|0|0

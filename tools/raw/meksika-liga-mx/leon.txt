@@ -1,0 +1,32 @@
+Julio González|12|G|35|Mexico|0|0|0|0
+Oscar García|23|G|23|Mexico|17|0|0|0
+Irving Omar Martínez Gutiérrez|181|G|||2|0|0|0
+Juan Guevara|3|D|25|Colombia|17|0|0|0
+Sebastian Vegas|5|D|17|Venezuela|12|0|0|0
+Iván Moreno|7|D|28|Mexico|19|3|1|0
+Rodrigo Echeverría|20|D|31|Chile|16|2|0|1
+Paul Saracho|25|D|29|Mexico|9|5|1|0
+Bryan Colula|4|D|30|Mexico|8|6|0|0
+Jhohan Romaña|14|D|28|Colombia|17|0|0|2
+Abraham Villegas|33|D|23|Mexico|0|0|0|0
+Valentín Gauthier|2|D|23|Uruguay||||
+Christopher Mora|185|D|21|Mexico|4|2|0|0
+José David Ramírez|28|M|30|Mexico||||
+Santiago Colombatto||M|29|Argentina||||
+Jordi Cortizo|16|M|30|Mexico|14|6|2|0
+Salvador Reyes|26|M|28|Mexico|9|4|0|0
+José Rodríguez|29|M|30|Mexico|16|3|0|0
+Fernando Beltrán|6|M|28|Mexico|18|6|0|2
+Sebastián Fierro|15|M|25|Mexico|2|2|0|0
+Edgar Guerra|18|M|25|Colombia|14|7|0|1
+Daniel Arcila|13|M|24|Colombia|18|2|4|3
+Ángel Estrada|30|M|23|Mexico||||
+Juan Domínguez|8|M|28|Mexico|12|10|1|0
+Jesús Lara|203|G|20|Venezuela|13|6|0|0
+Luis Valadez|35|M|22|Mexico|8|4|0|1
+Isaac Alfredo Espinosa Salinas|247|M|||1|1|0|0
+Ismael Díaz|11|F|29|Panama|16|6|4|1
+José Alvarado|19|F|26|Mexico|17|9|6|1
+Diber Cambindo|27|F|30|Colombia|18|5|6|2
+Santiago Londoño|21|F|18|Colombia|1|1|0|0
+Gael Sebastián Camarena Rentería|197|F|||0|0|0|0

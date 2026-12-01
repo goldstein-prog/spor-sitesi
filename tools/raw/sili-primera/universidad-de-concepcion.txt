@@ -1,0 +1,40 @@
+Jorge Broun|1|G|40|Argentina|12|0|0|0
+Jose Sanhueza|13|G|25|Chile|9|0|0|0
+Diego Matamala|12|G|24|Chile|0|0|0|0
+Jorge Espejo|21|D|26|Chile|21|6|0|0
+Osvaldo González|4|D|42|Chile|24|1|1|0
+Patricio Romero|23|M|24|Chile|1|1|0|0
+Miguel Barbieri|3|D|33|Argentina|9|1|0|0
+Moises Torres|17|D|26|Chile|18|5|1|0
+Yerko Oyanedel|15|D|26|Chile|27|7|0|2
+Cristopher Mesías|19|D|28|Chile|24|7|3|0
+Matías Ruiz|37|D|28|Argentina||||
+Bastian Ubal|6|D|24|Chile|13|4|0|0
+David Bascur|5|D|23|Chile|13|3|0|0
+Jaime Poblete|43|D|18|Chile||||
+Benjamín Sáez|32|D|21|Chile|9|3|0|0
+Luis Rojas|20|M|24|Chile|15|6|4|1
+Pablo Parra|14|M|32|Chile|16|10|0|1
+Lucas Muñoz|42|F|22|Argentina||||
+Facundo Mater|8|M|28|Syria|25|3|0|3
+Jeison Fuentealba|10|M|23|Chile|28|1|4|0
+Bryan Ogaz|16|M|26|Chile|25|5|0|1
+Páez|2|M|17|Chile|4|2|0|0
+Francisco Herrera|34|G|22|Argentina|5|5|0|0
+Adolfo Neira|38|M|20|Chile||||
+Andres Francisco Ther Fuentealba|30|M||||||
+Renato Benjamin Medina Miranda|33|M||||||
+Rafael Mauricio Villegas Sanchez|41|M||||||
+Giovanni Fernández|40|M|||0|0|0|0
+Rogelio Funes Mori|22|F|35|Mexico|11|4|0|1
+Antonio Díaz|11|F|26|Chile|21|11|3|1
+Cecilio Waterman|18|F|35|Panama|25|3|5|1
+Harol Salgado|25|F|26|Chile|18|9|1|1
+Martin Ramirez|35|D|22|Chile|2|2|0|0
+Daniel Barrea|9|F|25|Argentina|3|2|1|0
+Iam González|7|F|22|Chile|11|7|0|2
+Tomás Roco|26|F|20|Chile|6|3|0|0
+Diego Sabando|29|F|21|Chile|6|4|0|0
+Vicente Oñate|24|F|19|Chile|0|0|0|0
+Martin Alonso Suazo Figueroa|36|F|||1|0|0|0
+Jesús Mora|31|F||||||
