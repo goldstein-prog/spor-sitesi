@@ -149,6 +149,31 @@ for lg in leagues:
         clubs.append(c)
         lg["clubs"].append(c)
     lg["clubs"].sort(key=lambda c: -c["total"])
+# B takımları: kaynak (Liga Portugal veri sunucusu, ESPN) A takımı oyuncularını B kadrosunda da listeleyebiliyor.
+# Aynı oyuncu iki kadroda sayılmasın: daha çok maç oynadığı kadroda kalır (eşitse A takımında).
+PARENT = {"fc-porto-b": "porto", "benfica-b": "benfica", "sporting-cp-b": "sporting-cp",
+          "real-sociedad-ii": "real-sociedad", "rc-celta-fortuna": "celta-vigo"}
+_cb = {c["slug"]: c for c in clubs}
+for _b, _a in PARENT.items():
+    if _b in _cb and _a in _cb:
+        A, Bc = _cb[_a], _cb[_b]
+        an = {p["name"].lower(): p for p in A["players"]}
+        keepB = []
+        for p in Bc["players"]:
+            q = an.get(p["name"].lower())
+            if q is None:
+                keepB.append(p)
+            elif (p.get("apps") or 0) > (q.get("apps") or 0):
+                keepB.append(p)
+                A["players"].remove(q)
+        Bc["players"] = keepB
+        for c in (A, Bc):
+            c["total"] = round(sum(p["value"] for p in c["players"]), 1)
+            c["avg_age"] = round(sum(p["age"] for p in c["players"]) / len(c["players"]), 1) if c["players"] else 0
+            c["foreign"] = sum(1 for p in c["players"] if p["nat"] != c["league"]["country"])
+for lg in leagues:
+    lg["clubs"].sort(key=lambda c: -c["total"])
+clubs.sort(key=lambda c: -c["total"])
 leagues = [lg for lg in leagues if lg["clubs"]]
 clubs.sort(key=lambda c: -c["total"])
 seen = {}
@@ -405,8 +430,14 @@ def build():
                 byp += f"<h2>{POS_NAME[pos]}</h2>{player_table(ps, show_club=False, rank=False)}"
         top = max(c["players"], key=lambda p: p["value"])
         ckit = kits.svg(kits.kit_for(c["slug"]), uid="ck")
+        cnote = []
+        if len(c["players"]) < 16:
+            cnote.append("Kaynakta bu kulübün kadrosu eksik görünüyor; toplam değer eksik olabilir.")
+        if c.get("stats_note"):
+            cnote.append("Kaynakta bu kulübün maç sayıları eksik; oynama süresi ve performans hesaba katılamadı.")
+        cnote = "".join(f"<p class='muted'>⚠ {x}</p>" for x in cnote)
         body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
-<div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(lg['short'])}'de {lg['clubs'].index(c)+1}. sırada</small></div></section>
+<div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(lg['short'])}'de {lg['clubs'].index(c)+1}. sırada</small></div></section>{cnote}
 <div class="cards"><div><b>{len(c['players'])}</b><small>Oyuncu</small></div><div><b>{c['avg_age']}</b><small>Yaş ortalaması</small></div>
 <div><b>{c['foreign']}</b><small>Yabancı</small></div><div><b>{e(top['name'])}</b><small>En değerli oyuncu</small></div></div>{byp}
 <p class="muted">Kaynak: {e(c['source'])}, {c['updated']}.</p>"""
@@ -580,7 +611,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>
-<li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55 katkı beklenir). En az 3 maç gerekir; veri yoksa ya da maç ve gol sayıları farklı turnuvaları kapsıyorsa nötr (1,00) kalır. Sınırlar: 0,80 - 1,60.</li>
+<li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55 katkı beklenir). En az 3 maç gerekir; veri yoksa ya da maç ve gol sayıları farklı turnuvaları kapsıyorsa nötr (1,00) kalır. Sınırlar: 0,80 - 1,60. Defans oyuncularında gol az olduğu için birkaç gol oranı çok oynatır; bu yüzden etkisi yarıya indirilir ve sınırlar 0,90 - 1,30'dur.</li>
 <li><b>Seviye (1-10):</b> Oyuncunun gerçek kalitesi: geçmiş kulüpleri, milli takım düzeyi, uluslararası itibar ve gelişim potansiyeli. 5, kendi liginin ortalama oyuncusudur; her +1 puan değeri yaklaşık 1,39 katına çıkarır (bu çarpan da gerçek bonservis bedellerine göre belirlendi). Bu puanı editörümüz belirler ve sakatlık, form ve haberlere göre günceller.</li></ul>
 <h2 id="mac">Maç kazanma ihtimali</h2>
 <p>Maç sayfalarındaki ihtimaller kendi modelimizle hesaplanır, bahis oranı kullanılmaz. Her takıma bir güç puanı verilir: <b>0,55 × ln(kadro değeri / lig ortalaması) + 0,45 × maç başı averaj</b>. İki takımın güç farkından beklenen goller bulunur (ev sahibi için ortalama 1,45, deplasman için 1,15 gol, güç farkına göre artar ya da azalır) ve ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti ihtimalleri Poisson dağılımıyla hesaplanır. Muhtemel 11, takımın son maçtaki ilk 11'idir; resmî 11 açıklanınca o kullanılır. Son 3 maçın en az 2'sinde ilk 11'de olup son maçın kadrosunda bulunmayan oyuncular ayrıca belirtilir.</p>
