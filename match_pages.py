@@ -89,8 +89,8 @@ def render(ctx):
             mid = f"<time class='tm lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time>"
         pr = "" if m["completed"] else (f"<span class='pr'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
                                         f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>")
-        return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])} {kit(m['home'])}</span>{mid}"
-                f"<span class='t'>{kit(m['away'])} {e(m['ac']['name'])}</span>{pr}</a>")
+        return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
+                f"<span class='t'>{e(m['ac']['name'])}</span>{pr}</a>")
 
     def fixture_list(ms, upcoming=True):
         ms = [m for m in ms if m["completed"] != upcoming]
@@ -186,13 +186,20 @@ def render(ctx):
         json.dump(apiv, open(os.path.join(ctx["api"], "mac", f"{m['id']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         api_list.append({k: apiv[k] for k in ("id", "league", "date", "completed", "home", "away", "score", "prob")})
 
-    # ---- fikstür sayfası ----
+    # ---- fikstür sayfası: gün gün, her günde lig lig; sağ üstte tarih gezintisi ----
+    days = {}
+    for m in all_matches:
+        days.setdefault(m["dt"].date(), []).append(m)
+    order = {lg["id"]: i for i, lg in enumerate(leagues)}
     secs = ""
-    for lg in leagues:
-        ms = by_league.get(lg["id"])
-        if ms:
-            secs += (f"<section class='card'><h2>{lg['flag']} {e(lg['name'])}</h2><h3 class='sub'>Yaklaşan maçlar</h3>{fixture_list(ms)}"
-                     f"<h3 class='sub'>Son sonuçlar</h3>{fixture_list(ms, upcoming=False)}</section>")
+    for d in sorted(days):
+        inner = ""
+        for lid in sorted({m["lg"]["id"] for m in days[d]}, key=lambda x: order[x]):
+            ms = sorted([m for m in days[d] if m["lg"]["id"] == lid], key=lambda m: m["date"])
+            lg = ms[0]["lg"]
+            inner += (f"<div class='mlg'><a href='{link('lig', lg['id'])}'>{lg['flag']} {e(lg['name'])}</a></div>"
+                      + "".join(row(m) for m in ms))
+        secs += f"<section class='card mdsec' data-d='{d.isoformat()}' data-l='{e(day_label(days[d][0]['dt']))}'>{inner}</section>"
     # haftanın maçı: oynanacak maçlar içinde toplam kadro değeri en yüksek olan
     up = [m for m in all_matches if not m["completed"]]
     star = ""
@@ -209,6 +216,7 @@ def render(ctx):
     if secs:
         write(["maclar"], "Maçlar: Fikstür, Sonuçlar ve Maç Önizlemeleri",
               "Yaklaşan maçlar, son sonuçlar, muhtemel 11'ler ve kazanma ihtimalleri.",
-              f"<h1>Maçlar</h1>{star}{secs}", [("Maçlar", None)])
+              f"<div class='mtop'><h1>Maçlar</h1><div id='dnav' hidden><button type='button' data-s='-1' aria-label='Önceki gün'>‹</button>"
+              f"<b></b><button type='button' data-s='1' aria-label='Sonraki gün'>›</button></div></div>{star}{secs}", [("Maçlar", None)])
     json.dump(api_list, open(os.path.join(ctx["api"], "maclar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     return {lid: (lambda ms=ms: fixture_list(ms)) for lid, ms in by_league.items()}, bool(secs)
