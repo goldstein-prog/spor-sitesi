@@ -1,4 +1,4 @@
-const V = "kramponomi-26ca4bd86159", BASE = "/spor-sitesi";
+const V = "kramponomi-5cc1297f7350", BASE = "/spor-sitesi";
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll([BASE + "/tr/", BASE + "/assets/style.css", BASE + "/assets/search.js", BASE + "/api/v1/meta.json"]))); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

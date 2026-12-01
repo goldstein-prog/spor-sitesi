@@ -870,5 +870,141 @@
  "as-nancy-lorraine": {
   "capacity": 20087,
   "source": "en:AS Nancy Lorraine"
+ },
+ "boulogne": {
+  "capacity": 9534,
+  "source": "en:US Boulogne"
+ },
+ "clermont-foot": {
+  "capacity": null,
+  "source": null
+ },
+ "dijon-fco": {
+  "capacity": 15459,
+  "source": "en:Dijon FCO"
+ },
+ "dunkerque": {
+  "capacity": 4933,
+  "source": "en:USL Dunkerque"
+ },
+ "grenoble": {
+  "capacity": 20068,
+  "source": "en:Grenoble Foot 38"
+ },
+ "guingamp": {
+  "capacity": 19033,
+  "source": "en:En Avant Guingamp"
+ },
+ "metz": {
+  "capacity": 28786,
+  "source": "en:FC Metz"
+ },
+ "montpellier": {
+  "capacity": 33556,
+  "source": "en:Montpellier HSC"
+ },
+ "nantes": {
+  "capacity": 35322,
+  "source": "en:FC Nantes"
+ },
+ "pau": {
+  "capacity": 4031,
+  "source": "en:Pau FC"
+ },
+ "red-star-fc": {
+  "capacity": 5600,
+  "source": "en:Red Star FC"
+ },
+ "rodez-aveyron": {
+  "capacity": 5955,
+  "source": "en:Rodez AF"
+ },
+ "saint-etienne": {
+  "capacity": null,
+  "source": null
+ },
+ "sochaux": {
+  "capacity": 20005,
+  "source": "en:FC Sochaux-Montbéliard"
+ },
+ "stade-de-reims": {
+  "capacity": 21029,
+  "source": "en:Stade de Reims"
+ },
+ "stade-laval": {
+  "capacity": 11107,
+  "source": "en:Stade Lavallois"
+ },
+ "academica": {
+  "capacity": 29622,
+  "source": "en:Académica de Coimbra (football)"
+ },
+ "afs": {
+  "capacity": null,
+  "source": null
+ },
+ "amarante": {
+  "capacity": null,
+  "source": null
+ },
+ "benfica-b": {
+  "capacity": 2644,
+  "source": "en:S.L. Benfica B"
+ },
+ "chaves": {
+  "capacity": 8400,
+  "source": "en:G.D. Chaves"
+ },
+ "farense": {
+  "capacity": 7000,
+  "source": "en:S.C. Farense"
+ },
+ "fc-porto-b": {
+  "capacity": 3800,
+  "source": "en:FC Porto B"
+ },
+ "feirense": {
+  "capacity": 5401,
+  "source": "en:C.D. Feirense"
+ },
+ "felgueiras": {
+  "capacity": null,
+  "source": null
+ },
+ "leixoes": {
+  "capacity": 6000,
+  "source": "en:Leixões S.C."
+ },
+ "lusitania-lourosa": {
+  "capacity": 4900,
+  "source": "en:Lusitânia F.C."
+ },
+ "penafiel": {
+  "capacity": 5230,
+  "source": "en:F.C. Penafiel"
+ },
+ "portimonense": {
+  "capacity": 4961,
+  "source": "en:Portimonense S.C."
+ },
+ "sporting-cp-b": {
+  "capacity": 1180,
+  "source": "en:Sporting CP B"
+ },
+ "tondela": {
+  "capacity": 5000,
+  "source": "en:C.D. Tondela"
+ },
+ "torreense": {
+  "capacity": null,
+  "source": null
+ },
+ "uniao-de-leiria": {
+  "capacity": 23888,
+  "source": "en:U.D. Leiria"
+ },
+ "vizela": {
+  "capacity": 6000,
+  "source": "en:F.C. Vizela"
  }
 }

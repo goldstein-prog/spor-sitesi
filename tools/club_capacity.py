@@ -102,7 +102,7 @@ def main_fast(leagues):
             print(f"{lg}/{slug}: {cap} ({src})", flush=True)
             if True:
                 json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            time.sleep(0.4)
+            time.sleep(2)
     json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("bitti", n)
 

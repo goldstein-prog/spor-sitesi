@@ -87,7 +87,11 @@ for lg in leagues:
     lg["clubs"] = []
     _lc = [load(f"clubs/{lg['id']}/{f}") for f in sorted(os.listdir(d))] if os.path.isdir(d) else []
     _lc = [c for c in _lc if c["players"]]  # kadrosu henüz alınmamış kulüp hariç
-    _str = club_strength.strengths(lg["id"], _lc)
+    _raw = {}
+    for c in _lc:  # kulüp gücü olmadan kadro değeri: göstergeli liglerde çarpanın ne kadar uygulanacağını belirler
+        c["strength"] = 1.0
+        _raw[c["slug"]] = sum(value(p, c, lg["base"])[0] for p in c["players"])
+    _str = club_strength.strengths(lg["id"], _lc, _raw)
     for c in _lc:
         c["league"] = lg
         c["strength"] = _str.get(c["slug"], 1.0)
@@ -511,7 +515,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye</div>
 <h2>Çarpanlar</h2><ul>
 <li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
-<li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,1, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,64. Ortanca kulüp için Süper Lig tabanı 0,91. Üs, Süper Lig'de bu yaz ödenmiş 47 bonservis bedeline göre belirlendi. Diğer liglerde bu çarpan için resmî veri eklendikçe uygulanacak.</li>
+<li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,1, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,64. Ortanca kulüp için Süper Lig tabanı 0,91. Üs, Süper Lig'de bu yaz ödenmiş 47 bonservis bedeline göre belirlendi. Resmî bütçe verisi olmayan liglerde kulübün büyüklüğünü stat kapasitesi ve puan sırasıyla tahmin ediyoruz (bu gösterge Süper Lig'de resmî limitlerle karşılaştırıldı; TFF alt liglerinde yalnızca puan sırası). Bu liglerde çarpan yalnızca aşağı çeker ve yalnızca görece düşük değerli kulüplere uygulanır: kadro değeri ligin üst çeyreğinde olan kulüpler ×1 kalır; altındakilerde çarpanın etkisi kadro değeri düştükçe artar, ligin en düşük kadrosunda tamamen uygulanır. Böylece küçük kulüplerin değerleri şişmez, kötü bir sezon geçiren büyük kulüp de cezalandırılmaz.</li>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>

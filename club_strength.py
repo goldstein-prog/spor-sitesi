@@ -7,7 +7,8 @@ Ekonomik büyüklük:
   TFF limitleri üzerine uyduruldu (R² 0,64). Kapasitesi bilinmeyen kulübe lig ortancası verilir.
   Göstergeli liglerde çarpan en fazla 1'dir ve referans ligin üst çeyreğidir: üst çeyrek kulüpleri değişmez, altındakiler
   büyüklük farkı oranında aşağı iner (küçük kulüplerin şişmesini önler). Gösterge farkları SL'deki gerçek limit
-  yayılımına göre x1,25 genişletilir.
+  yayılımına göre x1,25 genişletilir. Çarpan yalnızca kadro değeri (kulüp gücü olmadan) ligin üst çeyreğinin altındaki
+  kulüplere uygulanır; ağırlık üst çeyrek sınırında 0, ligin en düşük kadrosunda 1 (tam çarpan): görece düşük değerli kulüpler.
 """
 import json, math, os
 
@@ -35,8 +36,8 @@ def _median(xs):
     return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
 
 
-def strengths(league_id, clubs):
-    """clubs: [{slug, name}] -> {slug: çarpan}"""
+def strengths(league_id, clubs, raw=None):
+    """clubs: [{slug, name}], raw: {slug: kulüp gücü olmadan kadro değeri} -> {slug: çarpan}"""
     official = CS["leagues"].get(league_id)
     size = {}
     if official:
@@ -58,4 +59,11 @@ def strengths(league_id, clubs):
     # gösterge yalnızca aşağı çeker: üst çeyrek olduğu gibi kalır, altındakiler büyüklük farkı oranında düşer
     vs = sorted(size.values())
     ref = vs[min(len(vs) - 1, int(REF_Q * len(vs)))]
-    return {s: round(min(1.0, (v / ref) ** CS["exponent"]), 3) for s, v in size.items()}
+    out = {s: min(1.0, (v / ref) ** CS["exponent"]) for s, v in size.items()}
+    if raw:  # yalnızca kadro değeri ligin üst çeyreğinin altındaki kulüplere, aşağı indikçe artan ağırlıkla
+        rv = sorted(raw.values())
+        rmed, rmin = rv[min(len(rv) - 1, int(REF_Q * len(rv)))], rv[0]
+        for s in out:
+            w = min(1.0, max(0.0, (rmed - raw.get(s, rmed)) / (rmed - rmin))) if rmed > rmin else 0.0
+            out[s] = out[s] ** w
+    return {s: round(v, 3) for s, v in out.items()}
