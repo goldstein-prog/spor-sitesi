@@ -1,0 +1,35 @@
+name: Android yükleme anahtarı oluştur
+
+# BİR KEZ elle çalıştırılır. Önkoşul: depo ayarlarında KEYSTORE_PASSWORD adlı secret (en az 20 karakterlik, sadece
+# kullanıcının bildiği bir şifre). Anahtar bu şifreyle oluşturulur, aynı şifreyle AES-256 şifrelenip depoya konur
+# (mobile/upload-key.enc). Şifre olmadan dosya işe yaramaz. Dosya zaten varsa hiçbir şey yapmaz (anahtarın üzerine yazmaz).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  olustur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anahtar zaten var mı?
+        id: var
+        run: if [ -f mobile/upload-key.enc ]; then echo "var=1" >> $GITHUB_OUTPUT; fi
+      - name: Oluştur ve şifrele
+        if: steps.var.outputs.var != '1'
+        env:
+          P: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          test ${#P} -ge 20 || { echo "KEYSTORE_PASSWORD en az 20 karakter olmalı"; exit 1; }
+          keytool -genkeypair -v -keystore upload.jks -alias kramponomi-upload -keyalg RSA -keysize 4096 -validity 10000 \
+            -storepass "$P" -keypass "$P" -dname "CN=Kramponomi, C=TR"
+          openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -in upload.jks -out mobile/upload-key.enc -pass env:P
+          rm upload.jks
+          keytool -list -v -keystore <(openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in mobile/upload-key.enc -pass env:P) -storepass "$P" 2>/dev/null | grep -E "SHA256" || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mobile/upload-key.enc
+          git commit -m "Android yükleme anahtarı (şifreli)"
+          git push

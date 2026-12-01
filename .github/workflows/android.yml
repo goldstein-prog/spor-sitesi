@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
     paths: ['mobile/**', '.github/workflows/android.yml']
+  workflow_run:
+    workflows: ['Android yükleme anahtarı oluştur']
+    types: [completed]
   workflow_dispatch:
 
 jobs:
@@ -33,3 +36,28 @@ jobs:
           name: kramponomi-deneme-apk
           path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
+      # Play'e yüklenecek imzalı paket: şifreli anahtar ve KEYSTORE_PASSWORD varsa
+      - name: Yükleme anahtarını aç
+        id: anahtar
+        env:
+          P: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -f mobile/upload-key.enc ] && [ -n "$P" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in mobile/upload-key.enc -out "$RUNNER_TEMP/upload.jks" -pass env:P
+            echo "hazir=1" >> $GITHUB_OUTPUT
+          else
+            echo "İmzalı paket atlandı: anahtar veya KEYSTORE_PASSWORD yok"
+          fi
+      - name: İmzalı Play paketi (AAB)
+        if: steps.anahtar.outputs.hazir == '1'
+        working-directory: mobile/android
+        env:
+          KRAMPONOMI_KEYSTORE: ${{ runner.temp }}/upload.jks
+          KRAMPONOMI_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: ./gradlew bundleRelease --no-daemon && rm -f "$RUNNER_TEMP/upload.jks"
+      - uses: actions/upload-artifact@v4
+        if: steps.anahtar.outputs.hazir == '1'
+        with:
+          name: kramponomi-play-aab
+          path: mobile/android/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 90
