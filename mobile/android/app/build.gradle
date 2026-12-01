@@ -8,7 +8,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // her derlemede artar (GitHub Actions çalışma numarası); Play aynı numarayı iki kez kabul etmez
-        versionCode (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+        versionCode Integer.parseInt(System.getenv("GITHUB_RUN_NUMBER") ?: "1")
         versionName "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
@@ -17,10 +17,10 @@ android {
             ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    signingConfigs {
-        // Yükleme anahtarı: GitHub Actions'ta şifreli dosyadan açılır (bkz. mobile/README.md); yerelde yoksa imzasız derlenir
-        release {
-            if (System.getenv("KRAMPONOMI_KEYSTORE")) {
+    // Yükleme anahtarı: GitHub Actions'ta şifreli dosyadan açılır (bkz. mobile/README.md); yoksa imza yapılandırması hiç tanımlanmaz
+    if (System.getenv("KRAMPONOMI_KEYSTORE")) {
+        signingConfigs {
+            upload {
                 storeFile file(System.getenv("KRAMPONOMI_KEYSTORE"))
                 storePassword System.getenv("KRAMPONOMI_KEYSTORE_PASSWORD")
                 keyAlias "kramponomi-upload"
@@ -31,7 +31,7 @@ android {
     buildTypes {
         release {
             if (System.getenv("KRAMPONOMI_KEYSTORE")) {
-                signingConfig signingConfigs.release
+                signingConfig signingConfigs.upload
             }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
