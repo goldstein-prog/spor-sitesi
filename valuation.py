@@ -69,7 +69,12 @@ def value(p, club, base):
     v = 1.0
     for x in parts.values():
         v *= x
+    if v > SOFT_KNEE:
+        v = SOFT_KNEE + (v - SOFT_KNEE) * SOFT_SLOPE
     return round_value(v), parts, share
+
+
+SOFT_KNEE, SOFT_SLOPE = 120.0, 0.4  # €120 mn üstünün %40'ı (kalibrasyonla aynı; yeni oyuncular ve --revalue için)
 
 
 def round_value(v):

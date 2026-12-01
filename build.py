@@ -508,7 +508,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>
 <div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye</div>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Süper Lig 2,0 · Serie A 5,5. Yeni ligler eklendikçe her ligin kendi tabanı olur.</li>
+<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 17,4 · Serie A 10,8 · La Liga 10,0 · Ligue 1 9,8 · Bundesliga 7,9 · Liga Portugal 6,8 · Süper Lig 2,7. Tabanlar, ligde fiilen ödenen bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Hesaplanan değer €120 milyonu aşarsa, aşan kısmın %40'ı yansıtılır; böylece en üstteki yıldızlar gerçek dışı büyümez.</li>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>
 <li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>
