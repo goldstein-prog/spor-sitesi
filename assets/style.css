@@ -121,3 +121,7 @@ table.career tr.nt-head td{background:#f1efe9;font-size:12px;text-transform:uppe
  .tbsheet{position:fixed;left:8px;right:8px;bottom:calc(70px + env(safe-area-inset-bottom));background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.25);padding:6px;display:grid}
  .tbsheet a{padding:13px 14px;border-radius:10px;color:inherit;font-weight:600;text-decoration:none}.tbsheet a:active,.tbsheet a:hover{background:rgba(0,0,0,.05)}
 }
+/* telefonda tablolar: değer sütunu kesilmesin */
+@media(max-width:820px){th,td{padding:8px 5px}.tbl td.l{white-space:normal;min-width:110px}th{font-size:11px}}
+.show-s{display:none}
+@media(max-width:820px){.show-s{display:block;color:var(--muted);font-size:12px;font-weight:400}}

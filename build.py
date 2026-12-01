@@ -313,25 +313,25 @@ def clink(c):
 
 def player_table(ps, show_club=True, rank=True, compact=False):
     hx = " style='display:none'" if compact else ""
-    head = ("<th>#</th>" if rank else "") + "<th class='l'>Oyuncu</th>" + ("<th class='l'>Kulüp</th>" if show_club else "") + \
-        f"<th>Mevki</th><th>Yaş</th><th class='l hide-s'{hx}>Uyruk</th><th{hx}>Maç</th><th{hx}>Gol</th><th class='r'>Piyasa Değeri</th>"
+    head = ("<th>#</th>" if rank else "") + "<th class='l'>Oyuncu</th>" + ("<th class='l hide-s'>Kulüp</th>" if show_club else "") + \
+        f"<th>Mevki</th><th>Yaş</th><th class='l hide-s'{hx}>Uyruk</th><th class='hide-s'{hx}>Maç</th><th class='hide-s'{hx}>Gol</th><th class='r'><span class='hide-s'>Piyasa </span>Değeri</th>"
     rows = ""
     for i, p in enumerate(ps):
         g = "-" if p.get("goals") is None else p["goals"]
-        rows += ("<tr>" + (f"<td>{i+1}</td>" if rank else "") + f"<td class='l'><b>{kiticon(p)}{plink(p)}</b></td>" +
-                 (f"<td class='l'>{clink(p['club'])}</td>" if show_club else "") +
+        rows += ("<tr>" + (f"<td>{i+1}</td>" if rank else "") + f"<td class='l'><b>{kiticon(p)}{plink(p)}</b>" + (f"<small class='show-s'>{e(p['club']['name'])}</small>" if show_club else "") + "</td>" +
+                 (f"<td class='l hide-s'>{clink(p['club'])}</td>" if show_club else "") +
                  f"<td><span class='pos {p['pos']}'>{p['pos']}</span></td><td>{p['age']}</td><td class='l hide-s'{hx}>{e(p['nat'])}</td>"
-                 f"<td{hx}>{'-' if p['apps'] is None else p['apps']}</td><td{hx}>{g}</td><td class='r val'>{fmt(p['value'])}</td></tr>")
+                 f"<td class='hide-s'{hx}>{'-' if p['apps'] is None else p['apps']}</td><td class='hide-s'{hx}>{g}</td><td class='r val'>{fmt(p['value'])}</td></tr>")
     return f"<div class='tbl'><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>"
 
 
 def club_table(cs, compact=False):
     hx = " style='display:none'" if compact else ""
-    rows = "".join(f"<tr><td>{i+1}</td><td class='l'><b>{clink(c)}</b></td><td>{len(c['players'])}</td><td{hx}>{c['avg_age']}</td>"
+    rows = "".join(f"<tr><td>{i+1}</td><td class='l'><b>{clink(c)}</b></td><td>{len(c['players'])}</td><td class='hide-s'{hx}>{c['avg_age']}</td>"
                    f"<td class='hide-s'{hx}>{c['foreign']}</td><td class='r val'>{fmt(c['total'])}</td><td class='r hide-s'{hx}>{fmt(c['total']/len(c['players']))}</td></tr>"
                    for i, c in enumerate(cs))
-    return (f"<div class='tbl'><table><thead><tr><th>#</th><th class='l'>Kulüp</th><th>Kadro</th><th{hx}>Yaş ort.</th><th class='hide-s'{hx}>Yabancı</th>"
-            f"<th class='r'>Toplam Değer</th><th class='r hide-s'{hx}>Ortalama</th></tr></thead><tbody>{rows}</tbody></table></div>")
+    return (f"<div class='tbl'><table><thead><tr><th>#</th><th class='l'>Kulüp</th><th>Kadro</th><th class='hide-s'{hx}>Yaş ort.</th><th class='hide-s'{hx}>Yabancı</th>"
+            f"<th class='r'><span class='hide-s'>Toplam </span>Değer</th><th class='r hide-s'{hx}>Ortalama</th></tr></thead><tbody>{rows}</tbody></table></div>")
 
 
 def chart(h):
