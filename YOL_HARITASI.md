@@ -8,7 +8,8 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
    - Tıklamalı menüleri ekranın altına taşı (telefonda başparmakla erişilen alt sekme çubuğu).
 3. **Fantezi lig oyunu (araştırma)**: TFF Fantezi Lig benzeri bir oyun yapılabilir mi araştırılacak.
    - Kramponomi değerleriyle kadro kurma / bütçe fikri; kendi kurallarımız ve tasarımımız (TFF'nin adı, logosu, görünümü kullanılmaz).
-   - Araştırılacak: puanlama kuralları için gereken veri (gol, asist, kart, dakika) kaynaklarımızda var mı; kullanıcı hesabı ve sunucu ihtiyacı (site şu an statik); yasal konular (ödül verilirse).
+   - Sunucu şimdilik yok: oyun sunucusuz kurgulanacak. Kadro telefonda/tarayıcıda saklanır, puanlar sitenin günlük güncellenen verisinden hesaplanır. Hesap, ortak sıralama ve arkadaş ligleri sunucu gerektirir; sonraya kalır.
+   - Araştırılacak: puanlama için gereken veri (gol, asist, kart, dakika) kaynaklarımızda var mı; ödül verilmeyecek (yasal yük olmasın).
 4. **Mobil uygulama**: mağazaya konacak sürüm, siteyle aynı kaynaktan (API) beslenir. En son aşama.
 
 ## Sonra
