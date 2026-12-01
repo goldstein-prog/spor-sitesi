@@ -390,5 +390,85 @@
  "auxerre": {
   "capacity": 18541,
   "source": "en:AJ Auxerre"
+ },
+ "brest": {
+  "capacity": 10169,
+  "source": "en:FC Dynamo Brest"
+ },
+ "le-havre": {
+  "capacity": 25178,
+  "source": "en:Le Havre AC"
+ },
+ "le-mans": {
+  "capacity": 25064,
+  "source": "en:Le Mans FC"
+ },
+ "lens": {
+  "capacity": 38223,
+  "source": "en:RC Lens"
+ },
+ "lille": {
+  "capacity": null,
+  "source": null
+ },
+ "lorient": {
+  "capacity": 18110,
+  "source": "en:FC Lorient"
+ },
+ "lyon": {
+  "capacity": 59186,
+  "source": "en:Olympique Lyonnais"
+ },
+ "marseille": {
+  "capacity": 67394,
+  "source": "en:Olympique de Marseille"
+ },
+ "monaco": {
+  "capacity": 16360,
+  "source": "en:AS Monaco FC"
+ },
+ "nice": {
+  "capacity": 36178,
+  "source": "en:OGC Nice"
+ },
+ "paris-fc": {
+  "capacity": 20000,
+  "source": "en:Paris FC"
+ },
+ "psg": {
+  "capacity": 47929,
+  "source": "en:Paris Saint-Germain FC"
+ },
+ "rennes": {
+  "capacity": 29778,
+  "source": "en:Stade Rennais FC"
+ },
+ "strasbourg": {
+  "capacity": 32300,
+  "source": "en:RC Strasbourg Alsace"
+ },
+ "toulouse": {
+  "capacity": 33150,
+  "source": "en:Toulouse FC"
+ },
+ "troyes": {
+  "capacity": 20400,
+  "source": "en:ES Troyes AC"
+ },
+ "academico-de-viseu": {
+  "capacity": 6912,
+  "source": "en:Académico de Viseu F.C."
+ },
+ "alverca": {
+  "capacity": 6932,
+  "source": "en:F.C. Alverca"
+ },
+ "arouca": {
+  "capacity": 5600,
+  "source": "en:F.C. Arouca"
+ },
+ "benfica": {
+  "capacity": 68100,
+  "source": "en:S.L. Benfica"
  }
 }
