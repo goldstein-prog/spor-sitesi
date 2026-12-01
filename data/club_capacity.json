@@ -1118,5 +1118,9 @@
  "union-st-gilloise": {
   "capacity": 9400,
   "source": "en:Royale Union Saint-Gilloise"
+ },
+ "aberdeen": {
+  "capacity": 19274,
+  "source": "en:Aberdeen F.C."
  }
 }
