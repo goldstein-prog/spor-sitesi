@@ -525,7 +525,7 @@ def build():
     write(["ligler"], "Ligler", "Kramponomi'deki tüm ligler: üst ligler, Avrupa ikinci ligleri ve Türkiye alt ligleri.",
           f"<h1>Ligler</h1><div class='tiles'>{lcards}</div>", [("Ligler", None)])
     body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
-<p>{len(players)} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
+<p>{format(len(players), ',').replace(',', '.')} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
 <p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>
 <div class="tiles">{lcards}</div>
 <div class="two"><section class="card"><h2>En değerli 10 oyuncu</h2>{player_table(players[:10], compact=True)}<a class="more" href="{link('en-degerli-oyuncular')}">Tüm liste →</a></section>

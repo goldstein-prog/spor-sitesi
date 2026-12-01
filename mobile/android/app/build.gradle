@@ -7,8 +7,9 @@ android {
         applicationId "app.kramponomi"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        // her derlemede artar (GitHub Actions çalışma numarası); Play aynı numarayı iki kez kabul etmez
+        versionCode (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+        versionName "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +17,22 @@ android {
             ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        // Yükleme anahtarı: GitHub Actions'ta şifreli dosyadan açılır (bkz. mobile/README.md); yerelde yoksa imzasız derlenir
+        release {
+            if (System.getenv("KRAMPONOMI_KEYSTORE")) {
+                storeFile file(System.getenv("KRAMPONOMI_KEYSTORE"))
+                storePassword System.getenv("KRAMPONOMI_KEYSTORE_PASSWORD")
+                keyAlias "kramponomi-upload"
+                keyPassword System.getenv("KRAMPONOMI_KEYSTORE_PASSWORD")
+            }
+        }
+    }
     buildTypes {
         release {
+            if (System.getenv("KRAMPONOMI_KEYSTORE")) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
