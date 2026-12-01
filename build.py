@@ -22,7 +22,8 @@ OUT = os.path.join(ROOT, "docs")
 C = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 BASE, URL, L, SN = C["base_path"].rstrip("/"), C["site_url"].rstrip("/"), C["lang"], C["site_name"]
 TODAY = date.today().isoformat()
-HAS_MATCHES = False
+_md = os.path.join(ROOT, "data", "matches")
+HAS_MATCHES = os.path.isdir(_md) and any(f.endswith(".json") for f in os.listdir(_md))  # maç sayfaları yazılmadan önce menüde görünsün
 HAS_NEWS = bool(news_pages.load())
 e = html.escape
 sitemap = []
