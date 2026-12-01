@@ -1,0 +1,33 @@
+Zack Steffen|1|G|31|USA|9|0|0|0
+Nico Hansen|41|G|25|Denmark|23|0|0|0
+Bryan Dowd|61|G|24|USA|0|0|0|0
+Adam Beaudry|31|G|20|USA|2|0|0|0
+Rob Holding|6|D|31|England|31|1|0|1
+Keegan Rosenberry|2|D|32|USA|19|13|1|1
+Reggie Cannon|4|D|28|USA|18|3|2|0
+Miguel Navarro|29|D|27|Venezuela|28|5|0|1
+Kosi Thompson|33|D|23|Canada|19|6|2|0
+Noah Cobb|24|D|21|USA|19|14|0|0
+Loic Williams|5|D|24|Spain|19|1|1|0
+Jackson Travis|99|D|22|USA|16|4|0|1
+Vincent Rinaldi|94|D|19|USA|0|0|0|0
+Grant Gilmore|55|D||||||
+Youssef Maziz|88|M|28|France|7|3|0|2
+Joshua Atencio|12|M|24|USA|30|8|1|2
+Ted Ku-Dipietro|21|M|24|USA|6|6|0|1
+Hamzat Ojediran|8|M|23|Nigeria|31|5|1|0
+Paxten Aaronson|10|M|23|USA|34|3|8|11
+Chris Aquino|44|M|20|USA|0|0|0|0
+Ali Fadal|15|M|22|Ghana|0|0|0|0
+Wayne Frederick|13|M|22|Trinidad and Tobago|30|6|2|7
+Nathan Tchoumba|49|M|16|USA|0|0|0|0
+Jonathan De La Fuente|66|M|17|Mexico|0|0|0|0
+Alex Harris|16|F|21|USA|9|8|0|0
+Ibrahim Sadiq|11|F|26|Ghana|3|3|0|0
+Morgan Whittaker|7|F|25|England|10|1|6|0
+Darren Yapi|77|F|22|USA|33|16|5|3
+Georgi Minoungou|93|F|24|Burkina Faso|27|10|1|6
+Saied Abu Farchi|9|F|20|Israel|8|5|0|0
+Kimani Stewart-Baynes|27|F|21|Canada|1|1|0|0
+Donavan Phillip|32|F|21|St Lucia|15|7|3|0
+Mamadou Billo Diop|26|F|20|Senegal|2|2|0|0

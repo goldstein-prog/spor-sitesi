@@ -1,0 +1,30 @@
+Josh Cohen|44|G|34|USA|3|1|0|0
+Chris Brady|1|G|22|USA|34|0|0|0
+Jeff Gal|25|G|33|USA|0|0|0|0
+Mauricio Pineda|22|D|29|USA|21|14|0|0
+Andreas Hanche-Olsen|21|D|29|Norway|7|2|0|0
+Jack Elliott|3|D|31|England|32|3|0|2
+Andrew Gutman|15|D|30|USA|28|7|1|6
+Samual Rogers|5|D|27|USA|8|2|0|0
+Jonathan Dean|24|D|29|USA|31|6|0|2
+Noah Allen|32|D|22|Greece|11|4|0|1
+Jack Sandmeyer|30|D|24|USA|0|0|0|0
+Leonardo Barroso|2|D|21|Portugal|20|4|0|1
+Mbekezeli Mbokazi|4|D|21|South Africa|22|0|0|0
+Oscar Pineda|65|M|18|Mexico|0|0|0|0
+Anton Saletros|6|M|30|Sweden|31|1|2|3
+Robin Lod|17|M|33|Finland|26|9|4|2
+Maren Haile-Selassie|7|M|27|Switzerland|36|6|14|9
+Anzor Mekvabishvili|23|M|25|Georgia|8|7|1|0
+André Franco|10|M|28|Portugal|2|2|0|0
+Sergio Oregel|35|M|21|USA|11|7|0|0
+D'Avilla Dje Tah|42|M|23||33|4|1|0
+David Poreba|29|M|24|Poland|3|2|0|1
+Brody Williams|58|M|||0|0|0|0
+Robert Lewandowski|9|F|38|Poland|21|4|10|4
+Philip Zinckernagel|11|F|31|Denmark|35|1|7|13
+Jonathan Bamba|19|F|30|Ivory Coast|29|6|6|6
+Johan Gómez|18|F|25|USA|12|7|0|1
+Puso Dithejane|12|F|22|South Africa|27|23|3|1
+Robert Turdean|37|F|16|USA|0|0|0|0
+Dean Boltz|28|F|20|USA|0|0|0|0

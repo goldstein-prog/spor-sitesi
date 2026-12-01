@@ -1,0 +1,29 @@
+Wuilker Faríñez|1|G|28|Venezuela|36|0|0|0
+Nacho Carrasco|12|G|19|Colombia|0|0|0|0
+Simón Zapata|30|G|20|Colombia|3|1|0|0
+Kevin Cataño|33|G|23|Colombia|2|0|0|0
+Joan Castro|20|D|29|Colombia|32|1|1|1
+Mateo Rodas|4|D|28|Colombia|23|7|2|0
+Yulián Gómez|16|D|29|Colombia|24|1|0|0
+Carlos Vivas|2|D|24|Venezuela|34|2|1|0
+Agustín Irazoque|26|D|27|Argentina|32|0|0|0
+Miguel Pernía|13|D|26|Venezuela|13|2|0|0
+Miguel Amaya|6|D|22|Colombia|11|9|0|0
+Esteban Valencia|3|D||||||
+Arnol Brandon Agualimpia Perea|29|D||||||
+Larry Vásquez|5|M|35|Colombia|39|1|2|2
+Ruben Manjarres|24|M|26|Colombia|31|21|0|0
+Dewar Victoria|8|M|25|Colombia|13|2|1|0
+Fabian Chaverra|17|M|23|Colombia|5|5|0|0
+Mateo Santamaria|14|M|21|Colombia|3|3|0|0
+Jhon Jaider Steven Palomeque Calvo|32|M|||2|2|0|0
+Diego Duarte|9|M|20|Luxembourg|19|5|5|0
+Cristián Dájome|11|F|32|Colombia|17|1|2|3
+Johan Caballero|23|F|28|Colombia|38|27|2|1
+Facundo Boné|10|F|31|Uruguay|39|7|7|3
+Emilio Gutiérrez|27|F|20|Colombia|0|0|0|0
+Fabricio Sanguinetti|7|F|26|Uruguay|37|2|10|7
+Ronaldo Julio|25|F|21|Colombia|21|4|1|1
+Yeider García|19|F||Colombia|5|5|0|0
+Sebastián David Girado Díaz|22|F|||7|7|0|0
+Emanuel Fernando Arboleda Hernández|18|F|||0|0|0|0

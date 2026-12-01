@@ -1,0 +1,50 @@
+Éverson|22|G|36|Brazil|27|0|0|1
+Gabriel Delfim|1|G|24|Brazil|10|0|0|0
+Pedro Cobra|46|G|20|Brazil|0|0|0|0
+Robert|31|G|21|Brazil|0|0|0|0
+Kaio|43|G|18|Brazil||||
+Guilherme Pires Soares|64|G|||0|0|0|0
+Vitor Hugo|14|D|35|Brazil|20|8|3|0
+Lyanco|13|D|29|Brazil|13|2|1|0
+Léo Duarte|3|D|30|Brazil|7|2|0|0
+Renan Lodi|16|D|28|Brazil|31|2|1|3
+Ángelo Preciado|23|D|28|Ecuador|14|4|0|2
+Ruan|4|D|27|Brazil|23|0|2|0
+Natanael|2|D|24|Brazil|27|0|0|2
+Samuel Barros|34|D|20|Brazil|0|0|0|0
+Vitão|40|D|18|Brazil|10|0|1|0
+Wanderson Junior|42|D|19|Brazil|0|0|0|0
+Pedro Tocantins|53|D|20|Brazil|0|0|0|0
+Pedro Fachinetti|44|D|18|Brazil||||
+Luís Gustavo|32|D|20|Brazil||||
+Kauã Pascini|36|D|18|Brazil|12|3|0|0
+Samuel Almeida|37|D|17|Brazil||||
+Ronaldo Gabriel|33|D||||||
+Bernard|11|M|34|Brazil|30|7|5|3
+Fred|7|M|33|Brazil|8|2|0|0
+Gustavo Scarpa|10|M|32|Brazil|17|12|1|0
+Maycon|8|M|29|Brazil|21|4|2|1
+Alan Franco|21|M|28|Ecuador|24|1|0|1
+Igor Gomes|17|M|27|Brazil|17|9|2|1
+Reiner|19|M|24|Brazil|24|10|4|2
+Kevin Castaño|15|M|26|Colombia|13|6|0|0
+Victor Hugo|30|M|22|Brazil|28|5|4|2
+Alexsander|5|M|23|Brazil|16|10|0|1
+Tomás Pérez|25|M|21|Argentina|18|4|0|0
+Eric|58|M|20|Brazil|0|0|0|0
+Hendel Dos Santos|38|M|18|Brazil|0|0|0|0
+Mamady Cissé|39|M|19|Guinea|22|13|1|0
+Mateus Romero|45|M|20|Brazil||||
+Gutte|48|M|||1|1|0|0
+Vinicius Almeida|45|M|||0|0|0|0
+Dudu|92|F|34|Brazil|20|17|2|0
+Mateo Casierra|9|F|29|Colombia|23|12|3|2
+Tomás Cuello|28|F|26|Argentina|29|5|6|2
+Thiago Borbas|18|F|24|Uruguay|7|2|2|1
+Alan Minda|27|F|23|Ecuador|20|12|2|3
+Gabriel Veneno|59|F|17|Brazil|1|1|0|0
+Wallysson Da Silva|26|F|18|Brazil||||
+Cauã Soares|29|F|18|Brazil|9|8|0|0
+Murillo Fernandes|41|F|20|Brazil||||
+Riquelme Henrique|47|F|17|Brazil||||
+João Teixeira|49|F|18|Brazil||||

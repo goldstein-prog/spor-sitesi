@@ -1,0 +1,42 @@
+Sergio Rochet|1|G|33|Uruguay|12|0|0|0
+Matheus Cunha Queiroz|23|G|25|Brazil|8|0|0|0
+Anthoni|12|G|24|Brazil|13|1|0|0
+Kauan|22|G|23|Brazil|7|1|0|0
+Diego Esser|32|G|21|Brazil|0|0|0|0
+Henrique Menke|43|G|19|Brazil|0|0|0|0
+Filipe Borba Sirio|24|G|||0|0|0|0
+Gabriel Mercado|25|D|39|Argentina|25|1|1|0
+Guillermo Maripán|3|D|32|Chile|12|0|0|0
+Juninho|18|D|31|Brazil|18|6|2|0
+Félix Torres|4|D|29|Ecuador|21|6|1|0
+Alexander Bernabei|26|D|26|Argentina|30|2|5|1
+Matheus Bahia|6|D|27|Brazil|26|4|2|3
+Brian Aguirre|35|F|23|Argentina|28|12|2|1
+Victor Gabriel|41|D|22|Brazil|18|4|0|0
+Pedro Kauã|46|D|20|Brazil|0|0|0|0
+Alisson|30|D|18|Brazil|0|0|0|0
+Denis Marfo|43|D|20|Ghana||||
+Luiz Felipe De Morais Francisco|53|D||Brazil|2|1|0|0
+Alan Patrick|10|M|35|Brazil|29|4|6|2
+Bruno Henrique|8|M|37|Brazil|31|12|2|2
+Niclas Eliasson|17|M|30|Sweden|6|6|0|0
+Thiago Maia|29|M|29|Brazil|21|12|0|2
+Ronaldo|16|M|30|Brazil|19|10|1|0
+Rodrigo Villagra|5|M|25|Argentina|28|3|0|0
+Paulinho|27|M|29|Brazil|28|17|0|0
+Bruno Gomes|15|M|25|Brazil|36|1|0|1
+Calebe|30|M|26|Brazil|6|6|0|0
+Allex|31|M|20|Brazil|12|8|0|0
+Benjamin Arhin|33|M|20|Ghana|1|1|0|0
+João Kempes|51|M|17|Brazil|0|0|0|0
+Gabriel Vinicius Oliveira Da Silva|52|M||Brazil|0|0|0|0
+Antonio Sanabria|19|F|30|Paraguay|5|4|0|0
+Johan Carbonero|7|F|27|Colombia|34|10|7|4
+Alerrando|9|F|26|Brazil|29|10|5|5
+Vitinho|28|F|27|Brazil|35|5|5|4
+Kayky Chagas|11|F|23|Brazil|6|6|0|0
+Yago|37|F|19|Brazil||||
+João Victor|44|F|19|Brazil|4|4|0|0
+Raykkonen|48|F|18|Brazil|1|1|0|0
+João Bezerra|49|F|17|Brazil|7|6|0|0
+Fabricio Prado|54|F||Brazil|0|0|0|0

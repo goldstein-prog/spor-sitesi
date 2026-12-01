@@ -1,0 +1,40 @@
+Rodrigo Odriozola|25|G|38|Uruguay|4|0|0|0
+Christian Bravo|12|G|20|Chile|18|0|0|0
+Sebastián Mella|1|G|21|Chile|8|1|0|0
+Ignacio Cruzat|49|G|19|Chile|0|0|0|0
+Rafael Caroca|5|D|37|Chile|29|0|2|0
+Nicolas Vargas|8|D|33|Chile|26|0|1|2
+Cristian Toro|20|D|26|Chile|13|2|0|0
+Jose Ignacio Castro|4|D|25|Chile|3|2|0|0
+Maicol León|24|D|23|Chile|29|9|1|3
+Nelson Guaiquil|2|D|23|Chile|15|1|1|2
+Lucas Velásquez|27|D|20|Chile|17|1|0|0
+Benjamín Mellado|3|D|23|Chile|4|2|0|0
+Benjamín Leiva|37|D|17|Chile||||
+José Cáceres|40|D|18|Chile||||
+Maximiliano Osorio|36|D|21|Chile|3|3|0|0
+Sebastián Urzúa|39|D|17|Chile||||
+Claudio Torres|29|M|23|Chile|12|11|0|0
+Carlos Herrera|21|M|26|Chile|9|8|0|0
+Claudio Sepúlveda|6|M|34|Chile|26|1|2|1
+Martín Cañete|10|M|27|Argentina|24|13|0|2
+Harold Antiñirre|26|M|24|Chile|15|7|0|1
+Kevin Altez|30|M|21|Uruguay|19|9|1|1
+Nicolás Cárcamo|22|M|21|Chile|9|6|0|0
+Benjamín Ampuero|18|M|20|Chile|0|0|0|0
+Alvaro Abarzua|33|M|19|Chile|6|3|0|0
+Sebastián Melgarejo|38|M|17|Chile|3|2|0|0
+Agustín Salazar|31|M|19|Chile||||
+David Larrahondo Caicedo|52|M|||1|1|0|0
+Juan Figueroa|11|F|23|Chile|7|2|0|0
+Maximiliano Rodríguez|15|F|26|Chile|26|6|5|4
+Cris Martínez|23|F|33|Paraguay|22|12|3|0
+Lionel Altamirano|9|F|34|Argentina|28|9|10|1
+Mario Briceño|7|F|30|Chile|26|9|2|5
+Luciano Arriagada|16|F|24|Chile|9|9|0|0
+Sergio Ñúñez|19|F|26|Uruguay|10|0|2|0
+Ezequel Morales|32|F|20|Chile||||
+Martín Torrejón|51|F|18|Chile|2|1|0|0
+Pablo Bohle|42|F|16|Chile|0|0|0|0
+Freddy Damian Alegria Moreno|53|F|||1|1|0|0
+Antonio Alexander Perlaza Cabezas|54|F|||0|0|0|0

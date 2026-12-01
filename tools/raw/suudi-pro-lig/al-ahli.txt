@@ -1,0 +1,36 @@
+Édouard Mendy|16|G|34|Senegal|8|0|0|0
+Abdulrahman Al-Sanbi|1|G|25|Saudi Arabia|5|0|0|0
+Abdullah Abdo|62|G|24|Saudi Arabia|1|1|0|0
+Salman Al-Jadani|72|G|22|Saudi Arabia|0|0|0|0
+Roger Ibañez|3|D|28|Brazil|11|0|1|0
+Merih Demiral|28|D|28|Türkiye|10|0|0|0
+Saad Balobaid|31|D|26|Saudi Arabia|11|2|0|3
+Rayane Hamidou|46|D|24|Saudi Arabia|9|3|0|0
+Ali Majrashi|27|D|27|Saudi Arabia||||
+Mohammed Sulaiman|5|D|22|Saudi Arabia|9|4|0|0
+Zakaria Al Hawsawi|2|D|25|Saudi Arabia|7|3|0|0
+Mohammed Yousef|29|D|23|Saudi Arabia|7|6|0|0
+Saeed Baattia|15|D|26|Saudi Arabia|7|1|0|0
+Abubacarr Kinteh|24|D|20|Gambia||||
+Mouhamadou Makhtar Diop|42|D||||||
+Artem Bondarenko|19|M|26|Ukraine|6|2|3|0
+Ziyad Al-Johani|30|M|25|Saudi Arabia|10|2|1|0
+Eduard Spertsyan|8|M|26|Armenia|12|1|2|5
+Naif Masoud|66|M|25|Saudi Arabia|6|6|1|0
+Valentin Atangana|6|M|21|France|13|0|0|1
+Ramez Al Attar|87|M|20|Saudi Arabia|1|1|0|0
+Makaya Diaby|4|M|19|France|2|2|0|0
+Ziyad Mallah|40|M|21|Nigeria||||
+Ibrahin Montasser Azzam|23|M|18|Saudi Arabia||||
+Faisal Ibrahim Ahmed Fallatah|25|M|||0|0|0|0
+Wael Khalid Al Johani|37|M|||0|0|0|0
+Ivan Toney|17|F|30|England|11|0|16|4
+Galeno|13|F|29|Brazil|10|1|1|1
+Francisco Trincão|7|F|26|Portugal|13|0|6|3
+Feras Al-Brikan|9|F|26|Saudi Arabia|13|8|2|1
+Abdullah Radif|21|F|23|Saudi Arabia|3|3|0|0
+Matheus Gonçalves|20|F|21|Brazil|6|3|1|1
+Meshal Ibrahim Al Mutairi|11|F|27|Saudi Arabia|6|6|0|0
+Waheb Saleh|47|F|24|Saudi Arabia|7|6|0|1
+Salem Abdullah|49|F|18|Saudi Arabia||||
+Osamah Al Daghmah|35|F|18|Saudi Arabia|0|0|0|0

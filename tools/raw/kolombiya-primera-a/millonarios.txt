@@ -1,0 +1,33 @@
+Javier Burrai|1|G|36|Ecuador|22|0|0|0
+James Aguirre|12|G|34|Colombia|0|0|0|0
+David Rodríguez|38|G|18|Colombia|0|0|0|0
+Jhostin Orley Diaz Romaña|31|G|||0|0|0|0
+Danovis Banguero|20|D|37|Colombia|30|17|0|1
+Jorge Arias|17|D|34|Colombia|25|0|0|0
+Jaine Barreiro|4|D|32|Colombia|20|1|0|0
+Sergio Mosquera|6|D|32|Colombia|27|3|0|1
+Alex Moreno|29|D|24|Colombia|3|1|0|0
+Sebastián Valencia|22|D|26|Chile|32|4|3|5
+Andres Llinas|26|D|29|Colombia|28|4|3|0
+Carlos Sarabia|2|D|21|Colombia|17|0|1|2
+Jhomier Guerrero|34|D|25|Colombia|11|1|0|0
+Samuel Martín|3|D|20|Colombia|18|6|0|1
+Cristian Uparela|43|D|19|Colombia|0|0|0|0
+Darwin Quintero|25|M|39|Colombia|26|19|2|3
+David Silva|14|M|39|Colombia|26|8|2|3
+Juan Cuadrado|7|M|38|Colombia|8|0|1|1
+Rodrigo Urena|18|M|33|Chile|35|1|3|3
+Stiven Vega|28|M|28|Colombia|25|16|0|0
+Mateo García|19|M|28|Colombia|34|2|3|0
+Francisco Chaverra|13|M|26|Colombia|20|2|4|1
+Leonai|55|M|31|Brazil|11|7|0|0
+Sebastián Del Castillo|30|M|21|Ecuador|25|19|0|4
+Yeiner Romero|15|M|18|Colombia|2|2|0|0
+Radamel Falcao|9|F|40|Colombia|7|5|1|0
+Leonardo Castro|23|F|37|Colombia|36|5|12|6
+Rodrigo Contreras|27|F|31|Argentina|31|4|12|3
+Santiago Giordana|32|F|31|Argentina||||
+Andrey Estupiñán|11|F|32|Colombia|21|11|6|1
+Daniel Ruíz|10|F|25|Colombia|18|4|3|3
+Julián Angulo|24|F|24|Colombia|24|19|1|0
+Sebastián Mosquera|35|F|19|Colombia|1|1|0|0

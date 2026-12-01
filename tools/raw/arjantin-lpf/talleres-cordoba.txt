@@ -1,0 +1,35 @@
+Ezequiel Unsain|32|G|31|Argentina|16|0|0|0
+Jeremías Florentín|12|G|20|Argentina|0|0|0|0
+Santino Barbi|1|G|21|Argentina|0|0|0|0
+Franco Yennerich|40|G|20|Argentina|0|0|0|0
+José Palomino|19|D|36|Argentina|0|0|0|0
+Matías Catalán|4|D|34|Chile|1|0|0|0
+Gabriel Báez|23|D|31|Argentina|0|0|0|0
+Augusto Schott|20|D|26|Argentina|1|0|0|0
+Román Riquelme|6|D|24|Argentina|3|0|0|1
+Santiago Fernández|44|D|21|Argentina|1|0|0|0
+Valentín Fascendini|13|D|23|Argentina|0|0|0|0
+Alexandro Maidana|3|D|21|Paraguay|1|0|0|0
+Timoteo Chamorro|45|D|20|Argentina|0|0|0|0
+Lucio Ferrari|32|D|18|Argentina|0|0|0|0
+Gonzalo Nuccio|35|D|||0|0|0|0
+Thiago Baroni|10|D|||0|0|0|0
+Joaquín Samuel Salas|16|D|||0|0|0|0
+Federico Fattori|8|M|34|Argentina|3|0|0|0
+Franco Cristaldo|18|M|30|Argentina|1|0|0|0
+Juan Sforza|13|M|24|Argentina|1|1|0|0
+Mateo Caceres|26|M|24|Argentina|1|1|0|0
+Alejandro Galarza|5|M|24|Argentina|1|0|0|0
+Matias Gomez|21|M|21|Argentina|2|1|0|0
+Jeremías Gallard|27|M|22|Argentina|0|0|0|0
+Giovanni Baroni|30|M|17|Argentina|1|0|0|0
+Lautaro Ortiz|34|M|18|Argentina|6|5|0|0
+Bruno Trey|31|M|||1|1|0|0
+Diego Valoyes|7|F|30|Colombia|1|0|0|0
+Rick|37|F|27|Brazil|1|0|0|0
+Valentin Depietri|11|F|26|Argentina|1|1|0|0
+Agustín Álvarez Martínez|9|F|25|Uruguay|9|0|4|1
+Daniel Ribera|29|F|21|Bolivia|0|0|0|0
+Valentín Dávila|49|F|19|Argentina|1|1|0|0
+Ignacio Alastra|24|F|19|Argentina|0|0|0|0
+Emiliano Chiavassa|36|F|20|Argentina|10|9|0|1

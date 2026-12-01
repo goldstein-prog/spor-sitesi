@@ -1,0 +1,41 @@
+Léo|22|G|36|Brazil|9|0|0|0
+Guido Herrera|17|G|34|Argentina|0|0|0|0
+Ronaldo|96|G|30|Brazil|28|0|0|0
+Victor|61|G|20|Brazil|0|0|0|0
+Fabio|81|G|18|Brazil||||
+Iuri Jean Carlo Neres Dos Santos|91|G||Brazil|0|0|0|0
+David Duarte|33|D|31|Brazil|30|0|3|1
+Kanu|4|D|29|Brazil|11|0|0|0
+Marco Moreno|3|D|25|Spain|4|1|0|0
+Luciano Juba|46|D|27|Brazil|33|1|11|2
+Marcos Victor|44|D|24|Brazil|14|4|1|1
+Zé Guilherme|66|D|21|Brazil|7|3|0|0
+Luiz Gustavo|43|D|20|Brazil|0|0|0|0
+Román Gómez|31|D|22|Argentina|19|5|1|0
+Fredi Lippert|83|D|20|Brazil||||
+Gerald|54|D|19|Brazil||||
+Éverton Ribeiro|10|M|37|Brazil|26|14|0|4
+Michel Araújo|15|M|30|Uruguay|23|22|1|1
+Erick|14|M|29|Brazil|29|11|4|1
+Rodrigo Nestor|11|M|26|Brazil|30|7|3|5
+Jean Lucas|6|M|28|Brazil|32|6|4|4
+Nicolás Acevedo|26|M|27|Uruguay|33|0|1|1
+Lautaro López|18|G|25|Argentina|0|0|0|0
+Caio Alexandre|19|M|27|Brazil|25|16|0|0
+Roger Gabriel|80|M|19|Brazil||||
+Sidney|55|M|20|Brazil|0|0|0|0
+David Martins|63|M|19|Brazil|3|3|0|0
+Pedrinho|58|M|20|Brazil||||
+Wendel Passos|67|M|20|Brazil|1|1|0|0
+Cristian Olivera|99|F|24|Uruguay|28|4|2|2
+Everaldo|27|F|35|Brazil|18|14|4|0
+Willian José|12|F|35|Brazil|24|8|3|1
+Ademir|7|F|31|Brazil|31|21|1|1
+Alejo Veliz|9|F|23|Argentina|18|0|4|2
+Erick Pulga|16|F|26|Brazil|36|2|4|2
+Mateo Sanabria|23|F|22|Argentina|18|16|2|0
+Ruan Pablo|77|F|18|Brazil|6|6|0|0
+Dell|89|F|18|Brazil|4|4|0|0
+Kaue Furquim|57|F|17|Brazil|7|6|0|0
+Lyan Araujo Santos|71|F|17|Brazil||||
+Ryan Nascimento|72|F|18|Brazil||||

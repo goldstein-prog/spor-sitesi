@@ -1,0 +1,34 @@
+Koen Casteels|1|G|34|Belgium|11|0|0|0
+Ahmed Al-Kassar|28|G|35|Saudi Arabia|2|0|0|0
+Meshari Sunyur|50|G|24|Saudi Arabia|0|0|0|0
+Wafi Al Aklabi|60|G|18|Saudi Arabia||||
+Abgullah Almuhaysin|31|G|19|Saudi Arabia||||
+Nacho|6|D|36|Spain|9|0|0|1
+Yasser Al-Shahrani|12|D|34|Saudi Arabia|9|8|0|0
+Gastón Álvarez Suarez|17|M|33|United Arab Emirates|13|0|0|1
+Mohammed Qasem|24|D|31|Saudi Arabia||||
+Waleed Al-Ahmed|23|D|27|Saudi Arabia||||
+Jehad Thakri|4|D|25|Saudi Arabia|12|0|0|0
+Ali Diabaté|26|D|19||1|0|0|0
+Abdulah Al Jwayzan|13|D|19|Saudi Arabia||||
+Abdulaziz Tariq Al Qarawi|42|D|||0|0|0|0
+Julian Weigl|5|M|31|Germany|12|0|0|0
+Nahitan Nández|8|M|30|Uruguay|4|0|0|0
+Tijjani Reijnders|14|M|28|Netherlands|11|1|8|3
+Turki Al-Ammar|7|M|27|Saudi Arabia|12|12|2|1
+Ali Abdullah Hazzazi|11|M|32|Saudi Arabia|0|0|0|0
+Musab Al-Juwayr|10|M|23|Saudi Arabia|13|1|1|6
+Abdulmalik Al Jaber|18|M|22|Saudi Arabia|2|2|0|0
+Mohammed Abu Al-Shamat|2|M|24|Saudi Arabia|13|0|5|3
+Eyad Houssa|27|M|20|Saudi Arabia|4|4|0|0
+Ahmed Al Siyahi|35|M|21|Saudi Arabia|3|3|0|0
+Elyas Abu Bakr Mohmoud Shaikh|86|M||||||
+Julián Quiñones|33|F|29|Mexico|12|0|6|5
+Mateo Retegui|32|F|27|Italy|11|1|7|2
+Abdullah Al-Salem|9|F|33|Saudi Arabia|6|3|1|0
+Haitham Asiri|19|F|25|Saudi Arabia|1|1|0|0
+Mohammed Al-Qahtani|15|F|24|Saudi Arabia|12|10|1|1
+Abdulaziz Al-Aliwa|46|F|22|Saudi Arabia|1|1|0|0
+Christopher Bonsu Baah|22|F|21|Ghana|12|0|1|3
+Sani Suleiman|70|F|20|Nigeria|2|1|0|0
+Mahamadou Sangaré|30|F|19|France|2|2|1|0

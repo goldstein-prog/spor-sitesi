@@ -1,0 +1,51 @@
+Fábio|1|G|46|Brazil|37|0|0|0
+Vitor Eudes|98|G|28|Brazil|0|0|0|0
+Marcelo Pitaluga|27|G|23|Brazil|0|0|0|0
+Gustavo Felix|50|G|19|Brazil||||
+Zafir Morais||G||||||
+Thiago Silva|3|D|42|Brazil|10|1|0|1
+Samuel Xavier|2|D|36|Brazil|20|3|0|0
+René|6|D|34|Brazil|27|4|0|2
+Guilherme Arana|13|D|29|Brazil|21|7|1|1
+Igor Rabello|21|D|31|Brazil|5|1|0|1
+Julian Millan|29|D|28|Colombia|10|1|0|0
+Guga|23|D|28|Brazil|23|4|1|2
+Juan Freytes|22|D|26|Argentina|20|1|0|0
+Ignácio|4|D|30|Brazil|21|3|3|1
+Jhonny Cardinoti Pedro||D|24|Brazil||||
+Julio Fidelis|46|D|20|Brazil|4|3|0|0
+Jemmes|44|D|26|Brazil|19|3|0|0
+Breno|37|D|19|Brazil||||
+Kaio Borges|31|D|19|Brazil||||
+Léo Jance||D|21|Brazil||||
+Gorgulho|33|D|19|Brazil||||
+Richard Wendel||D|17|Brazil||||
+Ganso|10|M|37|Brazil|28|18|0|1
+Alisson|25|M|33|Brazil|8|5|0|1
+Luciano Acosta|32|M|32|Argentina|32|8|6|5
+Otávio|94|M|32|Brazil|8|6|0|0
+Nonato|16|M|28|Brazil|23|5|1|3
+Martinelli|8|M|25|Brazil|25|2|0|3
+Hércules|35|M|26|Brazil|32|10|5|0
+Stiven Jimenez||M|19|Mexico||||
+Vagno|36|M|19|Brazil||||
+Naarã|58|M|18|Brazil||||
+Peter|48|M|18|Brazil||||
+Paulo Guilherme|47|M|18|Brazil||||
+Ruan Sales|41|M|18|Brazil|0|0|0|0
+Andrey Oliveira Carneiro||M||||||
+Rodrigo Castillo|19|F|27|Argentina|24|15|6|1
+Hulk|7|F|40|Brazil|18|4|6|4
+Germán Cano|14|F|38|Argentina|10|10|1|0
+Jefferson Savarino|11|F|30|Venezuela|27|9|7|2
+Yeferson Soteldo|30|F|29|Venezuela|23|9|0|2
+Agustín Canobbio|17|F|28|Uruguay|27|2|6|4
+Kevin Serna|90|F|28|Colombia|36|18|4|4
+John Kennedy|9|F|24|Brazil|18|5|9|1
+João Pedro Silverio Lourenco|42|F|21|Brazil||||
+Matheus Reis|15|F|19|Mexico|0|0|0|0
+Isack Pelé|38|F|19|Brazil||||
+Riquelme|28|F|19|Brazil|10|10|1|1
+Wesley Natã|34|F|18|Brazil|6|5|0|1
+Keven Samuel|39|F|19|Brazil|0|0|0|0
+Enzo|49|F|21|Brazil||||

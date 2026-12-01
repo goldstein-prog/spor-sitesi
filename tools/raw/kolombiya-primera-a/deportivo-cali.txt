@@ -1,0 +1,33 @@
+Pedro Gallese|1|G|36|Peru|34|0|0|0
+Alejandro Rojo|32|G|20|Spain|0|0|0|0
+Alejandro Rodríguez|38|G|25|Colombia|7|0|0|0
+Santiago Mondragón|32|G|18|Colombia|0|0|0|0
+José David Moya|2|D|34|Colombia|5|2|0|0
+Edwin Velasco|28|D|35|Colombia|21|1|0|1
+Fabián Viáfara|27|D|34|Colombia|36|7|0|2
+Leyser Chaverra|15|D|29|Colombia|20|4|2|3
+Juan José Tello|26|D|24|Colombia|9|7|0|0
+José Caldera|12|D|24|Colombia|27|2|2|1
+Fernando Álvarez|4|D|23|Colombia|35|1|0|1
+Kazalan Suárez|24|D|24|Colombia|3|2|0|0
+Ronaldo Pájaro|6|D|24|Colombia|26|10|0|0
+Keimer Sandoval|16|D|21|Colombia|13|2|0|0
+Mateo Benítez|41|D|20|Colombia|0|0|0|0
+Santiago Vallecilla|24|D|17|Colombia|1|1|0|0
+Juan José Gómez Miranda|34|D|||0|0|0|0
+Daniel Giraldo|8|M|34|Colombia|32|12|0|1
+Gustavo Cuéllar|5|M|34|Colombia|21|5|0|2
+Nicolas Benedetti|21|M|29|Colombia|17|5|5|1
+Emanuel Reynoso|10|M|31|Argentina|29|13|0|2
+Alexis Castillo Manyoma|14|M|23|Colombia|17|9|1|2
+Santiago Colonia|20|M|19|USA||||
+Santiago Martínez|43|M|20|Colombia|1|1|0|0
+Kevin Suárez|29|M|19|Colombia|1|1|0|0
+Miguel Correa|36|M|||2|1|0|0
+Carlos Bacca|70|F|40|Colombia|13|12|1|0
+Avilés Hurtado|18|F|39|Colombia|27|15|6|0
+Eduard Bello|20|F|31|Venezuela|16|4|6|2
+Juan Dinenno|9|F|32|Argentina|33|6|6|2
+Steven Rodríguez|23|F|28|Colombia|38|12|13|3
+Johan Andrés Martínez|19|F|24|Colombia|40|8|5|11
+Matías Botero Ramirez|45|F|||0|0|0|0

@@ -36,3 +36,12 @@ Kural: doğrulanmamış veya geçen sezona ait veri eklenmez.
 - Stat/şehir/kapasite Vikipedi'den yavaş doluyor (`tools/espn_new_league.py fill <lig>`); kapasite olmadan kulüp gücü yalnızca puan sırasıyla.
 - **Bekleyen**: İsviçre, Romanya, Kıbrıs (ESPN geçen sezon verisi veriyor), Polonya, Çekya, Hırvatistan, Sırbistan, Ukrayna, Macaristan, Bulgaristan (ESPN'de yok) — başka kaynak gerekiyor. İsrail kullanıcı kararıyla eklenmiyor.
 - Not: oyuncu adresleri ø/æ harflerini düşürüyor (ör. "kasper-hgh"); mevcut adresleri bozmamak için değiştirilmedi.
+
+## Amerika, Asya, Afrika (1 Aralık 2026)
+- Yayında (ESPN): MLS, Brezilya Série A, Arjantin LPF, Liga MX, Kolombiya, Şili, Suudi Pro Lig, J1 Lig, Çin Süper Lig, A-League, Hindistan Süper Lig, Güney Afrika Premiership (233 kulüp, 6409 oyuncu).
+- MLS kadrosu `?season=2026` ile (yoksa istatistiksiz geliyor); Kolombiya puan durumu `?seasontype=5` (Clausura); MLS ve Arjantin grupları tek tabloda puana göre.
+- Uruguay eklenmedi: ESPN kadro istatistiği vermiyor.
+- Arjantin'de 8 kulübün (River Plate, Independiente, Lanús, Rosario Central, Huracán, Gimnasia LP, Belgrano, Independiente Rivadavia) ESPN maç sayıları eksik: istatistik "doğrulanamadı" sayılıyor (`stats_note`). River/Boca bu yüzden olması gerekenden düşük; veri düzelince yeniden değerlendirilecek.
+- Tabanlar: yalnız Liga MX ödenen bedellerden (lig içi transferler). Suudi/MLS/Brezilya kulüplerinin Avrupa'dan aldığı oyuncuların bedelleri Avrupa piyasasını yansıttığı için kullanılmadı; diğerleri tahmin.
+- Yıldızlar: `tools/europe_tiers.py` STARS (Suudi, MLS, Brezilya, Meksika).
+- Milford FC (Güney Afrika): ESPN'de kadro yok.

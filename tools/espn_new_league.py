@@ -70,6 +70,8 @@ def run(league):
     kits = json.load(open(kits_p, encoding="utf-8"))
     for t in teams:
         t = t["team"]
+        if t["displayName"].upper().startswith("TBD"):  # ESPN'in yer tutucu takımları (MLS)
+            continue
         slug = ALIASES.get(key(t["displayName"]), slugify(t["displayName"]))
         path = os.path.join(out, f"{slug}.json")
         if os.path.exists(path):

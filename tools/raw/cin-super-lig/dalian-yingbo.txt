@@ -1,0 +1,30 @@
+Liu Wei|20|D|33|China PR|18|0|0|0
+Huang Zihao|26|G|25||11|0|0|0
+Wang Xiao Feng|32|G|25|||||
+Ge Peng|1|G|26||0|0|0|0
+Mamadou Traore|2|F|24|Mali|25|1|2|0
+Bi JinHao|24|D|35|China PR|21|5|0|1
+Cao Haiqing|33|D|33|China PR|3|2|0|0
+Jiabao Wen|15|D|27|China PR|3|1|0|0
+Boxuan Feng|12|D|29|China PR|12|7|0|1
+Yue Song|6|D|35||12|3|0|0
+Peng Shunjie|5|D|19||3|3|0|0
+Sun Kangbo|28|D|20||10|8|0|0
+Zeng Junhao|56|D|21|||||
+Pedro Delgado|9|M|29|Portugal|8|2|1|1
+Lu Peng|21|M|37|China PR|13|9|0|0
+Nicolae Stanciu|10|M|33|Romania|26|0|10|5
+Luo Jing|7|M|33|China PR|27|11|4|3
+Zhang Huachen|8|M|28|China PR|16|13|0|1
+Isnik Alimi|4|M|32|North Macedonia|26|0|2|1
+Jintao Liao|40|M|26||27|1|1|1
+Lü Zhuoyi|38|M|25||28|2|2|1
+Mao Weijie|22|M|21||22|0|2|3
+Yang Mingrui|27|M|19||27|12|1|2
+Huang Shan|23|M|20||13|13|0|0
+Zhang Chengrui|37|M|18||1|1|0|0
+Frank Acheampong|30|F|33|Ghana|29|0|12|4
+Cephas Malele|11|F|32|Switzerland|18|0|8|4
+Feng Jin|44|F|33|China PR|8|6|1|0
+Zhu Pengyu|16|F|21||14|10|0|0
+Xiao Lirong|59|F|21||3|3|0|0

@@ -1,0 +1,45 @@
+Lucas Bruera|1|G|29|Argentina|9|0|0|0
+Agustín Lastra|43|G|25|Argentina|1|0|0|0
+Francisco Gualtieri|12|G|23|Argentina|1|0|0|0
+Lautaro Herrera|38|G|21|Argentina|5|0|0|0
+Sergio Ojeda|30|D|34|Argentina|12|0|1|0
+Facundo Cobos|28|D|33|Argentina|8|5|0|0
+Raúl Lozano|45|D|29|Argentina|5|4|0|0
+Matías Ruiz Díaz|21|D|30|Argentina|3|0|0|0
+Juan Antonini|6|D|27|Argentina|9|1|0|0
+Alejandro Cabrera|5|D|34|Argentina|11|0|0|0
+Gonzalo Maffini|2|D|33|Argentina|13|0|0|0
+Fernando Rodríguez|23|D|26|Argentina|12|1|0|0
+Gonzalo Gonzalez|14|D|23|Argentina|13|1|0|0
+Agustin Quiroga|29|D|24|Argentina|9|1|0|0
+Tomás Olmos|25|D|21|Argentina|3|1|0|0
+Matías Valenti|31|D|24|Argentina|10|1|0|1
+Lucas Baños||D|21|Argentina|1|1|0|0
+Jeremías Ramponi|24|D|21|Argentina|0|0|0|0
+Matias Pagliaricci|86|D|25|Argentina|0|0|0|0
+Bautista Pieroni|47|D|18|Argentina|1|1|0|0
+Bautista Federighi Bonetto|26|D|||0|0|0|0
+Leo Jonás Acuña|33|D|||0|0|0|0
+Gabriel Alanís|17|M|32|Argentina|13|0|3|1
+Nicolás Talpone|19|M|30|Argentina|7|4|0|0
+Mateo Rodríguez|85|M|20|Argentina|0|0|0|0
+Francesco Lo Celso|40|M|26|Argentina|4|4|0|0
+Ibrahim Hesar|77|M|33|Syria|14|2|3|1
+Siro Rosané|8|M|26|Argentina|12|9|0|1
+Tomás González|10|M|28|Argentina|15|1|0|0
+Lautaro Cepeha|15|M|22|Argentina|1|0|0|0
+Tomas Escobar Carranza|24|M|||1|1|0|0
+Felipe Taborda|25|M|||0|0|0|0
+Alexis Maximiliano Devia|34|M|||1|1|0|0
+Juan Garro|27|F|34|Argentina|8|6|0|0
+Yeison Murillo|16|F|29|Colombia|8|3|0|0
+Javier Ferreira|9|F|34|Paraguay|5|5|0|0
+Ramón Ábila|50|F|37|Argentina|8|7|0|0
+Mauro Molina|29|F|27|Argentina|0|0|0|0
+Mateo Bajamich|32|F|27|Argentina|5|4|0|0
+Mauro Valiente|22|F|26|Argentina|11|2|1|0
+Martín Garnerone|11|F|28|Argentina|8|6|1|0
+Francisco Galván|99|F|27|Argentina|0|0|0|0
+Valentin Fenoglio|4|F|23|Argentina|0|0|0|0
+Juan Camilo Chala Castillo|99|F|||3|2|0|0
+Joaquín Román Rivero|18|F|||3|3|0|0

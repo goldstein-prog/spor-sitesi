@@ -392,5 +392,185 @@
    "rel": 2
   },
   "base_src": "tahmin"
+ },
+ {
+  "id": "mls",
+  "name": "MLS",
+  "short": "MLS",
+  "country": "ABD",
+  "flag": "🇺🇸",
+  "base": 5.0,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "brezilya-serie-a",
+  "name": "Brezilya Série A",
+  "short": "Brezilya",
+  "country": "Brezilya",
+  "flag": "🇧🇷",
+  "base": 7.0,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 4
+  }
+ },
+ {
+  "id": "arjantin-lpf",
+  "name": "Arjantin Liga Profesional",
+  "short": "Arjantin",
+  "country": "Arjantin",
+  "flag": "🇦🇷",
+  "base": 4.0,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "meksika-liga-mx",
+  "name": "Liga MX",
+  "short": "Meksika",
+  "country": "Meksika",
+  "flag": "🇲🇽",
+  "base": 6.5,
+  "base_src": "bedel",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "kolombiya-primera-a",
+  "name": "Kolombiya Primera A",
+  "short": "Kolombiya",
+  "country": "Kolombiya",
+  "flag": "🇨🇴",
+  "base": 3.0,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "sili-primera",
+  "name": "Şili Primera División",
+  "short": "Şili",
+  "country": "Şili",
+  "flag": "🇨🇱",
+  "base": 2.5,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  }
+ },
+ {
+  "id": "suudi-pro-lig",
+  "name": "Suudi Pro Lig",
+  "short": "Suudi Arabistan",
+  "country": "Suudi Arabistan",
+  "flag": "🇸🇦",
+  "base": 8.0,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 3
+  }
+ },
+ {
+  "id": "j1-lig",
+  "name": "J1 Lig",
+  "short": "Japonya",
+  "country": "Japonya",
+  "flag": "🇯🇵",
+  "base": 4.0,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 3
+  }
+ },
+ {
+  "id": "cin-super-lig",
+  "name": "Çin Süper Lig",
+  "short": "Çin",
+  "country": "Çin",
+  "flag": "🇨🇳",
+  "base": 3.0,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  }
+ },
+ {
+  "id": "a-league",
+  "name": "A-League",
+  "short": "Avustralya",
+  "country": "Avustralya",
+  "flag": "🇦🇺",
+  "base": 2.5,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "hindistan-super-lig",
+  "name": "Hindistan Süper Lig",
+  "short": "Hindistan",
+  "country": "Hindistan",
+  "flag": "🇮🇳",
+  "base": 1.5,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  }
+ },
+ {
+  "id": "guney-afrika-premiership",
+  "name": "Güney Afrika Premiership",
+  "short": "Güney Afrika",
+  "country": "Güney Afrika",
+  "flag": "🇿🇦",
+  "base": 2.5,
+  "base_src": "tahmin",
+  "group": "Afrika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 1
+  }
  }
 ]

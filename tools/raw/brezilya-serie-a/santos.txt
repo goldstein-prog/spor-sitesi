@@ -1,0 +1,50 @@
+João Paulo|34|G|31|Brazil|0|0|0|0
+Gabriel Brazão|77|G|26|Brazil|24|0|0|0
+Diogenes|1|G|25|Brazil|13|0|0|0
+Rodrigo Falcão|67|G|21|Brazil|0|0|0|0
+João Pedro|79|G|18|Brazil|0|0|0|0
+Arthur Vale|88|G|17|Brazil||||
+Rodinei|23|D|34|Brazil|12|0|0|1
+Luan Peres|14|D|32|Brazil|31|4|2|0
+Lucas Verissimo|4|D|31|Brazil|19|0|0|1
+Igor|18|D|29|Brazil|23|3|0|1
+Gonzalo Escobar|31|D|29|Argentina|25|2|0|2
+Marcelo Tórrez|99|D|20|Bolivia||||
+Vinicius Lira|3|D|19|Brazil|5|1|0|0
+João Alencar|42|D|19|Brazil|7|1|0|0
+Rafael Gonzaga|38|D|18|Brazil|4|4|0|0
+João Ananias|26|D|19|Brazil|6|3|0|0
+Philippe Coutinho|11|M|34|Brazil|10|3|2|1
+Willian Arão|15|M|34|Brazil|27|6|2|0
+João Schmidt|5|M|33|Brazil|18|7|0|0
+Arthur|6|M|30|Brazil|8|3|0|0
+Thaciano|16|M|31|Brazil|21|14|2|0
+Lima|45|M|30|Brazil|5|4|0|0
+Christian Oliva|28|M|30|Uruguay|28|10|2|2
+Álvaro Barreal|22|M|26|Argentina|28|6|5|1
+Gabriel Menino|25|M|26|Brazil|14|9|1|0
+Miguel Terceros|30|M|22|Bolivia|11|5|1|2
+Nicola Profeta|72|M|20|Venezuela||||
+Gabriel Bontempo|49|M|21|Brazil|32|5|0|3
+Gustavo Henrique|48|M|21|Brazil|24|2|0|0
+Vinícius Rocha|58|M|17|Brazil||||
+Pepê Fermino|20|M|19|Brazil|0|0|0|0
+Kauan Barreto|80|M|19|Brazil||||
+Samuel Mendes|81|M|18|Brazil|2|2|0|0
+Vinicius Fabri|76|M|18|Brazil||||
+Neymar|10|F|34|Brazil|18|1|10|4
+Gustavo Caballero|17|F|25|Paraguay|9|5|0|0
+Gabriel Barbosa|9|F|30|Brazil|29|3|16|4
+Everton|7|F|30|Brazil|10|0|0|1
+Rony|33|F|31|Brazil|31|18|1|0
+Benjamín Rollheiser|32|F|26|Argentina|32|22|4|3
+Moisés|21|F|30|Brazil|13|9|2|1
+João Victor Dos Santos Alves|41|F|19|Brazil||||
+Mateus Xavier|47|F|19|Brazil|1|1|0|0
+Kaio Ganga|29|F|19|Brazil||||
+Nadson|57|F|17|Brazil|1|1|0|0
+Pedro Assis|37|F|19|Brazil|0|0|0|0
+Fernando Pradella Rocha|55|F|18|Brazil|1|1|0|0
+David Nogueira|59|F|17|Brazil||||
+Gabriel Follmer|66|F|19|Brazil||||
+Davizinho|27|F|18|Brazil|4|4|0|0

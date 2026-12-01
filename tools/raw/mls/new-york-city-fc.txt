@@ -1,0 +1,36 @@
+Tomas Romero|30|G|25|El Salvador|2|1|0|0
+Greg Ranjitsingh|18|G|33|Trinidad and Tobago|0|0|0|0
+Matt Freese|49|G|28|USA|33|0|0|0
+Thiago Martins|13|D|31|Brazil|30|0|0|0
+Matt Miazga|3|D|31|USA|0|0|0|0
+Kevin O'Toole|22|D|27|USA|25|7|0|2
+Raul Gustavo|34|D|27|Brazil|24|9|0|0
+Kai Trewin|5|D|25|Australia|15|1|0|1
+Tayvon Gray|24|D|24|Jamaica|30|0|1|1
+Kamran Acito|45|D|22|USA|0|0|0|0
+Mitja Ilenic|35|D|21|Slovenia|5|3|0|0
+Max Murray|23|D|19|England|3|1|0|0
+Andrew Baiera|38|D|19|USA|3|3|0|0
+João Loiola|44|D|21|Brazil||||
+Nico Cavallo|2|D|24|USA|19|3|0|1
+Maxi Morález|10|M|39|Argentina|14|0|1|6
+Nicolás Fernández|7|M|26|Argentina|33|0|16|11
+Aiden O'Neill|21|M|28|Australia|20|2|0|2
+James Sands|6|M|26|USA|19|0|1|1
+Andrés Perea|8|M|26|USA|23|4|4|2
+Keaton Parks|55|M|29|USA|21|7|2|0
+Cooper Flax|27|M|22|USA|0|0|0|0
+Jonathan Shore|32|M|19|USA|23|15|1|0
+Maxi Carrizo|29|M|18|USA|6|6|0|0
+Jacob Arroyave|47|M|19|USA||||
+Peter Molinari|71|M|17|USA|0|0|0|0
+Kevin Pierre|15|M|23|USA|2|2|0|0
+El Hadij Samb|75|M|||0|0|0|0
+Hannes Wolf|17|F|27|Austria|28|8|6|3
+Talles Magno|11|F|24|Brazil|23|17|3|3
+Alonso Martínez|16|F|28|Costa Rica|6|2|1|0
+Bénie Traoré|9|F|24|Ivory Coast|19|8|2|1
+Agustin Ojeda|26|F|22|Argentina|34|1|5|11
+Luighi Hanri|20|F|20|Brazil|14|6|4|0
+Malachi Jones|88|F|23|Sierra Leone|19|15|1|0
+Arnau Farnós|87|F|23|Spain|8|6|0|0

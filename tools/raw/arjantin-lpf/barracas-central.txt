@@ -1,0 +1,36 @@
+Juan Espínola|1|G|32|Paraguay|2|0|0|0
+Marcelo Miño|30|G|29|Argentina|2|0|0|0
+Juan Insúa|38|G|21|Argentina|0|0|0|0
+Luca Fernández|43|G|21|Argentina|0|0|0|0
+Fernando Tobio|32|D|37|Argentina|3|1|0|0
+Damián Martínez|4|D|36|Argentina|0|0|0|0
+Gastón Campi|37|D|35|Argentina|0|0|0|0
+Rafael Barrios|13|D|33|Argentina|2|0|0|0
+Yonatthan Rak|15|D|33|Uruguay|2|0|0|0
+Nicolás De Martini|31|D|27|Argentina|1|1|0|0
+Elías Pereyra|17|D|27|Argentina|2|2|0|0
+Rodrigo Insúa|6|D|28|Argentina|2|0|0|1
+Kevin Jappert|14|D|22|Argentina|2|2|0|0
+Nicolás Capraro|2|D|28|Argentina|2|0|0|0
+Carlos Arce|19|M|36|Argentina|0|0|0|0
+Dardo Miloc|5|M|36|Argentina|14|2|0|0
+Yeison Gordillo|25|M|34|Colombia|0|0|0|0
+Rodrigo Bogarín|28|M|29|Paraguay|2|0|0|0
+Gonzalo Maroni|33|M|27|Argentina|13|9|1|0
+Esteban Rolón|35|M|31|Argentina|2|0|0|0
+Iván Tapia|10|M|28|Argentina|2|0|1|1
+Maximiliano Puig|79|M|26|Argentina|2|2|0|0
+Tomás Porra|8|M|22|Argentina|2|2|0|0
+Enzo Taborda|24|M|21|Argentina|2|0|0|0
+Manuel Duarte|18|M|25|Argentina|2|2|0|0
+Iván Guaraz|16|M|21|Argentina|0|0|0|0
+Javier Morales|9|F|23|Argentina|1|0|1|0
+Lucas Gamba|21|F|39|Argentina|1|1|0|0
+Nicolás Orsini|34|F|32|Argentina|2|0|1|0
+Norberto Briasco|11|F|30|Armenia|2|0|1|0
+Jhonatan Candia|20|F|31|Uruguay|2|2|0|0
+Facundo Bruera|77|F|28|Argentina|2|2|0|0
+Juan Ignacio Barbieri|7|F|30|Argentina|3|3|0|0
+Wilfredo Rivera|23|F|23|Puerto Rico|0|0|0|0
+Valentino Gandín|22|F|19|Argentina|0|0|0|0
+Tomas Lavezzi|36|F|21|Argentina|0|0|0|0

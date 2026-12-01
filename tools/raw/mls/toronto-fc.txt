@@ -1,0 +1,37 @@
+William Yarbrough|23|G|37|USA|2|1|0|0
+Luka Gavran|1|G|26|Canada|33|0|1|1
+Adisa De Rosario|77|G|22|Canada|0|0|0|0
+Walker Zimmerman|25|D|33|USA|22|1|1|1
+Benjamín Kuscevic|13|D|30|Chile|19|0|0|0
+Richie Laryea|22|D|31|Canada|27|0|2|4
+Raheem Edwards|44|D|31|Canada|13|4|0|0
+Kobe Franklin|19|D|23|Canada|20|5|2|2
+Matheus Pereira|3|D|25|Brazil|17|6|1|0
+Zane Monlouis|12|D|23|Jamaica|25|9|0|0
+Nickseon Gomis|15|D|24|France|11|5|0|0
+Jackson Gilman|38|D|22|USA|14|3|0|0
+Lazar Stefanovic|76|D|20|Canada|6|5|0|0
+Richard Chukwu|96|D|18|Canada|4|2|0|0
+Reid Fisher|75|D|22|USA|0|0|0|0
+Stefan Kapor|98|D|17|Canada|0|0|0|0
+Micah Chisholm|73|D|22|Canada|2|2|0|0
+Luca Costabile|74|D|24|Denmark|0|0|0|0
+Nelson Palacio|8|M|25|Colombia||||
+Jonathan Osorio|21|M|34|Canada|25|1|1|4
+Niklas Dorsch|6|M|28|Germany|14|1|2|1
+Djordje Mihailovic|10|M|28|USA|19|5|3|7
+Malik Henry|78|M|24|Canada|16|11|0|0
+Markus Cimermancic|71|M|22|Canada|11|1|1|1
+Alonso Coello|14|M|27|Spain|32|10|0|5
+Antone Bossenberry|56|M|18|Canada|2|2|0|0
+Fletcher Bank|79|M|23|USA|1|1|0|0
+Lewis Morgan|90|F|30|Scotland|10|4|3|0
+Derrick Etienne Jr.|11|F|30|Haiti|26|13|4|2
+Dániel Sallói|20|F|30|Hungary|34|5|9|7
+Josh Sargent|9|F|26|USA|27|2|10|4
+Theo Corbeanu|7|F|24|Canada|21|6|3|6
+Alejandro Piedrahita|27|F|24|Colombia|2|1|0|0
+Jules-Anthony Vilsaint|99|F|23|Canada|4|3|0|0
+Emilio Aristizábal|17|F|21|Colombia|25|18|4|1
+Dékwon Barrow|91|F|22|Canada|0|0|0|0
+Jahmarie Nolan|64|F|17|Jamaica|0|0|0|0

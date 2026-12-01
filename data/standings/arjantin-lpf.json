@@ -1,0 +1,186 @@
+{
+ "updated": "2026-12-01",
+ "week": 16,
+ "rows": [
+  {
+   "team": "Rosario Central",
+   "o": 16,
+   "av": 14,
+   "p": 34
+  },
+  {
+   "team": "Instituto (Córdoba)",
+   "o": 16,
+   "av": 11,
+   "p": 34
+  },
+  {
+   "team": "Boca Juniors",
+   "o": 16,
+   "av": 10,
+   "p": 33
+  },
+  {
+   "team": "Argentinos Juniors",
+   "o": 16,
+   "av": 6,
+   "p": 31
+  },
+  {
+   "team": "Gimnasia La Plata",
+   "o": 16,
+   "av": 5,
+   "p": 31
+  },
+  {
+   "team": "Vélez Sarsfield",
+   "o": 16,
+   "av": 8,
+   "p": 28
+  },
+  {
+   "team": "Defensa y Justicia",
+   "o": 16,
+   "av": 6,
+   "p": 28
+  },
+  {
+   "team": "Lanús",
+   "o": 16,
+   "av": 7,
+   "p": 26
+  },
+  {
+   "team": "River Plate",
+   "o": 16,
+   "av": 7,
+   "p": 26
+  },
+  {
+   "team": "Barracas Central",
+   "o": 16,
+   "av": 4,
+   "p": 26
+  },
+  {
+   "team": "Newell's Old Boys",
+   "o": 16,
+   "av": 3,
+   "p": 23
+  },
+  {
+   "team": "Belgrano (Córdoba)",
+   "o": 16,
+   "av": 2,
+   "p": 23
+  },
+  {
+   "team": "Independiente",
+   "o": 16,
+   "av": -1,
+   "p": 23
+  },
+  {
+   "team": "Independiente Rivadavia",
+   "o": 16,
+   "av": -3,
+   "p": 23
+  },
+  {
+   "team": "Gimnasia (Mendoza)",
+   "o": 16,
+   "av": 1,
+   "p": 22
+  },
+  {
+   "team": "Huracán",
+   "o": 16,
+   "av": -2,
+   "p": 22
+  },
+  {
+   "team": "Unión (Santa Fe)",
+   "o": 16,
+   "av": 0,
+   "p": 21
+  },
+  {
+   "team": "Sarmiento (Junín)",
+   "o": 16,
+   "av": -1,
+   "p": 21
+  },
+  {
+   "team": "Platense",
+   "o": 16,
+   "av": -2,
+   "p": 20
+  },
+  {
+   "team": "Tigre",
+   "o": 16,
+   "av": 0,
+   "p": 19
+  },
+  {
+   "team": "San Lorenzo",
+   "o": 16,
+   "av": -7,
+   "p": 19
+  },
+  {
+   "team": "Atlético Tucumán",
+   "o": 16,
+   "av": -1,
+   "p": 18
+  },
+  {
+   "team": "Estudiantes de La Plata",
+   "o": 16,
+   "av": -1,
+   "p": 16
+  },
+  {
+   "team": "Banfield",
+   "o": 16,
+   "av": -7,
+   "p": 15
+  },
+  {
+   "team": "Racing Club",
+   "o": 16,
+   "av": -8,
+   "p": 15
+  },
+  {
+   "team": "Talleres (Córdoba)",
+   "o": 16,
+   "av": -6,
+   "p": 13
+  },
+  {
+   "team": "Deportivo Riestra",
+   "o": 16,
+   "av": -8,
+   "p": 12
+  },
+  {
+   "team": "Aldosivi",
+   "o": 16,
+   "av": -10,
+   "p": 11
+  },
+  {
+   "team": "Central Córdoba (Santiago del Estero)",
+   "o": 16,
+   "av": -14,
+   "p": 11
+  },
+  {
+   "team": "Estudiantes de Río Cuarto",
+   "o": 16,
+   "av": -13,
+   "p": 9
+  }
+ ]
+}

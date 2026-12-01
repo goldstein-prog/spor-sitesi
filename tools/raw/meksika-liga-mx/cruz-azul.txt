@@ -1,0 +1,40 @@
+Andrés Gudiño|1|G|29|Mexico|8|0|0|0
+Kevin Mier|23|G|26|Colombia|11|0|0|0
+Emmanuel Ochoa|30|G|21|Mexico|0|0|0|0
+Bruno Salgado||G|21|Mexico||||
+Omar Campos|3|D|24|Mexico|19|1|1|0
+Gonzalo Piovi|33|D|32|Argentina|14|1|1|0
+Ivan Silva|70|D|20|Mexico|1|1|0|0
+Alan Mozo|2|D|29|Mexico|9|5|0|2
+Willer Ditta|4|D|28|Colombia|14|2|1|0
+Alán Montes|12|D|26|Mexico|4|1|0|0
+Jesús Orozco|5|D|24|Mexico|16|1|1|1
+Josué Díaz|49|D|22|Mexico|1|1|0|0
+Ralph Orquin|15|D|23|Mexico|1|1|0|0
+Raymundo Rubio|28|D|25|Mexico|0|0|0|0
+Jose Suárez|66|D|20|Venezuela|1|1|0|0
+Karol Velázquez||D|21|Mexico||||
+Jorge Rodarte|22|D|22|Mexico|4|2|0|1
+Rogelio González|55|M|21|Mexico|9|5|1|0
+Agustín Palavecino|8|M|30|Argentina|18|3|3|3
+Carlos Rodríguez|19|M|29|Mexico|19|3|1|6
+Érik Lira|6|M|26|Mexico|16|2|1|1
+Ángel Márquez|16|M|26|Mexico|17|3|3|2
+Amaury García|17|M|24|Mexico|11|4|0|0
+Cristian Jiménez|32|M|24|Mexico|0|0|0|0
+Andres Montaño|10|M|24|Mexico|15|8|6|5
+Fernando Sámano|25|M|24|Mexico||||
+Ariel Castro|80|M|21|Mexico|2|2|0|0
+Christian Valdivia|68|M|21|Mexico|0|0|0|0
+Jeyson Duran|213|M|21|Mexico|0|0|0|0
+Ian Said Ramírez Ibarra|196|M|||0|0|0|0
+Gabriel Fernandez|21|F|32|Uruguay|17|10|7|1
+Nicolás Ibáñez|7|F|32|Argentina|18|4|7|3
+Juan José Calero|14|F|28|Colombia|2|2|0|0
+Osinachi Ebere|11|F|28|Nigeria|15|9|3|0
+Rodolfo Rotondi|29|F|29|Argentina|10|7|1|1
+José Paradela|20|F|27|Argentina|15|4|5|5
+Luka Romero|18|F|22|Argentina|17|12|1|3
+Bryan Gamboa|27|F|24|Mexico|0|0|0|0
+Mateo Levy|214|F|20|Mexico|0|0|0|0
+Emiliano Castañeda Portillo|258|F|||1|1|0|0

@@ -1,0 +1,33 @@
+Thiago Cardozo|25|G|30|Uruguay|1|0|0|0
+Manuel Vincentini|23|G|36|Argentina|0|0|0|0
+Matías Daniele|28|G|22|Argentina|0|0|0|0
+Santiago Ferez|60|G|21|Argentina|0|0|0|0
+Lisandro López|17|D|37|Argentina|1|0|0|0
+Federico Ricca|16|D|32|Uruguay|0|0|0|0
+Adrián Sporle|3|D|31|Argentina|1|0|0|0
+Leonardo Morales|14|D|35|Argentina|1|0|0|0
+Alexis Maldonado|2|D|29|Argentina|4|1|0|0
+Alcides Benítez|26|D|24|Paraguay|1|1|0|0
+Álvaro Ocampo|13|D|22|Argentina|2|2|0|0
+Agustín Falcón|45|D|21|Argentina|1|0|0|0
+Agustín Griguol|4|D|18|Argentina|0|0|0|0
+Joaquín Flandes|59|D|||0|0|0|0
+Adrián Sánchez|21|M|27|Argentina|1|0|0|0
+Marcos Ortiz|29|M|17|Argentina|1|1|0|0
+Lucas Zelarayán|10|M|34|Armenia|1|0|0|0
+Emiliano Rigoni|24|M|33|Argentina|1|0|0|0
+Francisco Gonzalez Metilli|11|M|29|Argentina|1|1|0|0
+Santiago Longo|5|M|28|Argentina|1|1|0|0
+Ramiro Hernandes|8|M|22|Argentina|1|0|1|0
+Santino Gatti|19|M|21|Argentina|0|0|0|0
+Ramiro Tulián|15|M|18|Argentina|0|0|0|0
+Thiago Cortés|51|M|||0|0|0|0
+Gastón David Martínez|62|M|||0|0|0|0
+Lucas Passerini|9|F|32|Argentina|1|0|0|0
+Nicolás Fernández|22|F|30|Argentina|1|1|1|0
+Juan Velazquez|53|F|22|Argentina|1|1|0|0
+Gonzalo Zelarayán|30|F|22|Argentina|0|0|0|0
+Lautaro Gutierrez|37|F|20|Argentina|0|0|0|0
+Agustin Melano||F|22|Argentina||||
+Luciano Agustin Bonomo Garcia|58|F|||1|1|0|0
+Julián David Nuñez|66|F|||0|0|0|0

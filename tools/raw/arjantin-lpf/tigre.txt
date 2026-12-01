@@ -1,0 +1,47 @@
+Lautaro Morales|26|M|22|Argentina|1|0|0|0
+Felipe Zenobio|12|G|26|Argentina|15|0|0|0
+Luka Fuster|1|G|20|Argentina|0|0|0|0
+Máximo Leguizamón|13|G|19|Argentina||||
+Juan Villalba|32|D|20|Argentina|11|5|0|1
+Ramón Arias|42|D|34|Uruguay|7|4|0|0
+Federico Álvarez|24|D|32|Argentina|12|4|0|1
+Guillermo Soto|17|D|32|Chile|1|0|0|0
+Joaquín Laso|2|D|36|Argentina|8|0|0|0
+Alan Barrionuevo|20|D|29|Argentina|16|0|1|0
+Gonzalo Requena|23|D|23|Argentina|4|2|0|0
+Thiago Sanchez|46|D|21|Argentina||||
+Valentin Moreno|4|D|23|Argentina|12|1|0|1
+Angelo Marchese|15|D|22|Argentina|0|0|0|0
+Luciano Minniti|40|D|21|Argentina|1|1|0|0
+Bautista Feversani|37|D|18|Argentina||||
+Fabricio Córdoba|52|D|25|Argentina||||
+Román Lionel Saravia|48|D||||||
+Alex Emanuel González|38|D||||||
+Lucas Gabriel Molas|41|D||||||
+Gonzalo Martínez|28|M|33|Argentina|8|2|1|2
+Marco Rivas|72|M|35|Guatemala|0|0|0|0
+Hector Garay|8|M|27|Argentina|16|4|1|1
+Sebastián Medina|21|M|26|Argentina|1|0|0|0
+Bruno Leyes|5|M|25|Argentina|10|3|0|0
+Simón Rivero|7|M|23|Argentina||||
+Jabes Saralegui|10|M|23|Argentina|15|1|0|5
+Santiago González|27|M|23|Argentina|15|4|0|0
+Nicolás Dubersarsky|16|M|21|Argentina|1|1|0|0
+Tiago Serrago|11|M|22|Argentina|10|6|1|0
+Sebastián Lezcano|47|M|19|Argentina|0|0|0|0
+Nicolás Afonso|34|M|19|Argentina||||
+Lucian Carracedo|36|M|20|Argentina|0|0|0|0
+Román Pesolilla|45|M|20|Argentina|0|0|0|0
+Gastón Ignacio Pérez|44|M||||||
+Alfio Oviedo|19|F|30|Paraguay|6|5|0|0
+Mauro Méndez|33|F|27|Uruguay|8|4|1|0
+Ignacio Russo|29|F|25|Argentina|16|3|4|0
+Jerónimo Domina|30|F|21|Argentina|8|2|4|0
+Santiago López|22|F|20|Argentina|15|1|2|1
+Ian Subiabre|25|F|19|Argentina|1|1|0|0
+Manuel Fernández|18|F|22|Argentina|5|5|1|0
+Ignacio Peluffo|50|F|20|Argentina|8|5|0|0
+Benjamín Figueredo|43|F|19|Argentina||||
+Brandon Leszczuk|49|F|19|Argentina||||
+Santino Galesio|51|F|18|Argentina||||
+Jordan Lautaro Andrusisen|35|F||||||

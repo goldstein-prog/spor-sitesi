@@ -1,0 +1,40 @@
+Nelson Insfran|23|G|31|Argentina|1|0|0|0
+Harlen Castillo|15|G|33|Colombia|1|0|0|0
+Julián Kadijevic|27|G|22|Argentina|0|0|0|0
+Patricio Schroeder|12|G|19||0|0|0|0
+Máximo Cabrera|1|G|20|Argentina|0|0|0|0
+Enzo Martínez|21|D|28|Uruguay|2|0|0|0
+Germán Conti|13|D|32|Argentina|2|0|0|0
+Pedro Silva Torrejón|24|D|29|Argentina|2|0|0|0
+Matías Melluso|22|D|28|Argentina|2|2|1|0
+Renzo Giampaoli|4|D|26|Argentina|2|1|0|0
+Gonzalo Errecalde|14|D|26|Argentina|0|0|0|0
+Bautista Barros Schelotto|31|D|26|Argentina|1|1|0|0
+Juan Cortazzo|35|D|21|Argentina|0|0|0|0
+Fabricio Corbalan||D|23|Argentina||||
+Alejo Gelsomino|15|D|21|Argentina|0|0|0|0
+Mariano Ojeda|43|D|||1|1|0|0
+Jeremías Ezequiel Langa|37|D|||0|0|0|0
+Lucas Lamella|36|D|||0|0|0|0
+Ignacio Fernández|8|M|36|Argentina|2|0|1|0
+Augusto Max|16|M|34|Argentina|1|1|0|0
+Santiago Villarreal|42|M|21|Argentina|0|0|0|0
+Agustín Martínez|40|M|24|Argentina|0|0|0|0
+Leandro Mamut||M|22|Argentina||||
+Ignacio Miramon|5|M|23|Argentina|2|0|1|0
+Mateo Seoane|18|M|22|Argentina|2|0|0|0
+Alexis Steimbach|25|M|24|Argentina|2|0|0|0
+Juan Perez|20|M|22|Colombia|1|1|0|0
+Nicolas Schelotto|10|M|20|Argentina|1|0|0|0
+Jeremias Merlo|11|M|20|Argentina|1|1|0|1
+Facundo Di Biasi|39|M|21|Argentina|2|2|0|1
+Pablo Aguiar|33|M|20|Paraguay|0|0|0|0
+Sergio Troncoso|34|M|||0|0|0|0
+Marcelo Torres|32|F|29|Argentina|2|0|0|0
+Lucas Janson|17|F|32|Argentina|2|1|0|1
+Maximiliano Zalazar|43|F|25|Argentina|0|0|0|0
+Manuel Panaro|7|F|23|Argentina|1|1|0|0
+Ivo Mammini|9|F|23|Argentina||||
+Agustin Colazo|19|F|26|Argentina|2|2|0|0
+Franco Torres|26|F|27|Argentina|1|1|0|0
+Agustín Auzmendi|29|F|29|Argentina|2|0|0|0

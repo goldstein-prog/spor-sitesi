@@ -1,0 +1,31 @@
+Vishal Kaith|1|G|30|India|7|0|0|0
+Priyansh Dubey|31|G|20|India||||
+Deeprobhat Ghosh|34|G|24|India||||
+Syed Zahid Hussain Bukhari|24|G|||0|0|0|0
+Rahul Bheke|2|D|35|India|6|0|0|1
+Subashish Bose|15|D|31|India|6|2|0|0
+Mehtab Singh|5|D|28|India|6|0|0|0
+Ashish Rai|44|D|27|India|0|0|0|0
+Alex Saji|40|D|26|India|1|1|0|0
+Samir Zeljkovic|8|D|29||7|2|0|0
+Raj Basfore|3|D|23|India||||
+Tekcham Singh|27|D|21|India|6|0|0|0
+Umer Muhthar|73|D|23|India||||
+Robilal Mandi|66|D|26|India||||
+Alberto Rodríguez Martín|21|D|||7|1|0|0
+Roshan Singh Thangjam|77|D|||0|0|0|0
+Dejan Drazic|71|M|31|Serbia|7|0|3|0
+Anirudh Thapa|6|M|28|India|7|4|1|2
+Apuia|45|M|26|India|4|0|0|1
+Deepak Tangri|22|M|27|India|4|2|0|0
+Sahal Abdul Samad|18|M|29|India|4|2|0|0
+Miguel Figueira|10|M|26|Brazil|2|1|1|0
+Sayan Banerjee|14|M|23|India|0|0|0|0
+Abhishek Dhananjay Suryavanshi|16|M|||1|1|0|0
+Jamie Maclaren|29|F|33|Australia|3|1|1|2
+Lallianzuala Chhangte|9|F|29|India|7|2|1|1
+Manvir Singh|11|F|31|India|7|3|1|0
+Liston Colaco|7|F|28|India|7|5|0|2
+Kiyan Nassiri|17|F|26|India|1|1|0|0
+Suhail Bhat|72|F|21|India|1|1|0|0
+Lee Harry Erwin|19|F|||7|2|3|1

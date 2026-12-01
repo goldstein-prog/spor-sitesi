@@ -1,0 +1,45 @@
+Darío Melo|27|G|33|Chile|8|0|0|0
+Vicente Bernedo|1|G|25|Chile|21|0|0|1
+Francisco Valdés|12|G|20|Chile|0|0|0|0
+Martín Contreras|24|G|21|Chile||||
+Matías Meza|50|G|19|Chile||||
+José Salas|44|D|18|Chile|0|0|0|0
+Eugenio Mena|3|D|38|Chile|18|3|1|0
+Diego Bermúdez|48|D|44|||||
+Gary Medel|17|D|39|Chile|10|3|0|0
+Bernardo Cerezo|28|D|31|Chile|10|5|0|0
+Agustín García Basso|21|D|34|Argentina|8|2|0|0
+Tomas Astaburuaga|23|D|30|Chile|10|1|1|0
+Branco Ampuero|19|D|33|Chile|24|1|1|0
+Juan Ignacio Díaz|26|D|28|Argentina|17|0|1|1
+Daniel Gónzalez|2|D|24|Chile|14|4|0|1
+Ignacio Pérez|4|D|20|Chile|1|1|0|0
+Nicolás Lhuillier|39|D|21|Chile|6|2|0|0
+Sebastián Arancibia|6|D|20|Chile|14|5|0|0
+Jeffrey Sekgota|45|D|20|Chile||||
+Francisco Daza|34|D|18|Chile|1|0|0|0
+Joaquín Meneses|37|D|18|Chile||||
+Raimundo Vega|49|D|20|Chile||||
+Cristian Cuevas|15|M|31|Chile|26|3|1|7
+Agustín Farías|5|M|38|Argentina|16|6|0|0
+Fernando Zuqui|8|M|35|Argentina|19|5|0|2
+Jimmy Martínez|14|M|29|Chile|24|9|1|4
+Jhojan Valencia|20|M|30|Colombia|25|4|0|0
+Justo Giani|7|M|27|Argentina|28|4|8|5
+Matias Palavecino|10|M|28|Argentina|26|12|2|6
+Alfred Canales|13|M|26|Chile|13|11|0|0
+Vasco León|49|M|20|Chile||||
+Martín Gómez|22|M|20|Argentina|15|14|3|1
+Lucas Barraza|52|M|18|Chile||||
+Vicente Olivares|48|M|20|Chile||||
+Mathias Ignacio Contreras Blanco|47|M|||0|0|0|0
+Fernando Zampedri|9|F|38|Chile|28|1|30|4
+Matías Moreno|51|F|19|Argentina||||
+Diego Valencia|30|D|21|Venezuela|7|7|0|1
+Clemente Montes|11|F|25|Chile|21|5|4|4
+Diego Corral|25|F|21|Chile|20|9|2|3
+Juan Rossel|18|F|21|Chile|13|8|1|0
+Nickolas Pino|42|F|20|Chile|0|0|0|0
+Amaro Pérez|43|F|17|Chile|0|0|0|0
+Nicolás Girón|38|F|19|Colombia||||
+Mathias Ignacio Langenbach Contreras|50|F||||||

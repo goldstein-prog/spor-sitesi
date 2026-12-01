@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-01",
+ "week": 10,
+ "rows": [
+  {
+   "team": "Mamelodi Sundowns",
+   "o": 11,
+   "av": 22,
+   "p": 29
+  },
+  {
+   "team": "Orlando Pirates",
+   "o": 10,
+   "av": 21,
+   "p": 28
+  },
+  {
+   "team": "AmaZulu",
+   "o": 9,
+   "av": 5,
+   "p": 22
+  },
+  {
+   "team": "Milford FC",
+   "o": 10,
+   "av": 4,
+   "p": 18
+  },
+  {
+   "team": "Sekhukhune United FC",
+   "o": 10,
+   "av": 0,
+   "p": 15
+  },
+  {
+   "team": "Kaizer Chiefs",
+   "o": 10,
+   "av": 3,
+   "p": 14
+  },
+  {
+   "team": "Chippa United",
+   "o": 10,
+   "av": 0,
+   "p": 14
+  },
+  {
+   "team": "Stellenbosch",
+   "o": 10,
+   "av": 0,
+   "p": 13
+  },
+  {
+   "team": "Durban City",
+   "o": 10,
+   "av": -3,
+   "p": 10
+  },
+  {
+   "team": "Kruger United",
+   "o": 10,
+   "av": -10,
+   "p": 10
+  },
+  {
+   "team": "Golden Arrows",
+   "o": 10,
+   "av": -4,
+   "p": 8
+  },
+  {
+   "team": "Polokwane City FC",
+   "o": 10,
+   "av": -5,
+   "p": 8
+  },
+  {
+   "team": "TS Galaxy FC",
+   "o": 10,
+   "av": -6,
+   "p": 7
+  },
+  {
+   "team": "Siwelele",
+   "o": 10,
+   "av": -7,
+   "p": 7
+  },
+  {
+   "team": "Richards Bay FC",
+   "o": 10,
+   "av": -11,
+   "p": 6
+  },
+  {
+   "team": "Marumo Gallants",
+   "o": 10,
+   "av": -9,
+   "p": 5
+  }
+ ]
+}

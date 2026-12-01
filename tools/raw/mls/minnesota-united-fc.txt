@@ -1,0 +1,30 @@
+Drake Callender|12|G|29|USA|34|0|0|1
+Alec Smir|1|G|27|USA|1|1|0|0
+Kayne Rizvanovich|94|G|19|USA|0|0|0|0
+Michael Boxall|15|D|38|New Zealand|23|5|0|0
+Kyle Duncan|3|D|29|Jamaica|24|3|1|3
+D.J. Taylor|27|D|29|USA|4|3|0|0
+Anthony Markanich|13|D|26|USA|33|1|9|2
+Nicolás Romero|5|D|23|Argentina|12|2|0|0
+Nectarios Triantis|25|D|23|Greece|28|8|2|3
+Morris Duggan|23|D|26|Germany|33|0|1|2
+Jefferson Díaz|28|D|25|Colombia|31|3|0|2
+Cherrion Valerius|52|D|21|Netherlands|7|0|1|1
+Kieran Chandler|33|D|21|USA|1|1|0|0
+Wil Trapp|20|M|33|USA|29|6|0|3
+Joaquín Pereyra|26|M|28|Argentina|32|5|5|16
+Julian Gressel|24|M|32|USA|4|4|0|0
+Peter Stroud|6|M|24|USA|2|2|0|0
+Carlos Harvey|67|M|26|Panama|14|11|0|1
+Aziel Jackson|16|M|25|USA|10|6|1|0
+Owen Gene|30|M|23|Guadeloupe|32|7|0|2
+Tomás Chancalay|8|F|27|Argentina|34|11|5|4
+Maurice Malone|11|F|26|Germany|6|6|0|0
+Jordan Adebayo-Smith|99|F|25|USA||||
+Bongokuhle Hlongwane|21|F|26|South Africa|22|12|0|1
+Kelvin Yeboah|9|F|26|Italy|33|3|18|5
+Marcus Caldeira|22|F|22|Canada|16|8|7|1
+Mauricio Gonzalez|18|F|22|Colombia|22|17|3|2
+Alisa Randell|17|F|19|USA||||
+Mamadou Dieng|29|F|22|Senegal|18|13|0|0
+Troy Putt|32|F|20|New Zealand|1|1|0|0

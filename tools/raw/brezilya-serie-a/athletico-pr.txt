@@ -1,0 +1,48 @@
+Santos|23|G|36|Brazil|24|0|0|0
+Mycael|1|G|22|Brazil|13|0|0|0
+Matheus Rocha|42|G|21|Brazil|0|0|0|0
+Maksym Voronov|76|G|20|Ukraine||||
+Carlos Eduardo|80|G|20|Brazil||||
+Carlos Terán|13|D|26|Colombia|17|4|0|0
+Gilberto|12|D|33|Brazil|16|4|0|3
+Léo|3|D|30|Brazil|3|2|0|0
+Juan Felipe Aguirre|33|D|30|Colombia|31|2|1|0
+Gastón Benavídez|29|D|31|Argentina|27|2|1|5
+Lucas Esquivel|37|D|25|Argentina|27|1|2|5
+Filipinho|5|D|25|Brazil|14|8|0|0
+Leonardo Derik|61|D|21|Brazil|13|8|0|0
+Dantas|25|D|22|Brazil|9|1|0|1
+Gilberto Junior|2|D|21|Brazil|9|6|0|0
+Arthur Dias|65|D|19|Brazil|32|0|1|0
+Bruno Baldini|55|D|19|Brazil|1|0|0|0
+Vitinho|32|D|19|Brazil|0|0|0|0
+Claudinho|26|D|21|Brazil|9|5|0|1
+Gustavo Veiga|15|D|20|Brazil||||
+Murilo Camargo||D|17|Brazil||||
+Alemão|15|D|19|Brazil||||
+Arthur Monteiro|36|D|17|Brazil|0|0|0|0
+Juan Portilla|27|M|28|Colombia|25|11|0|0
+Luiz Gustavo|14|M|39|Brazil|30|1|4|1
+Jádson|16|M|33|Brazil|30|4|0|1
+Alejandro García|17|M|25|Colombia||||
+Bruno Zapelli|10|M|24|Argentina|26|16|0|2
+Eduardo|53|M|20|Brazil|24|17|1|2
+João Cruz|57|M|20|Brazil|30|14|2|7
+Chiqueti|47|M|21|Brazil|9|9|0|0
+Diogo Riquelme|63|M|21|Brazil|6|6|0|0
+Guilherme Back|71|M|20|Brazil||||
+Kauan Stabelini|15|M|19|Brazil|1|1|0|0
+Lucas Marezi|18|M|20|Brazil||||
+Benjamín Brito||M|19|Argentina||||
+Leonardo Cerci|39|M|17|Brazil|0|0|0|0
+Stiven Mendoza|7|F|34|Colombia|37|0|7|1
+Kevin Viveros|9|F|26|Colombia|32|0|21|3
+Renan|70|F|26|Brazil|11|10|0|0
+Renan|50|F|23|Brazil||||
+Kerwin Vargas|18|F|24|Colombia|12|6|4|3
+Jorge Rivaldo|19|F|23|Colombia|12|12|2|0
+Lucas Amorim|22|F|20|Brazil||||
+Leozinho|21|F|27|Brazil|23|8|6|0
+Nicolas Azambuja||F|18|Uruguay||||
+Juliano Santini||F|19|Brazil||||
+Daniel Troiano||F||||||

@@ -1,0 +1,33 @@
+Liu Dianzuo|32|G|36|China PR|29|0|0|0
+Tao Jian|1|G|25|China PR|0|0|0|0
+Ran Weifeng|15|G|24||0|0|0|0
+Peng Haochen|55|G|21|||||
+Egor Sorokin|28|D|31|Russia|28|2|4|0
+Han Pengfei|18|D|33|China PR|25|3|0|0
+Li Yang|22|D|29|China PR|18|10|0|0
+Yangfeng Dong|19|D|30|China PR|8|6|0|0
+Dongsheng Wang|17|D|29||17|11|0|2
+Jojo Alexander|3|D|27|Hong Kong|7|6|0|0
+Hu Hetao|2|D|23||29|0|1|1
+He Yiran|4|D|21||29|5|2|1
+Wang Ziteng|59|D|21|||||
+Chen Siliang|53|D|20|||||
+Chen Shihan|21|D|21|||||
+Liao Lisheng|23|M|33|China PR|20|9|1|1
+Matheus Jussa|5|M|30|Brazil|20|1|1|1
+Rômulo|10|M|31|Brazil|29|6|1|4
+Feng Zhuoyi|6|M|37||0|0|0|0
+Mirahmetjan Muzepper|25|M|35|China PR|1|1|0|0
+Ming-Yang Yang|16|M|31|Switzerland|27|0|1|0
+Gan Chao|39|M|31||10|9|0|0
+Mutellip Iminqari|29|M|22||8|8|0|0
+Liao Rongxiang|58|M|22||13|13|1|0
+Wellington Silva|11|F|33|Brazil|29|1|9|7
+Wei Shihao|7|F|31|China PR|25|0|9|4
+Felipe Sousa|9|F|34|Brazil|21|5|17|3
+Wang Ziming|20|F|30|China PR|22|10|0|3
+Behram Abduweli|27|F|23||26|16|4|0
+Tang Chuang|24|F|30||1|1|0|0
+Ezimet Qeyser|45|F|21||0|0|0|0
+Li Moyu|48|F|21||1|1|0|0
+Shuai Weihao|52|F|17||1|1|0|0

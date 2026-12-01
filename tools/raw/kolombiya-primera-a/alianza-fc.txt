@@ -1,0 +1,39 @@
+Juan Chaverra|12|G|33|Colombia|6|0|0|0
+Johan Wallens|1|G|34|Colombia|20|0|0|0
+Antonio Simancas|13|G||Colombia|1|0|0|0
+Eduar Esteban||G|26|Colombia|11|0|0|0
+Juan Viveros|32|D|23|Colombia|35|3|0|0
+Kevin Moreno|3|D|26|Colombia|15|3|0|0
+Pedro Franco|5|D|35|Colombia|32|5|1|1
+Israel Alba|23|D|31|Colombia|15|2|1|0
+Yilson Rosales|60|D|25|Colombia|29|6|1|0
+Eduardo Banguero|24|D|25|Colombia|13|6|0|0
+Jesús Figueroa|22|D|30|Colombia|23|2|1|1
+Jhildrey Lasso|33|D|24|Colombia|30|0|1|5
+Sebastián Quiñones|2|D|20|Colombia|4|2|0|0
+Joseb Mosquera|30|D||Colombia|2|2|0|0
+Felipe Pardo|17|M|36|Colombia|34|8|4|4
+Carlos Esparragoza|15|M|27|Colombia|22|7|0|0
+Wiston Fernández|55|M|28|Uruguay|32|8|1|3
+Fabián Cantillo|21|M|29|Colombia|17|5|1|0
+Jair Castillo|7|M|29|Colombia|32|4|1|0
+Jesús Muñoz|8|M|24|Colombia|34|4|3|0
+Ever Meza|6|M|26|Colombia|23|14|1|0
+Yeiner Londoño|27|M|26|Colombia|22|15|2|0
+Jeison Osorio|28|M|19|Colombia|6|5|0|0
+Lucas Valencia|20|M|19|Colombia|5|4|0|0
+Josy Pérez|25|M|27|Colombia|19|14|0|1
+Jean Rojas|29|M|17|Colombia|0|0|0|0
+Leyner David Palacios Cordoba|88|M|||10|7|1|0
+Leimar Andrés Luna Cañizales|20|M|||0|0|0|0
+Deiner Quiñónez|10|F|31|Colombia|14|5|1|1
+Misael Martínez|77|F|28|Colombia|22|14|5|0
+Jhon Valoyes|30|F|17|Colombia|5|4|0|0
+Cristian Vergara|18|F|26|Colombia|17|4|3|0
+Charly Villegas|14|F|21|Colombia|19|17|1|0
+Eudy Perez|4|F|20|Colombia|1|1|0|0
+Francesco Fiorelli|19|F|21|Uruguay|4|2|0|0
+Samuel Nieto||F|20|Colombia|2|2|0|0
+Howenn Rada|26|F|||3|3|0|0
+Brayan Stiven Viafara Aponza|11|F|||3|2|0|0
+Kevin Alexander Cordoba Valencia|16|F|||0|0|0|0

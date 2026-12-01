@@ -1,0 +1,38 @@
+Facundo Cambeses|25|G|29|Argentina|2|0|0|0
+Matías Tagliamonte|30|G|28|Argentina|0|0|0|0
+Francisco Gómez|1|G|22|Argentina||||
+Thiago De Bellis|12|G|21|Argentina||||
+Pacha Espino|18|D|34|Uruguay|3|1|0|0
+Nazareno Colombo|23|D|27|Argentina|1|1|0|0
+Juan Barinaga|14|D|26|Argentina|0|0|0|0
+Matías Pérez|2|D|27|Argentina|5|2|0|0
+Marco Di Cesare|3|D|24|Argentina|2|0|0|0
+Ezequiel Cannavo|4|D|24|Argentina|15|2|1|0
+Gonzalo Escudero|43|D|19|Argentina|10|1|1|0
+Benjamín González|31|D|19|Argentina|0|0|0|0
+Mateo Martínez|38|M|20|Uruguay|9|0|0|0
+Alejandro Tello|46|M|18|Argentina|0|0|0|0
+Matías Kranevitter|5|M|33|Argentina|10|3|0|1
+Matías Zaracho|11|M|28|Argentina|2|0|1|0
+Gastón Lodico|20|M|28|Argentina|11|2|0|0
+Matko Miljevic|10|M|25|USA|2|2|0|0
+Diego Ortegoza|16|M|29|Chile|1|1|0|0
+Adrián Fernández|24|M|25|Argentina|2|1|0|0
+Ignacio Agustin Rodríguez|19|M|24|Argentina|1|1|0|0
+Leonel Pérez|33|M|22|Argentina|12|5|1|0
+Alan Forneris|8|M|21|Argentina|1|0|0|0
+Bautista Perez|39|M|18|Argentina|0|0|0|0
+Gonzalo Leiva|48|M|19|Argentina|0|0|0|0
+Santino Benjamín Aguirre|37|M|||1|1|0|0
+Alexis Ariel Yegros|44|M|||0|0|0|0
+Adrián Martínez|9|F|34|Argentina|2|0|0|1
+Duván Vergara|7|F|30|Colombia|1|1|0|0
+Tomás Conechny|17|F|28|Argentina|2|0|0|0
+Lautaro Díaz|32|F|28|Argentina|14|4|0|0
+Valentin Carboni|21|F|21|Argentina|5|2|0|0
+Elías Torres|22|F|25|Argentina|11|9|0|0
+Galo Volpe|42|F|22|Argentina|0|0|0|0
+Francisco Fraga|40|F|20|Argentina|5|5|0|0
+Leandro Córdoba|27|F|21|Argentina|0|0|0|0
+Ezequiel Pérez|45|F|18|Argentina|0|0|0|0
+Driden Alberto Campo Deusa|35|F|||3|3|0|0

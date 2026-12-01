@@ -1,0 +1,31 @@
+Donovan Léon|16|G|34|French Guiana|11|0|0|0
+Mustafa Malaika|26|G|40|Saudi Arabia|0|0|0|0
+Abdulrahman Al Bouq|21|G|26|Saudi Arabia|1|0|0|0
+Abdou Diallo|22|D|30|Senegal|5|1|0|0
+Juriën Gaari|3|D|32|Curaçao|12|0|0|0
+Abdulbasit Hindi|37|D|29|Saudi Arabia|10|3|0|0
+Mohammad Al-Dawsari|23|D|27|Saudi Arabia|8|0|1|1
+Abdullah Al Fahad|19|D|32|Saudi Arabia|8|0|0|0
+Khaled Al Shamrani|12|D|27|Saudi Arabia|8|3|0|0
+Nawaf Al Ghulaimish|66|D|21|Saudi Arabia|2|2|0|0
+Safwan Saud S|80|D|23|Saudi Arabia|8|3|0|1
+Moayad Mohammed Ahmad Binyan|17|D|19|Saudi Arabia||||
+Loreintz Rosier|32|M|28|France|7|1|0|0
+Nasser Al-Daajani|8|M|29|Saudi Arabia|8|2|0|0
+Basil Yousef Al-Sayyali|4|M|25|Saudi Arabia|4|3|0|0
+Bader Al Mutairi|28|M|22|Saudi Arabia|2|2|0|0
+Faisal Al Sibyani|6|M|23|Saudi Arabia|6|4|1|0
+Majed Dawran|29|M|23|Saudi Arabia|3|3|0|0
+Feras Al Ghamdi|7|M|26|Saudi Arabia|12|1|0|0
+Amar Al Yuhaybi|90|M|20|Saudi Arabia|3|3|0|0
+Mohammed Al Zaid|39|M|22|Saudi Arabia|10|4|0|0
+Mateo Borrell|55|M|20|Argentina|2|2|0|0
+Mubarak|95|M|20|Saudi Arabia||||
+Mohammed Al Hamsal|18|M|19|Saudi Arabia||||
+Michy Batshuayi|44|F|33|Belgium|9|1|1|0
+Nabil Fekir|10|F|33|France|10|4|1|0
+Georges-Kévin N'Koudou|14|F|31|Cameroon|5|0|0|0
+Alimani Gory|11|F|30|France|10|3|2|0
+Abdulkarim Darisi|17|F|23|Saudi Arabia|8|0|0|0
+Koshaim Al Karani|20|F|26|Saudi Arabia|9|4|1|0
+Kamil Boumedmed|9|F|19|France|5|5|0|0

@@ -1,0 +1,30 @@
+Joe Willis|1|G|38|USA|1|0|0|0
+Brian Schwake|99|G|25|USA|35|0|0|1
+Xavier Valdez|13|G|23|Dominican Republic|0|0|0|0
+William Mackay|95|G|18|USA|0|0|0|0
+Andy Nájar|31|D|33|Honduras|33|7|3|9
+Jeisson Palacios|4|D|32|Colombia|29|1|1|2
+Daniel Lovitz|2|D|35|USA|30|10|0|1
+Jack Maher|5|D|27|USA|13|4|0|0
+Josh Bauer|22|D|28|USA|21|15|0|1
+Julian Gaines|29|D|24|USA||||
+Maxwell Woledzi|3|D|25|Ghana|36|1|2|1
+Reed Baker-Whiting|27|D|21|USA|29|9|2|4
+Isaiah LeFlore|18|D|23|USA||||
+Thomas Williams|21|D|22|USA|0|0|0|0
+Jordan Knight|23|D|24|Canada|4|4|0|0
+Owen Presthus|17|D|20|USA|0|0|0|0
+Hany Mukhtar|10|M|31|Germany|36|4|17|8
+Bryan Acosta|6|M|33|Honduras|24|17|3|1
+Alex Muyl|19|M|31|USA|27|16|0|1
+Edvard Tagseth|20|M|25|Norway|29|10|1|1
+Patrick Yazbek|8|M|24|Australia|25|5|1|4
+Matthew Corcoran|16|M|20|USA|32|5|0|3
+Shakur Mohammed|14|M|23|Ghana|23|16|4|1
+Famara Camara|26|M|||0|0|0|0
+Cristian Espinoza|7|F|31|Argentina|32|4|4|15
+Sam Surridge|9|F|28|England|30|5|21|1
+Warren Madrigal|41|F|22|Costa Rica|23|12|6|3
+Ahmed Qasim|37|F|23|Iraq|23|11|2|1
+Elias Saad|11|F|26|Tunisia|19|5|1|5
+Zidane Yañez|15|F|18|Chile||||

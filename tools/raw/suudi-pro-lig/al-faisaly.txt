@@ -1,0 +1,34 @@
+Fernando Pacheco|1|G|34|Spain|12|0|0|0
+Mohammed Al-Hasawi|26|G|38|Saudi Arabia|1|0|0|0
+Abdulelah Nassief|21|G|20|Saudi Arabia|0|0|0|0
+Andrei Girotto|5|D|34|Brazil|13|0|1|1
+Mohammed Jahfali|70|D|36|Saudi Arabia|5|2|0|0
+Abdoulaye Seck|4|D|34|Senegal|13|0|1|0
+Yaseen Barnawi|2|D|33|Saudi Arabia|10|1|0|1
+Mohammed Al-Shanqiti|50|D|27|Saudi Arabia|11|0|0|1
+Khalid Al-Harbi|3|D|24|Saudi Arabia|6|3|0|0
+Abdullah Subayt|87|D|22|Saudi Arabia|7|3|0|0
+Hussain Al Zarie|82|D|21|Saudi Arabia|2|2|0|0
+Moayad Saleem|25|D|18|Saudi Arabia||||
+Saud Haddad|88|D||Saudi Arabia|7|7|0|1
+Mohammed Bin Sadun Taresh Al Shammari|16|D|||0|0|0|0
+Flávio|8|M|30|Brazil|9|1|1|1
+Ibrahima Ndiaye|10|F|28|Senegal||||
+Abdulaziz Al-Bishi|24|M|32|Saudi Arabia|8|2|0|1
+Jaime Seoane|20|M|29|Spain|13|3|0|2
+Jaber Mustafa|6|M|29|Saudi Arabia||||
+Abdulrahman Al Safari|18|M|33|Saudi Arabia|4|2|1|0
+Eid Al Muwallad|6|M|24|Saudi Arabia|12|5|0|0
+Mohamed Al Oqil|18|M|29|Saudi Arabia||||
+Ayman Fallatah|95|M|23|Saudi Arabia|5|5|0|0
+Abdulrahman Al Sharif|77|M|30|Saudi Arabia|10|3|0|1
+Alexandre Mendy|19|F|32|Guinea-Bissau|13|0|6|1
+Théo Bongonda|10|F|31|Congo DR|11|3|4|0
+Christian Bassogog|13|F|31|Cameroon|9|2|1|1
+Ahmed Abdu|71|F|32|Saudi Arabia||||
+Yousef Al Shammari|7|F|28|Saudi Arabia|3|3|0|0
+Abdullah Almogren|14|F|30|Saudi Arabia|7|1|0|1
+Wael Hassan Mohammed Kadan|37|F|21|Saudi Arabia|1|1|0|0
+André-Jordy Ella|11|F|21|Gabon|4|4|0|0
+Dayo Joyce Osho|28|F||||||
+Faisal Mohammed Ibrahim Al Fahad|47|F|||0|0|0|0

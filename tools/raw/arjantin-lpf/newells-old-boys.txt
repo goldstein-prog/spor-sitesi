@@ -1,0 +1,40 @@
+Gabriel Arias|21|G|39|Chile|0|0|0|0
+Josué Reinatti|30|G|23|Argentina|1|0|0|0
+Francisco Sciarini|31|G|||0|0|0|0
+Rodrigo Herrera|26|D|26|Argentina|1|0|0|0
+Lautaro Giannetti|17|D|33|Argentina|0|0|0|0
+Franco Escobar|24|D|31|Argentina|1|1|0|0
+Saúl Salcedo|15|D|29|Paraguay|14|0|0|0
+Lucas Carrizo|16|D|29|Argentina|1|0|0|0
+Martín Ortega|6|D|27|Argentina|1|0|0|0
+Oscar Salómon|22|D|27|Argentina|3|2|0|0
+Nicolas Goitea|23|D|29|Argentina|0|0|0|0
+Martín Luciano|3|D|23|Argentina|3|1|0|0
+Ivan Glavinovich|2|D|25|Argentina|0|0|0|0
+Bruno Cabrera|25|D|29|Argentina|1|0|0|0
+Valentín Andrés Rosso|38|D|||0|0|0|0
+Néstor Martín Boretto|13|D|||0|0|0|0
+Mateo García||M|30|Argentina|5|5|0|0
+Alejo Montero|4|M|28|Argentina|0|0|0|0
+Alan Soñora|15|M|28|USA|1|1|0|0
+Marcelo Esponda|29|M|23|Argentina|1|1|0|0
+David Sotelo|8|M|23|Argentina|2|0|0|0
+Lucas Gómez|27|M|22|Argentina|0|0|0|0
+Valentino Acuña|10|M|20|Argentina|1|1|0|0
+Fabricio Tirado||M|22|Argentina||||
+Luca Regiardo|5|M|20|Argentina|1|0|0|0
+Jerónimo Mattar|19|M|18|Argentina|1|1|0|0
+Blas Benedetto|35|M|20|Argentina|2|2|0|0
+Mateo Villalba|37|M|||0|0|0|0
+Tomás Viola|34|M|||0|0|0|0
+Alan Mauricio Mereles Vivas|41|M|||0|0|0|0
+Juan Ramírez|99|F|29|Uruguay|1|1|0|0
+Walter Mazzantti|7|F|30|Argentina|1|0|2|0
+Matías Cóccaro|9|F|29|Uruguay|1|0|0|0
+Lautaro Rios|39|F|20|Argentina|0|0|0|0
+Santiago Solari|32|F|28|Argentina|1|0|0|0
+Walter Núñez|33|F|23|Argentina|1|1|0|0
+Jeronimo Russo|28|F|21|Argentina|1|0|0|0
+Facundo Gauch|20|F|19|Argentina|1|0|0|0
+Francisco Scarpeccio|36|F|20|Argentina|1|1|0|0
+Joaquín Amadio|14|F|||0|0|0|0

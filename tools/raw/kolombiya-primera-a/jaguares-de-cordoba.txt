@@ -1,0 +1,34 @@
+Diego Martinez|1|D|31|Spain|18|2|0|0
+Franklin Mosquera|12|G|27|Colombia|22|0|0|0
+Elio López|26|G|||0|0|0|0
+Juan Franco|4|D|34|Paraguay|15|0|0|0
+Carlos Henao|29|D|37|Colombia|35|3|0|0
+Jerson Malagón|3|D|33|Colombia|15|3|1|0
+Luis Jiménez|18|D|29|Colombia|22|5|1|0
+Nicolás Giraldo|22|D|33|Colombia|1|0|0|0
+Edwin Martinez|14|D|22|Colombia|6|2|0|0
+Juan Pérez|23|D|26|Colombia|10|1|0|1
+Carlos Ochoa|35|D|||1|1|0|0
+Moises Flores|25|D|||0|0|0|0
+Cristian Alvarez|10|M|34|Argentina|34|12|4|5
+Yan Mosquera|4|M|31|Colombia|12|0|1|0
+Rafael Bustamante|21|M|27|Colombia|23|2|2|3
+Royscer Colpa|5|M|31|Colombia|34|7|0|1
+Jáder Maza|15|M|32|Colombia|17|6|1|0
+Johan Hinestroza|13|M|24|Colombia|24|5|0|0
+Andrés Alfonso|2|M|21|Colombia|4|4|0|0
+Carlos Cantillo|19|M|23|Colombia|6|6|0|1
+Jonathan Lovera|6|M|21|Colombia|20|6|0|0
+Diego Zuluaga|28|M||Colombia|4|4|0|0
+Faber Gracia|27|M|20|Colombia|1|1|0|0
+Ronal Arturo Pérez Ruiz|30|M|||0|0|0|0
+Jose Yanez|32|M|||8|3|0|0
+Darwin López|17|F|34|Colombia|34|28|6|0
+Andrés Rentería|11|F|33|Colombia|29|0|12|3
+Wilfrido De La Rosa|7|F|33|Colombia|27|7|1|1
+Faber Gil|20|F|31|Colombia|7|4|0|0
+Johar Mejía|9|F|26|Colombia|28|9|0|1
+Duvan Rodríguez|8|F|30|Colombia|26|14|2|3
+Santiago Cubides|24|F|26|Colombia|17|11|1|0
+Johan Esteban Beltran|16|F|27|Colombia|14|10|1|2
+Gildardo Ramírez|31|F|18|Colombia|0|0|0|0

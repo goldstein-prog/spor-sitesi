@@ -1,0 +1,24 @@
+Brad Stuver|1|G|35|USA|29|0|0|0
+Damian Las|12|G|24|USA|5|0|0|0
+Charlie Farrar|39|G||||||
+Erik Lauta|40|G|||0|0|0|0
+Oleksandr Svatok|5|D|32|Ukraine|27|4|1|0
+Mikkel Desler|3|D|31|Denmark|23|6|1|1
+Jon Gallagher|17|D|30|Republic of Ireland|33|2|0|3
+Jon Bell|15|D|29|Jamaica|23|9|2|1
+Zan Kolmanic|23|D|26|Slovenia|19|14|0|2
+Guilherme Biro|29|D|26|Brazil|29|3|3|2
+Mateja Djordjevic|35|D|23|Serbia|7|5|0|0
+Chris Applewhite|22|D|19|USA|0|0|0|0
+Besard Sabovic|14|M|28|Sweden|29|13|0|3
+Joseph Rosales|30|M|26|Honduras|30|2|1|4
+Przemyslaw Placheta|77|M|28|Poland|16|13|0|0
+Patrick Cayelli|26|M|22|USA|0|0|0|0
+Micah Burton|32|M|20|USA|4|2|0|1
+Jorge Alastuey|24|M|23|Spain|17|5|1|1
+Ervin Torres|38|M|19|USA|20|6|2|4
+Facundo Torres|11|F|26|Uruguay|33|4|4|7
+Brandon Vázquez|9|F|28|USA|22|8|3|2
+Christian Ramírez|21|F|35|USA|30|13|9|2
+Myrto Uzuni|10|F|31|Albania|25|3|9|4
+Stefan Dobrijevic|25|F|||0|0|0|0

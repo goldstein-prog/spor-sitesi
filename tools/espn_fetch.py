@@ -19,15 +19,20 @@ from update_squad import key, match, update  # noqa: E402
 ESPN = {"super-lig": "tur.1", "premier-lig": "eng.1", "la-liga": "esp.1", "serie-a": "ita.1",
         "bundesliga": "ger.1", "ligue-1": "fra.1", "liga-portugal": "por.1",
         "championship": "eng.2", "laliga-2": "esp.2", "serie-b": "ita.2", "2-bundesliga": "ger.2", "ligue-2": "fra.2",
-        "eredivisie": "ned.1", "belcika-pro-lig": "bel.1", "iskocya-premiership": "sco.1", "avusturya-bundesliga": "aut.1", "yunanistan-super-lig": "gre.1", "danimarka-superliga": "den.1", "eliteserien": "nor.1", "allsvenskan": "swe.1", "rusya-premier-lig": "rus.1"}
+        "eredivisie": "ned.1", "belcika-pro-lig": "bel.1", "iskocya-premiership": "sco.1", "avusturya-bundesliga": "aut.1", "yunanistan-super-lig": "gre.1", "danimarka-superliga": "den.1", "eliteserien": "nor.1", "allsvenskan": "swe.1", "rusya-premier-lig": "rus.1",
+        "mls": "usa.1", "brezilya-serie-a": "bra.1", "arjantin-lpf": "arg.1", "meksika-liga-mx": "mex.1", "kolombiya-primera-a": "col.1", "sili-primera": "chi.1", "suudi-pro-lig": "ksa.1", "j1-lig": "jpn.1", "cin-super-lig": "chn.1", "a-league": "aus.1", "hindistan-super-lig": "ind.1", "guney-afrika-premiership": "rsa.1"}
 # yeni oyuncuların varsayılan / genç (19 yaş ve altı) seviyesi; listede olmayan lig 5 / 4.5
 DEFAULTS = {"championship": (4.5, 4.0), "2-bundesliga": (4.5, 4.0), "laliga-2": (4.0, 3.5), "serie-b": (4.0, 3.5),
             "ligue-2": (4.0, 3.5), "liga-portugal-2": (4.0, 3.5),
             "eredivisie": (4.5, 4.0), "belcika-pro-lig": (4.5, 4.0), "iskocya-premiership": (4.0, 3.5),
             "avusturya-bundesliga": (4.0, 3.5), "yunanistan-super-lig": (4.0, 3.5), "danimarka-superliga": (4.0, 3.5),
-            "eliteserien": (4.0, 3.5), "allsvenskan": (4.0, 3.5), "rusya-premier-lig": (4.0, 3.5)}
+            "eliteserien": (4.0, 3.5), "allsvenskan": (4.0, 3.5), "rusya-premier-lig": (4.0, 3.5),
+            "mls": (4.0, 3.5), "brezilya-serie-a": (4.5, 4.0), "arjantin-lpf": (4.0, 3.5), "meksika-liga-mx": (4.0, 3.5), "kolombiya-primera-a": (3.5, 3.0), "sili-primera": (3.5, 3.0), "suudi-pro-lig": (4.5, 4.0), "j1-lig": (4.0, 3.5), "cin-super-lig": (3.5, 3.0), "a-league": (3.0, 2.5), "hindistan-super-lig": (2.5, 2.0), "guney-afrika-premiership": (3.0, 2.5)}
 API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 STAND = "https://site.api.espn.com/apis/v2/sports/soccer"
+# ESPN'de bu sezonun verisi için ek sorgu: MLS kadrosu sezon belirtilmezse istatistiksiz geliyor; Kolombiya'da normal sezon ayrı tür
+ROSTER_Q = {"mls": "?season=2026"}
+STAND_Q = {"kolombiya-primera-a": "?seasontype=5"}
 MAP_FILE = os.path.join(ROOT, "data", "espn_teams.json")
 # Eşleşmeyen ESPN adları (normalize) -> kulüp slug'ı
 MANUAL = {"istanbul basaksehir": "basaksehir", "rizespor": "caykur-rizespor", "amedspor": "amed-sportif-faaliyetler",
@@ -107,7 +112,7 @@ def do_fetch(league):
         sys.exit(f"{league}: önce 'map' çalıştırın")
     os.makedirs(os.path.join(ROOT, "tools", "raw", league), exist_ok=True)
     for slug, t in m.items():
-        j = get(f"{API}/{ESPN[league]}/teams/{t['id']}/roster")
+        j = get(f"{API}/{ESPN[league]}/teams/{t['id']}/roster{ROSTER_Q.get(league, '')}")
         season = (j.get("season") or {}).get("year")
         lines = []
         for a in j.get("athletes", []):
@@ -167,12 +172,16 @@ def do_apply(league):
 
 
 def do_standings(league):
-    j = get(f"{STAND}/{ESPN[league]}/standings")
-    entries = j["children"][0]["standings"]["entries"]
+    j = get(f"{STAND}/{ESPN[league]}/standings{STAND_Q.get(league, '')}")
+    # konferans/grup ligleri (MLS, Arjantin): gruplar tek tabloda, puana göre
+    multi = len(j["children"]) > 1
+    entries = [e for ch in j["children"] for e in ch["standings"]["entries"]]
     inv = {v["id"]: s for s, v in load_map().get(league, {}).items()}
     ours = clubs(league)
     rows = []
-    for e in sorted(entries, key=lambda e: next(s["value"] for s in e["stats"] if s["name"] == "rank")):
+    sv = lambda e, n: next((s["value"] for s in e["stats"] if s["name"] == n), 0) or 0
+    order = (lambda e: (-sv(e, "points"), -sv(e, "pointDifferential"))) if multi else (lambda e: sv(e, "rank"))
+    for e in sorted(entries, key=order):
         st = {s["name"]: s.get("value") for s in e["stats"]}
         s = inv.get(e["team"]["id"])
         name = ours[s]["name"] if s else e["team"]["displayName"]

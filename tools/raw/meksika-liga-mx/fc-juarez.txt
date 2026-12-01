@@ -1,0 +1,35 @@
+Sebastián Jurado|1|G|29|Mexico|17|0|0|0
+Guillermo Ruiz|27|G|22|Spain|0|0|0|0
+Benny Díaz|24|G|27|USA|0|0|0|0
+Beltrán Hernández González|181|G||||||
+Luis Carmona|203|D|19|Mexico|1|0|0|0
+Jesús Murillo|3|D|32|Colombia|14|1|0|0
+Oscar Ortega|23|D|26|Mexico|5|1|0|0
+Alejandro Mayorga|4|D|29|Mexico|10|3|0|0
+Eder López|14|D|20|Mexico|7|3|0|0
+Francisco Nevarez|33|D|25|Mexico|16|4|0|0
+Gilberto Sepúlveda|2|D|27|Mexico|15|0|0|0
+Bryan Romero|184|D|23|USA||||
+Daniel Piña|26|D|25|Chile|9|0|0|2
+Ricardo Juárez|198|D|21|Mexico|3|3|0|0
+Iván Cárdenas||D|19|Mexico||||
+Lucas Romero|15|M|32|Argentina|1|0|0|0
+Javier Aquino|20|M|36|Mexico|9|2|0|0
+Rodrigo Dourado|13|M|32|Brazil|12|2|1|0
+José Luis Rodríguez|11|M|28|Panama|16|5|3|3
+Kenneth Martínez|186|M|18|Mexico||||
+Monchu|6|M|27|Spain|13|7|0|0
+Guilherme Castilho|8|M|27|Brazil|14|5|0|2
+Raymundo Fulgencio|7|M|26|Mexico|4|3|0|0
+Ricardinho|21|M|28|Portugal|13|6|0|0
+Denzell García|5|M|23|Mexico|16|2|0|1
+Leonardo Silva|183|M|22|Mexico|9|1|0|0
+Jan Carmona|201|M|22|Mexico|3|3|0|0
+Said Godínez|25|M|22|Mexico|0|0|0|0
+Juan Sigala|16|M|19|Mexico|3|3|0|0
+Brayan Adrián Molina Hernández|250|M|||2|2|0|0
+Óscar Estupiñán|19|F|29|Colombia|17|0|9|0
+Jairo Torres|10|F|26|Mexico|11|5|0|1
+Madson|9|F|27|Brazil|15|7|1|0
+Luca Martinez|17|F|25|Mexico|11|11|2|0
+Ettson Ayón|29|F|25|Mexico|1|1|0|0

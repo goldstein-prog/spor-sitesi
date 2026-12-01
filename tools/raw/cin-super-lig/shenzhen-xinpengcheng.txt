@@ -1,0 +1,27 @@
+Peng|13|G|26|China PR|23|0|0|0
+Wei Minzhe|35|G|28||0|0|0|0
+Ji Jiabao|1|G|24||6|0|0|0
+Zhang Haonan|49|G|21||0|0|0|0
+Tang Miao|16|D|36|China PR|11|1|0|1
+Yu Rui|15|D|34|China PR|13|6|0|0
+Jiang Zhipeng|4|D|37|China PR|20|5|2|1
+Jianfei Zhao|25|D|27|China PR|7|7|0|0
+Yan Yiming|23|D|31||22|4|1|1
+Gabriel Xavier|3|D|25|Brazil|13|0|1|0
+Xuan Zhijian|20|D|21||23|3|0|1
+Shen Huanming|46|D|22||16|3|0|0
+Tian Yifan|2|D|25||8|4|0|0
+Tim Chow|8|M|32|Chinese Taipei|28|6|3|1
+Long Li|14|M|28|China PR|14|10|0|0
+Wai-Tsun Dai|10|M|27|China PR|23|6|3|3
+Yao Junsheng|6|M|31|China PR|25|11|1|0
+Yufeng Zhang|19|M|28||11|4|0|0
+Albion Ademi|11|M|27|Albania|18|2|3|3
+Eden Karzev|36|M|26|Israel|25|2|4|1
+Li Ning|17|M|25||11|11|0|1
+Wang Yuheng|56|M|19||0|0|0|0
+Menghui Yu|39|M|||4|4|0|0
+Wesley|7|F|30|Brazil|27|1|13|5
+Deabeas Owusu|31|F|27|Netherlands|23|3|2|3
+Xia Dalong|29|F|33||12|11|1|0
+Yao Junyi|54|F|20||6|6|0|0

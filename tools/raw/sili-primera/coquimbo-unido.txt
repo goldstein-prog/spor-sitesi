@@ -1,0 +1,38 @@
+Diego Sánchez|13|G|39|Chile|26|0|0|0
+Gonzalo Flores|1|G|26|Chile|3|0|0|0
+Cristóbal Dorador|21|G|20|Chile|0|0|0|0
+Vicente Villegas|25|G|17|Chile|1|1|0|0
+Martin Ignacio Miranda Concha||G||||||
+Manuel Fernández|3|D|37|Uruguay|19|2|1|0
+Juan Cornejo|16|D|36|Chile|24|1|0|8
+Benjamin Gazzolo|2|D|29|Chile|25|0|0|0
+Sebastián Cabrera|28|D|28|Chile|16|8|0|1
+Francisco Salinas|17|D|26|Chile|25|0|0|3
+Lukas Soza|26|D|28|Chile|7|2|0|0
+Elvis Hernandez|4|D|27|Argentina|14|3|0|0
+Joshua Arancibia|19|D|22|Chile|2|1|0|0
+Diego Adriano Calderon Delgado|37|D||||||
+Joaquin Zambra||D||||||
+Salvador Marcel Muñoz Bizien|40|D||||||
+Guido Vadalá|10|M|29|Argentina|24|6|6|3
+Sebastián Galani|7|M|29|Chile|25|1|1|1
+Alejandro Camargo|8|M|37|Argentina|23|1|4|0
+Salvador Cordero|14|M|30|Chile|21|14|0|0
+Matías Zepeda|23|M|22|Chile|4|2|0|0
+Pablo Rodríguez|18|M|20|Chile|17|8|3|1
+Paulo Rojas|34|M|18|Chile||||
+Diego Chavez|33|M|20|Chile||||
+Ythans Emilio Blanco Aguilera|39|M|||2|2|0|0
+Lucas Valentin Antonio Saavedra Marin|38|M||||||
+Lucas Pratto|12|F|38|Argentina|21|16|4|0
+Luis Riveros|27|F|28|Paraguay|26|9|6|4
+Rodrigo Holgado|29|F|31|Malaysia|3|3|0|0
+Cristian Zavala|15|F|27|Chile|21|6|2|6
+Facundo Pons|29|F|31|Argentina|6|5|0|0
+Benjamín Chandía|30|F|24|Chile|25|12|3|4
+Alejandro Azócar|11|F|26|Chile|16|9|2|1
+Nicolas Johansen|9|F|27|Argentina|23|5|9|0
+Dixon Pereira|31|F|19|Chile|5|3|0|0
+Martín Barraza|20|F|19|Chile|11|4|1|0
+Gino Alfaro|35|F|19|Chile|1|0|0|0
+Joaquín Esteban Rojas Torres|36|F|||0|0|0|0

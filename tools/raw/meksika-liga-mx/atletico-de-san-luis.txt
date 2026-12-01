@@ -1,0 +1,29 @@
+César López|23|G|26|Mexico|0|0|0|0
+Gibrán Lajud|25|G|32|Mexico|11|1|0|0
+Andrés Sánchez|1|G|29|Mexico|7|0|0|0
+Benjamín Galindo|30|D|27|Mexico|6|1|0|0
+Juanpe|6|D|35|Spain|3|3|0|0
+Aldo Cruz|18|D|29|Mexico|15|4|0|0
+Robson Bambu|3|D|29|Brazil|12|0|0|0
+Lucas Esteves|16|D|26|Brazil|7|3|0|0
+Eduardo Águila|31|D|24|Mexico|17|0|1|0
+Román Torres|2|D|21|Mexico|17|4|0|1
+Luis Alberto Carrillo|188|D|21|Mexico|0|0|0|0
+Yoshimar Molina||D|21|Mexico||||
+David Rodriguez|11|M|24|USA|17|0|3|1
+Jesús Medina|28|M|29|Paraguay||||
+Ángel Reyes|242|M|17|Mexico|0|0|0|0
+Johan Caicedo|13|M|22|Colombia|10|7|0|0
+Sébastien Salles-Lamonge|10|M|30|France|17|0|3|2
+Roberto Meraz|5|M|27|Mexico|10|9|0|0
+Oscar Macías|21|M|28|Mexico|17|0|2|1
+Benjamín Galdames|7|M|25|Mexico|10|6|1|0
+Rafa Llorente|22|M|23|Spain|17|1|4|1
+Luis Nájera|8|M|23|Mexico|8|8|1|0
+Sebastián Pérez-Bouquet|26|M|23|Mexico|10|9|0|0
+Miguel García|14|M|25|Mexico|8|2|0|0
+João Pedro|9|F|34|Italy||||
+Leonardo Flores|20|D|29|Argentina|15|12|0|2
+Felipe Mora|99|F|33|Chile|12|2|3|2
+Santiago Muñoz|19|F|24|Mexico|7|7|0|0
+Anderson Duarte|17|F|22|Uruguay|16|3|0|2

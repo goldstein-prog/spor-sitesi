@@ -1,0 +1,33 @@
+Nery Veloso|12|G|39|Chile|0|0|0|0
+Nicolas Araya|25|G|27|Chile|22|0|0|0
+Benjamín Ignacio Sepúlveda Bizama|36|G||||||
+Fausto Grillo|37|D|33|Argentina|22|1|2|0
+Diego Carrasco|3|D|31|Chile|12|0|0|0
+Ariel Cáceres|4|D|27|Chile|22|1|2|0
+Cristian Riquelme|23|D|23|Chile|13|6|0|1
+Dilan Varas|29|D|21|Chile|13|1|0|0
+Mateo González|28|D|21|Chile|6|1|0|0
+Norman Rodríguez|21|D|28|Uruguay|25|0|3|1
+Matías Alonso Bordón Ramirez|43|D||||||
+Sebastián Martínez|14|M|33|Chile|1|1|0|0
+Misael Dávila|22|M|35|Chile|23|6|0|2
+Bryan Vejar|11|M|31|Chile|12|7|0|0
+Jorge Henríquez|20|M|32|Chile|26|8|5|3
+Fabrizio Manzo|8|M|28|Chile||||
+Fernando Martínez|8|M|32|Paraguay|9|7|0|0
+Ethan Espinoza|30|M|25|Chile|26|6|2|2
+Yonatan Rodríguez|18|M|33|Uruguay|19|5|0|0
+Leenhan Romero|26|M|20|Venezuela|5|5|0|0
+Zambrano||M|18|Chile|4|3|0|0
+Nicolás Fuentes|31|M|21|Chile|1|0|0|0
+Claudio Bairon Toro Soto|34|M||||||
+Joaquin Larrivey|32|F|42|Argentina|25|2|8|4
+Carlos Escobar|9|F|36|Chile|14|11|0|0
+Diego Acosta|27|F|24|Paraguay|6|4|0|0
+Fernando Romero|7|F|26|Paraguay|7|7|0|0
+Joaquín Montecinos|15|F|30|Chile|12|6|1|1
+Matías Cavalleri|24|F|28|Chile|18|9|0|2
+Aldrix Jara|19|F|26|Chile|23|10|3|0
+Franco Cáceres|40|M|26|Argentina|0|0|0|0
+Bastián Escobar|39|F|20|Chile|2|1|0|0
+Tomas Alonso Carrillo Zurita|42|F||||||

@@ -1,0 +1,26 @@
+Gurmeet Singh|1|G|26|India|8|0|0|0
+Dipesh Chauhan|20|G|23|India|0|0|0|0
+Mohanraj K|33|G|22|India||||
+Eneko Satrustegui|19|D|36|Spain|8|0|0|1
+Asheer Akhtar|12|D|31|India|1|0|0|0
+Mark Zothanpuia|88|D|24|India|4|2|0|0
+Buanthanglun Samte|77|D|27|India||||
+Robin Yadav|21|D|25|India|0|0|0|0
+Pramveer Singh|4|D|19|India|7|0|0|0
+Tondonba Singh Ngasepam|3|D|||0|0|0|0
+Dinesh Singh Soraisham|2|D|||3|2|0|0
+Abdul Rabeeh|7|M|25|India|8|1|0|1
+Macarton Nickson|15|M|22|India|8|1|0|1
+Danny Meitei Laishram|17|M|||1|1|0|0
+Muthu Irulandi Mayakkannan|13|M|||8|0|0|0
+Antonio Moyano Carrasquilla|8|M|||8|0|3|1
+Saikhom Thoiba Singh|26|M|||3|3|0|0
+Nikola Ninkovic|10|F|31|Serbia|4|3|0|0
+Redeem Tlang|22|F|31|India|7|5|0|0
+Alaeddine Ajaray|14|F|33|Morocco|8|0|4|2
+Parthib Gogoi|11|F|23|India|7|5|0|0
+Nikhil Barla|66|F|23|India|6|0|0|1
+Aman C|27|F|23|India|2|2|1|0
+Jithin Madathil Subran|80|F|||8|3|2|1
+Ethyan Jesús González Morales|9|F|||8|1|2|2
+Lalrinzuala Hauhnar|18|F|||3|3|0|0

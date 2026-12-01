@@ -1,0 +1,27 @@
+José Corona|230|G|16|Mexico||||
+Antonio Rodríguez|2|G|34|Mexico|17|0|0|0
+Jorge Hernández|29|G|27|Mexico|0|0|0|0
+Rafael Fernández|3|D|26|Mexico|14|0|0|2
+Jesus Vega|16|F|41|Mexico|15|6|0|3
+Jesús Gómez|6|D|24|Mexico|16|1|1|1
+Unai Bilbao|4|D|32|Spain|10|5|0|0
+Jackson Porozo|12|D|26|Ecuador|16|0|1|0
+Aaron Mejía|18|D|25|Mexico|2|2|0|0
+Pablo Nicolás Ortíz|33|D|24|Mexico|13|5|0|0
+Ian Olvera|192|D|18|Mexico|0|0|0|0
+Alejandro Magallon|188|D|20|Mexico|1|1|0|0
+Ignacio Rivero|15|M|34|Uruguay|14|4|4|1
+Frank Thierry Boya|34|M|30|Cameroon|6|3|0|0
+Iván Tona|8|M|26|Mexico|15|0|0|0
+Ángel Zapata|20|M|25|Mexico|10|6|0|0
+Aldahir Perez|26|M|22|Mexico|3|2|0|0
+Gilberto Mora|10|M|18|Mexico|12|3|6|1
+Jesús Orduño|197|M|17|Mexico|0|0|0|0
+Francisco González|11|F|25|Argentina|12|4|1|2
+Adonis Preciado|7|F|29|Ecuador|17|2|3|3
+Mourad El Ghezouani|9|F|28|Morocco|15|4|4|0
+Elias Manoel|13|F|25|Brazil|8|6|4|0
+Diego Abreu|19|F|23|Uruguay|12|8|0|0
+Ramiro Árciga|17|F|22|Mexico|17|4|1|0
+Jonathan Padilla|31|F|20|Mexico|15|8|1|2
+Joban González|202|F|21|Mexico|5|3|0|0

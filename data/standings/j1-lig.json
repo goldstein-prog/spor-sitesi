@@ -1,0 +1,126 @@
+{
+ "updated": "2026-12-01",
+ "week": 17,
+ "rows": [
+  {
+   "team": "FC Tokyo",
+   "o": 17,
+   "av": 28,
+   "p": 38
+  },
+  {
+   "team": "Kashiwa Reysol",
+   "o": 16,
+   "av": 12,
+   "p": 34
+  },
+  {
+   "team": "Machida Zelvia",
+   "o": 16,
+   "av": 23,
+   "p": 33
+  },
+  {
+   "team": "Sanfrecce Hiroshima",
+   "o": 17,
+   "av": 20,
+   "p": 32
+  },
+  {
+   "team": "Vissel Kobe",
+   "o": 16,
+   "av": 10,
+   "p": 30
+  },
+  {
+   "team": "Kawasaki Frontale",
+   "o": 17,
+   "av": 5,
+   "p": 28
+  },
+  {
+   "team": "Yokohama F. Marinos",
+   "o": 17,
+   "av": 7,
+   "p": 27
+  },
+  {
+   "team": "Kashima Antlers",
+   "o": 16,
+   "av": 5,
+   "p": 25
+  },
+  {
+   "team": "Fagiano Okayama",
+   "o": 17,
+   "av": -3,
+   "p": 24
+  },
+  {
+   "team": "Urawa Red Diamonds",
+   "o": 17,
+   "av": -8,
+   "p": 23
+  },
+  {
+   "team": "Kyoto Sanga",
+   "o": 16,
+   "av": 0,
+   "p": 22
+  },
+  {
+   "team": "Nagoya Grampus",
+   "o": 17,
+   "av": -6,
+   "p": 21
+  },
+  {
+   "team": "Mito Hollyhock",
+   "o": 17,
+   "av": -11,
+   "p": 18
+  },
+  {
+   "team": "Shimizu S-Pulse",
+   "o": 17,
+   "av": -14,
+   "p": 18
+  },
+  {
+   "team": "Cerezo Osaka",
+   "o": 17,
+   "av": -15,
+   "p": 18
+  },
+  {
+   "team": "JEF United Ichihara-Chiba",
+   "o": 17,
+   "av": -10,
+   "p": 16
+  },
+  {
+   "team": "Gamba Osaka",
+   "o": 16,
+   "av": -8,
+   "p": 15
+  },
+  {
+   "team": "Tokyo Verdy 1969",
+   "o": 17,
+   "av": -14,
+   "p": 15
+  },
+  {
+   "team": "V-Varen Nagasaki",
+   "o": 17,
+   "av": -7,
+   "p": 14
+  },
+  {
+   "team": "Avispa Fukuoka",
+   "o": 17,
+   "av": -14,
+   "p": 8
+  }
+ ]
+}

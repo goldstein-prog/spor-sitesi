@@ -1,0 +1,49 @@
+Ramiro Macagno|12|G|29|Argentina|1|0|0|0
+Emmanuel Gómez Riga|21|G|25|Argentina|1|0|0|0
+Nicolás Bolcato|30|G|22|Argentina|0|0|0|0
+Fernando Bravo|41|G|20|Argentina||||
+Kevin Pagliaroli|59|G|18|Argentina||||
+Alexander Lucero|67|D|18|Argentina||||
+Ezequiel Bonifacio|36|D|32|Argentina|1|0|0|0
+Luciano Gómez|14|D|30|Argentina|1|0|0|0
+Juan Manuel Elordi|3|D|32|Argentina|1|0|0|0
+Ivan Villalba|40|D|31|Paraguay|1|0|0|0
+Alex Vigo|28|D|27|Argentina|0|0|0|0
+Sheyko Studer|42|D|24|Argentina|1|0|0|0
+Alejo Osella|13|D|26|Argentina|0|0|0|0
+Leonard Costa|2|D|28|Uruguay|1|0|0|0
+Santiago Cena|6|D|21|Argentina|0|0|0|0
+Matías Salvo|55|D|22|Argentina|0|0|0|0
+Tiago Sosa|68|D|18|Argentina||||
+Gabriel Maya|51|D||||||
+Matías Fernández|10|M|25|Argentina|1|0|0|0
+Luis Sequeira|77|M|23|Argentina|1|0|0|0
+José Florentín|25|M|30|Paraguay|1|0|0|0
+Kevin Vázquez|32|M|25|Argentina|0|0|0|0
+Sebastián Muñoz|52|M|19|Argentina||||
+Leonel Bucca|8|M|27|Argentina|1|1|0|0
+Diego Crego|27|M|29|Argentina|0|0|0|0
+Tomás Bottari|5|M|25|Argentina|1|1|0|0
+Stefano Moreyra|34|M|25|Argentina|0|0|0|0
+Gonzalo Rios|11|M|27|Argentina|1|0|0|0
+Alessandro Riep|20|M|23|Argentina|0|0|0|0
+Álex Aguado|62|M|27|Spain||||
+Tobías Ganduglia|56|M|21|Argentina||||
+Facundo Ortiz|47|M|20|Argentina||||
+Tomás Arias|54|M|21|Argentina||||
+Agustín Domínguez|57|M|19|Argentina||||
+Benjamín Olivarez|58|M|20|Argentina||||
+Agustín Rognoni|65|M|19|Argentina||||
+Julián Reyna|66|M|20|Argentina||||
+Victorio Ramis|7|F|32|Argentina|0|0|0|0
+Maximiliano Salas|17|F|29|Argentina|2|2|0|0
+Alex Arce|9|F|31|Paraguay|1|0|0|0
+Fabrizio Sartori Prieto|43|F|24|Argentina|1|1|0|0
+Matías Reali|80|F|29|Argentina|1|1|0|0
+Rodrigo Atencio|19|F|24|Argentina|1|0|0|0
+Luis Díaz|23|F|22|Colombia|0|0|0|0
+Lautaro Torres|60|F|23|Argentina||||
+Luciano Sábato|45|F|18|Argentina|1|0|0|0
+Román Ruíz|64|F|20|Argentina||||
+Alex Leiva|63|F||||||
+Jan Díaz Inzirillo|53|F||||||

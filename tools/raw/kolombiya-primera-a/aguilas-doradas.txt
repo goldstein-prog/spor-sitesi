@@ -1,0 +1,32 @@
+Jorge Soto|1|G|33|Colombia|19|0|2|0
+Juan Hurtado|12|G|19|Colombia|0|0|0|0
+Andrés Salazar|12|D|23|Colombia|7|1|0|0
+Hector Arango||G|24|Colombia|0|0|0|0
+Nicolás Lara|30|D|23|Colombia|14|5|1|0
+Andres Mosquera|4|D|36|Colombia|18|0|2|0
+John Edison García|2|D|37|Colombia|12|1|0|0
+Frank Lozano|19|D|33|Colombia|38|0|3|0
+Sebastián Rodríguez|28|D|25|Colombia|7|5|0|0
+Lucho|5|D|23|Colombia|1|1|0|0
+Dylan Lozano|26|D|24|Colombia|26|1|0|0
+John Ontaneda|3|D|30|Ecuador|18|0|0|0
+Jhon Melendez|13|D|24|Colombia|12|6|0|2
+Gabriel Cadavid|33|D|19|Colombia|0|0|0|0
+Alberto Higgins|20|D|21|Colombia|4|2|0|0
+Emanuel Betancur|17|D|||0|0|0|0
+Andrés Ricaurte|8|M|35|Colombia|32|3|4|7
+Juan Camilo Roa|25|M|32|Colombia|26|10|0|0
+Iván Rojas|6|M|29|Colombia|17|3|1|1
+Junior Noguera|10|M|24|Paraguay|10|4|0|0
+Juan Ávalo|24|M|25|Colombia|33|19|0|2
+Javier Mena|32|M|21|Colombia|38|2|2|2
+Carlos Londoño|27|M|19|Colombia|2|2|0|0
+Angel David Cortes Romero|14|M|||1|1|0|0
+Ricardo Márquez|21|F|29|Colombia|12|9|4|1
+Matías Ramírez|16|F|27|Argentina|18|9|1|0
+Antony Vásquez|9|F|24|Colombia|19|3|4|0
+Andrés Carreño|18|F|23|Colombia|8|8|0|0
+Fabián Suárez|15|F|22|Colombia|29|13|2|2
+Juan Quintero||F|19|Colombia|1|1|0|0
+Eduar Arízalas|7|F|25|Colombia|19|7|1|1
+Tomás Blandón|17|F|19|Colombia|3|2|0|0

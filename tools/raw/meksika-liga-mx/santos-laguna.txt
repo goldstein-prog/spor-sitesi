@@ -1,0 +1,32 @@
+Carlos Acevedo|1|G|30|Mexico|17|0|0|0
+Hector Holguin Perez|33|G|25|Mexico|0|0|0|0
+Sergio Jesús Barajas Aguilera|181|G||||||
+José Abella|4|D|32|Mexico|3|2|0|1
+Franco Pardo|18|D|29|Argentina|16|0|1|0
+Mauricio Cuevas|3|D|23|USA|17|0|0|4
+Bruno Amione|2|D|24|Argentina||||
+Emmanuel Echeverría|17|D|23|Mexico|16|7|0|0
+Kevin Picón|22|D|22|Mexico|3|3|0|0
+Felipe Sanchez|25|D|22|Argentina|17|0|0|1
+Juan Echilvestre|185|D|19|Mexico||||
+Francisco Villalba|21|M|28|Spain|17|3|2|2
+Diego Medina|24|M|25|Mexico|1|1|0|0
+Javier Güemez|6|M|35|Mexico|7|7|1|0
+Efraín Orona|14|M|27|Mexico|10|1|0|0
+Aldo López|5|M|26|Mexico|15|10|0|0
+Ezequiel Bullaude|10|M|26|Argentina|17|0|3|5
+Ramiro Sordo|26|M|26|Argentina|12|6|1|0
+Facundo Cáseres|23|M|25|Argentina|10|0|0|0
+Salvador Mariscal|8|M|23|Mexico|8|2|0|0
+Kevin Palacios|77|M|26|Colombia|12|7|1|0
+Joshua Mancha|15|M|22|Mexico|3|3|0|0
+Luis Gómez|193|M|19|Mexico|7|5|0|0
+Nelson Cedillo|195|M|19|Mexico||||
+José Alfonso Ulloa Naranjo|192|M|||0|0|0|0
+Eduardo Aguirre|19|F|28|Mexico|15|7|3|0
+Lucas Di Yorio|9|F|30|Argentina|3|1|1|0
+Esteban Lozano|20|F|23|Mexico|10|6|3|0
+Diego González|7|F|23|Paraguay|14|4|0|0
+Tahiel Jiménez|29|F|20|Mexico|8|3|6|0
+Lucca Vuoso|254|F|18|Mexico||||
+Magnus Francisco López Gustavsen|188|F|||0|0|0|0

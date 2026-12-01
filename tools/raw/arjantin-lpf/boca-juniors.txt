@@ -1,0 +1,47 @@
+Javier García|30|G|39|Argentina|0|0|0|0
+Álvaro Montero|1|G|31|Colombia|2|0|0|0
+Agustín Marchesín|1|G|38|Argentina|12|0|0|0
+Leandro Brey|12|G|24|Argentina|0|0|0|0
+Fernando Rodríguez|47|G|22|Argentina||||
+Jorge Figal|4|D|32|Argentina|0|0|0|0
+Ayrton Costa|32|D|27|Argentina|1|1|0|0
+Lautaro Blanco|3|D|27|Argentina|2|0|0|0
+Marco Pellegrino|26|D|24|Argentina|0|0|0|0
+Leandro Lozano|17|D|27|Uruguay|2|0|0|1
+Lautaro Di Lollo|2|D|22|Argentina|2|0|0|0
+Dylan Gorosito|48|D|20|Argentina|7|2|0|2
+Facundo Herrera|42|D|20|Argentina|2|0|0|0
+Matías Satas|46|D|18|Argentina|2|1|0|0
+Gian Paoli|51|D|21|Paraguay||||
+Baltazar Blum Macías|48|D||||||
+Camilo Rey|38|M|20|Argentina|5|2|0|0
+Rodrigo Battaglia|6|M|35|Argentina|1|1|0|0
+Leandro Paredes|5|M|32|Argentina|2|0|1|0
+Carlos Palacios|7|M|26|Chile|1|1|0|0
+Santiago Ascacibar|25|M|29|Argentina|1|0|0|0
+Tomás Belmonte|8|M|28|Argentina|2|0|0|0
+Malcom Braida|27|M|29|Argentina|1|1|0|0
+William Alarcón|15|M|26|Chile|1|1|0|0
+Alan Velasco|20|M|24|Argentina|1|1|0|0
+Milton Delgado|18|M|21|Argentina|1|0|0|0
+Dante Gonzalez|50|M|20|Argentina||||
+Tomás Aranda|36|M|19|Argentina|2|0|0|0
+Gonzalo Tomás Márquez|31|M||||||
+Matias Calegari|39|M||||||
+Lautaro Mendieta|33|M||||||
+Sebastián Villa|22|F|30|Colombia|2|0|0|0
+Enner Valencia|13|F|37|Ecuador|1|1|1|0
+Ángel Romero|29|F|34|Paraguay|1|1|1|0
+Adam Bareiro|28|F|30|Paraguay|2|2|0|0
+Miguel Merentiel|16|F|30|Uruguay|2|0|1|0
+Milton Gimenez|9|F|30|Argentina|1|1|1|0
+Juan Payal|34|F|21|Argentina||||
+Joaquín Ruíz|53|F|20|Argentina|0|0|0|0
+Leonel Flores|44|F|19|Argentina|2|2|0|1
+Joaquín Piñeyro|49|F|18|Argentina||||
+Kevin Ferreira|54|F|18|Argentina||||
+Rodrigo Bacidalupe|44|F|19|Argentina|2|2|0|0
+Silvio Miguel Ventos||F||||||
+Juan Augusto Pussetto Schramm||F||||||
+Franco Sebastián Pérez|35|F||||||
+Lautaro Facundo Bianco|40|F|||0|0|0|0

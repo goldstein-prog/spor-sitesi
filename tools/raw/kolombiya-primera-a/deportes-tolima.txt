@@ -1,0 +1,39 @@
+Miguel Ortega|13|G|31|Mexico|7|0|0|0
+Neto|1|G|34|Brazil|28|0|0|0
+Gali Balanta|23|G|24|Colombia|0|0|0|0
+Juan Covilla|12|G|18|Colombia||||
+Cristian Arrieta|17|D|30|Colombia|26|6|0|0
+Michael Martínez|27|D|20|Colombia|5|3|0|0
+Junior Hernández|20|D|27|Colombia|31|2|1|2
+Yordan Osorio|71|D|32|Venezuela|11|2|0|0
+Juan Mera|5|D|24|Colombia|20|4|0|0
+Anderson Angulo|2|D|30|Colombia|25|1|0|0
+Jherson Mosquera|33|D|27|Colombia|27|14|0|2
+Shean Barbosa|30|D|22|Colombia|19|8|0|0
+Daniel Pedrozo|4|D|22|Colombia|11|6|0|0
+Jan Angulo|3|D|25|Colombia|37|6|0|0
+Nilder Zapata|26|D|18|Colombia|0|0|0|0
+Santiago Cabezas|25|D|19|Colombia|0|0|0|0
+Anderson David Ibargüen Rodriguez|21|D|||0|0|0|0
+Brayan Rovira|80|M|29|Colombia|25|5|1|3
+Lucho Sánchez|10|D|26|Mexico|14|4|3|1
+Homer Martínez|14|M|29|Colombia|18|2|0|1
+Sebastián Guzmán|32|M|29|Colombia|34|7|2|4
+Cristian Trujillo|6|M|28|Colombia|17|7|0|0
+Victor Reyes|16|M|19|Colombia|7|7|0|0
+Yoimar Moreno|31|M|19|Colombia|11|8|1|0
+Erik Alvarez|13|M|18|Colombia|1|1|0|0
+Gustavo Moreno|34|F|41|Chile|0|0|0|0
+Luis Sandoval|9|F|27|Colombia|29|11|10|5
+Ever Valencia|8|F|29|Colombia|29|9|6|3
+Adrián Parra|24|F|29|Colombia|37|5|9|5
+Jader Valencia|11|F|27|Colombia|20|17|0|0
+Edwar López|28|F|31|Colombia|29|7|0|1
+Jorge Cabezas|7|F|23|Colombia|17|8|3|4
+Kelvin Florez|18|F|22|Colombia|32|12|6|1
+Sergio Aguayo|15|F|24|Mexico|11|6|2|0
+Yimar Parra|21|F|19|Colombia|3|3|0|0
+Néifer Sánchez|29|F|19|Colombia|8|7|0|0
+Santiago Joven|19|F|18|Colombia|6|5|0|0
+Santiago Urrutia|22|F|||0|0|0|0
+Breiner De Jesus Cotes|35|F|||0|0|0|0
