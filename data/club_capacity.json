@@ -230,5 +230,45 @@
  "villarreal": {
   "capacity": 23008,
   "source": "en:Villarreal CF"
+ },
+ "atalanta": {
+  "capacity": 23439,
+  "source": "en:Atalanta BC"
+ },
+ "bologna": {
+  "capacity": 36532,
+  "source": "en:Bologna FC 1909"
+ },
+ "cagliari": {
+  "capacity": 16416,
+  "source": "en:Cagliari Calcio"
+ },
+ "como": {
+  "capacity": 13602,
+  "source": "en:Como 1907"
+ },
+ "fiorentina": {
+  "capacity": 43147,
+  "source": "en:ACF Fiorentina"
+ },
+ "frosinone": {
+  "capacity": null,
+  "source": null
+ },
+ "genoa": {
+  "capacity": 33205,
+  "source": "en:Genoa CFC"
+ },
+ "inter": {
+  "capacity": null,
+  "source": null
+ },
+ "juventus": {
+  "capacity": 41507,
+  "source": "en:Juventus FC"
+ },
+ "lazio": {
+  "capacity": 70634,
+  "source": "en:SS Lazio"
  }
 }
