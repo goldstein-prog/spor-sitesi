@@ -24772,18 +24772,18 @@
 "r": "Kalibrasyon: formül gerçek bonservis bedellerine göre güncellendi (seviye çarpanı 1,39, yeni lig tabanları, kulüp gücü, defans performans düzeltmesi)"
 },
 "victor-osimhen": {
-"v": 69.0,
+"v": 78.0,
 "parts": {
 "Lig tabanı": 0.91,
 "Yaş": 1.0,
 "Mevki": 1.3,
 "Oynama süresi": 0.975,
 "Performans": 1.6,
-"Seviye": 4.624010602118257,
+"Seviye": 5.188884469899998,
 "Kulüp gücü": 8.128
 },
 "d": "2026-12-01",
-"r": "Kalibrasyon: formül gerçek bonservis bedellerine göre güncellendi (seviye çarpanı 1,39, yeni lig tabanları, kulüp gücü, defans performans düzeltmesi)"
+"r": "Kalibrasyon: seviye editör kademesine geri alındı (formül sonucu)"
 },
 "rafael-leao": {
 "v": 31.0,
