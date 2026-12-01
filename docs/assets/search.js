@@ -24,3 +24,21 @@ document.querySelectorAll("time.lt[datetime]").forEach(function (t) {
   var d = new Date(t.getAttribute("datetime"));
   if (!isNaN(d)) t.textContent = d.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
 });
+// Maçlar sayfası: tarih gezintisi (bir seferde tek gün; açılışta bugün ya da en yakın maç günü)
+(function () {
+  var nav = document.getElementById("dnav"), secs = [].slice.call(document.querySelectorAll(".mdsec"));
+  if (!nav || !secs.length) return;
+  var d = new Date(), today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  var i = secs.findIndex(function (s) { return s.dataset.d >= today; });
+  if (i < 0) i = secs.length - 1;
+  try { var h = location.hash.slice(1); var j = secs.findIndex(function (s) { return s.dataset.d === h; }); if (j >= 0) i = j; } catch (e) {}
+  var label = nav.querySelector("b"), btn = nav.querySelectorAll("button");
+  function show() {
+    secs.forEach(function (s, k) { s.hidden = k !== i; });
+    label.textContent = secs[i].dataset.l;
+    btn[0].disabled = i === 0; btn[1].disabled = i === secs.length - 1;
+    try { history.replaceState(null, "", "#" + secs[i].dataset.d); } catch (e) {}
+  }
+  btn.forEach(function (b) { b.addEventListener("click", function () { i = Math.max(0, Math.min(secs.length - 1, i + +b.dataset.s)); show(); }); });
+  nav.hidden = false; show();
+})();
