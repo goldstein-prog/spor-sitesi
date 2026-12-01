@@ -1122,5 +1122,361 @@
  "aberdeen": {
   "capacity": 19274,
   "source": "en:Aberdeen F.C."
+ },
+ "sparta-rotterdam": {
+  "capacity": 11026,
+  "source": "api-football:426"
+ },
+ "antwerp": {
+  "capacity": 23057,
+  "source": "api-football:740"
+ },
+ "kaa-gent": {
+  "capacity": 20185,
+  "source": "api-football:631"
+ },
+ "kvc-westerlo": {
+  "capacity": 8035,
+  "source": "api-football:261"
+ },
+ "racing-genk": {
+  "capacity": 24956,
+  "source": "api-football:742"
+ },
+ "celtic": {
+  "capacity": 60832,
+  "source": "api-football:247"
+ },
+ "dundee-united": {
+  "capacity": 12085,
+  "source": "api-football:253"
+ },
+ "dundee": {
+  "capacity": 12085,
+  "source": "api-football:253"
+ },
+ "falkirk": {
+  "capacity": 9008,
+  "source": "api-football:1389"
+ },
+ "heart-of-midlothian": {
+  "capacity": 20099,
+  "source": "api-football:254"
+ },
+ "hibernian": {
+  "capacity": 20421,
+  "source": "api-football:249"
+ },
+ "kilmarnock": {
+  "capacity": 18128,
+  "source": "api-football:250"
+ },
+ "motherwell": {
+  "capacity": 13742,
+  "source": "api-football:256"
+ },
+ "rangers": {
+  "capacity": 51082,
+  "source": "api-football:257"
+ },
+ "st-johnstone": {
+  "capacity": 10673,
+  "source": "api-football:258"
+ },
+ "st-mirren": {
+  "capacity": 8016,
+  "source": "api-football:251"
+ },
+ "austria-lustenau": {
+  "capacity": 11112,
+  "source": "api-football:1399"
+ },
+ "austria-vienna": {
+  "capacity": 18944,
+  "source": "api-football:601"
+ },
+ "grazer-ak": {
+  "capacity": 16764,
+  "source": "api-football:4256"
+ },
+ "lask-linz": {
+  "capacity": 19080,
+  "source": "api-football:1026"
+ },
+ "rapid-vienna": {
+  "capacity": 28345,
+  "source": "api-football:781"
+ },
+ "rb-salzburg": {
+  "capacity": 31895,
+  "source": "api-football:571"
+ },
+ "sc-rheindorf-altach": {
+  "capacity": 8500,
+  "source": "api-football:24441"
+ },
+ "sk-sturm-graz": {
+  "capacity": 16764,
+  "source": "api-football:637"
+ },
+ "tsv-hartberg": {
+  "capacity": 5420,
+  "source": "api-football:1072"
+ },
+ "wolfsberger": {
+  "capacity": 9000,
+  "source": "api-football:1025"
+ },
+ "wsg-swarovski-tirol": {
+  "capacity": 5200,
+  "source": "api-football:8344"
+ },
+ "aek-athens": {
+  "capacity": 33000,
+  "source": "api-football:575"
+ },
+ "aris": {
+  "capacity": 23220,
+  "source": "api-football:1123"
+ },
+ "asteras-tripoli": {
+  "capacity": 7717,
+  "source": "api-football:955"
+ },
+ "atromitos": {
+  "capacity": 9035,
+  "source": "api-football:12260"
+ },
+ "iraklis": {
+  "capacity": 27770,
+  "source": "api-football:2109"
+ },
+ "kalamata": {
+  "capacity": 5613,
+  "source": "api-football:5046"
+ },
+ "kifisia": {
+  "capacity": 4851,
+  "source": "api-football:5050"
+ },
+ "levadiakos": {
+  "capacity": 5915,
+  "source": "api-football:957"
+ },
+ "ofi-crete": {
+  "capacity": 9000,
+  "source": "api-football:1124"
+ },
+ "panathinaikos": {
+  "capacity": 16620,
+  "source": "api-football:617"
+ },
+ "panetolikos": {
+  "capacity": 7200,
+  "source": "api-football:949"
+ },
+ "paok": {
+  "capacity": 28803,
+  "source": "api-football:619"
+ },
+ "volos-nfc": {
+  "capacity": 22700,
+  "source": "api-football:2110"
+ },
+ "ac-horsens": {
+  "capacity": 12452,
+  "source": "api-football:404"
+ },
+ "brondby-if": {
+  "capacity": 29000,
+  "source": "api-football:407"
+ },
+ "fc-midtjylland": {
+  "capacity": 12152,
+  "source": "api-football:397"
+ },
+ "fc-nordsjaelland": {
+  "capacity": 10300,
+  "source": "api-football:398"
+ },
+ "lyngby-boldklub": {
+  "capacity": 10100,
+  "source": "api-football:625"
+ },
+ "randers-fc": {
+  "capacity": 12000,
+  "source": "api-football:401"
+ },
+ "silkeborg-if": {
+  "capacity": 10000,
+  "source": "api-football:2073"
+ },
+ "viborg-ff": {
+  "capacity": 9566,
+  "source": "api-football:2070"
+ },
+ "aalesund": {
+  "capacity": 10778,
+  "source": "api-football:757"
+ },
+ "bodoglimt": {
+  "capacity": 8270,
+  "source": "api-football:327"
+ },
+ "fredrikstad": {
+  "capacity": 12565,
+  "source": "api-football:2149"
+ },
+ "ik-start": {
+  "capacity": 14563,
+  "source": "api-football:334"
+ },
+ "kfum-oslo": {
+  "capacity": 3300,
+  "source": "api-football:2143"
+ },
+ "kristiansund-bk": {
+  "capacity": 4444,
+  "source": "api-football:320"
+ },
+ "lillestrom": {
+  "capacity": 11637,
+  "source": "api-football:321"
+ },
+ "molde": {
+  "capacity": 11800,
+  "source": "api-football:329"
+ },
+ "rosenborg": {
+  "capacity": 21850,
+  "source": "api-football:331"
+ },
+ "sandefjord": {
+  "capacity": 6598,
+  "source": "api-football:332"
+ },
+ "sarpsborg-fk": {
+  "capacity": 8022,
+  "source": "api-football:333"
+ },
+ "sk-brann": {
+  "capacity": 17686,
+  "source": "api-football:319"
+ },
+ "tromso": {
+  "capacity": 8585,
+  "source": "api-football:325"
+ },
+ "viking-fk": {
+  "capacity": 16508,
+  "source": "api-football:759"
+ },
+ "aik": {
+  "capacity": 54329,
+  "source": "api-football:377"
+ },
+ "bk-hacken": {
+  "capacity": 7000,
+  "source": "api-football:367"
+ },
+ "degerfors-if": {
+  "capacity": 12500,
+  "source": "api-football:2172"
+ },
+ "djurgarden": {
+  "capacity": 33000,
+  "source": "api-football:364"
+ },
+ "gais": {
+  "capacity": 18800,
+  "source": "api-football:2170"
+ },
+ "halmstads-bk": {
+  "capacity": 15500,
+  "source": "api-football:766"
+ },
+ "hammarby-if": {
+  "capacity": 33000,
+  "source": "api-football:363"
+ },
+ "if-brommapojkarna": {
+  "capacity": 7350,
+  "source": "api-football:371"
+ },
+ "if-elfsborg": {
+  "capacity": 16899,
+  "source": "api-football:372"
+ },
+ "ifk-goteborg": {
+  "capacity": 18800,
+  "source": "api-football:366"
+ },
+ "ik-sirius": {
+  "capacity": 10522,
+  "source": "api-football:370"
+ },
+ "kalmar-ff": {
+  "capacity": 12182,
+  "source": "api-football:374"
+ },
+ "malmo-ff": {
+  "capacity": 24148,
+  "source": "api-football:375"
+ },
+ "mjallby-aif": {
+  "capacity": 7500,
+  "source": "api-football:2240"
+ },
+ "vasteras-sk": {
+  "capacity": 8900,
+  "source": "api-football:2241"
+ },
+ "akhmat-grozny": {
+  "capacity": 30597,
+  "source": "api-football:1085"
+ },
+ "akron-tolyatti": {
+  "capacity": 44918,
+  "source": "api-football:6786"
+ },
+ "cska-moscow": {
+  "capacity": 30000,
+  "source": "api-football:555"
+ },
+ "dynamo-makhachkala": {
+  "capacity": 26716,
+  "source": "api-football:1088"
+ },
+ "fakel-voronezh": {
+  "capacity": 31793,
+  "source": "api-football:1993"
+ },
+ "krasnodar": {
+  "capacity": 35549,
+  "source": "api-football:621"
+ },
+ "krylia-sovetov": {
+  "capacity": 44918,
+  "source": "api-football:1079"
+ },
+ "lokomotiv-moscow": {
+  "capacity": 28800,
+  "source": "api-football:597"
+ },
+ "rostov": {
+  "capacity": 45000,
+  "source": "api-football:779"
+ },
+ "rubin-kazan": {
+  "capacity": 45105,
+  "source": "api-football:1083"
+ },
+ "spartak-moscow": {
+  "capacity": 45360,
+  "source": "api-football:558"
+ },
+ "zenit-st-petersburg": {
+  "capacity": 68134,
+  "source": "api-football:596"
  }
 }

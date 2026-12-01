@@ -1,8 +1,8 @@
 {
  "slug": "viborg-ff",
  "name": "Viborg FF",
- "city": "",
- "stadium": "",
+ "city": "Viborg",
+ "stadium": "Energi Viborg Arena",
  "source": "ESPN kadro istatistikleri (den.1)",
  "updated": "2026-12-01",
  "players": [

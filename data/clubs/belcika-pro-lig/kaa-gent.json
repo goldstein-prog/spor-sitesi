@@ -1,8 +1,8 @@
 {
  "slug": "kaa-gent",
  "name": "KAA Gent",
- "city": "",
- "stadium": "",
+ "city": "Gent",
+ "stadium": "Planet Group Arena",
  "source": "ESPN kadro istatistikleri (bel.1)",
  "updated": "2026-12-01",
  "players": [

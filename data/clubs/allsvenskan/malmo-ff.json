@@ -1,8 +1,8 @@
 {
  "slug": "malmo-ff",
  "name": "Malmö FF",
- "city": "",
- "stadium": "",
+ "city": "Malmö",
+ "stadium": "Eleda Stadion",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

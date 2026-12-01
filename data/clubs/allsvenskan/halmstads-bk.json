@@ -1,8 +1,8 @@
 {
  "slug": "halmstads-bk",
  "name": "Halmstads BK",
- "city": "",
- "stadium": "",
+ "city": "Halmstad",
+ "stadium": "Örjans Vall",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

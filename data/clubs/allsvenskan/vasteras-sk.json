@@ -1,8 +1,8 @@
 {
  "slug": "vasteras-sk",
  "name": "Västerås SK",
- "city": "",
- "stadium": "",
+ "city": "Västerås",
+ "stadium": "Hitachi Energy Arena",
  "source": "ESPN kadro istatistikleri (swe.1)",
  "updated": "2026-12-01",
  "players": [

@@ -1,8 +1,8 @@
 {
  "slug": "kfum-oslo",
  "name": "KFUM Oslo",
- "city": "",
- "stadium": "",
+ "city": "Oslo",
+ "stadium": "KFUM Arena",
  "source": "ESPN kadro istatistikleri (nor.1)",
  "updated": "2026-12-01",
  "players": [
