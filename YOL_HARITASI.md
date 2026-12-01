@@ -7,7 +7,7 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
 2. **Geri bildirim**: sitede/uygulamada "Bize yazın" sayfası (sunucusuz: form hizmeti veya e-posta). KVKK aydınlatma notu eklenir.
 3. **Arayüz güncellemesi**: canlı bakarak birlikte düzenleme (yazı tipi, renkler, boşluklar).
    - Tıklamalı menüleri ekranın altına taşı (telefonda başparmakla erişilen alt sekme çubuğu).
-4. **Fantezi lig oyunu (araştırma)**: TFF Fantezi Lig benzeri bir oyun yapılabilir mi araştırılacak.
+4. **Fantezi lig oyunu** — *ERTELENDİ (kullanıcı kararı, 1 Ara 2026): gelir gelip sunucu kurulunca baştan, temiz kurulacak. Araştırma ve taslak: FANTEZI.md.*: TFF Fantezi Lig benzeri bir oyun yapılabilir mi araştırılacak.
    - Kramponomi değerleriyle kadro kurma / bütçe fikri; kendi kurallarımız ve tasarımımız (TFF'nin adı, logosu, görünümü kullanılmaz).
    - Sunucu şimdilik yok: oyun sunucusuz kurgulanacak. Kadro telefonda/tarayıcıda saklanır, puanlar sitenin günlük güncellenen verisinden hesaplanır. Hesap, ortak sıralama ve arkadaş ligleri sunucu gerektirir; sonraya kalır.
    - Araştırılacak: puanlama için gereken veri (gol, asist, kart, dakika) kaynaklarımızda var mı; ödül verilmeyecek (yasal yük olmasın).

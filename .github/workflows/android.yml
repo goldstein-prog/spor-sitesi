@@ -1,0 +1,35 @@
+name: Android uygulaması
+
+# Uygulama canlı siteyi açar (tek kaynak); bu derleme yalnızca uygulama kabuğu (mobile/) değişince gerekir.
+on:
+  push:
+    branches: [main]
+    paths: ['mobile/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bağımlılıklar
+        working-directory: mobile
+        run: npm ci --no-audit --no-fund
+      - name: Capacitor eşitleme
+        working-directory: mobile
+        run: npx cap sync android
+      - name: Deneme paketi (APK)
+        working-directory: mobile/android
+        run: ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kramponomi-deneme-apk
+          path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
