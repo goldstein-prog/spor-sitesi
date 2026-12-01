@@ -13,6 +13,7 @@ from datetime import date
 from valuation import value, fmt, POS_NAME
 import kits
 import match_pages
+import news_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
@@ -20,6 +21,7 @@ C = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 BASE, URL, L, SN = C["base_path"].rstrip("/"), C["site_url"].rstrip("/"), C["lang"], C["site_name"]
 TODAY = date.today().isoformat()
 HAS_MATCHES = False
+HAS_NEWS = bool(news_pages.load())
 e = html.escape
 sitemap = []
 TRMAP = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
@@ -64,7 +66,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">
 <link rel="preload" href="{BASE}/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{BASE}/assets/style.css"><link rel="icon" type="image/png" href="{BASE}/assets/favicon-32.png"><link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png"><meta property="og:image" content="{URL}/assets/icon-512.png"><meta name="theme-color" content="#0d0d0d"><link rel="manifest" href="{BASE}/manifest.webmanifest">{ld}</head><body>
 <header><div class="wrap top"><a class="logo" href="{link()}"><img src="{BASE}/assets/logo-light.png" alt="{SN}" width="157" height="55"></a>
-<div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div></div>
+<div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div>{f'<a class="toplink" href="{link("haberler")}">Haberler</a>' if HAS_NEWS else ''}</div>
 <nav class="wrap">{nav}</nav></header>
 <main class="wrap">{bc}{body}</main>
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
@@ -294,6 +296,9 @@ def build():
     fixtures, HAS_MATCHES = match_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
                                                 "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
 
+    club_news, _ = news_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "player_index": {p["slug"]: p for p in players},
+                                      "write": write, "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
+
     def standings_rows(lg, n=None):
         st, known = lg["standings"], {c["name"]: c for c in lg["clubs"]}
         z = lg.get("zones", {"cl": 2, "el": 5, "rel": 3})
@@ -355,6 +360,9 @@ def build():
 <div class="cards"><div><b>{len(c['players'])}</b><small>Oyuncu</small></div><div><b>{c['avg_age']}</b><small>Yaş ortalaması</small></div>
 <div><b>{c['foreign']}</b><small>Yabancı</small></div><div><b>{e(top['name'])}</b><small>En değerli oyuncu</small></div></div>{byp}
 <p class="muted">Kaynak: {e(c['source'])}, {c['updated']}.</p>"""
+        if c["slug"] in club_news:
+            nl = "".join(f"<a class='ncard' href='{link('haber', n['id'])}'><b>{e(n['title'])}</b><span>{e(n['lead'])}</span></a>" for n in club_news[c["slug"]][:3])
+            body = body.replace('<div class="cards">', f"<section class='card'><h2>Son haberler</h2><div class='nlist'>{nl}</div></section><div class=\"cards\">", 1)
         write(["kulup", c["slug"]], f"{c['name']} Kadro Değeri ve Oyuncuları {C['season']}",
               f"{c['name']} {C['season']} kadrosu ve piyasa değerleri: toplam {fmt(c['total'])}. En değerli oyuncu {top['name']} ({fmt(top['value'])}).",
               body, [(lg["short"], link("lig", lg["id"])), (c["name"], None)],

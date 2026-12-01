@@ -12,6 +12,7 @@ Kök: `https://goldstein-prog.github.io/spor-sitesi/api/v1/`
 | `kulup/<slug>.json` | kulüp özeti + `squad` (oyuncular, değere göre sıralı) + `source` |
 | `maclar.json` | son 8 gün ve önümüzdeki 8 günün maçları: `id, league, date, completed, home, away, score, prob {home, draw, away}` |
 | `mac/<id>.json` | maç önizlemesi: kazanma ihtimali, beklenen gol (`xg`), takım başına `teams.<slug>`: `source` (son maç / resmî), `formation`, `xi` (`name, slug, jersey, line` 0=kaleci 1=defans 2=orta saha 3=forvet, `value`), `out` (son maçın kadrosunda olmayan düzenli oyuncular), `banned` (kırmızı kart), `form` (G/B/M) |
+| `haberler.json` | son 200 haber: `id, date, league, title, lead, body (paragraflar), players, clubs, source {name, url}` |
 | `oyuncular.json` | tüm oyuncular (kısa kayıt + `club`, `league`), arama ve sıralama için |
 
 Oyuncu kaydı: `slug, name, num, pos (KL/DF/OS/FV), age, nat, apps, sub, goals, assists (yoksa null), value (milyon €), url`.

@@ -50,6 +50,9 @@ GitHub Actions (`.github/workflows/gunluk-puan-durumu.yml`) her gece 01:07'de (T
 ## Maçlar
 `python3 tools/matches.py` (ESPN) 7 üst ligin son ve gelecek 8 günlük maçlarını, muhtemel/resmî 11'leri ve formu `data/matches/<lig>.json`'a yazar; `match_pages.py` maç sayfalarını, `match_model.py` kazanma ihtimalini (açık formül, bahis oranı kullanmaz) üretir. Günlük görev günde 3 kez çalıştırır.
 
+## Haberler
+`tools/news_fetch.py` ESPN lig haber akışlarından aday haberleri ve metinlerini toplar (`tools/raw/news/candidates.json`, sitede yayınlanmaz). Editör (Claude, zamanlanmış görev, günde 3 kez) önemli adayları **kendi cümleleriyle** Türkçe yazar: `data/news/<tarih>-<slug>.json` (başlık, tek cümle giriş, 3-4 paragraf, ilgili oyuncu/kulüp slug'ları, kaynak bağlantısı). `news_pages.py` haber listesini, haber sayfalarını (haberde geçen oyuncuların değerleriyle "Kramponomi notu"), kulüp sayfalarında "Son haberler" bölümünü ve `api/v1/haberler.json`'u üretir. Kaynak metin kopyalanmaz, çevrilmez; her haberde kaynak bağlantısı bulunur.
+
 ## Veri API ve uygulama
 Site ve uygulama tek kaynaktan beslenir: derleme `docs/api/v1/` altında JSON da üretir, site ayrıca PWA (yüklenebilir, çevrimdışı). Ayrıntı: `API.md`.
 
