@@ -1,0 +1,20 @@
+{
+  "name": "kramponomi-mobil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kramponomi Android uygulaması: canlı siteyi (tek kaynak) açan Capacitor kabuğu",
+  "scripts": {
+    "sync": "cap sync android",
+    "icons": "capacitor-assets generate --android --iconBackgroundColor '#0d0d0d' --splashBackgroundColor '#0d0d0d'"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.2",
+    "@capacitor/core": "7.4.2",
+    "@capacitor/splash-screen": "7.0.1",
+    "@capacitor/status-bar": "7.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "7.4.2"
+  }
+}

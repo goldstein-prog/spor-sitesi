@@ -84,10 +84,10 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else [])]
+            ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin")
+    on_more = sec in ("en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -115,7 +115,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <nav class="wrap">{nav}</nav></header>
 <main class="wrap">{bc}{body}</main>{tabbar(parts)}
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
-<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''}</p>
+<p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''} · <a href="{link('gizlilik')}">Gizlilik</a></p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
 <script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js?v={AV}" defer></script>
 </body></html>""")
@@ -497,6 +497,18 @@ def build():
 <p class="muted">Bir oyuncunun değerine itiraz etmek için oyuncu sayfasındaki <b>Bu değere itiraz et</b> bağlantısını da kullanabilirsin; oyuncunun adı forma hazır gelir.</p>
 <section class="card"><h2>Kişisel verilerin</h2><p class="muted">Form Google Formlar üzerinden çalışır ve yanıtlar Google sunucularında saklanır. Adın gerekmez. E-posta adresi isteğe bağlıdır; yazarsan yalnızca sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz ve konu kapanınca silinir. Mesajına kişisel bilgi (telefon, adres vb.) yazmamanı rica ederiz.</p></section>""",
               [("Bize yazın", None)])
+    write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 1 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<section class="card"><h2>Kısaca</h2><p>Kramponomi'de hesap yoktur; adını, e-postanı veya konumunu istemeyiz ve toplamayız. Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
+<section class="card"><h2>Hangi veriler işlenir?</h2><ul>
+<li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
+<li><b>Cihazındaki önbellek:</b> Sayfaların çevrimdışı açılabilmesi için tarayıcı/uygulama, sayfaları yalnız senin cihazında saklar. Bu veri bize gönderilmez; tarayıcı ayarlarından silebilirsin.</li>
+<li><b>Geri bildirim formu:</b> "Bize yazın" formu Google Formlar ile çalışır. Ad istenmez; e-posta isteğe bağlıdır ve yalnız sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz, konu kapanınca silinir. Formu kullanırken Google'ın gizlilik politikası da geçerlidir.</li>
+</ul></section>
+<section class="card"><h2>Çocuklar</h2><p>Kramponomi çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p></section>
+<section class="card"><h2>Değişiklikler</h2><p>İleride reklam veya uygulama içi satın alma eklenirse, bu sayfa önceden güncellenir ve gerekli izinler (ör. kişiselleştirilmiş reklam onayı) uygulamada ayrıca sorulur.</p></section>
+<section class="card"><h2>İletişim ve haklar</h2><p>6698 sayılı KVKK ve ilgili mevzuat kapsamındaki soruların ve taleplerin için {f'<a href="{link("bize-yazin")}">Bize yazın</a> sayfasını' if FB else 'geri bildirim formunu'} kullanabilirsin.</p></section>""",
+          [("Gizlilik Politikası", None)])
     write(["nasil-hesapliyoruz"], "Piyasa Değerlerini Nasıl Hesaplıyoruz?", "Kramponomi oyuncu değer formülü: lig, yaş, mevki, oynama süresi, performans ve seviye.",
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
 
