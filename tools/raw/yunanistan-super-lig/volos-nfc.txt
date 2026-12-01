@@ -1,0 +1,29 @@
+Alexei Koselev|55|G|33|Moldova|1|0|0|0
+Marios Siampanis|1|G|27|Greece|10|0|0|0
+Athanasios Papathanasiou Gerofokoas|82|G|20|Greece|0|0|0|0
+Quentin Lecoeuche|13|D|32|France|6|3|0|0
+Ronael Pierre-Gabriel|18|D|28|France|4|3|0|0
+Hamza Mendyl|37|D|29|Morocco|8|0|0|0
+Giannis Kargas|4|D|31|Greece|10|0|1|0
+Derek Agyakwa|99|D|24|Netherlands|8|1|1|0
+Stefanos Katsikas|28|D|24|Greece|6|2|0|0
+Hatim Essaoubi|15|D|25|Morocco|5|1|0|0
+Konstantinos Lykourinos|24|D|20|Greece|3|1|0|0
+Eleftherios Tasiouras|72|D|22|Greece|3|2|0|0
+Matías González|21|D|24|Uruguay|12|4|2|0
+Rémy Cabella|5|M|36|France|6|3|0|0
+Dzenis Burnic|27|M|28|Bosnia and Herzegovina|7|1|0|0
+Joca|10|M|30|Portugal|8|0|0|2
+Lazaros Lamprou|7|M|28|Greece|11|2|0|0
+Georgios Mygas|22|M|32|Greece|9|2|0|0
+Keidi Bare|88|M|29|Albania|6|2|0|0
+Yvan Neyou|91|M|29|Cameroon|5|1|0|0
+Gustavo Furtado|11|M|25|Brazil|8|4|0|1
+Vasileios Grosdis|17|M|24|Greece|11|5|0|0
+Klearchos Vainopoulos|33|M|21|Greece||||
+Fabio Refatllari|89|M|||0|0|0|0
+Jan Hurtado|9|F|26|Venezuela|9|2|1|0
+Francesc Regis|20|F|30|Spain|11|8|0|1
+Maximiliano Comba|8|F|32|Argentina|11|1|1|0
+Georgios Charalampoglou|49|F|22|Greece|10|10|1|1
+Alexandros Garavelas|30|F|||0|0|0|0

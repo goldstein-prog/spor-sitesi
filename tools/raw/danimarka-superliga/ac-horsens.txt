@@ -1,0 +1,34 @@
+Matej Delac|1|G|34|Croatia|16|0|0|0
+Dennis Smarsch|23|G|27|Germany|0|0|0|0
+Anders Hoff|31|G|23|Denmark|0|0|0|0
+Victor Palsson|26|D|35|Iceland|16|0|0|2
+Ivan Milicevic|7|D|28||15|8|2|1
+Andreas Bruus|5|D|27|Denmark|1|1|0|0
+Christian Vestergaard|3|D|25|Denmark||||
+Ole Martin Kolskogen|24|D|25|Norway|9|0|1|0
+Seniko Doua|30|D|25||3|3|0|0
+Alagie Saine|28|D|23|Gambia|15|1|2|1
+Mikkel Kupijbida|35|D|||13|0|0|0
+Valassina Solo Diomande|12|D|||0|0|0|0
+Anestis Tricholidis||D||||||
+Anton Karimi Mandrup|39|D|||0|0|0|0
+Tudor Cocu||D||||||
+Frederik Brandhof|29|M|30|Denmark|1|1|0|0
+Jacob Bonde|6|M|32|Denmark|9|2|2|0
+Jimi Tauriainen|19|M|22|Finland|13|9|0|3
+Adam Herdonsson|17|M|22|Sweden|15|5|0|1
+Christian Jørgensen|36|M|20|Denmark|2|1|1|0
+Abdoulaye Gouba|37|M|19|Mali||||
+Karlo Lusavec|20|M|23|Croatia|16|2|0|0
+Abdul Salam Moro|16|M|||13|5|1|0
+Julius Madsen|14|M|||15|1|2|3
+Magne Flemming Bjerregaard||M||||||
+Adrian Justinussen|15|F|28|Faroe Islands|15|7|2|0
+Kelvin Ehibhatiomhan|11|F|23|England|14|4|4|0
+Fallou Sene|25|F|22|Senegal|5|5|0|0
+Yamirou Ouorou|27|F|||16|4|3|3
+John Batigi|22|F|||6|5|1|0
+Julius Körkkö|18|F|||9|7|1|0
+Ismaila Ceesay|40|F|||1|1|0|0
+Yaser Abbas||F||||||
+Kingsley Bimpong|41|F|||8|2|2|0

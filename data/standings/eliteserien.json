@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-01",
+ "week": 28,
+ "rows": [
+  {
+   "team": "Bodo/Glimt",
+   "o": 28,
+   "av": 48,
+   "p": 68
+  },
+  {
+   "team": "Viking FK",
+   "o": 28,
+   "av": 46,
+   "p": 65
+  },
+  {
+   "team": "Lillestrom",
+   "o": 28,
+   "av": 8,
+   "p": 51
+  },
+  {
+   "team": "Rosenborg",
+   "o": 28,
+   "av": 22,
+   "p": 50
+  },
+  {
+   "team": "Molde",
+   "o": 28,
+   "av": 17,
+   "p": 44
+  },
+  {
+   "team": "Tromso",
+   "o": 28,
+   "av": 4,
+   "p": 44
+  },
+  {
+   "team": "SK Brann",
+   "o": 28,
+   "av": 6,
+   "p": 39
+  },
+  {
+   "team": "Fredrikstad",
+   "o": 28,
+   "av": -14,
+   "p": 34
+  },
+  {
+   "team": "Vålerenga",
+   "o": 28,
+   "av": -10,
+   "p": 32
+  },
+  {
+   "team": "Sarpsborg FK",
+   "o": 28,
+   "av": -13,
+   "p": 31
+  },
+  {
+   "team": "Hamarkameratene",
+   "o": 28,
+   "av": -17,
+   "p": 31
+  },
+  {
+   "team": "KFUM Oslo",
+   "o": 28,
+   "av": -20,
+   "p": 31
+  },
+  {
+   "team": "Sandefjord",
+   "o": 28,
+   "av": -8,
+   "p": 30
+  },
+  {
+   "team": "Kristiansund BK",
+   "o": 28,
+   "av": -23,
+   "p": 27
+  },
+  {
+   "team": "Aalesund",
+   "o": 28,
+   "av": -16,
+   "p": 25
+  },
+  {
+   "team": "IK Start",
+   "o": 28,
+   "av": -30,
+   "p": 25
+  }
+ ]
+}

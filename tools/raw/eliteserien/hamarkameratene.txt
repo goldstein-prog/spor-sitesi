@@ -1,0 +1,29 @@
+Markus Sandberg|12|G|36|Sweden|28|0|0|0
+Sander Østraat|13|G|21|Norway|0|0|0|0
+Simon Rusen|33|G|19|Norway|0|0|0|0
+Luc Mares|14|D|30|Netherlands|19|0|1|0
+Fredrik Sjølstad|23|D|32|Norway|28|4|0|0
+Snorre Nilsen|22|D|29|Norway|24|13|1|2
+Aleksander Andresen|5|D|21|Norway|11|3|0|1
+Halvor Opsahl|4|D|24|Norway|12|9|0|1
+Martin Gjone|2|D|21|Norway|25|0|3|3
+João Barros|27|D|25|Portugal|7|1|0|1
+Ethan Amundsen-Day|3|D|21|Norway|25|4|1|0
+Anders Trondsen|16|M|31|Norway|18|11|1|0
+Mohamed Ofkir|11|M|30|Norway|6|2|4|0
+Vidar Ari Jonsson|7|M|32|Iceland|16|3|0|2
+Patrick Metcalfe|26|M|28|Canada|24|0|2|6
+Loris Mettler|10|M|27|Switzerland|16|7|3|2
+Aksel Potur|17|M|24|Türkiye|25|1|4|4
+Markus Johnsgård|8|M|28|Norway|19|12|2|1
+William Osnes-Ringen|6|M|20|Norway|16|13|0|0
+Blerton Isufi|29|M|20|Kosovo|10|5|1|1
+Marcus Søberg||M||||||
+Henrik Udahl|19|F|29|Norway|24|7|7|0
+Mamadou Diop||G|26|Mauritania||||
+Danilo Al-Saed|24|F|27|Iraq|11|10|1|0
+Olav Dobloug Mengshoel||F|18|Norway||||
+Duarte Moreira|18|F|25|Portugal|9|6|0|0
+David De Ornelas||F|18|Norway||||
+Alan Cole||F|18|Norway||||
+David Benjamin|28|F|||16|4|0|2

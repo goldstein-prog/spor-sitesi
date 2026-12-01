@@ -1,0 +1,31 @@
+Nick Olij|1|G|31|Netherlands|0|0|0|0
+Matej Kovár|32|G|26|Czechia|14|0|0|0
+Tijn Smolenaars|51|G|21|Netherlands|0|0|0|0
+Khadim Ngom|41|G|21|Netherlands|0|0|0|0
+Armando Obispo|4|D|27|Curaçao|13|0|0|1
+Mauro Júnior|17|D|27|Brazil|13|0|2|2
+Lutsharel Geertruida|2|D|26|Netherlands|10|1|1|2
+Sergiño Dest|8|D|26|USA|13|0|2|3
+Kiliann Sildillia|25|D|24|France|5|5|1|0
+Ryan Flamingo|6|D|23|Netherlands|9|4|1|0
+Yarek Gasiorowski|3|D|21|Spain|5|3|0|0
+Fabian Merién|38|D|18|Netherlands|0|0|0|0
+Filip Kostic|18|M|34|Serbia|8|3|2|0
+Jerdy Schouten|22|M|29|Netherlands||||
+Guus Til|20|M|28|Netherlands|14|1|7|2
+Sven Mijnans|21|M|26|Netherlands|12|4|9|4
+Paul Wanner|10|M|20|Austria|8|3|0|2
+Kodai Sano|24|M|23|Japan|13|1|2|1
+Noah Fernandez|31|M|18|Belgium|9|4|1|0
+Ayoni Santos|35|M|21|Netherlands|7|6|1|1
+Shuryjano Cornecion|42|M|18|Netherlands|4|4|1|0
+Ivan Perisic|5|F|37|Croatia|11|2|3|1
+Alassane Pléa|14|F|33|France|1|1|0|1
+Sam Lammers|29|F|29|Netherlands|1|1|0|0
+Dennis Man|27|F|28|Romania|6|5|0|0
+Ricardo Pepi|9|F|23|USA|11|4|4|1
+Esmir Bajraktarevic|19|F|21|Bosnia and Herzegovina|10|5|1|5
+Ruben Van Bommel|7|F|22|Netherlands|13|1|7|3
+Sami Ouaissa|11|F|22|Netherlands|1|0|0|0
+Mikkel Hansen|23|F|17|Denmark|2|2|0|0
+Amir Bouhamdi|37|F|18|Netherlands|6|5|0|2

@@ -1,0 +1,32 @@
+Scott Bain|19|G|35|Scotland|15|0|0|0
+Nicky Hogarth|1|G|25|Scotland|0|0|0|0
+Joe Hastings|33|G|17|Scotland||||
+Liam Henderson|5|M|30|Scotland|15|0|1|1
+Coll Donaldson|6|D|31|Scotland|0|0|0|0
+Scott Tanser|17|D|32|England|8|2|1|0
+Jack Mcmillan|4|M|28|Scotland|9|5|0|0
+Ryan Strain|22|F|26|Northern Ireland|12|0|0|5
+Leon Mccann|3|D|26|Scotland|11|2|0|0
+Lewis Neilson|15|D|23|Scotland|13|0|0|0
+Connor Allan|20|D|22|Scotland|3|3|0|0
+Keelan Adams|2|D|25|Scotland|3|3|0|0
+Craig Sibbald|10|M|31|Scotland|8|6|0|0
+Aidan Nesbitt|26|M|29|Scotland||||
+Brad Spencer|8|M|30|Scotland|11|0|0|1
+CJ Fodrey|99|M|22|USA|11|9|0|0
+Finn Yeats|14|M|22|Scotland|7|5|0|0
+Deniss Melniks|21|M|24|Latvia|13|5|0|1
+Ben Krauhaus|28|M|22|England|11|2|2|0
+Connor Mcleod|27|M|19|England|6|6|0|0
+Finley Barbrook|16|M|21|England|14|0|2|0
+Owen Eames|42|M|20|England|11|0|2|3
+Kalvin Bennett|32|M|19|Scotland|0|0|0|0
+Leo Harris|38|M||||||
+Joe Gardner|18|F|21|England|4|3|0|0
+Ethan Ross|23|G|29|England|15|1|2|2
+Ross Maciver|9|F|27|Scotland|5|4|0|0
+Ethan Laidlaw|12|F|21|Scotland|1|0|0|0
+Ben Parkinson|7|F|21|England|10|8|0|0
+Aodhan Doherty|47|F|20|Northern Ireland|6|5|0|0
+Jacob Murrell|24|F|22|USA|13|1|9|0
+Paul Mcgovern|11|F|||2|2|0|0

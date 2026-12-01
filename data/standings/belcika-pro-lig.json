@@ -1,0 +1,114 @@
+{
+ "updated": "2026-12-01",
+ "week": 13,
+ "rows": [
+  {
+   "team": "Union St.-Gilloise",
+   "o": 13,
+   "av": 26,
+   "p": 35
+  },
+  {
+   "team": "Club Brugge",
+   "o": 13,
+   "av": 20,
+   "p": 31
+  },
+  {
+   "team": "Royal Charleroi SC",
+   "o": 13,
+   "av": 13,
+   "p": 29
+  },
+  {
+   "team": "KAA Gent",
+   "o": 13,
+   "av": 11,
+   "p": 28
+  },
+  {
+   "team": "Anderlecht",
+   "o": 13,
+   "av": 4,
+   "p": 26
+  },
+  {
+   "team": "Standard Liege",
+   "o": 13,
+   "av": 5,
+   "p": 21
+  },
+  {
+   "team": "Racing Genk",
+   "o": 13,
+   "av": 6,
+   "p": 19
+  },
+  {
+   "team": "Lommel SK",
+   "o": 13,
+   "av": 0,
+   "p": 16
+  },
+  {
+   "team": "Cercle Brugge KSV",
+   "o": 13,
+   "av": -5,
+   "p": 15
+  },
+  {
+   "team": "Zulte-Waregem",
+   "o": 13,
+   "av": -6,
+   "p": 15
+  },
+  {
+   "team": "KVC Westerlo",
+   "o": 13,
+   "av": -7,
+   "p": 14
+  },
+  {
+   "team": "Waasland-Beveren",
+   "o": 13,
+   "av": -9,
+   "p": 14
+  },
+  {
+   "team": "Sint-Truidense",
+   "o": 13,
+   "av": 0,
+   "p": 13
+  },
+  {
+   "team": "OH Leuven",
+   "o": 13,
+   "av": -6,
+   "p": 13
+  },
+  {
+   "team": "Antwerp",
+   "o": 13,
+   "av": -7,
+   "p": 12
+  },
+  {
+   "team": "KV Mechelen",
+   "o": 13,
+   "av": -13,
+   "p": 12
+  },
+  {
+   "team": "RAAL La Louvière",
+   "o": 13,
+   "av": -12,
+   "p": 10
+  },
+  {
+   "team": "KV Kortrijk",
+   "o": 13,
+   "av": -20,
+   "p": 5
+  }
+ ]
+}

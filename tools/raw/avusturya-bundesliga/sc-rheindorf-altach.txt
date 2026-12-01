@@ -1,0 +1,31 @@
+Dejan Stojanovic|1|G|33|Austria|14|0|0|0
+Daniel Antosch|31|G|26|Austria|0|0|0|0
+Elias Scherf|30|G|23|Austria|0|0|0|0
+Paul Piffer|33|G|20|Austria||||
+Benedikt Zech|23|D|36|Austria|11|0|0|0
+Benjamin Böckle|37|D|24|Austria|14|0|1|1
+Jakob Brandtner|21|D|20|Austria|2|2|0|0
+Rassa Rahmani|16|D|26|Sweden|3|0|0|0
+Timo Müller|2|D|17|Austria||||
+Halil Esref Basar|3|D|||0|0|0|0
+Henrique Floriani Bell|4|D|||0|0|0|0
+Mike-Steven Bähre|8|M|31|Germany|12|0|0|0
+Lukas Jäger|17|M|32|Austria|14|0|0|0
+Vesel Demaku|6|M|26|Kosovo|9|0|0|0
+Johannes Naschberger|14|M|26|Austria|1|0|0|0
+Patrick Greil|18|M|30|Austria|13|0|2|0
+Denizcan Cosgun|7|M|24|Austria|1|1|0|0
+Yann Litawumba|28|M|26|France|12|1|4|0
+Yanis Eisschill|22|M|21|Austria|4|3|0|0
+Niklas Niehoff|29|M|22|Germany|13|0|0|2
+Filip Milojevic|27|M|21|Austria|14|0|0|0
+Salif Tietietta|24|M|22|Burkina Faso|0|0|0|0
+Nemanja Krstovic|32|M|18|Austria|0|0|0|0
+Adrian Vonbrül|34|M|18|Austria|0|0|0|0
+Marko Raguz|9|F|28|Austria|4|3|0|0
+Ousmane Diawara|10|F|27|Mali|13|0|4|0
+Srdjan Hrstic|19|F|23|Serbia|6|3|2|0
+Rodney Elongo-Yombo|39|F|25|Germany|8|1|1|0
+Erkin Yalcin|20|F|22|Austria|4|4|0|0
+Nico Helbock|35|F|21|Austria|0|0|0|0
+Shingo Nakano|11|F|||0|0|0|0

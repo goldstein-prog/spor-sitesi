@@ -1634,5 +1634,555 @@
   "#ff3038",
   "#ffffff",
   "duz"
+ ],
+ "excelsior": [
+  "#000000",
+  "#b41226",
+  "duz"
+ ],
+ "fc-groningen": [
+  "#ffffff",
+  "#30565c",
+  "duz"
+ ],
+ "fc-twente": [
+  "#f31522",
+  "#9df9f7",
+  "duz"
+ ],
+ "fc-utrecht": [
+  "#f31522",
+  "#1a316b",
+  "duz"
+ ],
+ "feyenoord-rotterdam": [
+  "#ef2f24",
+  "#000000",
+  "duz"
+ ],
+ "fortuna-sittard": [
+  "#fcee33",
+  "#ffffff",
+  "duz"
+ ],
+ "go-ahead-eagles": [
+  "#f80017",
+  "#8f0058",
+  "duz"
+ ],
+ "heerenveen": [
+  "#003eff",
+  "#1a316b",
+  "duz"
+ ],
+ "nec-nijmegen": [
+  "#ef2f24",
+  "#84aee7",
+  "duz"
+ ],
+ "pec-zwolle": [
+  "#0000d4",
+  "#000000",
+  "duz"
+ ],
+ "psv-eindhoven": [
+  "#ef2f24",
+  "#000000",
+  "duz"
+ ],
+ "sc-cambuur": [
+  "#fcee33",
+  "#98994e",
+  "duz"
+ ],
+ "sparta-rotterdam": [
+  "#f31522",
+  "#84aee7",
+  "duz"
+ ],
+ "telstar": [
+  "#c60000",
+  "#fcee33",
+  "duz"
+ ],
+ "willem-ii": [
+  "#1a316b",
+  "#96c0df",
+  "duz"
+ ],
+ "anderlecht": [
+  "#695196",
+  "#fafafc",
+  "duz"
+ ],
+ "antwerp": [
+  "#c60000",
+  "#ffffff",
+  "duz"
+ ],
+ "cercle-brugge-ksv": [
+  "#048a28",
+  "#cccccc",
+  "duz"
+ ],
+ "club-brugge": [
+  "#0081ff",
+  "#ffffff",
+  "duz"
+ ],
+ "kaa-gent": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "kv-kortrijk": [
+  "#ff0000",
+  "#cccccc",
+  "duz"
+ ],
+ "kv-mechelen": [
+  "#ff0000",
+  "#cccccc",
+  "duz"
+ ],
+ "kvc-westerlo": [
+  "#005bd2",
+  "#fffb00",
+  "duz"
+ ],
+ "lommel-sk": [
+  "#2d8322",
+  "#ffffff",
+  "duz"
+ ],
+ "oh-leuven": [
+  "#048a28",
+  "#000000",
+  "duz"
+ ],
+ "raal-la-louviere": [
+  "#287f45",
+  "#f8f9fa",
+  "duz"
+ ],
+ "racing-genk": [
+  "#0000ff",
+  "#cccccc",
+  "duz"
+ ],
+ "royal-charleroi-sc": [
+  "#000000",
+  "#fe2a9b",
+  "duz"
+ ],
+ "sint-truidense": [
+  "#f8ea2c",
+  "#000000",
+  "duz"
+ ],
+ "standard-liege": [
+  "#cc272e",
+  "#cccccc",
+  "duz"
+ ],
+ "union-st-gilloise": [
+  "#fcee33",
+  "#ffffff",
+  "duz"
+ ],
+ "waasland-beveren": [
+  "#f2ff00",
+  "#ffd32e",
+  "duz"
+ ],
+ "zulte-waregem": [
+  "#ff0000",
+  "#000000",
+  "duz"
+ ],
+ "aberdeen": [
+  "#c8142f",
+  "#f9e900",
+  "duz"
+ ],
+ "celtic": [
+  "#009921",
+  "#f9e900",
+  "duz"
+ ],
+ "dundee": [
+  "#000040",
+  "#ffffff",
+  "duz"
+ ],
+ "dundee-united": [
+  "#ff621a",
+  "#009f00",
+  "duz"
+ ],
+ "falkirk": [
+  "#000099",
+  "#c60000",
+  "duz"
+ ],
+ "heart-of-midlothian": [
+  "#8e003b",
+  "#ead6b7",
+  "duz"
+ ],
+ "hibernian": [
+  "#009f00",
+  "#ffffff",
+  "duz"
+ ],
+ "kilmarnock": [
+  "#0046ff",
+  "#babbbf",
+  "duz"
+ ],
+ "motherwell": [
+  "#f7aa25",
+  "#535e64",
+  "duz"
+ ],
+ "rangers": [
+  "#0046ff",
+  "#ffffff",
+  "duz"
+ ],
+ "st-johnstone": [
+  "#0046ff",
+  "#9e0000",
+  "duz"
+ ],
+ "st-mirren": [
+  "#000000",
+  "#10d5f8",
+  "duz"
+ ],
+ "austria-lustenau": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "austria-vienna": [
+  "#745692",
+  "#1a1a1a",
+  "duz"
+ ],
+ "grazer-ak": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "lask-linz": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "rb-salzburg": [
+  "#d82c3a",
+  "#052a87",
+  "duz"
+ ],
+ "rapid-vienna": [
+  "#2b6a36",
+  "#dc1f26",
+  "duz"
+ ],
+ "sk-sturm-graz": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "wsg-swarovski-tirol": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "wolfsberger": [
+  "#1a1a1a",
+  "#ffffff",
+  "duz"
+ ],
+ "aek-athens": [
+  "#ffff00",
+  "#000000",
+  "duz"
+ ],
+ "aris": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "iraklis": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "kalamata": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "kifisia": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "ofi-crete": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "olympiacos": [
+  "#d01729",
+  "#0202fb",
+  "duz"
+ ],
+ "paok": [
+  "#000000",
+  "#ffffff",
+  "duz"
+ ],
+ "panathinaikos": [
+  "#2b6a36",
+  "#ffffff",
+  "duz"
+ ],
+ "panetolikos": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "volos-nfc": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-midtjylland": [
+  "#000000",
+  "#ff0900",
+  "duz"
+ ],
+ "odense-boldklub": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "randers-fc": [
+  "#81c0ff",
+  "#ff6600",
+  "duz"
+ ],
+ "bodoglimt": [
+  "#fcee33",
+  "#ffffff",
+  "duz"
+ ],
+ "hamarkameratene": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "kfum-oslo": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "lillestrom": [
+  "#e8e337",
+  "#ff0000",
+  "duz"
+ ],
+ "molde": [
+  "#000099",
+  "#ffffff",
+  "duz"
+ ],
+ "rosenborg": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "sk-brann": [
+  "#ff0000",
+  "#32cd32",
+  "duz"
+ ],
+ "viking-fk": [
+  "#000080",
+  "#ffffff",
+  "duz"
+ ],
+ "aik": [
+  "#c9ad00",
+  "#003155",
+  "duz"
+ ],
+ "bk-hacken": [
+  "#000000",
+  "#f7ee09",
+  "duz"
+ ],
+ "degerfors-if": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "djurgarden": [
+  "#64a6e1",
+  "#ffffff",
+  "duz"
+ ],
+ "gais": [
+  "#009d58",
+  "#ee293c",
+  "duz"
+ ],
+ "halmstads-bk": [
+  "#0058a2",
+  "#d6b160",
+  "duz"
+ ],
+ "hammarby-if": [
+  "#ffcc00",
+  "#007a43",
+  "duz"
+ ],
+ "if-brommapojkarna": [
+  "#000000",
+  "#df1e1e",
+  "duz"
+ ],
+ "if-elfsborg": [
+  "#ffef32",
+  "#ff0900",
+  "duz"
+ ],
+ "ifk-goteborg": [
+  "#fabd00",
+  "#214a99",
+  "duz"
+ ],
+ "ik-sirius": [
+  "#d62612",
+  "#000000",
+  "duz"
+ ],
+ "kalmar-ff": [
+  "#db1b30",
+  "#c6870f",
+  "duz"
+ ],
+ "malmo-ff": [
+  "#5699eb",
+  "#052a87",
+  "duz"
+ ],
+ "mjallby-aif": [
+  "#231f20",
+  "#ffd400",
+  "duz"
+ ],
+ "vasteras-sk": [
+  "#007948",
+  "#ffffff",
+  "duz"
+ ],
+ "akhmat-grozny": [
+  "#499e55",
+  "#000000",
+  "duz"
+ ],
+ "akron-tolyatti": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "cska-moscow": [
+  "#811438",
+  "#000000",
+  "duz"
+ ],
+ "dinamo-moscow": [
+  "#004bdb",
+  "#eaeaea",
+  "duz"
+ ],
+ "dynamo-makhachkala": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fc-baltika-kaliningrad": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "fakel-voronezh": [
+  "#214ed3",
+  "#ffffff",
+  "duz"
+ ],
+ "gazovik-orenburg": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "krasnodar": [
+  "#03501b",
+  "#eaeaea",
+  "duz"
+ ],
+ "krylia-sovetov": [
+  "#6c7ad3",
+  "#a6110a",
+  "duz"
+ ],
+ "lokomotiv-moscow": [
+  "#03501b",
+  "#ffffff",
+  "duz"
+ ],
+ "rodina-moscow": [
+  "#000000",
+  "#c60000",
+  "duz"
+ ],
+ "rostov": [
+  "#000054",
+  "#ffff00",
+  "duz"
+ ],
+ "rubin-kazan": [
+  "#8e003b",
+  "#378464",
+  "duz"
+ ],
+ "spartak-moscow": [
+  "#db170c",
+  "#ffffff",
+  "duz"
+ ],
+ "zenit-st-petersburg": [
+  "#0098dc",
+  "#ffffff",
+  "duz"
+ ],
+ "brondby-if": [
+  "#ffff00",
+  "#43473d",
+  "duz"
+ ],
+ "fc-kobenhavn": [
+  "#ffffff",
+  "#1a1a1a",
+  "duz"
+ ],
+ "fc-nordsjaelland": [
+  "#cf010e",
+  "#0093ec",
+  "duz"
  ]
 }

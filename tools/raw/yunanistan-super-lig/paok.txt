@@ -1,0 +1,37 @@
+Jirí Pavlenka|1|G|34|Czechia|5|0|0|0
+Antonis Tsiftsis|99|G|27|Greece|5|1|0|0
+Konstantinos Balomenos|54|G|24|Greece|0|0|0|0
+Dimitrios Monastirlis|41|G|22|Greece|4|1|0|0
+Vasilis Nikolakoulis|81|G|21|Greece|0|0|0|0
+Greg Taylor|32|D|36|England|5|3|0|0
+Baba Rahman|21|D|32|Ghana|9|3|0|1
+Jonjoe Kenny|3|D|29|England|11|0|0|2
+Aritz Elustondo|6|D|32|Spain|9|4|0|0
+Dimitris Giannoulis|13|D|31|Greece|6|0|0|0
+Pantelis Hatzidiakos|4|D|29|Greece|6|1|0|1
+Ioannis Michailidis|5|D|26|Greece|8|1|1|0
+Diego Costa|19|D|27|Brazil|8|0|0|0
+Dimitris Bataoulas|97|D|19|Greece|2|2|0|0
+Giorgos Kosidis|78|D|19|Greece|0|0|0|0
+Mady Camara|2|M|29|Guinea|6|6|0|0
+Souahilo Meïté|8|M|32|France||||
+Baptiste Santamaria|7|M|31|France|9|4|0|0
+Dimitris Pelkas|10|M|33|Greece|6|0|3|0
+Kristijan Jakic|18|M|29|Croatia|7|2|0|1
+Taha Ali|22|M|28|Sweden|4|1|1|1
+Christos Zafeiris|20|M|23|Greece|11|0|0|1
+Tom Louchet|23|M|23|France|5|4|0|0
+Dimitrios Tsopouroglou|33|M|24|Greece|0|0|0|0
+Ognjen Ugresic|16|M|20|Serbia|9|4|1|1
+Ioannis Sarris||M|19|Greece||||
+Taison|11|F|38|Brazil|6|2|0|0
+Andrija Zivkovic|14|F|30|Serbia|12|1|7|6
+Kiril Despodov|77|F|30|Bulgaria|2|2|0|0
+Fedor Chalov|9|F|28|Russia||||
+Simon Banza|24|F|30|Congo DR|6|3|2|0
+Cherif Ndiaye|27|F|30|Senegal|12|0|6|2
+Shola Shoretire|47|F|22|England|4|2|2|0
+Dimitrios Chatsidis|52|F|20|Greece|6|5|0|0
+Dimitris Berdos|39|F|18|Greece||||
+Anestis Mythou|56|F|19|Greece|6|5|2|0
+Paschalis Stylos|80|F|||0|0|0|0

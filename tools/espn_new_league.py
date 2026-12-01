@@ -5,6 +5,7 @@ import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import wiki  # noqa: E402
+import club_capacity  # noqa: E402
 from espn_fetch import API, ESPN, ROOT, get  # noqa: E402
 from update_squad import key  # noqa: E402
 
@@ -37,19 +38,23 @@ def plain(x):
 
 
 def wiki_info(name):
-    j = wiki.api({"action": "query", "list": "search", "srsearch": f"{name} football club", "srlimit": 5}, "en")
-    for r in j.get("query", {}).get("search", []):
-        title, text = wiki.wikitext(r["title"], "en")
-        if not title or not re.search(r"(?i)\{\{\s*infobox football club", text):
+    """Tek istek: arama + ilk sonuçların içeriği. Stat, şehir ve (varsa) kapasite."""
+    j = wiki.api({"action": "query", "generator": "search", "gsrsearch": f"{name} football club", "gsrlimit": 4,
+                  "prop": "revisions", "rvprop": "content", "rvslots": "main"}, "en")
+    pages = sorted(j.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 9))
+    for pg in pages:
+        title = pg["title"]
+        text = ((pg.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("*", ""))
+        if not re.search(r"(?i)\{\{\s*infobox football club", text):
             continue
         if not (set(key(name).split()) & set(key(title).split())):
             continue
         g = re.search(r"\|\s*(?:ground|stadium)\s*=\s*(.*)", text)
         c = re.search(r"based in (?:the (?:city|town) of )?\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", text)
         city = (c.group(2) or c.group(1)).split(",")[0].strip() if c else ""
-        return {"wiki": title, "stadium": plain(g.group(1)) if g else "", "city": CITY_TR.get(city, city)}
-        time.sleep(1)
-    return {"wiki": None, "stadium": "", "city": ""}
+        return {"wiki": title, "stadium": plain(g.group(1)) if g else "", "city": CITY_TR.get(city, city),
+                "capacity": club_capacity.from_text(text)}
+    return {"wiki": None, "stadium": "", "city": "", "capacity": None}
 
 
 ALIASES = {k: v for k, v in json.load(open(os.path.join(ROOT, "data", "club_aliases.json"), encoding="utf-8")).items()
@@ -72,14 +77,19 @@ def run(league):
         if slug in existing:
             print(f"UYARI: {slug} başka ligde var, atlandı")
             continue
-        info = {**wiki_info(t["displayName"]), **OVERRIDES.get(slug, {})}
+        info = {**(wiki_info(t["displayName"]) if WIKI else {"wiki": None, "stadium": "", "city": ""}), **OVERRIDES.get(slug, {})}
         club = {"slug": slug, "name": t["displayName"], "city": info["city"], "stadium": info["stadium"],
                 "source": f"ESPN kadro istatistikleri ({ESPN[league]})", "updated": "", "players": []}
         json.dump(club, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         a, b = t.get("color"), t.get("alternateColor")
         if slug not in kits and a and b and a.lower() != b.lower():
             kits[slug] = ["#" + a.lower(), "#" + b.lower(), "duz"]
-        print(f"{league}/{slug}: şehir={info['city']} stat={info['stadium']} wiki={info['wiki']}", flush=True)
+        if info.get("capacity"):
+            caps = json.load(open(club_capacity.OUT, encoding="utf-8"))
+            caps.setdefault(slug, {"capacity": info["capacity"], "source": f"en:{info['wiki']}"})
+            json.dump(caps, open(club_capacity.OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{league}/{slug}: şehir={info['city']} stat={info['stadium']} kapasite={info.get('capacity')} wiki={info['wiki']}", flush=True)
+        time.sleep(1)
     json.dump(kits, open(kits_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
@@ -94,10 +104,17 @@ def fill(league):
         c["city"] = c["city"] or info["city"]
         c["stadium"] = c["stadium"] or info["stadium"]
         json.dump(c, open(os.path.join(d, f), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(f"{league}/{c['slug']}: şehir={c['city']} stat={c['stadium']}", flush=True)
+        if info.get("capacity"):
+            caps = json.load(open(club_capacity.OUT, encoding="utf-8"))
+            caps.setdefault(c["slug"], {"capacity": info["capacity"], "source": f"en:{info['wiki']}"})
+            json.dump(caps, open(club_capacity.OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{league}/{c['slug']}: şehir={c['city']} stat={c['stadium']} kapasite={info.get('capacity')}", flush=True)
+        time.sleep(2)
 
+
+WIKI = "--wikisiz" not in sys.argv
 
 if __name__ == "__main__":
-    a = sys.argv[1:]
+    a = [x for x in sys.argv[1:] if x != "--wikisiz"]
     for lg in a[1:] if a[0] == "fill" else a:
         fill(lg) if a[0] == "fill" else run(lg)

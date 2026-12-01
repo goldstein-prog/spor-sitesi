@@ -1,0 +1,26 @@
+Jack Walton|1|G|28|England|14|0|0|0
+Jordan Amissah|30|G|25|Ghana|0|0|0|0
+Ross Graham|6|D|25|Scotland|0|0|0|0
+Joshua Rawlins|23|D|22|Australia|13|0|1|0
+Michael Forbes|18|D|22|Northern Ireland|14|0|1|0
+Iurie Iovu|4|D|24|Moldova|1|1|0|0
+Bert Esselink|3|D|27|Netherlands|14|0|0|0
+Kevin Ciubotaru|19|D|22|Romania|10|1|1|2
+Dario Naamo|22|D|21|Iraq|3|3|0|0
+Will Ferry|11|M|25|England|6|1|1|1
+Panutche Camara|8|M|29|Guinea-Bissau|11|7|0|0
+Dylan Tait|10|M|25|Scotland|13|1|1|3
+Lyall Cameron|16|M|24|Scotland|9|0|3|3
+Zachary Sapsford|9|M|24|Australia|13|4|5|0
+Zidane Iqbal|14|M|23|Iraq|9|1|1|0
+Emmanuel Agyei|12|M|22|Ghana|6|2|1|0
+Abdoulaye Yoro|26|M|19||12|9|0|1
+Cohen Leiper|45|M||Scotland||||
+Mehdi Merghem|7|F|29|Algeria|6|2|0|2
+Jesse Randall|21|F|24|New Zealand|14|3|4|3
+Neil Farrugia|20|F|27||10|9|1|0
+Lachlan Rose|15|F|27|Australia|13|11|1|0
+Idjessi Metoko|93|F|24|France|9|5|0|1
+Scott Hamilton|56|F|21|Scotland|0|0|0|0
+Daniel Bennie|77|F|20|Australia|14|3|2|1
+Lorenzo Sassetti|60|F||||||

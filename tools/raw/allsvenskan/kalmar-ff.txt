@@ -1,0 +1,30 @@
+Samuel Brolin|1|G|26|Sweden|23|0|0|0
+Casper Andersson|32|G|21|Sweden|0|0|0|0
+Jakob Kindberg|30|G|32|Sweden|7|0|0|0
+Lars Saetra|39|D|35|Norway|26|4|0|0
+Jesper Lofgren|4|D|29|Sweden|11|0|0|0
+Aboubacar Keita|47|D|26|USA|10|1|2|0
+Sivert Overby|3|D|27|Norway|21|17|0|0
+Victor Larsson|2|D|26|Sweden|28|0|0|0
+Miska Ylitolva|26|D|22|Finland|11|0|0|0
+Alexander Almqvist|20|D|26|Sweden|12|9|0|0
+Zakarias Råvik|12|D|20|Sweden|9|6|0|0
+Sodiq Lawal|18|D|18|Nigeria|0|0|0|0
+Fabian Björklund|27|D|||4|2|0|0
+Melker Hallberg|5|M|31|Sweden|28|10|0|2
+Tobias Lauritsen|22|F|29|Norway|5|2|0|0
+Robert Gojani|23|M|34|Sweden|25|3|0|2
+Carl Gustafsson|17|M|26|Sweden|21|2|3|1
+Noah Shamoun|25|M|23|Syria|7|5|0|0
+Abdussalam Magashy|21|M|28|Nigeria|21|9|2|1
+Nassef Chourak|7|M|22|Netherlands|20|9|0|0
+Marius Söderbäck|10|M|22|Finland|28|8|2|3
+Cevin Carlsson||M||||||
+Eskild Munk Dall|19|F|23|Denmark|8|6|0|0
+Malcolm Stolt|9|F|25|Sweden|7|6|0|0
+Emeka|70|F|25|Denmark|14|13|0|0
+Charles Sagoe Junior|24|F|22|England|30|0|3|9
+Vilmer Tyren|6|F|21|Sweden|16|4|4|3
+Amara Camara|13|F|20|Guinea|6|3|1|0
+Kasper Paananen|11|F|23|Finland|7|5|1|0
+Elion Imeri|14|F||Sweden|1|1|0|0

@@ -1,0 +1,35 @@
+Davy Roef|33|G|32|Belgium|13|0|0|0
+Kjell Peersman|30|G|22|Belgium|0|0|0|0
+Bas Evers|31|G|17|Belgium|0|0|0|0
+Victor De Coninck|51|G||||||
+Noa Vandenabeele|50|G||||||
+Christian Burgess|16|D|35|England|9|0|1|0
+Siebe van der Heyden|44|D|28|Belgium|13|0|0|1
+Maksim Paskotši|3|D|23|Estonia|9|3|0|0
+Tiago Araújo|20|D|25|Portugal|13|0|2|6
+Mouhamed Ngom|5|D|26|Senegal|7|0|0|0
+Mamadou Diallo|56|D|19|Senegal|0|0|0|0
+Abdul Ayinde|39|D|21|Burkina Faso|3|3|0|0
+Hannes Vernemmen|41|D|21|Belgium||||
+Gilles De Meyer|35|D|20|Belgium|2|2|0|0
+Matties Volckaert|57|D|24|Belgium|12|4|1|2
+Leo Da Silva Lopes|22|M|28|Portugal|13|5|0|0
+László Bénes|8|M|29|Slovakia|5|3|0|0
+Abdelkahar Kadri|37|M|26|Algeria|8|1|2|0
+Matisse Samoise|18|M|25|Belgium|1|0|0|0
+Mathias Delorge-Knieper|17|M|22|Belgium|13|2|0|0
+Aime Omgba|10|M|24|Netherlands|8|7|0|0
+Tibe De Vlieger|27|M|21|Belgium|10|4|1|2
+Mohammed El Adfaoui|28|M|18|Belgium|1|1|0|0
+Lars Cooman|29|M||||||
+Gyano Vanderdonck||M||||||
+El Hadji Seck|59|F|19|Senegal|9|9|1|0
+Michel-Ange Balikwisha|7|F|25|Belgium|6|2|1|0
+Max Dean|21|F|22|England|5|4|0|1
+Momodou Sonko|11|F|21|Sweden|13|0|3|1
+Kyrell Wilson|14|F|22|England|4|1|0|0
+Hyllarion Goore|45|F|21||9|4|0|0
+Ibrahima Cisse|75|F|19|Senegal|10|6|4|0
+Josué Yamir Vergara Ortega|47|F|||11|3|4|0
+Abubakar Idris Abdullahi|61|F||||||
+Ali Donny Sylla||F||||||

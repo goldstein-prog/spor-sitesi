@@ -1,0 +1,35 @@
+Mads Juhl Kikkenborg|1|G|27|Denmark|4|0|0|1
+Peder Hoel Lervik|12|G|21|Norway|2|0|0|0
+Mads Myklebust|32|G|19|Norway|2|0|0|0
+Albert Posiadala|22|G|23|Poland|21|1|0|1
+Martin Linnes|25|D|35|Norway|21|4|1|3
+Eirik Haugan|19|D|29|Norway|17|8|0|0
+Halldor Stenevik|18|D|26|Norway|14|1|0|1
+Birk Risa|33|D|28|Norway|26|6|0|0
+Mathias Løvik|8|D|22|Norway|13|5|0|2
+Fredrik Dahl|27|D|27|Norway|9|2|0|0
+Samukele Kabini|26|D|22|South Africa|18|2|1|2
+Daniel Nakken|49|D|18|Norway|0|0|0|0
+Daniel Sylte|52|D|17|Norway|0|0|0|0
+Sivert Hansen|4|D|24|Norway|19|1|0|2
+Noah Ljøen Bye|45|D|||1|1|0|0
+Ulrik Langlie Skrede|55|D|||0|0|0|0
+Eirik Hestad|5|M|31|Norway|18|3|8|2
+Mats Daehli|17|M|31|Norway|19|10|0|1
+Vebjorn Hoff|15|M|30|Norway|12|1|1|0
+Emil Breivik|10|M|26|Norway|27|1|10|10
+Niklas Odegard|6|M|22|Norway|11|6|1|2
+Daniel Daga|30|M|19|Nigeria|16|3|2|1
+Sondre Granaas|23|M|20|Norway|25|4|4|6
+Viktor Larsen|28|M|19|Denmark|12|12|0|1
+Ioan Alexandru Szamboti|50|M|||0|0|0|0
+Caleb Sery|11|F|26|Ivory Coast|22|10|3|2
+Trent Kone-Doherty|24|F|20|Republic of Ireland|21|14|6|1
+Oskar Spiten-Nysæter|21|F|19|Norway|20|9|5|2
+Sander Kilen|16|F|21|Norway|10|2|5|2
+Jalal Abdulai|9|F|21|Ghana|19|7|3|3
+Igor Gosik|44|F|18|Norway|2|2|0|0
+Kristian Lonebu|20|F|20|Norway|8|2|10|1
+Jonathan Fugelsnes|43|F|19|Norway|0|0|0|0
+Seydina Mohamed Diop|29|F|||3|3|1|0
+Kristian Warholm||F||||||

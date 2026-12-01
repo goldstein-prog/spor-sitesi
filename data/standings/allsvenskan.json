@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-01",
+ "week": 30,
+ "rows": [
+  {
+   "team": "IK Sirius",
+   "o": 30,
+   "av": 25,
+   "p": 64
+  },
+  {
+   "team": "Hammarby IF",
+   "o": 30,
+   "av": 38,
+   "p": 61
+  },
+  {
+   "team": "Djurgården",
+   "o": 30,
+   "av": 29,
+   "p": 55
+  },
+  {
+   "team": "BK Häcken",
+   "o": 30,
+   "av": 17,
+   "p": 52
+  },
+  {
+   "team": "Västerås SK",
+   "o": 30,
+   "av": 1,
+   "p": 48
+  },
+  {
+   "team": "IF Elfsborg",
+   "o": 30,
+   "av": 10,
+   "p": 47
+  },
+  {
+   "team": "GAIS",
+   "o": 30,
+   "av": 10,
+   "p": 44
+  },
+  {
+   "team": "Malmö FF",
+   "o": 30,
+   "av": 6,
+   "p": 43
+  },
+  {
+   "team": "AIK",
+   "o": 30,
+   "av": -8,
+   "p": 42
+  },
+  {
+   "team": "IFK Göteborg",
+   "o": 30,
+   "av": -13,
+   "p": 39
+  },
+  {
+   "team": "IF Brommapojkarna",
+   "o": 30,
+   "av": -8,
+   "p": 36
+  },
+  {
+   "team": "Mjällby AIF",
+   "o": 30,
+   "av": -14,
+   "p": 29
+  },
+  {
+   "team": "Kalmar FF",
+   "o": 30,
+   "av": -14,
+   "p": 29
+  },
+  {
+   "team": "Örgryte IS",
+   "o": 30,
+   "av": -24,
+   "p": 26
+  },
+  {
+   "team": "Halmstads BK",
+   "o": 30,
+   "av": -28,
+   "p": 26
+  },
+  {
+   "team": "Degerfors IF",
+   "o": 30,
+   "av": -27,
+   "p": 21
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+Arild Østbø|1|G|35|Norway|17|0|0|0
+Elrend Jacobsen|12|G|27|Norway||||
+Lubomir Belko|30|G|24|Slovakia|11|0|0|0
+Kristoffer Haugen|28|D|32|Norway|19|1|4|4
+Viljar Vevatne|3|D|31|Norway|6|5|0|0
+Martin Ove Roseth|4|D|28|Norway||||
+Anders Baertelsen|21|D|26|Denmark|11|7|0|0
+Gianni Stensness|6|D|27|Australia|26|0|6|0
+Sondre Flem Bjørnshol|18|D|32|Norway|12|8|1|0
+Jesper Daland|27|D|26|Norway|7|5|0|0
+Herman Haugen|2|D|26|Norway|22|18|0|1
+Henrik Falchener|25|D|23|Norway|21|0|2|1
+Henrik Heggheim|5|D|25|Norway|27|2|9|3
+Essien Bassey|17|D|20|Netherlands|0|0|0|0
+Vetle Auklend|24|D|21|Norway|19|9|0|4
+Mats Sekse Johannesen||D||||||
+Anders Fiskum Larsen||D||||||
+Jonathan Røksund Debes||D||||||
+Henrik Bjørdal|16|M|29|Norway|10|2|3|2
+Joe Bell|8|M|27|New Zealand|21|2|0|2
+Kristoffer Askildsen|7|M|25|Norway|24|0|5|1
+Simen Kvia-Egeskog|26|M|23|Norway|28|9|9|3
+Jakob Segadal Hansen|33|M|21|Norway|12|11|0|0
+Tobias Moi|29|M|20|Norway|21|10|0|0
+Jacob Middelthon|31|M|19|Norway|0|0|0|0
+Sondre Tveiten||M||||||
+Henrik Kvelvane|52|M||||||
+Peter Christiansen|20|F|26|Denmark|27|0|19|7
+Veton Berisha|14|F|32|Norway|2|2|1|0
+Zlatko Tripic|10|F|33|Norway|26|2|6|23
+Nicholas D'Agostino|9|F|28|Australia||||
+Erik Botheim|22|F|26|Norway|10|1|6|2
+Romano Postema|11|F|24|Netherlands|8|8|0|1
+Niklas Fuglestad|23|F|20|Norway|21|12|4|2
+Kelvin Frimpong|42|F||Ghana|0|0|0|0
+Amin Cosic|19|F|21|Iceland|7|5|0|0
+Christopher Salvesen-Svenning|51|F||||||
+Sondre Bakken||F||||||
+Rasmus Gjelsvik Steigen||F||||||

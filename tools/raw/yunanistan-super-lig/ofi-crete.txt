@@ -1,0 +1,37 @@
+Panagiotis Katsikas|13|G|27|Greece|0|0|0|0
+Nikos Christogeorgos|31|G|26|Greece|8|0|0|0
+Klidman Lilo|1|G|23|Albania|5|1|0|0
+Manouel Kalafatis|23|G|21|Greece|0|0|0|0
+Nikolaos Marinakis|4|D|33|Greece|0|0|0|0
+Lorenzo Dickmann|24|D|30|Italy|11|2|0|1
+Achilleas Poungouras|15|D|30|Greece|11|2|0|0
+Dimitris Nikolaou|43|D|28|Greece|9|0|0|0
+Borja González|17|D|31|Spain|7|5|0|1
+Christos Shelis|16|D|26|Cyprus|4|1|0|0
+Nicolaos Athanasiou|3|D|25|Greece|12|1|1|4
+Kresimir Krizmanic|2|D|26|Croatia|10|2|0|1
+Konstantinos Kostoulas|5|D|21|Greece|9|2|0|0
+Konstantinos Lagoudakis|52|D|18|Greece|0|0|0|0
+Pavlos Kainourgiakis|90|D|18|Greece|0|0|0|0
+Konstantinos Papadakis|77|D||||||
+Georgios Kozyrakis|82|D|||0|0|0|0
+Andreas Bouchalakis|41|M|33|Greece|11|0|1|1
+Thanasis Androutsos|14|M|29|Greece|11|3|2|0
+Zisis Karachalios|6|M|30|Greece|10|8|0|0
+Anastasios Chatzigiovanis|7|M|29|Greece|9|6|0|0
+Giorgos Kanellopoulos|8|M|26|Greece|6|3|0|0
+Giannis Apostolakis|21|M|22|Greece|8|5|1|0
+Fotis Koutsoupias|79|M|20|Greece||||
+Manolis Chnaris|91|M|18|Greece||||
+Eleftherios Kontekas|44|M|17|Greece|0|0|0|0
+Thanos Asmarianakis|47|M|17|Greece||||
+Christos Tsalpatouros|83|M|16|Greece||||
+Taxiarchis Fountas|11|F|31|Greece|10|2|1|0
+Kenan Kodro|19|F|33|Bosnia and Herzegovina|9|4|4|0
+Aaron Leya Iseka|9|F|29|Belgium|1|0|0|0
+Aitor Cantalapiedra|10|F|30|Spain|11|5|0|1
+Thiago Thomas Nuss|18|F|25|Argentina|11|1|3|1
+Giannis Theodosoulakis|46|F|22|Greece|6|4|1|0
+Charalambos Antonakakis|74|F|17|Greece||||
+Thanasis Sitmalidis|71|F|18|Greece|1|1|0|0
+Thiago Romano|30|F|20|Argentina|0|0|0|0

@@ -1,0 +1,31 @@
+Bill Lathouwers|1|G|27|Belgium|0|0|0|0
+Andreas Jungdal|99|G|24|Denmark|13|0|0|1
+Jahnilo Wiegel|21|G|21|Suriname|0|0|0|0
+Seiji Kimura|5|D|25|Japan|13|0|0|0
+Botond Balogh|40|D|24|Hungary|3|2|0|0
+Fabio Ferraro|88|D|24|Belgium|5|2|0|0
+Lasse Flö|2|D|21|Denmark|13|3|1|2
+Reno Munz|6|D|21|Germany|1|0|0|0
+Amando Lapage|4|D|22|Belgium|12|1|1|0
+Dylan Ourega|28|D|22|France|9|0|1|1
+Lucas Mbamba-Muanda|23|D|20|Belgium|8|4|0|0
+Michée Ndembi|24|D|19|Belgium|1|0|0|0
+Serhiy Sydorchuk|8|M|35|Ukraine|0|0|0|0
+Dogucan Haspolat|34|M|26|Türkiye|2|0|0|0
+Thomas Van Den Keybus|39|M|25|Belgium|6|5|1|0
+Cisse Sandra|14|M|22|Belgium|13|0|2|2
+Ibrahim Fofana|45|M|23|Guinea|12|1|0|1
+Cameron Congreve|20|M|22|Wales|10|0|0|3
+Pape Diong|26|M|20|Senegal|6|6|1|0
+Reda Laalaoui|12|M|21|Morocco|6|4|0|0
+Philippe Didier Bibout|71|M||||||
+Nikola Storm|10|F|32|Belgium|6|6|2|0
+Issai Sakamoto|13|F|23|Japan|13|1|1|4
+Norman Bassette|9|F|22|Belgium|13|0|8|0
+Yang Min-Hyeok|47|F|20|South Korea|6|6|1|0
+Emmanuel Tsimba|22|F|20|Switzerland|7|7|1|1
+Dino Delic||F|18|Austria||||
+Shunsuke Saito|7|F|21|Japan|13|1|5|1
+Naoufal Bohamdi-Kamoni|11|F|19|Belgium|6|5|0|0
+David Nicolas Amegnaglo|17|F|||5|5|0|0
+Abdoulaye Koné||F||||||

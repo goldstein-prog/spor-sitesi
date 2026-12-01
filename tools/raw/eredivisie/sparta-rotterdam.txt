@@ -1,0 +1,27 @@
+Filip Bednarek|1|G|34|Poland|7|1|0|0
+Michael Brouwer||G|33|Netherlands|8|0|0|0
+Pascal Kuiper||G|22|Netherlands|0|0|0|0
+Rik Suur|20|G|20|Netherlands|0|0|0|0
+Duncan Lindhout|30|G|||0|0|0|0
+Bruno Martins Indi|14|D|34|Netherlands|12|0|0|0
+Bas Kuipers|5|D|32|Netherlands|14|0|1|3
+Boyd Reith|12|D|27|Netherlands|2|1|0|0
+Teo Quintero|13|D|27|Venezuela|9|8|0|0
+Nick Verschuren|4|D|21|Netherlands|12|3|1|0
+Max De Ligt||D|22|Netherlands||||
+Djomar Giersthove||D|21|Netherlands|2|2|0|0
+Marvin Young|3|D|21|Netherlands|14|0|2|1
+Giannino Vianello|15|D|19|Netherlands|3|2|0|0
+Lushendry Martes|2|D|18|Netherlands|14|1|2|0
+Jens Toornstra|8|M|37|Netherlands|10|3|2|1
+Julian Baas|6|M|24|Netherlands|8|0|0|2
+Isaac Babadi||M|21|Netherlands|10|3|2|3
+Alwande Roaldsøy|16|M|22|Norway|6|6|0|0
+Cedric Hatenboer||M|21|Netherlands|10|0|1|0
+Robin Van Cruijsen|18|M|20|Netherlands|11|6|1|0
+Mitchell van Bergen|17|F|27|Netherlands|12|5|0|2
+Shunsuke Mito|10|F|24|Japan|9|1|0|3
+Joel Ideho|22|F|23|Netherlands|7|6|1|1
+Casper Terho|7|F|23|Finland|10|5|1|0
+Milan Zonneveld|19|F|23|Netherlands|14|3|8|2
+Andrej Kostic||F|19|Montenegro|8|8|1|0

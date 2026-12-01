@@ -958,5 +958,559 @@
    "id": "3266",
    "espn": "Stade Laval"
   }
+ },
+ "eredivisie": {
+  "ado-den-haag": {
+   "id": "2726",
+   "espn": "ADO Den Haag"
+  },
+  "ajax-amsterdam": {
+   "id": "139",
+   "espn": "Ajax Amsterdam"
+  },
+  "az-alkmaar": {
+   "id": "140",
+   "espn": "AZ Alkmaar"
+  },
+  "excelsior": {
+   "id": "2566",
+   "espn": "Excelsior"
+  },
+  "fc-groningen": {
+   "id": "145",
+   "espn": "FC Groningen"
+  },
+  "fc-twente": {
+   "id": "152",
+   "espn": "FC Twente"
+  },
+  "fc-utrecht": {
+   "id": "153",
+   "espn": "FC Utrecht"
+  },
+  "feyenoord-rotterdam": {
+   "id": "142",
+   "espn": "Feyenoord Rotterdam"
+  },
+  "fortuna-sittard": {
+   "id": "143",
+   "espn": "Fortuna Sittard"
+  },
+  "go-ahead-eagles": {
+   "id": "3706",
+   "espn": "Go Ahead Eagles"
+  },
+  "heerenveen": {
+   "id": "146",
+   "espn": "Heerenveen"
+  },
+  "nec-nijmegen": {
+   "id": "147",
+   "espn": "NEC Nijmegen"
+  },
+  "pec-zwolle": {
+   "id": "2565",
+   "espn": "PEC Zwolle"
+  },
+  "psv-eindhoven": {
+   "id": "148",
+   "espn": "PSV Eindhoven"
+  },
+  "sc-cambuur": {
+   "id": "3736",
+   "espn": "SC Cambuur"
+  },
+  "sparta-rotterdam": {
+   "id": "151",
+   "espn": "Sparta Rotterdam"
+  },
+  "telstar": {
+   "id": "3735",
+   "espn": "Telstar"
+  },
+  "willem-ii": {
+   "id": "156",
+   "espn": "Willem II"
+  }
+ },
+ "belcika-pro-lig": {
+  "anderlecht": {
+   "id": "441",
+   "espn": "Anderlecht"
+  },
+  "antwerp": {
+   "id": "17544",
+   "espn": "Antwerp"
+  },
+  "cercle-brugge-ksv": {
+   "id": "3610",
+   "espn": "Cercle Brugge KSV"
+  },
+  "club-brugge": {
+   "id": "570",
+   "espn": "Club Brugge"
+  },
+  "kaa-gent": {
+   "id": "3611",
+   "espn": "KAA Gent"
+  },
+  "kv-kortrijk": {
+   "id": "5786",
+   "espn": "KV Kortrijk"
+  },
+  "kv-mechelen": {
+   "id": "7879",
+   "espn": "KV Mechelen"
+  },
+  "kvc-westerlo": {
+   "id": "606",
+   "espn": "KVC Westerlo"
+  },
+  "lommel-sk": {
+   "id": "22269",
+   "espn": "Lommel SK"
+  },
+  "oh-leuven": {
+   "id": "5579",
+   "espn": "OH Leuven"
+  },
+  "raal-la-louviere": {
+   "id": "131235",
+   "espn": "RAAL La Louvière"
+  },
+  "racing-genk": {
+   "id": "938",
+   "espn": "Racing Genk"
+  },
+  "royal-charleroi-sc": {
+   "id": "3616",
+   "espn": "Royal Charleroi SC"
+  },
+  "sint-truidense": {
+   "id": "936",
+   "espn": "Sint-Truidense"
+  },
+  "standard-liege": {
+   "id": "559",
+   "espn": "Standard Liege"
+  },
+  "union-st-gilloise": {
+   "id": "5807",
+   "espn": "Union St.-Gilloise"
+  },
+  "waasland-beveren": {
+   "id": "13450",
+   "espn": "Waasland-Beveren"
+  },
+  "zulte-waregem": {
+   "id": "4691",
+   "espn": "Zulte-Waregem"
+  }
+ },
+ "iskocya-premiership": {
+  "aberdeen": {
+   "id": "263",
+   "espn": "Aberdeen"
+  },
+  "celtic": {
+   "id": "256",
+   "espn": "Celtic"
+  },
+  "dundee": {
+   "id": "261",
+   "espn": "Dundee"
+  },
+  "dundee-united": {
+   "id": "264",
+   "espn": "Dundee United"
+  },
+  "falkirk": {
+   "id": "254",
+   "espn": "Falkirk"
+  },
+  "heart-of-midlothian": {
+   "id": "262",
+   "espn": "Heart of Midlothian"
+  },
+  "hibernian": {
+   "id": "258",
+   "espn": "Hibernian"
+  },
+  "kilmarnock": {
+   "id": "260",
+   "espn": "Kilmarnock"
+  },
+  "motherwell": {
+   "id": "266",
+   "espn": "Motherwell"
+  },
+  "rangers": {
+   "id": "257",
+   "espn": "Rangers"
+  },
+  "st-johnstone": {
+   "id": "267",
+   "espn": "St Johnstone"
+  },
+  "st-mirren": {
+   "id": "250",
+   "espn": "St Mirren"
+  }
+ },
+ "avusturya-bundesliga": {
+  "austria-lustenau": {
+   "id": "21540",
+   "espn": "Austria Lustenau"
+  },
+  "austria-vienna": {
+   "id": "1382",
+   "espn": "Austria Vienna"
+  },
+  "grazer-ak": {
+   "id": "21846",
+   "espn": "Grazer AK"
+  },
+  "lask-linz": {
+   "id": "4411",
+   "espn": "LASK Linz"
+  },
+  "rapid-vienna": {
+   "id": "519",
+   "espn": "Rapid Vienna"
+  },
+  "rb-salzburg": {
+   "id": "2790",
+   "espn": "RB Salzburg"
+  },
+  "sc-rheindorf-altach": {
+   "id": "4405",
+   "espn": "SC Rheindorf Altach"
+  },
+  "sk-sturm-graz": {
+   "id": "3746",
+   "espn": "SK Sturm Graz"
+  },
+  "sv-josko-ried": {
+   "id": "3759",
+   "espn": "SV Josko Ried"
+  },
+  "tsv-hartberg": {
+   "id": "6907",
+   "espn": "TSV Hartberg"
+  },
+  "wolfsberger": {
+   "id": "13294",
+   "espn": "Wolfsberger"
+  },
+  "wsg-swarovski-tirol": {
+   "id": "18794",
+   "espn": "WSG Swarovski Tirol"
+  }
+ },
+ "yunanistan-super-lig": {
+  "aek-athens": {
+   "id": "887",
+   "espn": "AEK Athens"
+  },
+  "aris": {
+   "id": "11553",
+   "espn": "Aris"
+  },
+  "asteras-tripoli": {
+   "id": "8354",
+   "espn": "Asteras Tripoli"
+  },
+  "atromitos": {
+   "id": "6790",
+   "espn": "Atromitos"
+  },
+  "iraklis": {
+   "id": "2575",
+   "espn": "Iraklis"
+  },
+  "kalamata": {
+   "id": "132429",
+   "espn": "Kalamata"
+  },
+  "kifisia": {
+   "id": "21969",
+   "espn": "Kifisia"
+  },
+  "levadiakos": {
+   "id": "5276",
+   "espn": "Levadiakos"
+  },
+  "ofi-crete": {
+   "id": "1010",
+   "espn": "OFI Crete"
+  },
+  "olympiacos": {
+   "id": "435",
+   "espn": "Olympiacos"
+  },
+  "panathinaikos": {
+   "id": "443",
+   "espn": "Panathinaikos"
+  },
+  "panetolikos": {
+   "id": "11431",
+   "espn": "Panetolikos"
+  },
+  "paok": {
+   "id": "605",
+   "espn": "PAOK"
+  },
+  "volos-nfc": {
+   "id": "20043",
+   "espn": "Volos NFC"
+  }
+ },
+ "danimarka-superliga": {
+  "ac-horsens": {
+   "id": "3585",
+   "espn": "AC Horsens"
+  },
+  "agf": {
+   "id": "7853",
+   "espn": "AGF"
+  },
+  "brondby-if": {
+   "id": "575",
+   "espn": "Brøndby IF"
+  },
+  "fc-kobenhavn": {
+   "id": "909",
+   "espn": "F.C. København"
+  },
+  "fc-midtjylland": {
+   "id": "572",
+   "espn": "FC Midtjylland"
+  },
+  "fc-nordsjaelland": {
+   "id": "3101",
+   "espn": "FC Nordsjælland"
+  },
+  "lyngby-boldklub": {
+   "id": "7860",
+   "espn": "Lyngby Boldklub"
+  },
+  "odense-boldklub": {
+   "id": "11550",
+   "espn": "Odense Boldklub"
+  },
+  "randers-fc": {
+   "id": "3132",
+   "espn": "Randers FC"
+  },
+  "silkeborg-if": {
+   "id": "607",
+   "espn": "Silkeborg IF"
+  },
+  "sonderjyske-fodbold": {
+   "id": "8118",
+   "espn": "Sønderjyske Fodbold"
+  },
+  "viborg-ff": {
+   "id": "3153",
+   "espn": "Viborg FF"
+  }
+ },
+ "eliteserien": {
+  "aalesund": {
+   "id": "3278",
+   "espn": "Aalesund"
+  },
+  "bodoglimt": {
+   "id": "2980",
+   "espn": "Bodo/Glimt"
+  },
+  "fredrikstad": {
+   "id": "3039",
+   "espn": "Fredrikstad"
+  },
+  "hamarkameratene": {
+   "id": "21380",
+   "espn": "Hamarkameratene"
+  },
+  "ik-start": {
+   "id": "6750",
+   "espn": "IK Start"
+  },
+  "kfum-oslo": {
+   "id": "22165",
+   "espn": "KFUM Oslo"
+  },
+  "kristiansund-bk": {
+   "id": "6672",
+   "espn": "Kristiansund BK"
+  },
+  "lillestrom": {
+   "id": "987",
+   "espn": "Lillestrom"
+  },
+  "molde": {
+   "id": "2715",
+   "espn": "Molde"
+  },
+  "rosenborg": {
+   "id": "438",
+   "espn": "Rosenborg"
+  },
+  "sandefjord": {
+   "id": "3279",
+   "espn": "Sandefjord"
+  },
+  "sarpsborg-fk": {
+   "id": "5002",
+   "espn": "Sarpsborg FK"
+  },
+  "sk-brann": {
+   "id": "620",
+   "espn": "SK Brann"
+  },
+  "tromso": {
+   "id": "5270",
+   "espn": "Tromso"
+  },
+  "valerenga": {
+   "id": "2791",
+   "espn": "Vålerenga"
+  },
+  "viking-fk": {
+   "id": "510",
+   "espn": "Viking FK"
+  }
+ },
+ "allsvenskan": {
+  "aik": {
+   "id": "994",
+   "espn": "AIK"
+  },
+  "bk-hacken": {
+   "id": "7834",
+   "espn": "BK Häcken"
+  },
+  "degerfors-if": {
+   "id": "20856",
+   "espn": "Degerfors IF"
+  },
+  "djurgarden": {
+   "id": "2339",
+   "espn": "Djurgården"
+  },
+  "gais": {
+   "id": "8222",
+   "espn": "GAIS"
+  },
+  "halmstads-bk": {
+   "id": "3017",
+   "espn": "Halmstads BK"
+  },
+  "hammarby-if": {
+   "id": "2495",
+   "espn": "Hammarby IF"
+  },
+  "if-brommapojkarna": {
+   "id": "8221",
+   "espn": "IF Brommapojkarna"
+  },
+  "if-elfsborg": {
+   "id": "529",
+   "espn": "IF Elfsborg"
+  },
+  "ifk-goteborg": {
+   "id": "2556",
+   "espn": "IFK Göteborg"
+  },
+  "ik-sirius": {
+   "id": "8547",
+   "espn": "IK Sirius"
+  },
+  "kalmar-ff": {
+   "id": "3052",
+   "espn": "Kalmar FF"
+  },
+  "malmo-ff": {
+   "id": "2720",
+   "espn": "Malmö FF"
+  },
+  "mjallby-aif": {
+   "id": "20301",
+   "espn": "Mjällby AIF"
+  },
+  "orgryte-is": {
+   "id": "131552",
+   "espn": "Örgryte IS"
+  },
+  "vasteras-sk": {
+   "id": "22163",
+   "espn": "Västerås SK"
+  }
+ },
+ "rusya-premier-lig": {
+  "akhmat-grozny": {
+   "id": "2991",
+   "espn": "Akhmat Grozny"
+  },
+  "akron-tolyatti": {
+   "id": "22271",
+   "espn": "Akron Tolyatti"
+  },
+  "cska-moscow": {
+   "id": "1963",
+   "espn": "CSKA Moscow"
+  },
+  "dinamo-moscow": {
+   "id": "596",
+   "espn": "Dinamo Moscow"
+  },
+  "dynamo-makhachkala": {
+   "id": "22300",
+   "espn": "Dynamo Makhachkala"
+  },
+  "fakel-voronezh": {
+   "id": "21539",
+   "espn": "Fakel Voronezh"
+  },
+  "fc-baltika-kaliningrad": {
+   "id": "21949",
+   "espn": "FC Baltika Kaliningrad"
+  },
+  "gazovik-orenburg": {
+   "id": "18285",
+   "espn": "Gazovik Orenburg"
+  },
+  "krasnodar": {
+   "id": "11336",
+   "espn": "Krasnodar"
+  },
+  "krylia-sovetov": {
+   "id": "3850",
+   "espn": "Krylia Sovetov"
+  },
+  "lokomotiv-moscow": {
+   "id": "442",
+   "espn": "Lokomotiv Moscow"
+  },
+  "rodina-moscow": {
+   "id": "21927",
+   "espn": "Rodina Moscow"
+  },
+  "rostov": {
+   "id": "3852",
+   "espn": "Rostov"
+  },
+  "rubin-kazan": {
+   "id": "3851",
+   "espn": "Rubin Kazan"
+  },
+  "spartak-moscow": {
+   "id": "1941",
+   "espn": "Spartak Moscow"
+  },
+  "zenit-st-petersburg": {
+   "id": "2533",
+   "espn": "Zenit St Petersburg"
+  }
  }
 }

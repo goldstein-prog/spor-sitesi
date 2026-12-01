@@ -1,0 +1,31 @@
+Cican Stankovic|23|G|34|Austria|14|0|0|0
+Jakob Meierhofer|1|G|29|Austria|0|0|0|0
+Christoph Nicht|26|G|32|Austria|0|0|0|0
+Michael Sollbauer|21|D|36|Austria|6|0|0|0
+Donovan Pines|2|D|28|USA|8|0|1|0
+Jacob Italiano|14|D|25|Australia|8|1|3|0
+Leon Klassen|32|D|26|Russia|12|0|0|0
+Matthias Gragger|48|D|25|Austria|6|2|0|0
+Yannick Oberleitner|27|D|24|Germany|11|0|1|0
+Ludwig Vraa-Jensen|3|D|21|Denmark|3|0|0|0
+Beres Owusu|82|D|23|France|9|0|0|0
+Petar Markovic|72|D|20|Austria|3|2|0|0
+Christoph Hasenhüttl|30|D|||0|0|0|0
+Peter Michorl|34|M|31|Austria|13|0|0|1
+Tobias Koch|8|M|25|Austria|5|1|0|0
+Anderson Dos Santos Gomes|28|M|28|Brazil|10|1|0|0
+Christopher Cvetko|24|M|29|Austria|9|0|1|0
+Christian Lichtenberger|10|M|30|Austria|12|1|0|1
+Tim Trummer|37|M|21|Austria|4|0|0|0
+Liam Hermesh|6|M|22|Israel|5|0|0|0
+Ismaël Guerti|29|M|22|Morocco|3|1|0|0
+Souleyman Mandey|17|M|20|Austria|3|2|0|0
+Julian Rumpl|52|M|||0|0|0|0
+Daniel Maderner|9|F|31|Austria|6|3|0|0
+Mark Grosse|11|F|27|Austria|7|3|0|0
+Anthony Smits|7|F|21|Netherlands|3|2|0|0
+Alexander Hofleitner|25|F|26|Austria|13|0|5|0
+Felix Baumgartner|16|F|17|Austria|0|0|0|0
+Nicky Fatayi Brown Ugo|70|F|||0|0|0|0
+Maximilian Jus|38|F|||0|0|0|0
+Jonas Ulbel|53|F|||0|0|0|0

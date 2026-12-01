@@ -1,0 +1,34 @@
+Samuel Radlinger|1|G|34|Austria|14|0|0|0
+Mirko Kos|99|G|29|Austria|0|0|0|0
+Lukas Wedl|13|G|31|Austria|0|0|0|0
+Kenan Jusić|32|G||||||
+Aleksandar Dragovic|15|D|35|Austria|10|0|1|0
+Wilhelm Vorsager|2|D|29|Austria|4|0|1|0
+Philipp Wiesinger|28|D|32|Austria|0|0|0|0
+Johannes Handl|46|D|28|Austria|11|2|0|0
+Lee Tae-Seok|17|D|24|South Korea|10|0|0|1
+Ibrahim Buhari|3|D|25|Nigeria|7|0|0|0
+Daniel Nnodim|40|D|18|Germany|9|2|1|0
+Jonas Feddersen|4|D|||4|2|0|0
+Valentin Toifl|44|D|||0|0|0|0
+Reinhold Ranftl|26|M|34|Austria|14|0|0|0
+Valentino Müller|5|M|27|Austria|9|0|1|0
+Manfred Fischer|30|M|31|Austria|14|3|3|1
+Lee Kang-hee|16|M|25|South Korea|5|1|1|0
+Florian Wustinger|22|M|23|Austria|7|1|0|1
+Matteo Schablas|21|M|21|Austria|4|1|0|0
+Sanel Saljic|10|M|21|Austria|11|1|0|0
+Philipp Maybach|6|M|18|Austria|4|1|0|0
+Dominik Nisandzic|70|M|20|Austria|0|0|0|0
+Vasilije Markovic|7|M|18|Austria|12|2|0|0
+Marijan Österreicher|33|M|20|Austria||||
+Romeo Mörth|34|M|19|Austria||||
+Bruno Jerabek|27|M|||0|0|0|0
+Johannes Eggestein|19|F|28|Germany|14|1|4|0
+Abdoulaye Kanté|47|M|26|France|0|0|0|0
+Manprit Sarkaria|11|F|30|Austria||||
+Noah Botic|9|F|24|Australia||||
+Kelvin Boateng|14|F|26|Ghana|6|3|2|0
+Julian Hettwer|20|F|23|Germany|6|2|2|0
+David Ewemade|42|F|21|Nigeria|0|0|0|0
+Hasan Deshishku|74|F|18|Austria|2|2|0|0

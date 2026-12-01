@@ -1,0 +1,30 @@
+Alex Rahm|34|G|23|Sweden|3|0|0|0
+Mathias Nilsson|30|G|27|Sweden||||
+Hampus Gustafsson|44|G|25|Sweden|27|0|0|0
+Mikael Dyrestam|6|D|34|Guinea|28|0|1|2
+Johan Hammar|25|D|32|Sweden|12|5|0|0
+Jonathan Azulay|3|D|33|Sweden|8|7|0|0
+Anton Andreasson|19|D|33|Sweden|29|11|3|0
+Adam Andersson|18|D|30|Sweden|16|5|1|4
+Michael Parker|2|D|21|England|27|12|0|1
+Sebastian Lagerlund|33|D|24|Sweden|22|3|2|0
+Christoffer Styffe|5|D|25|Sweden|27|1|2|1
+Hampus Dahlqvist|16|D|29|Sweden|7|6|0|0
+William Svensson|24|D|24|Sweden|10|7|0|0
+Viggo Synnergren|26|D||Sweden|0|0|0|0
+Marlon Ebietomere|29|D|17|Sweden|12|12|0|0
+Tobias Sana|22|M|37|Sweden|29|0|7|8
+Owen Parker-Prince|23|M|27|New Zealand|29|0|0|5
+Rasmus Alm|10|M|31|Sweden|7|5|0|0
+William Kenndal|21|M|30|Sweden|9|7|0|0
+Charlie Rikard Vindehall|7|M|30|Sweden|13|7|0|1
+Daniel Paulson|14|M|31|Sweden|28|1|2|0
+Aydarus Abukar|31|M|24|Somalia||||
+Benjamin Laturnus|8|M|22|Canada|28|2|1|1
+Månz Karlsson|20|F|19|Sweden|0|0|0|0
+David Obou|11|F|21|England|5|5|0|0
+Viktor Ekblom|32|F|28|Sweden|9|6|4|0
+William Hofvander|17|F|24|Sweden|29|7|3|4
+Liam Andersson|9|F|23|Sweden|9|4|1|0
+Carl Bergqvist||F|20|Sweden||||
+Jerome Tibbling Ugwo|15|F|28|Sweden|20|15|3|1

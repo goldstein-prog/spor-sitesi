@@ -1,0 +1,36 @@
+Stefan Ortega|1|G|34|Germany|12|0|0|0
+Dimitrios Stournaras|91|G|25|Greece|0|0|0|0
+Alexandros Tsompanidis|76|G|22|Greece||||
+Balsa Popovic|31|G|26|Montenegro|0|0|0|0
+Georgios Kouraklis|61|G|20|Greece||||
+Iason Georgakopoulos||G||||||
+Marcus Holmgren Pedersen|27|D|26|Norway|6|1|0|0
+Manolis Saliakas|2|D|30|Greece|7|1|1|2
+Panagiotis Retsos|45|D|28|Greece|10|0|1|0
+David Carmo|6|D|27|Angola|3|2|1|0
+Nayair Tiknizyan|71|D|27|Armenia|11|1|0|0
+Lorenzo Pirola|5|D|24|Italy|11|0|0|0
+Bruno Onyemaechi|70|D|27|Nigeria|5|3|0|1
+Zinedin Smajlovic|4|D|22|Sweden|4|1|0|0
+Nikloaos Avramulis||D|18|Greece||||
+Remo Freuler|19|M|34|Switzerland|11|2|0|3
+Kostas Fortounis|7|M|34|Greece|10|3|0|2
+Gelson Martins|10|M|31|Portugal|11|10|1|0
+Chiquinho|22|M|31|Portugal|9|2|1|2
+Santiago Hezze|32|M|25|Argentina|9|5|0|0
+Joel Roca|73|M|21|Spain|10|3|2|0
+Lorenzo Scipioni|16|M|22|Argentina|4|1|1|0
+Gustavo Puerta|15|M|23|Colombia|7|1|0|0
+Gustavo Sá|8|M|22|Portugal|10|7|0|0
+Theofanis Bakoulas|21|M|21|Greece||||
+Athanasios Koutsogoulas||M|22|Greece||||
+Paschalis Toufakis||M|20|Greece|0|0|0|0
+Christos Filis|77|M|||0|0|0|0
+Roman Yaremchuk|11|F|31|Ukraine|4|2|0|0
+Leon Bailey|17|F|29|Jamaica|3|2|3|1
+Yusuf Yazici|97|F|29|Türkiye||||
+Ayoub El Kaabi|9|F|33|Morocco|3|0|0|0
+Marius Mouandilmadji|99|F|28|Chad|8|3|3|1
+Clayton|90|F|27|Brazil|0|0|0|0
+Jota Silva|20|F|27|Portugal|12|2|8|1
+Armando González|34|F|23|Mexico|9|7|2|0

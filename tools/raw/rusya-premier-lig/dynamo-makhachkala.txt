@@ -1,0 +1,30 @@
+Timur Magomedov|39|G|24|Russia|12|0|0|0
+David Volk|1|G|25|Russia|1|1|0|0
+Zaynudin Zaynudinov|36|G|22|Russia||||
+Nikita Karabashev|33|G|24|Russia|4|0|0|0
+Mutalip Alibekov|99|D|29|Russia|15|0|0|0
+Soslan Kagermazov|13|D|30|Russia|5|3|0|0
+Aleksandr Sandrachuk|72|D|24|Russia|10|6|1|0
+Andrés Alarcón|24|D|25|Colombia|16|1|1|0
+Makhmudjon Makhamadjonov|23|D|23|Uzbekistan|9|1|0|0
+Idar Shumakhov|4|D|27|Russia|0|0|0|0
+Temirkan Sundukov|77|D|25|Russia|15|0|1|1
+Ilyas Akhmedov|43|D|19|Russia|7|4|0|0
+Arsen Shikhaliev|75|D|22|Russia||||
+Daler Kuzyaev|14|M|33|Russia|7|0|1|0
+Daniil Lesovoy|88|M|28|Russia|15|7|2|3
+Nikita Glushkov|47|M|27|Russia|16|0|2|2
+Houssem Eddine Mrezigue|16|M|26|Algeria|13|0|1|1
+Kirill Zinovich|19|M|23|Belarus|9|3|1|0
+Marat Apshatsev|6|M|25|Russia|15|2|0|1
+Vladimir Khubulov|8|M|25|Russia|6|6|0|0
+Mohammad Hosseinnezhad|10|M|23|Iran|9|4|1|1
+Egor Smelov|52|M|21|Russia|10|4|0|1
+Abdulpasha Dzhabrailov|21|M|22|Russia|10|9|0|0
+Razhab Magomedov|9|M|26|Russia|3|3|0|0
+Dmitri Aleksandrov|30|M|20|Russia|5|5|0|0
+Nikita Voronin|78|M|19|Russia||||
+Abdulla Ashurov|70|M|19|Russia||||
+Serder Serderov|28|F|32|Russia|0|0|0|0
+Gamid Agalarov|25|F|26|Russia|15|5|5|0
+Miro|11|F|23|Angola|16|7|2|0

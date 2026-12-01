@@ -1,0 +1,29 @@
+Ilya Pomazun|1|G|30|Russia|5|2|0|0
+Aleksandr Maksimenko|98|G|28|Russia|13|0|0|0
+Aleksandr Dovbnya|56|G|39|Russia|0|0|0|0
+Pavel Egorov|86|G|||0|0|0|0
+Alexander Djiku|4|D|32|Ghana|6|1|0|1
+Srjdan Babic|6|D|30|Serbia|13|0|0|0
+Christopher Wooh|3|D|25|Cameroon|12|1|1|0
+Ruslan Litvinov|68|D|25|Russia|11|0|0|2
+Danil Denisov|97|D|24|Russia|14|11|0|1
+Victor Parada|33|D|24|Spain|13|5|1|0
+Aleksandr Dobroditskiy|71|D|19|Russia|0|0|0|0
+Christopher Martins Pereira|35|M|29|Luxembourg|5|4|1|0
+Roman Zobnin|47|M|32|Russia|16|0|2|1
+Ezequiel Barco|5|M|27|Argentina|10|1|2|2
+Gedson Fernandes|83|M|27|Portugal|14|1|1|1
+Anton Zinkovskiy|77|M|30|Russia|0|0|0|0
+Nail Umiarov|18|M|26|Russia|16|0|0|0
+Pablo Solari|7|M|25|Argentina|16|0|3|1
+Danil Prutsev|25|M|26|Russia|16|11|3|0
+Daniil Zorin|28|M|22|Russia||||
+Vladislav Saus|17|M|23|Russia|2|2|0|0
+Igor Dmitriev|27|M|22|Russia|13|12|0|2
+Nikita Massalyga|24|M|19|Russia|2|2|1|0
+Ivan Sorokin|40|M|18|Russia|2|2|0|0
+Marquinhos|10|F|27|Brazil|16|2|1|4
+Manfred Ugalde|9|F|24|Costa Rica|16|2|6|0
+Mirlind Daku|19|F|28|Albania|13|9|3|1
+Pavel Polekh|62|F|16|Russia|1|1|0|0
+Viktor Solopov|89|F||||||

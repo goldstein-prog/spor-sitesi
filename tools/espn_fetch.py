@@ -18,10 +18,14 @@ from update_squad import key, match, update  # noqa: E402
 
 ESPN = {"super-lig": "tur.1", "premier-lig": "eng.1", "la-liga": "esp.1", "serie-a": "ita.1",
         "bundesliga": "ger.1", "ligue-1": "fra.1", "liga-portugal": "por.1",
-        "championship": "eng.2", "laliga-2": "esp.2", "serie-b": "ita.2", "2-bundesliga": "ger.2", "ligue-2": "fra.2"}
+        "championship": "eng.2", "laliga-2": "esp.2", "serie-b": "ita.2", "2-bundesliga": "ger.2", "ligue-2": "fra.2",
+        "eredivisie": "ned.1", "belcika-pro-lig": "bel.1", "iskocya-premiership": "sco.1", "avusturya-bundesliga": "aut.1", "yunanistan-super-lig": "gre.1", "danimarka-superliga": "den.1", "eliteserien": "nor.1", "allsvenskan": "swe.1", "rusya-premier-lig": "rus.1"}
 # yeni oyuncuların varsayılan / genç (19 yaş ve altı) seviyesi; listede olmayan lig 5 / 4.5
 DEFAULTS = {"championship": (4.5, 4.0), "2-bundesliga": (4.5, 4.0), "laliga-2": (4.0, 3.5), "serie-b": (4.0, 3.5),
-            "ligue-2": (4.0, 3.5), "liga-portugal-2": (4.0, 3.5)}
+            "ligue-2": (4.0, 3.5), "liga-portugal-2": (4.0, 3.5),
+            "eredivisie": (4.5, 4.0), "belcika-pro-lig": (4.5, 4.0), "iskocya-premiership": (4.0, 3.5),
+            "avusturya-bundesliga": (4.0, 3.5), "yunanistan-super-lig": (4.0, 3.5), "danimarka-superliga": (4.0, 3.5),
+            "eliteserien": (4.0, 3.5), "allsvenskan": (4.0, 3.5), "rusya-premier-lig": (4.0, 3.5)}
 API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 STAND = "https://site.api.espn.com/apis/v2/sports/soccer"
 MAP_FILE = os.path.join(ROOT, "data", "espn_teams.json")

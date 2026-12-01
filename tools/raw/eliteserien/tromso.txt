@@ -1,0 +1,36 @@
+Jakob Haugaard|1|G|34|Denmark|28|0|0|1
+Ole Lauvli|12|G|32|Norway|1|1|0|0
+Øystein Robinsønn Norheim||G||||||
+Mads Mikkelsen|27|D|18|Norway|3|3|0|0
+Casper Oyvann|25|D|26|Norway|7|1|0|0
+Vetle Skjaervik|4|D|26|Norway|22|2|1|1
+Isak Vadebu|30|D|23|Norway|27|4|1|1
+Mathias Tønnessen|3|D|23|Norway|8|5|0|0
+Alexander Warneryd|29|D|21|Sweden|24|0|6|4
+Vince Osuji|24|D|20|Nigeria|7|5|0|0
+Benjamin Myrvold|16|D|||0|0|0|0
+Musa Jatta|33|D|||2|1|0|0
+Gard Harjo Haugsnes||D||||||
+Celius Kristoffersen||D||||||
+Nikolai Hansen Steffensen||D||||||
+Elias Molund|40|D|||0|0|0|0
+Oliver Gudmund Østman Ottesen||D||||||
+Ruben Jenssen|11|M|38|Norway|27|0|1|8
+Isak Dahlqvist|17|M|25|Sweden|9|5|0|2
+David Edvardsson|5|M|24|Sweden|27|0|1|4
+Heine Larsen|22|M|24|Norway|28|3|12|5
+Morten Bjorlo|70|M|31|Norway|10|0|2|1
+Sander Innvær|37|M|22|Norway|21|8|2|1
+Troy Nyhammer|10|M|20|Norway|21|10|6|3
+Sigurd Jacobsen Prestmo||M|20|Norway|3|3|0|0
+Jesper Grundt|8|M|24|Norway|13|13|1|0
+Aleksander Elvebu|19|M|17|Norway|1|1|0|0
+Nicolas Haugan||M||||||
+Edvard Bjerkaas||M||||||
+Lars Olden Larsen|7|F|28|Norway|27|10|1|2
+Vegard Østraat Erlien|15|F|28|Norway|8|4|1|0
+Leon Hien|21|F|25|Sweden|9|2|0|0
+Daniel Braut|9|F|21|Norway|20|15|2|1
+Nikolai Jakobsen Hristov|18|F|||3|3|0|0
+Adrian Evensen-Jensen||F||||||
+William Karlstrøm||F||||||

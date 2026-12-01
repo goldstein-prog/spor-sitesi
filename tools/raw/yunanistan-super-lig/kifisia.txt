@@ -1,0 +1,35 @@
+Alexandros Anagnostopoulos|15|G|32|Greece|1|0|0|0
+Moisés Ramírez|99|G|26|Ecuador|11|0|0|0
+Filippos Roberts|1|G|21|Greece|0|0|0|0
+Loukas Stamellos|91|G|18|Greece||||
+Hugo Sousa|33|D|34|Portugal|8|3|0|0
+Alex Petkov|5|D|27|Bulgaria|4|2|0|0
+Roshon van Eijma|24|D|28|Curaçao|7|0|0|0
+Tiago Manso|48|D|26|Portugal|10|1|0|1
+Joseph Antoine Na'A||D|24|Chad||||
+Clément Jolibois|34|D|29|France|11|0|0|1
+Jon De Luis|3|D|23|Spain|1|1|0|0
+Konstantinos Polykratis|26|D|20|Greece|4|4|0|2
+Konstantinos Lampsias|74|D|24|Greece|0|0|0|0
+Nektarios Kaloskamis|21|D|19|Greece|0|0|0|0
+Georgios Zygouras|27|D||||||
+Jorge Pombo|6|M|32|Spain|12|0|5|2
+Konstantinos Apostolakis|2|M|27|Greece|5|2|0|0
+Ioannis Kousoulos|31|M|30|Cyprus|3|0|0|0
+Bernardo Martins|8|M|28|Portugal|12|7|1|1
+Imam Jagne|19|M|23|Sweden|10|2|0|1
+Leroy Abanda|23|M|26|France|11|0|1|0
+Jeremy Antonisse|7|M|24|Curaçao|9|1|1|0
+Konstantinos Roukounakis|17|M|25|Greece|11|0|0|0
+Pavlos Mavroudis|36|M|25|Greece||||
+Giannis Doiranlis|4|M|24|Greece|2|2|0|0
+Michalis Patiras|20|M|22|Greece|0|0|0|0
+Alexandros Pothas|16|M|19|Greece||||
+Vangelis Manganas|44|M|||0|0|0|0
+Ángelo Sagal|28|F|33|Chile|11|0|5|1
+Jordi Mboula|11|F|27|Spain|7|6|1|1
+Georgios Kyriopoulos|18|F|22|Greece|7|5|0|2
+Apóstolos Christópoulos|72|F|23|Greece|11|6|1|0
+Gerson Sousa|10|F|24|Portugal|10|7|1|0
+Dimitris Theodoridis|9|F|24|Greece|11|8|1|0
+Lefteris Klimathianos|47|F||||||

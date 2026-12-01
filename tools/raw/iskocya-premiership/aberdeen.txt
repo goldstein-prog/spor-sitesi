@@ -1,0 +1,29 @@
+Marius Müller|27|G|33|Germany|15|0|0|1
+Daniel Klein|30|G|25|Germany|0|0|0|0
+Nicky Devlin|2|D|33|Scotland|5|1|0|0
+Christopher Cadden|28|D|30|Scotland|11|0|0|0
+Emmanuel Gyamfi|77|D|22|Germany|1|1|0|0
+Lewis Mayo|23|D|26|Scotland|7|0|1|0
+Daniel Happe|26|D|28|England|8|2|0|0
+Kristers Tobers|4|D|25|Latvia|0|0|0|0
+Nesta Guinness-Walker|24|D|27|England|14|0|1|1
+Mats Knoester|5|D|28|Netherlands|6|1|0|0
+Jack Milne|22|D|23|Scotland|11|4|0|0
+Mitchel Frame|3|D|20|Scotland|1|0|0|0
+Gavin Molloy|21|D|25||11|2|1|1
+Stuart Armstrong|17|M|34|Scotland|14|8|0|1
+Brad Lyons|8|M|29|Northern Ireland|9|0|3|0
+Connor Ronan|25|M|28|Republic of Ireland|9|1|2|2
+Hicham Mahou|14|M|27|France|7|4|1|0
+Aremu Afeez|32|M|27|Nigeria|15|2|0|1
+Ante Palaversa|18|M|26|Croatia|2|1|0|0
+Findlay Marshall|40|M|20|Scotland|10|5|2|1
+Alexander Briedl|10|M|24|Austria|8|3|0|2
+Cooper Masson|48|M|18|Scotland|0|0|0|0
+Lewis Smith|11|F|26|Scotland|12|9|0|1
+Kevin Nisbet|15|F|29|Scotland|15|0|7|3
+Toyosi Olusanya|20|F|29|England|11|5|0|0
+Mitchy Ntelo|31|F|25|Belgium|4|2|0|0
+Tony Yogane|7|F|21|England|8|3|0|0
+Ayoub Mouloua|9|F|24|Morocco|14|9|2|1
+Andrew Fasanya|53|F|||3|3|0|0

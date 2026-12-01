@@ -100,7 +100,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     bc = "" if not crumbs else '<div class="crumbs">' + " › ".join(
         f'<a href="{h}">{e(n)}</a>' if h else e(n) for n, h in [("Ana Sayfa", link()), *crumbs]) + "</div>"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
-    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1] + [
+    nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
         ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
@@ -471,8 +471,10 @@ def build():
 
     # ana sayfa
     tile = lambda lg: f"<a class='tile' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span><b>{e(lg['name'])}</b><small>{len(lg['clubs'])} kulüp · {len(lg['players'])} oyuncu</small></a>"
-    lcards = "".join(tile(lg) for lg in leagues if lg.get("tier", 1) == 1)
+    lcards = "".join(tile(lg) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group"))
     lower = [lg for lg in leagues if lg.get("tier", 1) > 1]
+    for title, grp in ((g, [lg for lg in leagues if lg.get("group") == g]) for g in dict.fromkeys(lg["group"] for lg in leagues if lg.get("group"))):
+        lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
     for title, grp in (("Türkiye alt ligleri", [lg for lg in lower if lg["country"] == "Türkiye"]),
                        ("Avrupa ikinci ligleri", [lg for lg in lower if lg["country"] != "Türkiye"])):
         if grp:
@@ -510,7 +512,7 @@ def build():
         return d
 
     jleagues = [{"id": lg["id"], "name": lg["name"], "short": lg["short"], "country": lg["country"], "flag": lg["flag"],
-                 "tier": lg.get("tier", 1), "clubs": len(lg["clubs"]), "players": len(lg["players"])} for lg in leagues]
+                 "tier": lg.get("tier", 1), "group": lg.get("group"), "clubs": len(lg["clubs"]), "players": len(lg["players"])} for lg in leagues]
     payload = {"ligler.json": jleagues}
     for lg in leagues:
         payload[f"lig/{lg['id']}.json"] = {**next(x for x in jleagues if x["id"] == lg["id"]),
@@ -573,7 +575,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>
 <div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye</div>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
+<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası: Premier Lig 25,3 · La Liga 18,2 · Serie A 15,3 · Bundesliga 14,8 · Ligue 1 14,7 · Liga Portugal 10,1. Tabanlar, o ligde fiilen ödenmiş bonservis bedellerine göre kalibre edilir (son kalibrasyon: 1 Aralık 2026). Diğer Avrupa liglerinde (Aralık 2026): Eredivisie 6,8 (6 bedel) · Belçika 5,2 (2 bedel) · İskoçya 4,0 (2 bedel, aşağı yuvarlandı) · Rusya 5,0 · Danimarka 4,2 · Yunanistan 4,0 · Avusturya 3,5 · Norveç 3,3 · İsveç 3,1. Yeterli ödenmiş bedel bulunamayan liglerin tabanları <b>tahminidir</b> (komşu liglerin piyasa büyüklüğüne göre) ve yeni bedeller geldikçe güncellenir. Bu liglerde varsayılan oyuncu seviyesi 4,5 (Hollanda, Belçika) veya 4'tür; Avrupa kupalarında düzenli yer alan büyük kulüplerin oyuncularına +0,5 ile +1 arası editör eki verilir. Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
 <li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,1, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,64. Ortanca kulüp için Süper Lig tabanı 0,91. Üs, Süper Lig'de bu yaz ödenmiş 47 bonservis bedeline göre belirlendi. Resmî bütçe verisi olmayan liglerde kulübün büyüklüğünü stat kapasitesi ve puan sırasıyla tahmin ediyoruz (bu gösterge Süper Lig'de resmî limitlerle karşılaştırıldı; TFF alt liglerinde yalnızca puan sırası). Bu liglerde çarpan yalnızca aşağı çeker ve yalnızca görece düşük değerli kulüplere uygulanır: kadro değeri ligin üst çeyreğinde olan kulüpler ×1 kalır; altındakilerde çarpanın etkisi kadro değeri düştükçe artar, ligin en düşük kadrosunda tamamen uygulanır. Böylece küçük kulüplerin değerleri şişmez, kötü bir sezon geçiren büyük kulüp de cezalandırılmaz.</li>
 <li><b>Yaş:</b> Değer 22-26 yaş arasında zirve yapar. 21 yaş altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,30 · Orta saha 1,15 · Defans 0,95 · Kaleci 0,75.</li>

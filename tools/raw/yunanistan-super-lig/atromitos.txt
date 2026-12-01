@@ -1,0 +1,30 @@
+Seny Dieng|88|G|32|Senegal|0|0|0|0
+Lefteris Choutesiotis|1|G|32|Greece|11|0|0|0
+Vasilis Athanasiou|31|G|27|Greece|0|0|0|0
+Georgios Papadopoulos|16|D|24|Greece|6|1|0|0
+Hördur Magnússon|32|D|33|Iceland|7|1|0|0
+Jere Uronen|21|D|32|Finland|7|1|0|0
+Dimitrios Stavropoulos|4|D|29|Greece|9|0|0|0
+Eleutherios Lyratzis|2|D|26|Greece|6|4|0|0
+Gerasimos Mitoglou|24|D|27|Greece|5|1|0|0
+Thanasis Karamanis|6|D|23|Greece|9|3|0|1
+Dimitris Tsakmakis|44|D|27|Greece|5|0|0|0
+Petros Tsagdis|29|D|||0|0|0|0
+Steven Zuber|77|M|35|Switzerland|11|0|0|1
+Christopher Nuñez|11|M|28|Costa Rica|5|1|1|1
+Dani García|14|F|27|Spain|4|0|1|0
+Samuel Moutoussamy|92|M|30|Congo DR|10|0|2|1
+Serginho|70|M|31|Brazil|8|3|2|0
+Sotiris Tsiloulis|23|M|31|Greece|9|5|1|0
+Kelvin Ofori|97|M|25|Ghana|5|3|0|0
+Theocharis Tsiggaras|5|M|26|Greece|9|4|0|1
+Mattheos Mountes|12|M|23|Greece|9|1|0|0
+Spyros Abartzidis|20|M|21|Greece|0|0|0|0
+Konstantinos Batos|33|M|20|Greece|0|0|0|0
+Elton Hoxha|17|M|20|Albania|1|1|0|0
+Anastasios Kotsis|30|M|||3|3|0|0
+Giorgos Tzovaras|99|F|27|Greece|5|4|0|0
+Juan Perea|9|F|26|Colombia|8|0|2|1
+Stavros Pnevmonidis|10|F|20|Greece|9|5|0|2
+Panagiotis Tsantilas|19|F|22|Greece|9|8|1|0
+Evangelos Paliouras|29|F|17|Greece||||

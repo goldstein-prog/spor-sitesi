@@ -1,0 +1,31 @@
+Matias Dyngeland|1|G|31|Norway|15|0|0|0
+Simen Vidtun Nilsen|12|G|26|Norway|13|0|0|0
+Tom Bramel|33|G|21|Netherlands||||
+Håkon Melås Hellesøy|36|G|17|Norway|0|0|0|0
+Joachim Soltvedt|17|D|31|Norway|27|5|4|5
+Fredrik Knudsen|3|D|30|Norway|26|0|0|0
+Leo Cornic|2|D|25|Norway|7|3|0|1
+Thore Baardsen Pedersen|23|D|30|Norway|23|4|0|0
+Vetle Dragsnes|20|D|32|Norway|22|8|1|0
+Neraysho Kasanwirjo|21|D|24|Netherlands|10|1|0|0
+Jonas Torsvik|15|D|21|Norway|11|6|1|0
+Nana Boakye|4|D|20|Ghana|2|0|0|0
+Andreas Kilhus Wilhelmsen|41|D|||0|0|0|0
+Torjus Østervold Mellingen|48|D|||0|0|0|0
+Sondre Tronstad|8|M|31|Norway||||
+Jacob Sørensen|18|M|28|Denmark|20|3|0|1
+Ulrick Mathisen|14|M|27|Norway|22|9|2|5
+Sakarias Opsahl|5|M|27|Norway||||
+Niklas Jensen|25|M|22|Norway|22|7|0|1
+Eggert Aron Gudmundsson|19|M|22|Iceland|9|1|1|0
+Kristian Eriksen|16|M|31|Norway|25|10|6|5
+Kjartan Kjartansson|7|M|20|Iceland|3|3|0|0
+Brage Berg Haugen|43|M|||2|1|1|0
+Sondre Blumenfeldt Vindenes|37|M|||0|0|0|0
+Bard Finne|11|F|31|Norway|21|14|6|2
+Niklas Castro|9|F|30|Chile|14|2|2|3
+Noah Holm|29|F|25|Norway|27|5|9|2
+Kristall Máni Ingason|10|F|24|Iceland|23|5|9|3
+Saevar Atli Magnússon|22|F|26|Iceland|12|6|0|0
+Julian Laegreid|39|F|19|Norway|7|6|1|1
+Chinedu Ononogbo||F|19|Nigeria||||
