@@ -66,49 +66,45 @@ def batch_texts(titles, lang):
 
 
 def main_fast(leagues):
+    """Kulüp başına tek istek (arama + ilk sonucun içeriği), ilerledikçe kaydeder."""
     data = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {}
-    todo = []
+    n = 0
     for lg in leagues:
         d = os.path.join(ROOT, "data", "clubs", lg)
+        lang = "tr" if lg.startswith("tff") or lg == "super-lig" else "en"
         for f in sorted(os.listdir(d)):
-            if f[:-5] not in data:
-                c = json.load(open(os.path.join(d, f), encoding="utf-8"))
-                lang = "tr" if lg.startswith("tff") or lg == "super-lig" else "en"
-                todo.append((f[:-5], c["name"], lang))
-    cand = {}
-    for slug, name, lang in todo:
-        q = f"{name} futbol kulübü" if lang == "tr" else f"{name} football club"
-        res = wiki.api({"action": "query", "list": "search", "srsearch": q, "srlimit": 2}, lang).get("query", {}).get("search", [])
-        cand[slug] = (lang, [r["title"] for r in res])
-        time.sleep(0.3)
-    for lang in ("en", "tr"):
-        titles = sorted({t for s, (l, ts) in cand.items() if l == lang for t in ts})
-        texts = batch_texts(titles, lang)
-        grounds = {}
-        for slug, (l, ts) in cand.items():
-            if l != lang:
+            slug = f[:-5]
+            if slug in data:
                 continue
-            for t in ts:
-                tx = texts.get(t, "")
+            c = json.load(open(os.path.join(d, f), encoding="utf-8"))
+            q = f"{c['name']} futbol kulübü" if lang == "tr" else f"{c['name']} football club"
+            j = wiki.api({"action": "query", "generator": "search", "gsrsearch": q, "gsrlimit": 2, "prop": "revisions",
+                          "rvprop": "content", "rvslots": "main"}, lang)
+            pages = sorted(j.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 9))
+            cap = src = ground = None
+            for pg in pages:
+                tx = ((pg.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("*", ""))
                 if not re.search(r"(?i)(infobox football club|futbol kulübü bilgi kutusu)", tx):
                     continue
-                c = from_text(tx)
-                if c:
-                    data[slug] = {"capacity": c, "source": f"{lang}:{t}"}
-                    break
-                g = re.search(r"\|\s*(?:ground|stadium|stadyum|stat)\s*=\s*\[\[([^\]|]+)", tx, re.I)
-                if g:
-                    grounds[slug] = g.group(1)
-                    break
-        gt = batch_texts(sorted(set(grounds.values())), lang)
-        for slug, g in grounds.items():
-            c = from_text(gt.get(g, ""))
-            if c and slug not in data:
-                data[slug] = {"capacity": c, "source": f"{lang}:{g}"}
-    for slug, name, lang in todo:
-        data.setdefault(slug, {"capacity": None, "source": None})
+                cap = from_text(tx)
+                if cap:
+                    src = f"{lang}:{pg['title']}"
+                else:
+                    g = re.search(r"\|\s*(?:ground|stadium|stadyum|stat)\s*=\s*\[\[([^\]|]+)", tx, re.I)
+                    ground = g.group(1) if g else None
+                break
+            if not cap and ground:
+                _, st = wiki.wikitext(ground, lang)
+                cap = from_text(st)
+                src = f"{lang}:{ground}" if cap else None
+            data[slug] = {"capacity": cap, "source": src}
+            n += 1
+            print(f"{lg}/{slug}: {cap} ({src})", flush=True)
+            if n % 10 == 0:
+                json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            time.sleep(0.4)
     json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{len(todo)} kulüp sorgulandı, kapasite bulunan: {sum(1 for s, _, _ in todo if data[s]['capacity'])}")
+    print("bitti", n)
 
 
 def main(leagues):
