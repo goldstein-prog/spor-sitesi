@@ -1074,5 +1074,49 @@
  "willem-ii": {
   "capacity": 15220,
   "source": "en:Willem II Tilburg"
+ },
+ "anderlecht": {
+  "capacity": 22500,
+  "source": "en:RSC Anderlecht"
+ },
+ "cercle-brugge-ksv": {
+  "capacity": 29062,
+  "source": "en:Cercle Brugge KSV"
+ },
+ "club-brugge": {
+  "capacity": 29062,
+  "source": "en:Club Brugge KV"
+ },
+ "kv-kortrijk": {
+  "capacity": 9399,
+  "source": "en:KV Kortrijk"
+ },
+ "kv-mechelen": {
+  "capacity": 16672,
+  "source": "en:KV Mechelen"
+ },
+ "oh-leuven": {
+  "capacity": 10020,
+  "source": "en:Oud-Heverlee Leuven"
+ },
+ "raal-la-louviere": {
+  "capacity": 8050,
+  "source": "en:RAAL La Louvière"
+ },
+ "royal-charleroi-sc": {
+  "capacity": 15000,
+  "source": "en:Royal Charleroi SC"
+ },
+ "sint-truidense": {
+  "capacity": 14600,
+  "source": "en:Sint-Truidense VV"
+ },
+ "standard-liege": {
+  "capacity": 27670,
+  "source": "en:Standard Liège"
+ },
+ "union-st-gilloise": {
+  "capacity": 9400,
+  "source": "en:Royale Union Saint-Gilloise"
  }
 }
