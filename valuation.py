@@ -53,6 +53,8 @@ def perf_f(p, club=None):
     if p["apps"] < 3:
         return 1.0
     ratio = (ga / p["apps"]) / exp
+    if p["pos"] == "DF":  # defansta gol az: 1-2 gol oranı çok oynatır; etkisi yarıya, üst sınır x1,3 (1 Ara 2026)
+        return max(.9, min(1.3, 1 + .225 * (ratio - 1)))
     return max(.8, min(1.6, 1 + .45 * (ratio - 1)))
 
 

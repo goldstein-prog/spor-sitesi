@@ -39,7 +39,8 @@ CLUB_BONUS = {
 }
 PLAYERS = {}  # {lig: {kulüp: {oyuncu: seviye}}}
 # Kulüpten bağımsız yıldız seviyeleri (lig içinde ada göre; bulunamayan atlanır). Ölçek diğer liglerle aynı:
-# 5 = üst lig ilk 11 oyuncusu, 6 = üst ligde öne çıkan, 6,5+ = dünya yıldızı (yaş çarpanı ayrıca uygulanır).
+# Bu liglerin kendi ölçeği (lig tabanı ayrı): varsayılan 4-4,5, ligin yıldızı 5,5-6,5. Üst liglerdeki 7-10 ölçeğiyle
+# karşılaştırılmaz; ligin tabanı zaten daha düşük.
 STARS = {
     "suudi-pro-lig": {"Cristiano Ronaldo": 6.5, "Karim Benzema": 6, "Tijjani Reijnders": 6.5, "Crysencio Summerville": 6, "Ollie Watkins": 6,
                       "Francisco Trincão": 6, "Riyad Mahrez": 5.5, "Ivan Toney": 5.5, "Franck Kessié": 5.5, "Édouard Mendy": 5.5,
