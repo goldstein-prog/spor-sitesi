@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "week": 16,
  "rows": [
   {
@@ -70,9 +70,9 @@
   },
   {
    "team": "Real Oviedo",
-   "o": 15,
+   "o": 16,
    "av": -1,
-   "p": 21
+   "p": 22
   },
   {
    "team": "CD Sabadell",
@@ -105,15 +105,15 @@
    "p": 16
   },
   {
+   "team": "RC Celta Fortuna",
+   "o": 16,
+   "av": -7,
+   "p": 15
+  },
+  {
    "team": "Cádiz",
    "o": 16,
    "av": -1,
-   "p": 14
-  },
-  {
-   "team": "RC Celta Fortuna",
-   "o": 15,
-   "av": -7,
    "p": 14
   },
   {
