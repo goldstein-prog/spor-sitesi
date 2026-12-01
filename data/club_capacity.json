@@ -1066,5 +1066,13 @@
  "sc-cambuur": {
   "capacity": 15000,
   "source": "en:SC Cambuur"
+ },
+ "telstar": {
+  "capacity": 6000,
+  "source": "en:SC Telstar"
+ },
+ "willem-ii": {
+  "capacity": 15220,
+  "source": "en:Willem II Tilburg"
  }
 }
