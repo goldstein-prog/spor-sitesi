@@ -5,12 +5,16 @@ Ekonomik büyüklük:
 - resmî bütçe verisi varsa (data/club_strength.json "leagues"; Süper Lig: TFF harcama limitleri) o,
 - yoksa gösterge: kapasite^0,32 / puan sırası^0,63 (data/club_capacity.json + puan durumu). Bu katsayılar Süper Lig'de
   TFF limitleri üzerine uyduruldu (R² 0,64). Kapasitesi bilinmeyen kulübe lig ortancası verilir.
-  Göstergeli liglerde çarpan en fazla 1'dir: yalnızca lig ortancasının altındaki kulüpleri aşağı çeker.
+  Göstergeli liglerde çarpan en fazla 1'dir ve referans ligin üst çeyreğidir: üst çeyrek kulüpleri değişmez, altındakiler
+  büyüklük farkı oranında aşağı iner (küçük kulüplerin şişmesini önler). Gösterge farkları SL'deki gerçek limit
+  yayılımına göre x1,25 genişletilir.
 """
 import json, math, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CAP_W, RANK_W = 0.32, 0.63
+STRETCH = 1.25   # Süper Lig: std(log limit) / std(log gösterge); gösterge farkları gerçek bütçe farklarından dar kalıyor
+REF_Q = 0.75     # göstergeli liglerde referans: ligin üst çeyreğindeki kulüp (tabanlar çoğunlukla bu düzeydeki kulüplerin bedellerinden)
 
 
 def _load(name, default):
@@ -20,6 +24,9 @@ def _load(name, default):
 
 CS = _load("club_strength.json", {"exponent": 0.92, "leagues": {}})
 CAP = _load("club_capacity.json", {})
+for _s, _c in _load("club_capacity_manual.json", {}).items():
+    if not _s.startswith("_"):
+        CAP[_s] = {"capacity": _c, "source": "elle"}
 
 
 def _median(xs):
@@ -42,11 +49,13 @@ def strengths(league_id, clubs):
         for c in clubs:
             cap = (CAP.get(c["slug"]) or {}).get("capacity") or mcap
             r = rank.get(c["name"], (len(clubs) + 1) / 2)
-            size[c["slug"]] = math.exp(CAP_W * math.log(cap) - RANK_W * math.log(r))
+            size[c["slug"]] = math.exp(STRETCH * (CAP_W * math.log(cap) - RANK_W * math.log(r)))
     if not size:
         return {}
-    med = _median(list(size.values()))
-    out = {s: round((v / med) ** CS["exponent"], 3) for s, v in size.items()}
-    if not official:  # gösterge yalnızca aşağı çeker: küçük kulüplerin şişmesini önler, büyükleri ayrıca yükseltmez
-        out = {s: min(1.0, v) for s, v in out.items()}
-    return out
+    if official:
+        med = _median(list(size.values()))
+        return {s: round((v / med) ** CS["exponent"], 3) for s, v in size.items()}
+    # gösterge yalnızca aşağı çeker: üst çeyrek olduğu gibi kalır, altındakiler büyüklük farkı oranında düşer
+    vs = sorted(size.values())
+    ref = vs[min(len(vs) - 1, int(REF_Q * len(vs)))]
+    return {s: round(min(1.0, (v / ref) ** CS["exponent"]), 3) for s, v in size.items()}

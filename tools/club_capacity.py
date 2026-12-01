@@ -100,7 +100,7 @@ def main_fast(leagues):
             data[slug] = {"capacity": cap, "source": src}
             n += 1
             print(f"{lg}/{slug}: {cap} ({src})", flush=True)
-            if n % 10 == 0:
+            if True:
                 json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             time.sleep(0.4)
     json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
