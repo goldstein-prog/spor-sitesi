@@ -22,7 +22,8 @@ OUT = os.path.join(ROOT, "docs")
 C = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 BASE, URL, L, SN = C["base_path"].rstrip("/"), C["site_url"].rstrip("/"), C["lang"], C["site_name"]
 TODAY = date.today().isoformat()
-HAS_MATCHES = False
+_md = os.path.join(ROOT, "data", "matches")
+HAS_MATCHES = os.path.isdir(_md) and any(f.endswith(".json") for f in os.listdir(_md))  # maç sayfaları yazılmadan önce menüde görünsün
 HAS_NEWS = bool(news_pages.load())
 e = html.escape
 sitemap = []
@@ -51,6 +52,8 @@ def link(*parts):
 
 
 FB = C.get("feedback")
+# stil/betik değişince tarayıcı ve çevrimdışı önbellek yenilensin diye dosya parmak izi
+AV = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets", f), "rb").read() for f in ("style.css", "search.js"))).hexdigest()[:8]
 
 
 def fb_link(konu=None, ilgili=None):
@@ -106,7 +109,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 {'<meta name="robots" content="noindex">' if noindex else ''}<link rel="canonical" href="{URL}/{rel}/">
 <link rel="alternate" hreflang="{L}" href="{URL}/{rel}/">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">
-<link rel="preload" href="{BASE}/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{BASE}/assets/style.css"><link rel="icon" type="image/png" href="{BASE}/assets/favicon-32.png"><link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png"><meta property="og:image" content="{URL}/assets/icon-512.png"><meta name="theme-color" content="#0d0d0d"><link rel="manifest" href="{BASE}/manifest.webmanifest">{ld}</head><body>
+<link rel="preload" href="{BASE}/assets/fonts/dmsans.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="{BASE}/assets/style.css?v={AV}"><link rel="icon" type="image/png" href="{BASE}/assets/favicon-32.png"><link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png"><meta property="og:image" content="{URL}/assets/icon-512.png"><meta name="theme-color" content="#0d0d0d"><link rel="manifest" href="{BASE}/manifest.webmanifest">{ld}</head><body>
 <header><div class="wrap top"><a class="logo" href="{link()}"><img src="{BASE}/assets/logo-light.png" alt="{SN}" width="157" height="55"></a>
 <div class="search"><input id="q" type="search" placeholder="Oyuncu veya kulüp ara..." autocomplete="off"><div id="res"></div></div>{f'<a class="toplink" href="{link("haberler")}">Haberler</a>' if HAS_NEWS else ''}</div>
 <nav class="wrap">{nav}</nav></header>
@@ -114,7 +117,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
 <p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''}</p>
 <p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
-<script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js" defer></script>
+<script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js?v={AV}" defer></script>
 </body></html>""")
     if not noindex:
         sitemap.append(f"{URL}/{rel}/")
@@ -532,7 +535,7 @@ def build():
                "icons": [{"src": f"{BASE}/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
                          {"src": f"{BASE}/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
               open(os.path.join(OUT, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False)
-    open(os.path.join(OUT, "sw.js"), "w", encoding="utf-8").write(SW.replace("__VERSION__", version).replace("__BASE__", BASE))
+    open(os.path.join(OUT, "sw.js"), "w", encoding="utf-8").write(SW.replace("__VERSION__", version + "-" + AV).replace("__AV__", AV).replace("__BASE__", BASE))
 
     # arama dizini, yönlendirme, sitemap
     idx = [{"n": p["name"], "u": link("oyuncu", p["slug"]), "c": p["club"]["name"], "v": fmt(p["value"])} for p in players] + \
@@ -549,7 +552,7 @@ def build():
 # Service worker: sayfa ve API ağdan (güncel), yoksa önbellekten; statik dosyalar önbellekten.
 # Sürüm veri parmak iziyle değişir: site güncellenince eski önbellek silinir.
 SW = """const V = "kramponomi-__VERSION__", BASE = "__BASE__";
-self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll([BASE + "/tr/", BASE + "/assets/style.css", BASE + "/assets/search.js", BASE + "/api/v1/meta.json"]))); });
+self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll([BASE + "/tr/", BASE + "/assets/style.css?v=__AV__", BASE + "/assets/search.js?v=__AV__", BASE + "/api/v1/meta.json"]))); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
