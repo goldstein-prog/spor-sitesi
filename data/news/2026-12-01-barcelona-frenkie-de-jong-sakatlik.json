@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-01-barcelona-frenkie-de-jong-sakatlik",
+ "source_id": "50653722",
+ "date": "2026-12-01T14:09:00Z",
+ "league": "la-liga",
+ "title": "Barcelona, Atlético maçı öncesi Frenkie de Jong'dan yoksun",
+ "lead": "Baldırından sakatlanan Frenkie de Jong'un Atlético Madrid ve Manchester City maçlarını kaçıracağını açıklayan Hansi Flick, durumu \"acı bir hap\" olarak niteledi.",
+ "body": [
+  "29 yaşındaki Hollandalı orta saha, pazar günü Deportivo La Coruña deplasmanında kazanılan maçta sakatlandı. ESPN'in kaynaklarına göre De Jong'un ocaktan önce sahaya dönmesi beklenmiyor. Flick ise kesin bir süre vermekten kaçındı; oyuncusunun çarşamba günkü Atlético maçının yanı sıra önümüzdeki hafta Celta Vigo ve Manchester City karşılaşmalarında da forma giyemeyeceğini, dönüşün haftadan haftaya değerlendirileceğini söyledi. De Jong daha önceki sakatlığından yeni dönmüş ve iyi bir döneme girmişti.",
+  "Ligde Atlético'nun 5 puan önünde lider olan Barcelona, zirve maçında sakat Marc Bernal ve cezalı Fermín López'den de yararlanamayacak. Xavi Espart ile Roony Bardghji'nin de eksik olduğu takımda Alejandro Balde'nin durumu belirsiz. Buna karşın Deportivo maçında yedekten giren Rodri'nin ilk 11'e hazır olduğunu belirten Flick, orta sahada Pedri ve Dani Olmo ile birlikte görev yapabileceğinin sinyalini verdi.",
+  "Takımının çok gol yediği yönündeki eleştirilere Johan Cruyff'u hatırlatarak yanıt veren Alman teknik adam, 14 maçta 56 gol atıp 16 gol yediklerini ve 13 galibiyet aldıklarını hatırlattı. Atlético cephesinde ise Cristian Romero, Ademola Lookman ve Alexander Sørloth sakat, Marc Pubill cezalı. Geçen yaz Barcelona'ya gitmek isteyen Julián Álvarez ise son üç maçında iki gol ve iki asistle Camp Nou'ya formda geliyor."
+ ],
+ "players": [
+  "frenkie-de-jong",
+  "marc-bernal",
+  "fermin-lopez",
+  "xavi-espart",
+  "roony-bardghji",
+  "alejandro-balde",
+  "rodri",
+  "pedri",
+  "dani-olmo",
+  "cristian-romero",
+  "ademola-lookman",
+  "alexander-srloth",
+  "marc-pubill",
+  "julian-alvarez"
+ ],
+ "clubs": [
+  "barcelona",
+  "atletico-madrid",
+  "deportivo",
+  "celta-vigo",
+  "manchester-city"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50653722"
+ }
+}

@@ -1,32 +1,17 @@
 {
- "updated": "2026-12-01",
- "careers": 218,
+ "updated": "2026-12-02",
+ "careers": 246,
  "queue": [
   {
-   "club": "Ajax Amsterdam",
-   "links": 8,
+   "club": "FC Basel",
+   "links": 6,
    "players": [
-    "andre-onana",
-    "davinson-sanchez",
-    "jorrel-hato",
-    "ryan-gravenberch",
-    "mohammed-kudus",
-    "sven-botman",
-    "francisco-conceicao",
-    "kenneth-taylor"
-   ]
-  },
-  {
-   "club": "RB Salzburg",
-   "links": 7,
-   "players": [
-    "erling-haaland",
-    "dominik-szoboszlai",
-    "dayot-upamecano",
-    "karim-adeyemi",
+    "mohamed-salah",
+    "riccardo-calafiori",
+    "thierno-barry",
     "strahinja-pavlovic",
-    "luka-sucic",
-    "amar-dedic"
+    "dan-ndoye",
+    "noah-okafor"
    ]
   },
   {
@@ -42,25 +27,24 @@
    ]
   },
   {
-   "club": "FC Basel",
-   "links": 5,
-   "players": [
-    "mohamed-salah",
-    "riccardo-calafiori",
-    "thierno-barry",
-    "strahinja-pavlovic",
-    "dan-ndoye"
-   ]
-  },
-  {
-   "club": "PSV Eindhoven",
+   "club": "Jong PSV",
    "links": 5,
    "players": [
     "donyell-malen",
-    "xavi-simons",
     "ismael-saibari",
     "cody-gakpo",
-    "savio"
+    "savio",
+    "noni-madueke"
+   ]
+  },
+  {
+   "club": "Leicester City",
+   "links": 4,
+   "players": [
+    "harry-kane",
+    "wilfred-ndidi",
+    "harvey-barnes",
+    "kiernan-dewsbury-hall"
    ]
   },
   {
@@ -74,83 +58,21 @@
    ]
   },
   {
-   "club": "Club Brugge",
-   "links": 4,
-   "players": [
-    "antonio-nusa",
-    "charles-de-ketelaere",
-    "maxim-de-cuyper",
-    "igor-thiago"
-   ]
-  },
-  {
-   "club": "Jong PSV",
-   "links": 4,
-   "players": [
-    "donyell-malen",
-    "ismael-saibari",
-    "cody-gakpo",
-    "savio"
-   ]
-  },
-  {
-   "club": "Racing Genk",
-   "links": 3,
-   "players": [
-    "thibaut-courtois",
-    "leandro-trossard",
-    "wilfred-ndidi"
-   ]
-  },
-  {
-   "club": "Heerenveen",
-   "links": 3,
-   "players": [
-    "martin-degaard",
-    "jan-paul-van-hecke",
-    "sven-botman"
-   ]
-  },
-  {
-   "club": "River Plate",
-   "links": 3,
-   "players": [
-    "enzo-fernandez",
-    "franco-mastantuono",
-    "julian-alvarez"
-   ]
-  },
-  {
-   "club": "Feyenoord Rotterdam",
-   "links": 3,
-   "players": [
-    "orkun-kokcu",
-    "david-hancko",
-    "yankuba-minteh"
-   ]
-  },
-  {
    "club": "Vitesse",
-   "links": 2,
+   "links": 3,
    "players": [
     "milot-rashica",
-    "martin-degaard"
+    "martin-degaard",
+    "dominic-solanke"
    ]
   },
   {
-   "club": "Willem II",
-   "links": 2,
+   "club": "NAC Breda",
+   "links": 3,
    "players": [
-    "alexander-isak",
-    "vangelis-pavlidis"
-   ]
-  },
-  {
-   "club": "Flamengo",
-   "links": 2,
-   "players": [
-    "vinicius-junior",
-    "wesley"
+    "jan-paul-van-hecke",
+    "ezechiel-banzuzi",
+    "bart-verbruggen"
    ]
   },
   {
@@ -162,35 +84,11 @@
    ]
   },
   {
-   "club": "Fluminense",
+   "club": "Blackpool",
    "links": 2,
    "players": [
-    "joao-pedro",
-    "evanilson"
-   ]
-  },
-  {
-   "club": "Leicester City",
-   "links": 2,
-   "players": [
-    "harry-kane",
-    "wilfred-ndidi"
-   ]
-  },
-  {
-   "club": "Boca Juniors",
-   "links": 2,
-   "players": [
-    "alexis-mac-allister",
-    "ezequiel-fernandez"
-   ]
-  },
-  {
-   "club": "Atlético-MG",
-   "links": 2,
-   "players": [
-    "bremer",
-    "savio"
+    "morgan-rogers",
+    "kiernan-dewsbury-hall"
    ]
   },
   {
@@ -210,27 +108,11 @@
    ]
   },
   {
-   "club": "NAC Breda",
-   "links": 2,
-   "players": [
-    "jan-paul-van-hecke",
-    "ezechiel-banzuzi"
-   ]
-  },
-  {
    "club": "Mirandés",
    "links": 2,
    "players": [
     "nicolas-jackson",
     "sergio-camello"
-   ]
-  },
-  {
-   "club": "KVC Westerlo",
-   "links": 2,
-   "players": [
-    "luka-vuskovic",
-    "maxim-de-cuyper"
    ]
   },
   {
@@ -242,6 +124,14 @@
    ]
   },
   {
+   "club": "Libertad",
+   "links": 2,
+   "players": [
+    "julio-enciso",
+    "diego-gomez"
+   ]
+  },
+  {
    "club": "Athletico Paranaense",
    "links": 2,
    "players": [
@@ -250,27 +140,11 @@
    ]
   },
   {
-   "club": "Corinthians",
+   "club": "Milton Keynes Dons",
    "links": 2,
    "players": [
-    "murillo",
-    "ederson"
-   ]
-  },
-  {
-   "club": "Cruzeiro",
-   "links": 2,
-   "players": [
-    "igor-thiago",
-    "ederson"
-   ]
-  },
-  {
-   "club": "AZ Alkmaar",
-   "links": 2,
-   "players": [
-    "vangelis-pavlidis",
-    "milos-kerkez"
+    "marcus-tavernier",
+    "harvey-barnes"
    ]
   },
   {
@@ -282,14 +156,6 @@
    ]
   },
   {
-   "club": "Vélez Sarsfield",
-   "links": 2,
-   "players": [
-    "maximo-perrone",
-    "gianluca-prestianni"
-   ]
-  },
-  {
    "club": "Sparta Prague",
    "links": 2,
    "players": [
@@ -298,39 +164,10 @@
    ]
   },
   {
-   "club": "Wolfsberger",
-   "links": 2,
-   "players": [
-    "amar-dedic",
-    "tarik-muharemovic"
-   ]
-  },
-  {
-   "club": "Royal Charleroi SC",
-   "links": 1,
-   "players": [
-    "victor-osimhen"
-   ]
-  },
-  {
    "club": "MSK Zilina",
    "links": 1,
    "players": [
     "milan-skriniar"
-   ]
-  },
-  {
-   "club": "Molde",
-   "links": 1,
-   "players": [
-    "erling-haaland"
-   ]
-  },
-  {
-   "club": "AIK",
-   "links": 1,
-   "players": [
-    "alexander-isak"
    ]
   },
   {
@@ -362,41 +199,6 @@
    ]
   },
   {
-   "club": "Argentinos Juniors",
-   "links": 1,
-   "players": [
-    "alexis-mac-allister"
-   ]
-  },
-  {
-   "club": "Defensa y Justicia",
-   "links": 1,
-   "players": [
-    "enzo-fernandez"
-   ]
-  },
-  {
-   "club": "Atlético Junior",
-   "links": 1,
-   "players": [
-    "luis-diaz"
-   ]
-  },
-  {
-   "club": "OH Leuven",
-   "links": 1,
-   "players": [
-    "leandro-trossard"
-   ]
-  },
-  {
-   "club": "Atlético Nacional",
-   "links": 1,
-   "players": [
-    "davinson-sanchez"
-   ]
-  },
-  {
    "club": "Legia Warsaw",
    "links": 1,
    "players": [
@@ -422,20 +224,6 @@
    "links": 1,
    "players": [
     "hugo-ekitike"
-   ]
-  },
-  {
-   "club": "Racing Club",
-   "links": 1,
-   "players": [
-    "lautaro-martinez"
-   ]
-  },
-  {
-   "club": "Blackpool",
-   "links": 1,
-   "players": [
-    "morgan-rogers"
    ]
   },
   {
@@ -481,41 +269,6 @@
    ]
   },
   {
-   "club": "SK Sturm Graz",
-   "links": 1,
-   "players": [
-    "rasmus-hjlund"
-   ]
-  },
-  {
-   "club": "F.C. København",
-   "links": 1,
-   "players": [
-    "rasmus-hjlund"
-   ]
-  },
-  {
-   "club": "Rubin Kazan",
-   "links": 1,
-   "players": [
-    "khvicha-kvaratskhelia"
-   ]
-  },
-  {
-   "club": "Lokomotiv Moscow",
-   "links": 1,
-   "players": [
-    "khvicha-kvaratskhelia"
-   ]
-  },
-  {
-   "club": "Palmeiras",
-   "links": 1,
-   "players": [
-    "estevao"
-   ]
-  },
-  {
    "club": "Spezia",
    "links": 1,
    "players": [
@@ -527,34 +280,6 @@
    "links": 1,
    "players": [
     "antoine-semenyo"
-   ]
-  },
-  {
-   "club": "Santos",
-   "links": 1,
-   "players": [
-    "rodrygo"
-   ]
-  },
-  {
-   "club": "KAA Gent",
-   "links": 1,
-   "players": [
-    "jonathan-david"
-   ]
-  },
-  {
-   "club": "Vancouver Whitecaps",
-   "links": 1,
-   "players": [
-    "alphonso-davies"
-   ]
-  },
-  {
-   "club": "Libertad",
-   "links": 1,
-   "players": [
-    "julio-enciso"
    ]
   },
   {
@@ -579,34 +304,6 @@
    ]
   },
   {
-   "club": "FC Nordsjælland",
-   "links": 1,
-   "players": [
-    "mohammed-kudus"
-   ]
-  },
-  {
-   "club": "Al Ahli",
-   "links": 1,
-   "players": [
-    "gabri-veiga"
-   ]
-  },
-  {
-   "club": "Anderlecht",
-   "links": 1,
-   "players": [
-    "jeremy-doku"
-   ]
-  },
-  {
-   "club": "Milton Keynes Dons",
-   "links": 1,
-   "players": [
-    "marcus-tavernier"
-   ]
-  },
-  {
    "club": "Dynamo Kyiv",
    "links": 1,
    "players": [
@@ -625,13 +322,6 @@
    "links": 1,
    "players": [
     "eberechi-eze"
-   ]
-  },
-  {
-   "club": "Olympiacos",
-   "links": 1,
-   "players": [
-    "charalambos-kostoulas"
    ]
   },
   {
@@ -656,13 +346,6 @@
    ]
   },
   {
-   "club": "Cercle Brugge KSV",
-   "links": 1,
-   "players": [
-    "strahinja-pavlovic"
-   ]
-  },
-  {
    "club": "Partizan Belgrade",
    "links": 1,
    "players": [
@@ -674,13 +357,6 @@
    "links": 1,
    "players": [
     "ederson"
-   ]
-  },
-  {
-   "club": "Vasco da Gama",
-   "links": 1,
-   "players": [
-    "rayan"
    ]
   },
   {
@@ -705,13 +381,6 @@
    ]
   },
   {
-   "club": "Al Qadsiah",
-   "links": 1,
-   "players": [
-    "ezequiel-fernandez"
-   ]
-  },
-  {
    "club": "Young Boys",
    "links": 1,
    "players": [
@@ -733,13 +402,6 @@
    ]
   },
   {
-   "club": "AGF",
-   "links": 1,
-   "players": [
-    "yann-bisseck"
-   ]
-  },
-  {
    "club": "Roda JC Kerkrade",
    "links": 1,
    "players": [
@@ -747,31 +409,73 @@
    ]
   },
   {
-   "club": "Odense Boldklub",
+   "club": "Loudoun United FC",
    "links": 1,
    "players": [
-    "yankuba-minteh"
+    "diego-gomez"
    ]
   },
   {
-   "club": "FC Midtjylland",
+   "club": "Barnsley",
    "links": 1,
    "players": [
-    "gustav-isaksen"
+    "harvey-barnes"
    ]
   },
   {
-   "club": "FC Tokyo",
+   "club": "Cefn Druids",
    "links": 1,
    "players": [
-    "takefusa-kubo"
+    "bruno-fernandes"
    ]
   },
   {
-   "club": "Yokohama F. Marinos",
+   "club": "Novara",
    "links": 1,
    "players": [
-    "takefusa-kubo"
+    "bruno-fernandes"
+   ]
+  },
+  {
+   "club": "Unirea Urziceni",
+   "links": 1,
+   "players": [
+    "bruno-fernandes"
+   ]
+  },
+  {
+   "club": "América Mineiro",
+   "links": 1,
+   "players": [
+    "gabriel-sara"
+   ]
+  },
+  {
+   "club": "Northampton Town",
+   "links": 1,
+   "players": [
+    "dominic-calvert-lewin"
+   ]
+  },
+  {
+   "club": "Fortuna Düsseldorf",
+   "links": 1,
+   "players": [
+    "christos-tzolis"
+   ]
+  },
+  {
+   "club": "Ferroviária",
+   "links": 1,
+   "players": [
+    "antonio-silva"
+   ]
+  },
+  {
+   "club": "Luton Town",
+   "links": 1,
+   "players": [
+    "kiernan-dewsbury-hall"
    ]
   }
  ]

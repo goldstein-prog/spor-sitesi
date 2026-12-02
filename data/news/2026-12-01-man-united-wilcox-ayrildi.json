@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-01-man-united-wilcox-ayrildi",
+ "source_id": "50653029",
+ "date": "2026-12-01T16:45:00Z",
+ "league": "premier-lig",
+ "title": "Manchester United'da Jason Wilcox dönemi sona erdi",
+ "lead": "Manchester United, futbol direktörü Jason Wilcox ile karşılıklı anlaşmayla yollarını ayırdığını duyurdu.",
+ "body": [
+  "Kulübün salı günü yaptığı açıklamaya göre 55 yaşındaki yönetici Old Trafford'dan ayrılıyor. ESPN'in kaynaklarına göre son kararı kulübün azınlık hissedarı Sir Jim Ratcliffe verdi. Michael Carrick'in görevden alınıp yerine Mauricio Pochettino'nun getirildiği süreçte yapılan değerlendirmede, Wilcox'un kötü giden sezon başında müdahale etmekte geç kalıp kalmadığı da sorgulandı. Kaynaklar ayrılığın Pochettino'nun gelişiyle bağlantılı olmadığını vurguluyor.",
+  "Oyuncu alımlarından sorumlu olan Wilcox, yaz döneminde kadroya yeterli derinlik katamamakla eleştiriliyordu; Luke Shaw ve Benjamin Šeško'nun uzun süreli sakatlıkları bu eksikliği daha görünür hâle getirdi. Yazın Brighton'dan 65 milyon sterlin artı bonuslarla Carlos Baleba, Chelsea'den 48 milyon sterline Andrey Santos ve 35 milyon sterlinlik serbest kalma bedeli ödenerek Aston Villa'dan Youri Tielemans alınmıştı.",
+  "Wilcox yaptığı veda açıklamasında, geçen sezonki üçüncülüğün ardından bu sezonun sonuçlarının hayal kırıklığı yarattığını kabul etti. Görevleri şimdilik kulüp içinden yürütülecek; yerine gelecek isim için arayış başladı ve Pochettino ile Southampton ile Tottenham'da çalışmış Paul Mitchell ilk akla gelen adaylar arasında gösteriliyor.",
+  "United, 12 maçta tek galibiyetle Premier Lig'de 19. sırada bulunuyor ve 17. Fulham'ın 3 puan gerisinde. Pochettino ilk iki lig maçında Liverpool ve Brentford'a 4-0 yenildi; takım çarşamba günü Newcastle deplasmanına çıkacak."
+ ],
+ "players": [
+  "luke-shaw",
+  "benjamin-sesko",
+  "carlos-baleba",
+  "andrey-santos",
+  "youri-tielemans"
+ ],
+ "clubs": [
+  "manchester-united",
+  "newcastle-united",
+  "fulham"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50653029"
+ }
+}
