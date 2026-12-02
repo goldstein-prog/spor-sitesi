@@ -1,0 +1,2813 @@
+'''2025-26 Süper Lig transferleri''', [[2025-26 Süper Lig]] sezonunda takımların yaptığı transferlerin ayrıntılarını içeren maddedir.
+
+İlk transfer dönemi Takımların harcama limitleri 30 Haziran 2025 tarihinde<ref>{{Web kaynağı|url=https://www.tff.org/default.aspx?pageID=687&ftxtID=47934|başlık=2025-2026 Sezonu Süper Lig Takım Harcama Limitleri Belirlendi|erişimtarihi=30 Haziran 2025|tarih=30 Haziran 2025|yayıncı=[[Türkiye Futbol Federasyonu]]|arşivurl=https://web.archive.org/web/20250630220631/https://www.tff.org/default.aspx?pageID=687&ftxtID=47934|arşivtarihi=30 Haziran 2025|ölüurl=hayır}}</ref>  İkinci transfer dönemi harcama limitleri ise 31 Aralık 2025 tarihinde [[Türkiye Futbol Federasyonu]] tarafından açıklandı.<ref>{{Web kaynağı|url=https://www.tff.org/default.aspx?pageID=687&ftxtID=49383|başlık=2025-2026 Sezonu 2. Transfer Dönemi Süper Lig Takım Harcama Limitleri Belirlendi - Duyuru ve Kararlar Detay Sayfası TFF|erişimtarihi=1 Ocak 2026|çalışma=www.tff.org|arşivurl=https://web.archive.org/web/20251231113028/http://www.tff.org/default.aspx?pageID=687&ftxtID=49383|arşivtarihi=31 Aralık 2025|ölüurl=hayır}}</ref>
+
+{{Sütun-başla}}
+{{Sütun-2}}
+{| class='wikitable'
+|-
+!style="text-align:center" colspan="2"|'''İlk devre'''
+|-
+!Takım
+!Harcama limiti (TL)
+|-
+|[[Galatasaray (futbol takımı)|Galatasaray]]
+|align="right" | 6.137.773.446
+|-
+|[[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|align="right" | 4.816.196.233
+|-
+|[[Beşiktaş (futbol takımı)|Beşiktaş]]
+|align="right" | 3.397.251.589
+|-
+|[[Trabzonspor (futbol takımı)|Trabzonspor]]
+|align="right" | 2.341.275.298
+|-
+|[[Konyaspor]]
+|align="right" | 1.415.698.662
+|-
+|[[Çaykur Rizespor]]
+|align="right" | 1.345.252.036
+|-
+|[[Samsunspor (futbol takımı)|Samsunspor]]
+|align="right" | 1.039.453.100
+|-
+|[[İstanbul Başakşehir FK|İstanbul Başakşehir]]
+|align="right" | 987.881.703
+|-
+|[[Kayserispor]]
+|align="right" | 940.370.334
+|-
+|[[Fatih Karagümrük SK|Fatih Karagümrük]]
+|align="right" | 853.381.305
+|-
+|[[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|align="right" | 853.381.305
+|-
+|[[Kocaelispor]]
+|align="right" | 853.381.305
+|-
+|[[Alanyaspor]]
+|align="right" | 669.229.611
+|-
+|[[Gaziantep FK|Gaziantep]]
+|align="right" | 570.028.038
+|-
+|[[Göztepe (futbol takımı)|Göztepe]]
+|align="right" | 552.038.071
+|-
+|[[Eyüpspor]]
+|align="right" | 546.553.433
+|-
+|[[Kasımpaşa SK|Kasımpaşa]]
+|align="right" | 481.052.381
+|-
+|[[Antalyaspor (futbol takımı)|Antalyaspor]]
+|align="right" | 468.999.111
+|-
+|}
+{{Sütun-kes}}
+
+{| class='wikitable'
+|-
+!style="text-align:center" colspan="2"|'''İkinci devre'''
+|-
+!Takım
+!Harcama limiti (TL)
+|-
+|[[Galatasaray (futbol takımı)|Galatasaray]]
+|align="right" | 12.867.502.920
+|-
+|[[Trabzonspor (futbol takımı)|Trabzonspor]]
+|align="right" | 7.856.638.973
+|-
+|[[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|align="right" | 6.222.490.850
+|-
+|[[Beşiktaş (futbol takımı)|Beşiktaş]]
+|align="right" | 5.830.441.031
+|-
+|[[Çaykur Rizespor]]
+|align="right" | 1.681.565.046
+|-
+|[[Konyaspor]]
+|align="right" | 1.419.901.133
+|-
+|[[İstanbul Başakşehir FK|İstanbul Başakşehir]]
+|align="right" | 1.311.498.136
+|-
+|[[Samsunspor (futbol takımı)|Samsunspor]]
+|align="right" | 1.158.349.910
+|-
+|[[Kocaelispor]]
+|align="right" | 1.077.536.000
+|-
+|[[Göztepe (futbol takımı)|Göztepe]]
+|align="right" | 1.024.722.968
+|-
+|[[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|align="right" | 967.005.265
+|-
+|[[Kayserispor]]
+|align="right" | 940.370.334
+|-
+|[[Alanyaspor]]
+|align="right" | 935.098.664
+|-
+|[[Antalyaspor (futbol takımı)|Antalyaspor]]
+|align="right" | 893.386.306
+|-
+|[[Fatih Karagümrük SK|Fatih Karagümrük]]
+|align="right" | 855.315.497
+|-
+|[[Kasımpaşa SK|Kasımpaşa]]
+|align="right" | 854.081.885
+|-
+|[[Gaziantep FK|Gaziantep]]
+|align="right" | 712.535.047
+|-
+|[[Eyüpspor]]
+|align="right" | 546.610.657
+|-
+|}
+{{Sütun-sonu}}
+
+== [[Alanyaspor]] ==
+<section begin=ALA/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=ALA/>
+
+== [[Antalyaspor (futbol takımı)|Antalyaspor]] ==
+<section begin=ANT/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=ANT/>
+
+== [[Beşiktaş (futbol takımı)|Beşiktaş]] ==
+<section begin=BJK/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Azad Demir]]
+| Kiralıktı, geri döndü<ref name="BJKTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/besiktas-jk/transfers/verein/114/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Beşiktaş JK - Transferler 25/26|erişimtarihi=18 Haziran 2025|arşivurl=https://web.archive.org/web/20250703023102/https://www.transfermarkt.com.tr/besiktas-jk/transfers/verein/114/plus/?saison_id=2025&pos=&detailpos=&w_s=|arşivtarihi=3 Temmuz 2025|ölüurl=hayır}}</ref>
+| {{bayraksimge|TUR}} [[Zonguldakspor FK|Zonguldakspor]]
+|-
+|{{bayraksimge|TUR}} [[Emrecan Uzunhan]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Antalyaspor (futbol takımı)|Antalyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Tayfur Bingöl]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Kerem Atakan Kesgin]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Bandırmaspor]]
+|-
+|{{bayraksimge|TUR}} [[Emre Bilgin]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|Kamerun}} [[Jean Onana]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|ITA}} [[Genoa CFC|Genoa]]
+|-
+|{{bayraksimge|AUT}} [[Can Keleş]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Kasımpaşa SK|Kasımpaşa]]
+|-
+|{{bayraksimge|TUR}} [[Kartal Kayra Yılmaz]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Kayserispor]]
+|-
+|{{bayraksimge|TUR}} [[Demir Ege Tıknaz]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|POR}} [[Rio Ave FC|Rio Ave]]
+|-
+|{{bayraksimge|LBY}} [[El-Musrati]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|FRA}} [[AS Monaco FC|AS Monaco]]
+|-
+|{{bayraksimge|POR}} [[João Mário]]
+| €2.000.000<ref name="BJKTR"/>
+| {{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|GER}} [[Felix Uduokhai]]
+| €5.000.000<ref name="BJKTR"/>
+|{{bayraksimge|GER}} [[FC Augsburg|Augsburg]]
+|- style="border-top:2px solid grey;"  |
+|{{bayraksimge|CZE}} [[David Jurásek]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı|url = https://bjk.com.tr/tr/haber/91916|başlık = Beşiktaşımıza Hoş Geldin David Jurasek|yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]]|tarih = 29 Haziran 2025|dil = Türkçe|ölüurl = hayır|erişimtarihi = 29 Haziran 2025|arşivurl = https://web.archive.org/web/20250701155449/https://bjk.com.tr/tr/haber/91916|arşivtarihi = 1 Temmuz 2025}}</ref>
+|{{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|ENG}} [[Tammy Abraham]]
+| €2.000.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/91943/besiktasimiza-hos-geldin-tammy-abraham.html | başlık = Beşiktaşımıza Hoş Geldin Tammy Abraham | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 3 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250703153305/https://bjk.com.tr/tr/haber/91943/besiktasimiza-hos-geldin-tammy-abraham.html | arşivtarihi = 3 Temmuz 2025}}</ref>
+|{{bayraksimge|ITA}} [[AS Roma|Roma]]
+|-
+|{{bayraksimge|TUR}} [[Orkun Kökçü]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92001/besiktasimiza-hos-geldin-orkun-kokcu.html | başlık = Beşiktaşımıza Hoş Geldin Orkun Kökçü | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 13 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250808205432/https://www.bjk.com.tr/tr/haber/92001/besiktasimiza-hos-geldin-orkun-kokcu.html | arşivtarihi = 8 Ağustos 2025 | arşivengelli = evet | erişimtarihi = 13 Temmuz 2025 }}</ref>
+|{{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|POR}} [[Gedson Fernandes]]
+| €10.000.000 %50<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92086 | başlık = Beşiktaş Futbol A.Ş.’den Gedson Fernandes’in Sözleşmesi Hakkında KAP’a Açıklama | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 29 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250801131736/https://bjk.com.tr/tr/haber/92086 | arşivtarihi = 1 Ağustos 2025 | arşivengelli = evet | erişimtarihi = 29 Temmuz 2025 }}</ref>
+|{{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|NGR}} [[Wilfred Ndidi]]
+| €8.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92149/besiktasa-hos-geldin-wilfred-onyinye-ndidi.html | başlık = Beşiktaş’a Hoş Geldin Wilfred Onyinye Ndidi | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 8 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250808123300/https://bjk.com.tr/tr/haber/92149/besiktasa-hos-geldin-wilfred-onyinye-ndidi.html | arşivtarihi = 8 Ağustos 2025}}</ref>
+|{{bayraksimge|ENG}} [[Leicester City FC|Leicester City]]
+|-
+|{{bayraksimge|GER}} [[Taylan Bulut]]
+| €6.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92201 | başlık = Beşiktaşımıza Hoş Geldin Taylan Bulut | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 16 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250816152205/https://bjk.com.tr/tr/haber/92201 | arşivtarihi = 16 Ağustos 2025}}</ref>
+|{{bayraksimge|GER}} [[FC Schalke 04|Schalke 04]]
+|-
+|{{bayraksimge|TUR}} [[Rıdvan Yılmaz]]
+| €2.900.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92240/yuvana-hos-geldin-ridvan-yilmaz.html8 | başlık = Yuvana Hoş Geldin Rıdvan Yılmaz | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 23 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|SCO}} [[Rangers FC|Rangers]]
+|-
+|{{bayraksimge|MLI}} [[El Bilal Touré]]
+| €3.000.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92269/besiktasimiza-hos-geldin-el-bilal-toure.html# | başlık = Beşiktaşımıza Hoş Geldin El Bilal Toure | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 26 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 26 Ağustos 2025 | arşivtarihi = 16 Ekim 2025 | arşivurl = https://web.archive.org/web/20251016030537/https://bjk.com.tr/tr/haber/92269/besiktasimiza-hos-geldin-el-bilal-toure.html}}</ref>
+|{{bayraksimge|ITA}} [[Atalanta BC|Atalanta]]
+|-
+|{{bayraksimge|POR}} [[Tiago Djaló]]
+| €3.500.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92277/besiktasimiza-hos-geldin-tiago-djalo.html | başlık = Beşiktaşımıza Hoş Geldin Tiago Djalo | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 27 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 27 Ağustos 2025 | arşivurl = https://web.archive.org/web/20260131085732/https://bjk.com.tr/tr/haber/92277/besiktasimiza-hos-geldin-tiago-djalo.html | arşivtarihi = 31 Ocak 2026 }}</ref>
+|{{bayraksimge|ITA}} [[Juventus FC|Juventus]]
+|- 
+|{{bayraksimge|CZE}} [[Václav Černý (futbolcu)|Václav Černý]]
+| €6.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92313/besiktasimiza-hos-geldin-vaclav-cerny.html# | başlık = Beşiktaşımıza Hoş Geldin Vaclav Cerny | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 2 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250906193111/https://bjk.com.tr/tr/haber/92313/besiktasimiza-hos-geldin-vaclav-cerny.html# | arşivtarihi = 6 Eylül 2025}}</ref>
+|{{bayraksimge|GER}} [[VfL Wolfsburg|Wolfsburg]]
+|- 
+|{{bayraksimge|TUR}} [[Cengiz Ünder]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92340/besiktasimiza-hos-geldin-cengiz-under.html | başlık = Beşiktaşımıza Hoş Geldin Cengiz Ünder | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 8 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 7 Şubat 2026 | arşivtarihi = 12 Mart 2026 | arşivurl = https://web.archive.org/web/20260312190941/https://bjk.com.tr/tr/haber/92340/besiktasimiza-hos-geldin-cengiz-under.html}}</ref>
+|{{bayraksimge|TUR}} [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|- 
+|{{bayraksimge|TUR}} [[Gökhan Sazdağı]]
+| €1.500.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92352 | başlık = Beşiktaşımıza Hoş Geldin Gökhan Sazdağı | yayıncı = [[BeIN Sports (Türkiye)|beinsports.com.tr]] | tarih = 10 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 10 Eylül 2025 | arşivtarihi = 13 Kasım 2025 | arşivurl = https://web.archive.org/web/20251113102631/https://bjk.com.tr/tr/haber/92352}}</ref>
+|{{bayraksimge|TUR}} [[Kayserispor]]
+|- 
+|{{bayraksimge|POR}} [[Jota Silva]]
+| €2.500.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92366/besiktasimiza-hos-geldin-jota-silva.html | başlık = Beşiktaşımıza Hoş Geldin Jota Silva | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 12 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 12 Eylül 2025 | arşivtarihi = 10 Ekim 2025 | arşivurl = https://web.archive.org/web/20251010065224/https://bjk.com.tr/tr/haber/92366/besiktasimiza-hos-geldin-jota-silva.html}}</ref>
+|{{bayraksimge|ENG}} [[Nottingham Forest FC|Nottingham Forest]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|COL}} [[Élan Ricardo]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+|{{bayraksimge|BRA}} [[CA Paranaense]]
+|-
+|{{bayraksimge|TUR}} [[Emrecan Terzi]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|TUR}} [[Yakup Arda Kılıç]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+|{{bayraksimge|SRB}} [[FK Novi Pazar|Novi Pazar]]
+|-
+|{{bayraksimge|ENG}} [[Tammy Abraham]]
+| €15.000.000 <ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93465/besiktas-futbol-asden-tammy-abrahamin-sozlesmesi-hakkinda-aciklama.html | başlık = Beşiktaş Futbol A.Ş.’den Tammy Abraham’ın Sözleşmesi Hakkında Açıklama | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 26 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 26 Ocak 2026 | arşivurl = https://web.archive.org/web/20260126205643/https://bjk.com.tr/web/20260126205643/https://bjk.com.tr/tr/haber/93465/besiktas-futbol-asden-tammy-abrahamin-sozlesmesi-hakkinda-aciklama.html | arşivtarihi = 26 Ocak 2026 }}</ref>
+|{{bayraksimge|ITA}} [[AS Roma|Roma]]
+|-
+|{{bayraksimge|TUR}} [[Yasin Özcan]]
+| Kiralık <ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93488/besiktasimiza-hos-geldin-yasin-ozcan.html | başlık = Beşiktaşımıza Hoş Geldin Yasin Özcan | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 28 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|ENG}} [[Aston Villa FC|Aston Villa]]
+|-
+|{{bayraksimge|ALB}} [[Kristjan Asllani]]
+| Kiralık <ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93504/besiktasimiza-hos-geldin-kristjan-asllani.html | başlık = Beşiktaşımıza Hoş Geldin Kristjan Asllani | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 30 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 30 Ocak 2026 | arşivurl = https://web.archive.org/web/20260301052557/https://bjk.com.tr/tr/haber/93504/besiktasimiza-hos-geldin-kristjan-asllani.html | arşivtarihi = 1 Mart 2026 }}</ref>
+|{{bayraksimge|ITA}} [[FC Internazionale Milano|Internazionale]]
+|-
+|{{bayraksimge|BEN}} [[Junior Olaitan]]
+| €5.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/mobil/haber?news_id=93535 | başlık = Beşiktaşımıza Hoş Geldin Junior Olaitan | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 3 Şubat 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|TUR}} [[Göztepe (futbol takımı)|Göztepe]]
+|-
+|{{bayraksimge|KOR}} [[Oh Hyeon-gyu]]
+| €14.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93547/besiktasimiza-hos-geldin-hyeongyu-oh.html | başlık = Beşiktaşımıza Hoş Geldin Hyeongyu Oh | yayıncı =  [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 4 Şubat 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|BEL}} [[KRC Genk|Genk]]
+|-
+|{{bayraksimge|CIV}} [[Emmanuel Agbadou]]
+| €18.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93573/besiktasimiza-hos-geldin-badobre-emmanuel-elysee-djedje-agbadou.html | başlık = Beşiktaşımıza Hoş Geldin Badobre Emmanuel Elysee Djedje Agbadou | yayıncı =  [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 6 Şubat 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|ENG}} [[Wolverhampton Wanderers FC|Wolverhampton]]
+|-
+|{{bayraksimge|PAN}} [[Michael Murillo]]
+| €5.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93576/besiktasimiza-hos-geldin-amir-murillo.html | başlık = Beşiktaşımıza Hoş Geldin Amir Murillo | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 6 Şubat 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|FRA}} [[Olympique de Marseille|Marseille]]
+|-
+|{{bayraksimge|COL}} [[Devis Vásquez]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93578/besiktasimiza-hos-geldin-devis-vasquez.html | başlık = Beşiktaşımıza Hoş Geldin Devis Vasquez | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 6 Şubat 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|ITA}} [[AS Roma|Roma]]
+|-
+|}
+Toplam harcama: 109.400.000{{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small> 
+|-
+|{{bayraksimge|POR}} [[João Mário]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+| {{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|GER}} [[Felix Uduokhai]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+|{{bayraksimge|GER}} [[FC Augsburg|Augsburg]]
+|- style="border-top:2px solid grey;"  |
+|{{bayraksimge|TUR}} [[Onur Bulut (1994 doğumlu futbolcu)|Onur Bulut]]
+| €325.000<ref name="BJKTR"/><ref>{{Web kaynağı|url = https://ibfk.com.tr/haberler/hos-geldin-onur-bulut|başlık = HOŞ GELDİN ONUR BULUT|yayıncı = [[İstanbul Başakşehir FK|ibfk.com.tr]]|tarih = 20 Haziran 2025|ölüurl = hayır|erişimtarihi = 20 Haziran 2025|arşivurl = https://web.archive.org/web/20250625085243/https://ibfk.com.tr/haberler/hos-geldin-onur-bulut|arşivtarihi = 25 Haziran 2025}}</ref>
+|{{bayraksimge|TUR}} [[İstanbul Başakşehir FK|İstanbul Başakşehir]]
+|-
+|{{bayraksimge|COD}} [[Jackson Muleka]]
+|€1.500.000<ref name="BJKTR"/><ref>{{Web kaynağı|url = https://www.ntv.com.tr/sporskor/besiktasta-ayrilik-resmilesti-mulekanin-satin-alma-opsiyonu-kullanildi,cRd_fxeDhkaUwKIrsQKklg|başlık = Beşiktaş'ta ayrılık resmileşti: Muleka'nın satın alma opsiyonu kullanıldı|tarih = 30 Haziran 2025|erişimtarihi = 30 Haziran 2025|yayıncı = [[NTV Spor]]|arşivurl = https://web.archive.org/web/20250630083531/https://www.ntv.com.tr/sporskor/besiktasta-ayrilik-resmilesti-mulekanin-satin-alma-opsiyonu-kullanildi,cRd_fxeDhkaUwKIrsQKklg|arşivtarihi = 30 Haziran 2025|ölüurl = hayır}}</ref>
+|{{bayraksimge|SAU}} [[Al-Kholood Club|Al-Kholood]]
+|-
+|{{bayraksimge|COD}} [[Arthur Masuaku]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/91919/arthur-masuakuya-tesekkur-ederiz.html | başlık = Arthur Masuaku’ya Teşekkür Ederiz | tarih = 30 Haziran 2025 | erişimtarihi = 30 Haziran 2025 | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | arşivengelli = evet}}</ref>
+|{{bayraksimge|ENG}} [[Sunderland AFC|Sunderland]]
+|-
+|{{bayraksimge|ITA}} [[Ciro Immobile]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı|url = https://bjk.com.tr/tr/haber/91954|başlık = Ciro Immobile ile Yollarımız Ayrıldı|tarih = 4 Temmuz 2025|yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]]|erişimtarihi = 4 Temmuz 2025|arşivurl = https://web.archive.org/web/20250704225024/https://bjk.com.tr/tr/haber/91954|arşivtarihi = 4 Temmuz 2025|ölüurl = hayır}}</ref>
+|{{bayraksimge|ITA}} [[Bologna FC 1909|Bologna]]
+|-
+|{{bayraksimge|TUR}} [[Yusuf Can Calayır]]
+|Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/91929/yusuf-can-calayir-adana-01-futbol-kulubune-gecici-transfer-oldu.html | başlık = Yusuf Can Calayır, Adana 01 Futbol Kulübü’ne Geçici Transfer Oldu | tarih = 1 Temmuz 2025 | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | arşivengelli = evet}}</ref>
+|{{bayraksimge|TUR}} [[Adana 01 FK|Adana 01]]
+|-
+|{{bayraksimge|TUR}} [[Adnan Karahisar]]
+|Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/91965/adnan-karahisar-adana-01-futbol-kulubune-gecici-transfer-oldu.html | başlık = Adnan Karahisar, Adana 01 Futbol Kulübü’ne Geçici Transfer Oldu | tarih = 7 Temmuz 2025 | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | arşivurl = https://web.archive.org/web/20250809124329/https://bjk.com.tr/tr/haber/91965/adnan-karahisar-adana-01-futbol-kulubune-gecici-transfer-oldu.html | arşivtarihi = 9 Ağustos 2025 | arşivengelli = evet | erişimtarihi = 8 Temmuz 2025 | ölüurl = hayır }}</ref>
+|{{bayraksimge|TUR}} [[Adana 01 FK|Adana 01]]
+|-
+|{{bayraksimge|TUR}} [[Göktuğ Baytekin]]
+|Kiralık<ref name="BJKTR"/>
+|{{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|KAZ}} [[Bahtiyar Zaynutdinov]]
+|€2.500.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92072/bakhtiyor-zainutdinov-dinamo-moskova-kulubune-transfer-oldu.html | başlık = Bakhtiyor Zainutdinov, Dinamo Moskova Kulübü’ne Transfer Oldu | tarih = 28 Temmuz 2025 | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | arşivengelli = evet | erişimtarihi = 21 Ağustos 2025 | arşivtarihi = 3 Eylül 2026 | arşivurl = https://web.archive.org/web/20260903072311/https://bjk.com.tr/tr/haber/92072/bakhtiyor-zainutdinov-dinamo-moskova-kulubune-transfer-oldu.html | ölüurl = hayır}}</ref>
+|{{bayraksimge|RUS}} [[FK Dinamo Moskva|Dinamo Moskova]]
+|-
+|{{bayraksimge|POR}} [[Gedson Fernandes]]
+| €20.779.220<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92090 | başlık = Gedson Fernandes’in Transferi İçin Görüşmelere Başlandı | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 29 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250730230242/https://bjk.com.tr/tr/haber/92090 | arşivtarihi = 30 Temmuz 2025 | arşivengelli = evet | erişimtarihi = 29 Temmuz 2025 }}</ref><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92107/gedson-fernandes-fc-spartak-moscow-jscye-transfer-oldu.html | başlık = Gedson Fernandes, FC Spartak-Moscow JSC’ye Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 30 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250805204615/https://bjk.com.tr/tr/haber/92107/gedson-fernandes-fc-spartak-moscow-jscye-transfer-oldu.html | arşivtarihi = 5 Ağustos 2025 | arşivengelli = evet | erişimtarihi = 31 Temmuz 2025 }}</ref>
+|{{bayraksimge|RUS}} [[FK Spartak Moskva|Spartak Moskova]]
+|-
+|{{bayraksimge|TUR}} [[Kerem Atakan Kesgin]]
+| Açıklanmadı<ref name="BJKTR"/><ref name="bjk.com.tr">{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92100 | başlık = Kerem Atakan Kesgin, Sivasspor’a Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 30 Temmuz 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|TUR}} [[Sivasspor]]
+|-
+|{{bayraksimge|TUR}} [[Azad Demir]]
+| Açıklanmadı<ref name="BJKTR"/>
+| {{bayraksimge|TUR}} [[Galata SK|Galata]]
+|-
+|{{bayraksimge|TUR}} [[Semih Kılıçsoy]]
+| €1.000.000 Kiralık<ref name="BJKTR"/><ref name="bjk.com.tr"/>
+| {{bayraksimge|ITA}} [[Cagliari Calcio]]
+|-
+|{{bayraksimge|TUR}} [[Yakup Arda Kılıç]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92116/yakup-arda-kilic-fk-novi-pazara-gecici-transfer-oldu.html | başlık = Yakup Arda Kılıç, FK Novi Pazar’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 8 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+| {{bayraksimge|SRB}} [[FK Novi Pazar|Novi Pazar]]
+|-
+|{{bayraksimge|TUR}} [[Can Keleş]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92172 | başlık = Can Keleş, Kocaelispor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 13 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250813135147/https://bjk.com.tr/tr/haber/92172 | arşivtarihi = 13 Ağustos 2025}}</ref>
+| {{bayraksimge|TUR}} [[Kocaelispor]]
+|-
+|{{bayraksimge|TUR}} [[Fahri Kerem Ay]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92180 | başlık = Fahri Kerem Ay, İstanbulspor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 14 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 14 Ağustos 2025 | arşivurl = https://web.archive.org/web/20250831224514/https://bjk.com.tr/tr/haber/92180 | arşivtarihi = 31 Ağustos 2025 }}</ref>
+| {{bayraksimge|TUR}} [[İstanbulspor]]
+|-
+|{{bayraksimge|COL}} [[Élan Ricardo]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92209 | başlık = Elan Ricardo, Athletico Paranaense’ye Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 18 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250818133929/https://bjk.com.tr/tr/haber/92209 | arşivtarihi = 18 Ağustos 2025 | arşivengelli = evet | erişimtarihi = 18 Ağustos 2025 }}</ref>
+|{{bayraksimge|BRA}} [[CA Paranaense]]
+|-
+|{{bayraksimge|TUR}} [[Tayfur Bingöl]]
+| Açıklanmadı<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92235 | başlık = Tayfur Bingöl, Kocaelispor’a Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 22 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|TUR}} [[Kocaelispor]]
+|-
+|{{bayraksimge|TUR}} [[Emrecan Terzi]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92241 | başlık = Serkan Emrecan Terzi, Serik Spor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 24 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250824103950/https://bjk.com.tr/tr/haber/92241 | arşivtarihi = 24 Ağustos 2025}}</ref>
+| {{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|ENG}} [[Alex Oxlade-Chamberlain]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92276/alexander-mark-david-oxlade-chamberlain-ile-yollarimiz-ayrildi.html | başlık = Alexander Mark David Oxlade-Chamberlain ile Yollarımız Ayrıldı | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 27 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivurl = https://web.archive.org/web/20250827192449/https://bjk.com.tr/tr/haber/92276/alexander-mark-david-oxlade-chamberlain-ile-yollarimiz-ayrildi.html | arşivtarihi = 27 Ağustos 2025}}</ref>
+| -
+|-
+|{{bayraksimge|LBY}} [[El-Musrati]]
+| €2.000.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92285/al-musrati-hellas-verona-fc-spaya-gecici-transfer-oldu.html | başlık = Al Musrati, Hellas Verona FC S.P.A.’ya Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 29 Ağustos 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|ITA}} [[Hellas Verona FC|Hellas Verona]]
+|-
+|{{bayraksimge|Kamerun}} [[Jean Onana]]
+| €500.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92308/jean-onana-genoa-cfcye-gecici-transfer-oldu.html | başlık = Jean Onana, Genoa CFC’ye Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 1 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 1 Eylül 2025 | arşivurl = https://web.archive.org/web/20250909155635/https://www.bjk.com.tr/tr/haber/92308/jean-onana-genoa-cfcye-gecici-transfer-oldu.html | arşivtarihi = 9 Eylül 2025 }}</ref>
+| {{bayraksimge|ITA}} [[Genoa CFC|Genoa]]
+|-
+|{{bayraksimge|BIH}} [[Amir Hadžiahmetović]]
+| €700.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92284/amir-hadziahmetovic-hull-cityye-gecici-transfer-oldu.html | başlık = Amir Hadziahmetovic, Hull City’ye Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 1 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 1 Eylül 2025 | arşivtarihi = 17 Eylül 2025 | arşivurl = https://web.archive.org/web/20250917153302/https://bjk.com.tr/tr/haber/92284/amir-hadziahmetovic-hull-cityye-gecici-transfer-oldu.html}}</ref>
+|{{bayraksimge|ENG}} [[Hull City AFC|Hull City]]
+|-
+|{{bayraksimge|ECU}} [[Keny Arroyo]]
+| €8.500.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92312/keny-arroyo-cruzeiro-ecye-transfer-oldu.html | başlık = Keny Arroyo, Cruzeiro EC’ye Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 2 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 2 Eylül 2025 | arşivurl = https://web.archive.org/web/20250909164800/https://www.bjk.com.tr/tr/haber/92312/keny-arroyo-cruzeiro-ecye-transfer-oldu.html | arşivtarihi = 9 Eylül 2025 }}</ref>
+|{{bayraksimge|BRA}} [[Cruzeiro EC|Cruzeiro]]
+|-
+|{{bayraksimge|ALB}} [[Ernest Muçi]]
+| €1.000.000<br>{{kayma|Kiralık bedeli}}<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92329 | başlık = Ernest Muçi, Trabzonspor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 6 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|TUR}}  [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|TUR}} [[Tayyip Talha Sanuç]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92337/tayyip-talha-sanuc-gaziantep-fkya-gecici-transfer-oldu.html | başlık = Tayyip Talha Sanuç, Gaziantep FK’ya Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 7 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 7 Eylül 2025 | arşivtarihi = 10 Ekim 2025 | arşivurl = https://web.archive.org/web/20251010053551/https://bjk.com.tr/tr/haber/92337/tayyip-talha-sanuc-gaziantep-fkya-gecici-transfer-oldu.html}}</ref>
+|{{bayraksimge|TUR}}  [[Gaziantep FK|Gaziantep]]
+|-
+|{{bayraksimge|POR}} [[João Mário]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92365/joao-mario-aek-atinaya-gecici-transfer-oldu.html | başlık = Joao Mario, AEK Atina’ya Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 13 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 12 Eylül 2025 | arşivurl = https://web.archive.org/web/20251010054924/https://bjk.com.tr/tr/haber/92365/joao-mario-aek-atinaya-gecici-transfer-oldu.html | arşivtarihi = 10 Ekim 2025 }}</ref> 
+| {{bayraksimge|GRE}} [[AEK (futbol takımı)|AEK Atina]]
+|-
+|{{bayraksimge|TUR}} [[Emrecan Uzunhan]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/92369/emrecan-uzunhan-istanbulspora-gecici-transfer-oldu.html | başlık = Emrecan Uzunhan, İstanbulspor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 13 Eylül 2025 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 12 Eylül 2025 | arşivtarihi = 10 Ekim 2025 | arşivurl = https://web.archive.org/web/20251010063125/https://bjk.com.tr/tr/haber/92369/emrecan-uzunhan-istanbulspora-gecici-transfer-oldu.html}}</ref> 
+| {{bayraksimge|TUR}} [[İstanbulspor]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|ENG}} [[Tammy Abraham]]
+| Kiralıktı, geri döndü<ref name="BJKTR"/>
+|{{bayraksimge|ITA}} [[AS Roma|Roma]]
+|-
+|{{bayraksimge|TUR}} [[Mert Günok]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93308/mert-gunoka-emekleri-icin-tesekkur-ederiz.html | başlık = Mert Günok’a Emekleri İçin Teşekkür Ederiz | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 6 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 6 Ocak 2026 | arşivurl = https://web.archive.org/web/20260106130148/https://bjk.com.tr/tr/haber/93308/mert-gunoka-emekleri-icin-tesekkur-ederiz.html | arşivtarihi = 6 Ocak 2026 }}</ref> 
+| {{bayraksimge|TUR}} [[Fenerbahçe]]
+|-
+|{{bayraksimge|NOR}} [[Jonas Svensson]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93320/jonas-svenssona-emekleri-icin-tesekkur-ederiz.html | başlık = Jonas Svensson’a Emekleri İçin Teşekkür Ederiz | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 7 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|NOR}} [[Rosenborg BK|Rosenborg]]
+|-
+|{{bayraksimge|BRA}} [[Gabriel Paulista]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93355/gabriel-paulistaya-emekleri-icin-tesekkur-ederiz.html | başlık = Gabriel Paulista’ya Emekleri İçin Teşekkür Ederiz | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 12 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 12 Ocak 2026 | arşivtarihi = 5 Temmuz 2026 | arşivurl = https://web.archive.org/web/20260705130430/https://bjk.com.tr/tr/haber/93355/gabriel-paulistaya-emekleri-icin-tesekkur-ederiz.html}}</ref>
+|{{bayraksimge|BRA}} [[SC Corinthians Paulista|Corinthians]]
+|-
+|{{bayraksimge|CZE}} [[David Jurásek]]
+| Bedelsiz<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93354/david-juraseke-tesekkur-ederiz.html | başlık = David Jurasek’e Teşekkür Ederiz | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 12 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 12 Ocak 2026 | arşivtarihi = 3 Temmuz 2026 | arşivurl = https://web.archive.org/web/20260703143628/https://bjk.com.tr/tr/haber/93354/david-juraseke-tesekkur-ederiz.html}}</ref>
+|{{bayraksimge|CZE}} [[SK Slavia Praha|Slavia Praha]]
+|-
+|{{bayraksimge|COL}} [[Élan Ricardo]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93367/elan-ricardo-club-deportes-tolima-sa-kulubune-gecici-transfer-oldu.html | başlık = Elan Ricardo, Club Deportes Tolima SA Kulübü’ne Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 15 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|COL}} [[Deportes Tolima]]
+|-
+|{{bayraksimge|TUR}} [[Demir Ege Tıknaz]]
+| €7.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93426/demir-ege-tiknaz-sc-bragaya-transfer-oldu.html | başlık = Demir Ege Tıknaz, SC Braga’ya Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 21 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 21 Ocak 2026 | arşivtarihi = 30 Nisan 2026 | arşivurl = https://web.archive.org/web/20260430192631/https://bjk.com.tr/tr/haber/93426/demir-ege-tiknaz-sc-bragaya-transfer-oldu.html}}</ref>
+|{{bayraksimge|POR}} [[SC Braga|Braga]]
+|-
+|{{bayraksimge|POR}} [[Rafa Silva]]
+| €5.000.000<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93441/rafa-silva-sl-benficaya-transfer-oldu.html | başlık = Rafa Silva, SL Benfica’ya Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 22 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet}}</ref>
+|{{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|ENG}} [[Tammy Abraham]]
+| €21.000.000 <ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93477/tammy-abraham-aston-villaya-transfer-oldu.html | başlık = Tammy Abraham, Aston Villa’ya Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 27 Ocak 2026 | dil = Türkçe | ölüurl = hayır | arşivengelli = evet | erişimtarihi = 27 Ocak 2026 | arşivurl = https://web.archive.org/web/20260127201423/https://bjk.com.tr/tr/haber/93477/tammy-abraham-aston-villaya-transfer-oldu.html | arşivtarihi = 27 Ocak 2026 }}</ref>
+|{{bayraksimge|ENG}} [[Aston Villa FC|Aston Villa]]
+|-
+|{{bayraksimge|TUR}} [[Emrecan Terzi]]
+| Kiralık<ref name="BJKTR"/><ref>{{Web kaynağı | url = https://bjk.com.tr/tr/haber/93530/serkan-emrecan-terzi-sakaryaspora-gecici-transfer-oldu.html | başlık = Serkan Emrecan Terzi, Sakaryaspor’a Geçici Transfer Oldu | yayıncı = [[Beşiktaş (futbol takımı)|bjk.com.tr]] | tarih = 3 Şubat 2026 | dil = Türkçe | ölüurl = hayır}}</ref>
+| {{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|TUR}} [[Yakup Arda Kılıç]]
+| Kiralık<ref name="BJKTR"/>
+|{{bayraksimge|TUR}} [[Karşıyaka SK|Karşıyaka]]
+|-
+|}Toplam gelir: €71.804.220 {{Artış}}</td></tr></table> <section end=BJK/>
+
+== [[Çaykur Rizespor]] ==
+<section begin=ÇYR/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=ÇYR/>
+
+== [[Eyüpspor]] ==
+<section begin=EYÜ/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=EYÜ/>
+
+== [[Fatih Karagümrük SK|Fatih Karagümrük]] ==
+<section begin=FKG/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=FKG/>
+
+== [[Fenerbahçe (futbol takımı)|Fenerbahçe]] ==
+<section begin=FNB/>
+<table style="font-size:95% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Furkan Akyüz]]
+| Kiralıktı, geri döndü<ref name="FBTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/fenerbahce/transfers/verein/36/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Fenerbahçe - Transferler 25/26|erişimtarihi=12 Haziran 2025|arşivurl=https://web.archive.org/web/20250703023518/https://www.transfermarkt.com.tr/fenerbahce/transfers/verein/36/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|arşivtarihi=3 Temmuz 2025|ölüurl=hayır}}</ref>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|TUR}} [[Arda Akgün]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|KOR}} [[Jin-ho Jo]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|SRB}} [[FK Radnički Niš|Radnički Niš]]
+|-
+|{{bayraksimge|TUR}} [[Yiğit Fidan]]
+| Kiralıktı, geri döndü <ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[İstanbulspor]]
+|-
+|{{bayraksimge|TUR}} [[Emir Ortakaya]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|BEL}} [[Beerschot AC|Beerschot]]
+|-
+|{{bayraksimge|TUR}} [[Emre Demir]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|TUR}} [[Yiğit Efe Demir]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|EGY}} [[Ömer Feyid]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|BEL}} [[Beerschot AC|Beerschot]]
+|-
+|{{bayraksimge|TUR}} [[Emre Mor]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Bartuğ Elmaz]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|SLO}} [[NK Maribor]]
+|-
+|{{bayraksimge|SLO}} [[Miha Zajc]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|FRA}} [[Toulouse FC|Toulouse]]
+|-
+|{{bayraksimge|SRB}} [[Ognjen Mimović]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|RUS}} [[FK Zenit|Zenit Sankt-Peterburg]]
+|-
+|{{bayraksimge|BRA}} [[Lincoln Henrique]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|ENG}} [[Hull City AFC|Hull City]]
+|-
+|{{bayraksimge|TUR}} [[Cengiz Ünder]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|USA}} [[Los Angeles FC]]
+|-
+|{{bayraksimge|MAR}} [[Sofyan Amrabat]]
+| €12.000.000<ref>{{Web kaynağı|url=https://www.yenisafak.com/foto-galeri/spor/fenerbahcede-zorunlu-transfer-gerceklesiyor-12-milyon-euro-4714787/1|başlık=Fenerbahçe'de zorunlu transfer gerçekleşiyor: 12 milyon Euro!|tarih=4 Haziran 2025|erişimtarihi=12 Haziran 2025|arşivurl=https://web.archive.org/web/20250612151953/https://www.yenisafak.com/foto-galeri/spor/fenerbahcede-zorunlu-transfer-gerceklesiyor-12-milyon-euro-4714787/1|arşivtarihi=12 Haziran 2025|ölüurl=hayır}}</ref>
+| {{bayraksimge|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|{{bayraksimge|COL}} [[Jhon Durán]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|SAU}} [[En-Nasr (Suudi Arabistan)|En-Nasr]]
+|-
+|{{bayraksimge|SEN}} Abdou Aziz Fall
+| ''Bilinmiyor''<ref>[https://www.fenerbahce.org/haberler/futbol/2025/7/abdou-aziz-fall-fenerbahce-de Abdou Aziz Fall Fenerbahçe’de] {{Webarşiv|url=https://web.archive.org/web/20250715164916/https://www.fenerbahce.org/haberler/futbol/2025/7/abdou-aziz-fall-fenerbahce-de |tarih=15 Temmuz 2025 }}, 11 Temmuz 2025</ref>
+| {{bayraksimge|SEN}} [[Essamaye FC]]
+|-
+|{{bayraksimge|ENG}} [[Archie Brown]]
+| €8.000.000<ref>[https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-hos-geldin-archie-brown Ailemize hoş geldin Archie Brown], 11 Temmuz 2025</ref><ref name="Fenerbahçe SK">[https://www.transfermarkt.com.tr/fenerbahce-istanbul/transfers/verein/36/saison_id/2025 Fenerbahçe SK] {{Webarşiv|url=https://web.archive.org/web/20250703023534/https://www.transfermarkt.com.tr/fenerbahce-istanbul/transfers/verein/36/saison_id/2025 |tarih=3 Temmuz 2025 }}, transfermarkt</ref>
+| {{bayraksimge|BEL}} [[KAA Gent|Gent]]
+|-
+|{{bayraksimge|TUR}} [[Tarık Çetin]]
+| Bedelsiz<ref>[https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-yeniden-hos-geldin-tarik-cetin Ailemize yeniden hoş geldin Tarık Çetin], 13 Temmuz 2025</ref>
+| {{bayraksimge|TUR}} [[Çaykur Rizespor]]
+|-
+|{{bayraksimge|POR}} [[Nélson Semedo]]
+| Bedelsiz<ref name="Fenerbahçe SK"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/7/nelson-semedo-istanbul-da Nelson Semedo İstanbul’da], Fenerbahçe SK</ref>
+| {{bayraksimge|ENG}} [[Wolverhampton Wanderers FC|Wolverhampton]]
+|-
+|{{bayraksimge|SVK}} [[Milan Škriniar]]
+| €6.000.000<ref name="Fenerbahçe SK"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/7/milan-skriniar-istanbul-da Milan Skriniar İstanbul’da] {{Webarşiv|url=https://web.archive.org/web/20250730180233/https://www.fenerbahce.org/haberler/futbol/2025/7/milan-skriniar-istanbul-da |tarih=30 Temmuz 2025 }}, Fenerbahçe SK</ref>
+| {{bayraksimge|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|{{bayraksimge|MLI}} [[Dorgeles Nene]]
+| €18.000.000<ref name="Fenerbahçe SK"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-dorgeles-nene Ailemize hoş geldin Dorgeles Nene] {{Webarşiv|url=https://web.archive.org/web/20250819185157/https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-dorgeles-nene |tarih=19 Ağustos 2025 }}, Fenerbahçe SK</ref>
+| {{bayraksimge|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|-
+|{{bayraksimge|MEX}} [[Edson Álvarez]]
+| €2.000.000<br>{{kayma|Kiralık bedeli}}<ref name="Fenerbahçe SK"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-edson-alvarez Ailemize hoş geldin Edson Alvarez] {{Webarşiv|url=https://web.archive.org/web/20250823143423/https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-edson-alvarez |tarih=23 Ağustos 2025 }}, Fenerbahçe SK</ref>
+| {{bayraksimge|ENG}} [[West Ham United FC|West Ham United]]
+|-
+|{{bayraksimge|TUR}} [[Kerem Aktürkoğlu]]
+| €22.500.000<ref name="Fenerbahçe SK"/><ref>[https://www.slbenfica.pt/pt-pt/agora/noticias/2025/08/29/futebol-benfica-e-fenerbahce-principio-de-acordo-por-akturkoglu-transferencia Benfica e Fenerbahçe: princípio de acordo por Aktürkoğlu], SL Benfica</ref>
+| {{bayraksimge|POR}} [[SL Benfica|Benfica]]
+|-
+|{{bayraksimge|ESP}} [[Marco Asensio]]
+| €7.500.000<ref name="FBTR"/>
+| {{bayraksimge|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|{{bayraksimge|BRA}} [[Ederson (1993 doğumlu futbolcu)|Ederson]]
+| €11.000.000<ref name="FBTR"/>
+| {{bayraksimge|ENG}} [[Manchester City FC|Manchester City]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|{{bayraksimge|NED}} [[Anthony Musaba]]
+| €5.000.000<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2026/1/ailemize-hos-geldin-anthony-musaba Ailemize hoş geldin Anthony Musaba] {{Webarşiv|url=https://web.archive.org/web/20260104080411/https://www.fenerbahce.org/haberler/futbol/2026/1/ailemize-hos-geldin-anthony-musaba |tarih=4 Ocak 2026 }}, 3 Ocak 2026</ref>
+| {{bayraksimge|TUR}} [[Samsunspor (futbol takımı)|Samsunspor]]
+|-
+|{{bayraksimge|FRA}} [[Mattéo Guendouzi]]
+| €28.000.000<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2026/1/transfer-bilgilendirme Transfer Bilgilendirme], 8 Ocak 2026</ref>
+| {{bayraksimge|ITA}} [[SS Lazio|Lazio]]
+|-
+|{{bayraksimge|TUR}} [[Mert Günok]]
+| Bedelsiz<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2026/1/ailemize-hos-geldin-mert-gunok Yuvana hoş geldin Mert Günok] {{Webarşiv|url=https://web.archive.org/web/20260422232259/https://www.fenerbahce.org/haberler/futbol/2026/1/ailemize-hos-geldin-mert-gunok |tarih=22 Nisan 2026 }}, 8 Ocak 2026</ref>
+| {{bayraksimge|TUR}} [[Beşiktaş (futbol takımı)|Beşiktaş]]
+|-
+|{{bayraksimge|TUR}} [[Ertuğrul Çetin]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+|{{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Kayserispor]]
+|-
+|{{bayraksimge|CRO}} [[Dominik Livaković]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|ESP}} [[Girona FC|Girona]]
+|-
+|{{bayraksimge|TUR}} [[Emir Ortakaya]]
+| Kiralıktı, geri döndü<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|FRA}} [[Sidiki Cherif]]
+| €4.000.000<br>Kiralık bedeli<ref name="FBTR"/>
+| {{bayraksimge|FRA}} [[Angers SCO|Angers]]
+|-
+|{{bayraksimge|FRA}} [[N'Golo Kanté]]
+| Bedelsiz<ref name="FBTR"/>
+| {{bayraksimge|SAU}} [[El-İttihad (Suudi Arabistan)|El-İttihad]]
+|-
+|}
+Toplam harcama: €124.000.000 {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|SRB}} [[Filip Kostić]]
+| Kiralıktı, geri döndü <ref name="FBTR"/>
+| {{bayraksimge|ITA}} [[Juventus FC|Juventus]]
+|-
+|{{bayraksimge|FRA}} [[Allan Saint-Maximin]]
+| Kiralıktı, geri döndü <ref name="FBTR"/>
+| {{bayraksimge|KSA}} [[El-Ehli (Suudi Arabistan)|El-Ehli]]
+|-
+|{{bayraksimge|SVK}} [[Milan Škriniar]]
+| Kiralıktı, geri döndü <ref name="FBTR"/>
+| {{bayraksimge|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|{{bayraksimge|MAR}} [[Sofyan Amrabat]]
+| Kiralıktı, geri döndü <ref name="FBTR"/>
+| {{bayraksimge|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|{{bayraksimge|TUR}} [[Emir Ortakaya]]
+|Kiralık<ref>{{Web kaynağı | url = https://x.com/eyupsporkulubu/status/1941502347273961695 | başlık = ikas Eyüpspor’a hoş geldin, Emir Ortakaya! | erişimtarihi = 10 Temmuz 2025 | tarih = 5 Temmuz 2025 | yayıncı = ikas Eyüpspor Resmi X | arşivengelli = evet | arşivtarihi = 11 Aralık 2025 | arşivurl = https://web.archive.org/web/20251211081815/https://x.com/eyupsporkulubu/status/1941502347273961695 | ölüurl = hayır}}</ref>
+|{{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Yiğit Fidan]]
+| Kiralık
+| {{bayraksimge|TUR}} [[Pendikspor]]
+|-
+|{{bayraksimge|TUR}} [[Ertuğrul Çetin]]
+|Kiralık<ref>{{Web kaynağı | url = https://www.fenerbahce.org/haberler/futbol/2025/7/bilgilendirme | başlık = Bilgilendirme | erişimtarihi = 8 Temmuz 2025 | tarih = 8 Temmuz 2025 | yayıncı = Fenerbahçe SK | arşivengelli = evet}}</ref>
+|{{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Kiralık<ref>[https://www.kayserispor.org/transferler/kayserispor-2025-2026-transfer-dosyasi Kayserispor 2025-2026 Transfer Dosyası] {{Webarşiv|url=https://web.archive.org/web/20250710131431/https://kayserispor.org/transferler/kayserispor-2025-2026-transfer-dosyasi |tarih=10 Temmuz 2025 }}, Kayserispor.org</ref>
+| {{bayraksimge|TUR}} [[Kayserispor]]
+|-
+|{{bayraksimge|TUR}} [[Emre Demir]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|TUR}} [[Arda Akgün]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Anadolu Üniversitesi SK|Anadolu Üniversitesi]]
+|-
+|{{bayraksimge|KOR}} [[Jin-ho Jo]]
+|Bedelsiz<ref>{{Web kaynağı | url = https://www.konyaspor.org.tr/Haber.asp?id=10926&fbclid=IwY2xjawLkfylleHRuA2FlbQIxMQABHuGNAZuBEtA_39JN5WKmq6aBuPEZ5_jA8Cvkl1731EbN9SOA-dxbcD_efVl4_aem_Dg2OU4dItC7h0pT2Dnf5ZA | başlık = Hoş geldin Jin-Ho Jo | erişimtarihi = 16 Temmuz 2025 | dil = tr-TR | çalışma = Konyaspor | arşivengelli = evet | arşivurl = https://web.archive.org/web/20250725020950/https://www.konyaspor.org.tr/Haber.asp?id=10926&fbclid=IwY2xjawLkfylleHRuA2FlbQIxMQABHuGNAZuBEtA_39JN5WKmq6aBuPEZ5_jA8Cvkl1731EbN9SOA-dxbcD_efVl4_aem_Dg2OU4dItC7h0pT2Dnf5ZA | arşivtarihi = 25 Temmuz 2025 | ölüurl = evet }}</ref>
+|{{bayraksimge|TUR}} [[Konyaspor]]
+|-
+|{{bayraksimge|EGY}} [[Ömer Feyid]]
+|Kiralık<ref>[https://x.com/OficialFCArouca/status/1956060756551549261 Bem-vindo aos Lobos, Omar!] {{Webarşiv|url=https://web.archive.org/web/20250814195040/https://x.com/OficialFCArouca/status/1956060756551549261 |tarih=14 Ağustos 2025 }}, FC Arouca</ref>
+|{{bayraksimge|POR}} [[FC Arouca|Arouca]]
+|-
+|{{bayraksimge|SLO}} [[Miha Zajc]]
+| Bedelsiz<ref>[https://gnkdinamo.hr/hr/vijesti/clanak/slovenski-vezist-miha-zajc-potpisao-ugovor-s-dinamom Slovenski vezist Miha Zajc potpisao ugovor s Dinamom] {{Webarşiv|url=https://web.archive.org/web/20250804213121/https://gnkdinamo.hr/hr/vijesti/clanak/slovenski-vezist-miha-zajc-potpisao-ugovor-s-dinamom |tarih=4 Ağustos 2025 }}, 4.8.2025</ref><ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/bilgilendirme Bilgilendirme], 4 Ağustos 2025</ref>
+|{{bayraksimge|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]] 
+|-
+|{{bayraksimge|BRA}} [[Lincoln Henrique]]
+| Bedelsiz<ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/kamuoyuna-duyuru Kamuoyuna Duyuru], 8 Ağustos 2025</ref>
+|{{bayraksimge|POR}} [[FC Alverca|Alverca]]
+|-
+|{{bayraksimge|TUR}} [[Furkan Akyüz]]
+| ''Bilinmiyor''<ref name="FBTR"/> 
+| {{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+|{{bayraksimge|BIH}} [[Edin Džeko]]
+| Bedelsiz<ref name="FBTR"/>
+| {{bayraksimge|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|{{Bayraksimge|Nijerya}} [[Bright Osayi-Samuel]]
+| Bedelsiz<ref>{{Web kaynağı|url=https://www.fenerbahce.org/Haberler/Futbol/2025/7/Yolun-Acik-Olsun-Osayi|başlık=Yolun Açık Olsun Osayi|erişimtarihi=7 Temmuz 2025|tarih=6 Temmuz 2025|yayıncı=Fenerbahçe SK|arşivurl=https://web.archive.org/web/20250706195841/https://www.fenerbahce.org/haberler/futbol/2025/7/yolun-acik-olsun-osayi|arşivtarihi=6 Temmuz 2025|ölüurl=hayır}}</ref><ref>{{Web kaynağı|url=https://www.bcfc.com/pages/en/media-article/in-profile-bright-osayi-samuel|erişimtarihi=8 Temmuz 2025|çalışma=bcfc.com|başlık=Arşivlenmiş kopya|arşivurl=https://web.archive.org/web/20250704120041/https://www.bcfc.com/pages/en/media-article/in-profile-bright-osayi-samuel|arşivtarihi=4 Temmuz 2025|ölüurl=hayır}}</ref>
+|{{bayraksimge|ENG}} [[Birmingham City FC|Birmingham City]]
+|-
+|{{bayraksimge|TUR}} [[Serdar Aziz]]
+| Sözleşme bitimi<ref name="FBTR"/>
+| 
+|-
+|{{bayraksimge|SRB}} [[Dušan Tadić]]
+| Bedelsiz<ref name="FBTR"/><ref>[https://x.com/AlWahdaFCC/status/1953813563388379535 AlWahda FC] {{Webarşiv|url=https://web.archive.org/web/20250808143111/https://x.com/AlWahdaFCC/status/1953813563388379535 |tarih=8 Ağustos 2025 }}, 8 Ağustos 2025</ref>
+| {{bayraksimge|UAE}} [[Al Wahda FC|Al Wahda]]
+|-
+|{{bayraksimge|CRO}} [[Dominik Livaković]]
+| Kiralık<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-tr Transfer Bilgilendirme], 2 Eylül 2025</ref>
+| {{bayraksimge|ESP}} [[Girona FC|Girona]]
+|-
+|{{bayraksimge|MAR}} [[Sofyan Amrabat]]
+| Kiralık<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme Transfer Bilgilendirme], 2 Eylül 2025</ref>
+| {{bayraksimge|ESP}} [[Real Betis]]
+|-
+|{{bayraksimge|BRA}} [[Diego Carlos]]
+| €2.800.000<br>{{kayma|Kiralık bedeli}}<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/transfer-bilgilendirme-2 Transfer Bilgilendirme], 1 Eylül 2025</ref>
+| {{bayraksimge|ITA}} [[Como 1907|Como]]
+|-
+|{{bayraksimge|TUR}} [[Yusuf Akçiçek]]
+| €22.000.000<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/8/yolun-acik-olsun-yusuf-akcicek Yolun Açık Olsun Yusuf Akçiçek], 1 Eylül 2025</ref>
+| {{bayraksimge|KSA}} [[El-Hilâl (Suudi Arabistan)|El-Hilâl]]
+|-
+|{{bayraksimge|TUR}} [[Cengiz Ünder]]
+| Kiralık<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-2 Transfer Bilgilendirme], 8 Eylül 2025</ref>
+| {{bayraksimge|TUR}} [[Beşiktaş (futbol takımı)|Beşiktaş]]
+|-
+|{{bayraksimge|SRB}} [[Ognjen Mimović]]
+| Kiralık<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-3 Transfer Bilgilendirme], 8 Eylül 2025</ref>
+| {{bayraksimge|CYP}} [[Pafos FC|Pafos]]
+|-
+|{{bayraksimge|GHA}} [[Alexander Djiku]]
+| €2.500.000<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-4 Transfer Bilgilendirme], 9 Eylül 2025</ref>
+| {{bayraksimge|RUS}} [[FK Spartak Moskva|Spartak Moskova]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|{{bayraksimge|TUR}} [[İrfan Can Kahveci]]
+| Kiralık<ref name="FBTR"/><ref>[https://www.fenerbahce.org/haberler/futbol/2026/1/bilgilendirme Bilgilendirme], 8 Ocak 2026</ref>
+| {{bayraksimge|TUR}} [[Kasımpaşa SK|Kasımpaşa]]
+|-
+|{{bayraksimge|TUR}} [[İrfan Can Eğribayat]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Samsunspor (futbol takımı)|Samsunspor]]
+|-
+|{{bayraksimge|TUR}} [[Bartuğ Elmaz]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|TUR}} [[Cenk Tosun]]
+| Bedelsiz<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Kasımpaşa SK|Kasımpaşa]]
+|-
+|{{bayraksimge|TUR}} [[Ertuğrul Çetin]]
+| Bedelsiz<ref name="FBTR"/>
+|{{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Bedelsiz<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Kayserispor]]
+|-
+|{{bayraksimge|TUR}} [[Emir Ortakaya]]
+| ''Bilinmiyor''<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Çaykur Rizespor]]
+|-
+|{{bayraksimge|CRO}} [[Dominik Livaković]]
+| €300.000<br>{{kayma|Kiralık bedeli}}<ref name="FBTR"/>
+| {{bayraksimge|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|-
+|{{bayraksimge|BRA}} [[Rodrigo Becão]]
+| Kiralık<ref name="FBTR"/>
+| {{bayraksimge|TUR}} [[Kasımpaşa SK|Kasımpaşa]]
+|-
+|{{bayraksimge|POL}} [[Sebastian Szymański]]
+| €9.500.000<ref name="FBTR"/>
+| {{bayraksimge|FRA}} [[Stade Rennais FC|Rennes]]
+|-
+|{{bayraksimge|MAR}} [[Yûsef en-Nesîrî]]
+| €15.000.000<ref name="FBTR"/>
+| {{bayraksimge|SAU}} [[El-İttihad (Suudi Arabistan)|El-İttihad]]
+|-
+|}Toplam gelir: €52.100.000{{Artış}}</td></tr></table> <section end=FNB/>
+
+== [[Galatasaray (futbol takımı)|Galatasaray]] ==
+<section begin=GAL/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Baran Demiroğlu]]
+| Kiralıktı, geri döndü<ref name="GALTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/galatasaray/transfers/verein/141/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Galatasaray - Transferler 25/26|erişimtarihi=28 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivurl=https://web.archive.org/web/20250818203918/https://www.transfermarkt.com.tr/galatasaray/transfers/verein/141/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|arşivtarihi=18 Ağustos 2025|ölüurl=hayır}}</ref>
+| {{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|TUR}} [[Ali Efe Çördek]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Ankara Demirspor]]
+|-
+|{{bayraksimge|TUR}} [[Ali Turap Bülbül]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Ümraniyespor]]
+|-
+|{{bayraksimge|TUR}} [[Sıraçhan Nas]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Boluspor]]
+|-
+|{{bayraksimge|TUR}} [[Baran Aksaka]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[68 Aksaray Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Batuhan Şen]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Kocaelispor]]
+|-
+|{{bayraksimge|TUR}} [[Eren Aydın (1982 doğumlu futbolcu)|Eren Aydın]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+|{{bayraksimge|TUR}} [[Halil Dervişoğlu]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Gaziantep FK|Gaziantep]]
+|-
+|{{bayraksimge|TUR}} [[Taylan Antalyalı]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Bodrum FK|Bodrum]]
+|-
+|{{bayraksimge|TUR
+}} [[Kazımcan Karataş]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+|{{bayraksimge|RUS}} {{diller arası bağlantı|Orenburg|en|FC Orenburg}}
+|-
+|{{bayraksimge|DEN}} [[Mathias Ross]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+|{{bayraksimge|CZE}} [[AC Sparta Praha|Sparta Praha]]
+|-
+|{{bayraksimge|DEU
+}} [[Derrick Köhn]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+|{{bayraksimge|DEU}} [[SV Werder Bremen|Werder Bremen]]
+|-
+|{{bayraksimge|DEN}} [[Victor Nelsson]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[AS Roma|Roma]]
+|-
+|{{bayraksimge|ITA}} [[Nicolò Zaniolo]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|{{bayraksimge|DEU}} [[Leroy Sané]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|DEU}} [[FC Bayern München|Bayern München]]
+|-
+|{{bayraksimge|POL}} [[Przemysław Frankowski]]
+| €7.000.000<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[RC Lens|Lens]]
+|-
+|{{bayraksimge|SEN}} [[Ismail Jakobs]]
+| €8.000.000<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[AS Monaco FC|Monaco]]
+|-
+|{{bayraksimge|NGR}} [[Victor Osimhen]]
+| €75.000.000<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[SSC Napoli|Napoli]]
+|-
+|{{bayraksimge|CIV}} [[Wilfried Singo]]
+| €30.770.000<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[AS Monaco FC|Monaco]]
+|-
+|{{bayraksimge|TUR}} [[Uğurcan Çakır]]
+| €27.500.000<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|DEU}} [[İlkay Gündoğan]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|ENG}} [[Manchester City FC|Manchester City]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|NLD}} [[Noa Lang]]
+| €2.000.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[SSC Napoli|Napoli]]
+|-
+|{{bayraksimge|TUR}} [[Eyüp Aydın]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Samsunspor (futbol takımı)|Samsunspor]]
+|-
+|{{bayraksimge|COL}} [[Yáser Asprilla]] 
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|ESP}} [[Girona FC|Girona]]
+|-
+|{{bayraksimge|GNB}} [[Renato Nhaga]] 
+| €6.500.000<ref name="GALTR"/>
+| {{bayraksimge|POR}} [[Casa Pia AC|Casa Pia]]
+|-
+|{{bayraksimge|FRA}} [[Sacha Boey]]
+| €500.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|DEU}} [[FC Bayern München|Bayern München]]
+|-
+|{{bayraksimge|ARG}} [[Can Armando Güner]]
+| €300.500<ref name="GALTR"/>
+| {{bayraksimge|DEU}} [[Borussia Mönchengladbach|Mönchengladbach]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+|
+|
+|- -->
+|}
+Toplam harcama: €157.620.000 {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+| {{bayraksimge|BEL}} [[Dries Mertens]]
+| colspan="2" | Futbolu bıraktı<ref name="GALTR"/><ref>{{Web kaynağı|url=https://trtspor.com.tr/haber/futbol/dries-mertens-futbolu-birakti-26576846|başlık=Dries Mertens futbolu bıraktı|erişimtarihi=28 Haziran 2025|dil=Türkçe|çalışma=[[TRT Spor]]|soyadı=|arşivurl=https://web.archive.org/web/20250628055958/https://www.trtspor.com.tr/haber/futbol/dries-mertens-futbolu-birakti-26576846|arşivtarihi=28 Haziran 2025|ölüurl=hayır}}</ref>
+|-
+|{{bayraksimge|NGR}} [[Victor Osimhen]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[SSC Napoli|Napoli]]
+|-
+|{{bayraksimge|POL}} [[Przemysław Frankowski]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[RC Lens|Lens]]
+|-
+|{{bayraksimge|SEN}} [[Ismail Jakobs]]
+| Kiralıktı, geri döndü<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[AS Monaco FC|Monaco]]
+|-
+|{{bayraksimge|ESP}} [[Álvaro Morata]]
+| Kiralıktı, geri döndü €4.200.000<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[AC Milan|Milan]]
+|-
+|{{bayraksimge|URU}} [[Fernando Muslera]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|ARG}} [[Estudiantes de La Plata]]
+|-
+|{{bayraksimge|DEU}} [[Kerem Demirbay]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Atakan Ordu]]
+| Bedelsiz<ref name="GALTR"/>
+|{{bayraksimge|TUR}} [[Galata SK|Galata]] 
+|-
+|{{bayraksimge|TUR}} [[Baran Demiroğlu]]
+| Açıklanmadı<ref name="GALTR"/>
+|{{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]] 
+|-
+|{{bayraksimge|TUR}} [[Baran Aksaka]]
+| Açıklanmadı<ref name="GALTR"/>
+|{{bayraksimge|TUR}} [[İskenderunspor]] 
+|-
+|{{bayraksimge|TUR}} [[Ali Yeşilyurt]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Yalova FK 77 SK|Yalova 77]]
+|-
+|{{bayraksimge|TUR}} [[Ali Efe Çördek]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Arnavutköy Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Halil Dervişoğlu]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Çaykur Rizespor]]
+|-
+|{{bayraksimge|TUR}} [[Sıraçhan Nas]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Kahramanmaraş İstiklalspor]]
+|-
+|{{bayraksimge|TUR}} [[Jankat Yılmaz]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|DEN}} [[Mathias Ross]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|ENG}} [[Plymouth Argyle FC|Plymouth Argyle]]
+|-
+|{{bayraksimge|TUR}} [[Taylan Antalyalı]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Çaykur Rizespor]]
+|-
+|{{bayraksimge|DEU}} [[Derrick Köhn]]
+| €4.000.000<ref name="GALTR"/>
+|{{bayraksimge|DEU}} [[1. FC Union Berlin|Union Berlin]]
+|-
+|{{bayraksimge|POL}} [[Przemysław Frankowski]]
+| €2.750.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|FRA}} [[Stade Rennais FC|Stade Rennais]]
+|-
+|{{bayraksimge|DEN}} [[Victor Nelsson]]
+| €650.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[Hellas Verona FC|Hellas Verona]]
+|-
+|{{bayraksimge|DEN}} [[Elias Jelert]]
+| €300.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|ENG}} [[Southampton FC|Southampton]]
+|-
+|{{bayraksimge|ITA}} [[Nicolò Zaniolo]]
+| €2.500.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|ITA}} [[Udinese Calcio|Udinese]]
+|-
+|{{bayraksimge|COL}} [[Carlos Cuesta]]
+| €750.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|BRA}} [[CR Vasco da Gama|Vasco da Gama]]
+|-
+|{{bayraksimge|TUR}} [[Eyüp Aydın]]
+| €100.000 Kiralık bedeli<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Samsunspor (futbol takımı)|Samsunspor]]
+|-
+|{{bayraksimge|TUR}} [[Efe Akman]]
+| €500.000<ref name="GALTR"/>
+|{{bayraksimge|ESP}} [[FC Andorra|Andorra]]
+|-
+|{{bayraksimge|TUR}} [[Eren Aydın (2003 doğumlu futbolcu)|Eren Aydın]]
+| €200.000<ref name="GALTR"/>
+|{{bayraksimge|UKR}} [[NK Veres Rivne|Veres Rivne]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Berkan Kutlu]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Konyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Eyüp Aydın]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[Kasımpaşa SK|Kasımpaşa]]
+|-
+|{{bayraksimge|TUR}} [[Yusuf Demir]]
+| Bedelsiz<ref name="GALTR"/>
+| {{bayraksimge|AUT}} [[SK Rapid|Rapid Wien]]
+|-
+|{{bayraksimge|TUR}} [[Kazımcan Karataş]]
+| Kiralık<ref name="GALTR"/>
+| {{bayraksimge|TUR}} [[İstanbul Başakşehir FK|İstanbul Başakşehir]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: €15.950.000 {{Artış}}</td></tr></table> <section end=GAL/>
+
+== [[Gaziantep FK|Gaziantep]] ==
+<section begin=GFK/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=GFK/>
+
+== [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]] ==
+<section begin=GEN/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+| {{bayraksimge|TUR}} [[Atalay Gökçe]]
+| Kiralıktı geri, döndü<ref name="GENTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/genclerbirligi-sk/transfers/verein/820/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Gençlerbirliği - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivtarihi=23 Aralık 2025|arşivurl=https://web.archive.org/web/20251223165319/https://www.transfermarkt.com.tr/genclerbirligi-sk/transfers/verein/820/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|ölüurl=evet}}</ref>
+| {{bayraksimge|TUR}} [[Karaman FK|Karaman]]
+|-
+| {{bayraksimge|TUR}} [[Kağan Özkan]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[İskenderunspor]]
+|-
+| {{bayraksimge|TUR}} [[Arda Temur]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Menemen FK|Menemen]]
+|-
+| {{bayraksimge|TUR}} [[Berat Can Sebat]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Yeni Mersin İdmanyurdu]]
+|-
+| {{bayraksimge|TUR}} [[Eralp Aydın]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Erzincanspor (1984)|24 Erzincanspor]]
+|-
+| {{bayraksimge|TUR}} [[Emirkan Demir]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Polatlı 1926 SK|Polatlı 1926]]
+|-
+| {{bayraksimge|TUR}} [[Baran Başyiğit]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Polatlı 1926 SK|Polatlı 1926]]
+|-
+| {{bayraksimge|TUR}} [[Arda Çağan Çelik]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Polatlı 1926 SK|Polatlı 1926]]
+|-
+| {{bayraksimge|TUR}} [[Elias Durmaz]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Adanaspor]]
+|-
+| {{bayraksimge|TUR}} [[Ahmet Arda Tuzcu]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Türk Metal 1963 SK|Türk Metal 1963]]
+|-
+| {{bayraksimge|TUR}} [[Ataberk Gök]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Türk Metal 1963 SK|Türk Metal 1963]]
+|-
+| {{bayraksimge|TUR}} [[Abdullah Yıldızer]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[23 Elazığ FK|23 Elazığ]]
+|-
+| {{bayraksimge|TUR}} [[Arda Akgül]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Zonguldak Kömürspor]]
+|-
+| {{bayraksimge|TUR}} [[Gökhan Akkan]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Bodrum FK|Bodrum]]
+|-
+| {{bayraksimge|MLI}} [[Moussa Kyabou]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|MDA}} [[FC Sheriff Tiraspol|Sheriff]]
+|-
+| {{bayraksimge|NGR}} [[Tom Dele-Bashiru]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|ENG}} [[Watford FC|Watford]]
+|-
+| {{bayraksimge|GRE}} [[Dimitrios Goutas]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|ENG}} [[Cardiff City FC|Cardiff City]]
+|-
+| {{bayraksimge|NGR}} [[Henry Onyekuru]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|SAU}} [[Al-Fayha FC|Al Fayha]]
+|-
+| {{bayraksimge|TUR}} [[Oğulcan Ülgün]]
+| €158.000<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Konyaspor]]
+|-
+| {{bayraksimge|TUR}} [[Göktan Gürpüz]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+| {{bayraksimge|POR}} [[Ricardo Velho]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|POR}} [[SC Farense|Farense]]
+|-
+| {{bayraksimge|BRA}} [[Thalisson]]
+| Açıklanmadı<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Antalyaspor (futbol takımı)|Antalyaspor]]
+|-
+| {{bayraksimge|TUR}} [[Abdurrahim Dursun]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Antalyaspor (futbol takımı)|Antalyaspor]]
+|-
+| {{bayraksimge|POR}} [[Pedro Pereira (1998 doğumlu futbolcu)|Pedro Pereira]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|ITA}} [[AC Monza|Monza]]
+|-
+| {{bayraksimge|DEU}} [[Dilhan Demir]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|DEU}} [[Wuppertaler SV|Wuppertaler]]
+|-
+| {{bayraksimge|MLI}} [[Adama Traoré (5 Haziran 1995 doğumlu futbolcu)|Adama Traoré]]
+| €600.000<ref name="GENTR"/>
+| {{bayraksimge|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|-
+| {{bayraksimge|MLI}} [[Sékou Koïta]]
+| €400.000 kiralık bedeli<ref name="GENTR"/>
+| {{bayraksimge|RUS}} [[PFK CSKA (Rusya)|CSKA Moskova]]
+|-
+| {{bayraksimge|SEN}} [[Mbaye Niang]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|ITA}} [[UC Sampdoria|Sampdoria]]
+|-
+| {{bayraksimge|ITA}} [[Franco Tongya]]
+| Açıklanmadı<ref name="GENTR"/>
+| {{bayraksimge|ITA}} [[US Salernitana 1919|Salernitana]]
+|-
+| {{bayraksimge|HUN}} [[Kevin Csoboth]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|SUI}} [[FC St. Gallen|St. Gallen]]
+|-
+| {{bayraksimge|BIH}} [[Dal Varesanovic]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Çaykur Rizespor]]
+|}
+Toplam harcama: €1.158.000 {{Azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+| {{bayraksimge|TUR}} [[Baran Başyiğit]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Isparta 32 Spor]]
+|-
+| {{bayraksimge|TUR}} [[Atalay Gökçe]]
+| Açıklanmadı<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Batman Petrolspor]]
+|-
+| {{bayraksimge|TUR}} [[Berat Can Sebat]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Sebatspor|Sebat Gençlikspor]]
+|-
+| {{bayraksimge|TUR}} [[Arda Temur]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Batman Petrolspor]]
+|-
+| {{bayraksimge|TUR}} [[Taha Atay]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Ankara Demirspor]]
+|-
+| {{bayraksimge|TUR}} [[Eralp Aydın]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Ankara Demirspor]]
+|-
+| {{bayraksimge|TUR}} [[Emirkan Demir]]
+| Açıklanmadı<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Suvermez Kapadokyaspor|Kapadokyaspor]]
+|-
+| {{bayraksimge|TUR}} [[Arda Çağan Çelik]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Polatlı 1926 SK|Polatlı 1926]]
+|-
+| {{bayraksimge|TUR}} [[Ataberk Gök]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Bulancakspor]]
+|-
+| {{bayraksimge|TUR}} [[Arda Akgül]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Bulancakspor]]
+|-
+| {{bayraksimge|BRA}} [[Leo Gaucho]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|BRA}} [[Operário Ferroviário EC|Operário]]
+|-
+| {{bayraksimge|TUR}} [[Orkun Özdemir]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Boluspor]]
+|-
+| {{bayraksimge|TUR}} [[Ahmet Arda Tuzcu]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Sebatspor|Sebat Gençlikspor]]
+|-
+| {{bayraksimge|TUR}} [[Gökhan Altıparmak]]
+| Kiralık<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Serikspor]]
+|-
+| {{bayraksimge|TUR}} [[Mikail Okyar]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+| {{bayraksimge|TUR}} [[Yasin Güreler]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Manisa FK|Manisa]]
+|-
+| {{bayraksimge|TUR}} [[Buğra Çağıran]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Boluspor]]
+|-
+| {{bayraksimge|TUR}} [[Alperen Babacan]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Bursaspor]]
+|-
+| {{bayraksimge|BRA}} [[Amilton (1989 doğumlu futbolcu)|Amilton]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+| {{bayraksimge|POR}} [[Joca (1996 doğumlu futbolcu)|Joca]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|GRE}} [[Volos FC|Volos]]
+|-
+| {{bayraksimge|TUR}} [[Oğuzhan Berber]]
+| Bedelsiz<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+| {{bayraksimge|TUR}} [[Musa Şahindere]]
+| Açıklanmadı<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Aliağa FK|Aliağa]]
+|-
+| {{bayraksimge|MLI}} [[Adama Traoré (5 Haziran 1995 doğumlu futbolcu)|Adama Traoré]]
+| €1.500.000 kiralık bedeli<ref name="GENTR"/>
+| {{bayraksimge|SAU}} [[Al-Ula]]
+|-
+| {{bayraksimge|TUR}} [[Adem Eren Kabak]]
+| Kiralıktı geri, döndü<ref name="GENTR"/>
+| {{bayraksimge|TUR}} [[Konyaspor]]
+|-
+| {{bayraksimge|ROU}} [[Daniel Popa]]
+| Sözleşme bitimi<ref name="GENTR"/>
+|
+|-
+| {{bayraksimge|POL}} [[Michał Nalepa (1995 doğumlu futbolcu)|Michał Nalepa]]
+| Sözleşme bitimi<ref name="GENTR"/>
+|
+|-
+|}Toplam gelir: €1.500.000 {{Artış}}</td></tr></table> <section end=GEN/>
+
+== [[Göztepe (futbol takımı)|Göztepe]] ==
+<section begin=GÖZ/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=GÖZ/>
+
+== [[İstanbul Başakşehir FK|İstanbul Başakşehir]] ==
+<section begin=İBF/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=İBF/>
+
+== [[Kasımpaşa SK|Kasımpaşa]] ==
+<section begin=KAS/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|
+| 
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=KAS/>
+
+== [[Kayserispor]] ==
+<section begin=KAY/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Ahmet Kağan Malatyalı]]
+| Kiralıktı, geri döndü<ref name="KAYTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/kayserispor/transfers/verein/3205/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Kayserispor - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr}}{{Ölü bağlantı|date=Mayıs 2026 }}</ref> 
+| {{bayraksimge|TUR}} [[68 Aksaray Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Ethem Balcı]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Erciyes 38 FSK|Erciyes 38]]
+|-
+|{{bayraksimge|TUR}} [[Yiğit Emre Çeltik]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Arnavutköy Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Muhammed Eren Arıkan]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Arnavutköy Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Berkan Aslan]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Amasyaspor FK|Amasyaspor]]
+|-
+|{{bayraksimge|SUR}} [[Stefano Denswil]]
+| Bedelsiz<ref name="KAYTR"/> 
+| Kulüpsüz
+|-
+|{{bayraksimge|DEU}} [[Gideon Jung]]
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|DEU}} [[SpVgg Greuther Fürth|Greuther Fürth]]
+|-
+|{{bayraksimge|POR}} [[João Mendes (1994 doğumlu futbolcu)|João Mendes]]
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|POR}} [[Vitória SC|Vitória Guimarães]]
+|-
+|{{bayraksimge|TUR}} [[Dorukhan Toköz]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Abdulsamet Burak]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Adana Demirspor]]
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|-
+|{{bayraksimge|ALB}} [[Indrit Tuci]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|CZE}} [[AC Sparta Praha|Sparta Praha]]
+|-
+|{{bayraksimge|DEU}} [[Aaron Opoku]]
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|DEU}} [[1. FC Kaiserslautern|Kaiserslautern]]
+|-
+|{{bayraksimge|SVK}} [[László Bénes]]
+| Kiralık<ref name="KAYTR"/> 
+| {{bayraksimge|DEU}} [[1. FC Union Berlin|Union Berlin]]
+|-
+|{{bayraksimge|MAR}} [[Youssef Aït Bennasser]]
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Samsunspor (futbol takımı)|Samsunspor]]
+|-
+|{{bayraksimge|TUR}} [[Furkan Soyalp]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Gaziantep FK|Gaziantep]]
+|-
+|{{bayraksimge|RUS}} [[German Onugkha]]
+| [[Euro simgesi|€]]1.000.000<ref name="KAYTR"/>
+| {{bayraksimge|DEN}} [[FC København|København]]
+|-
+|{{bayraksimge|TUR}} [[Deniz Dönmezer]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Adana Demirspor]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|-
+|{{bayraksimge|TUR}} [[Semih Güler]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Gaziantep FK|Gaziantep]]
+|-
+| {{bayraksimge|TUR}} [[Görkem Sağlam]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Hatayspor]]
+|-
+| {{bayraksimge|ENG}} [[Sam Mather]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|ENG}} [[Manchester United FC|Manchester United]]
+|-
+| {{bayraksimge|ENG}} [[Jadel Katongo]]
+| €400.000<ref name="KAYTR"/>
+| {{bayraksimge|ENG}} [[Manchester City FC|Manchester City]]
+|-
+| {{bayraksimge|RUS}} [[Denis Makarov]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|RUS}} [[FK Dinamo Moskva|Dinamo Moskova]]
+|-
+| {{bayraksimge|RUS}} [[Fyodor Çalov]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|GRE}} [[PAOK (futbol takımı)]]
+|-
+| {{bayraksimge|CUW}} [[Joshua Brenet]]
+| ''Açıklanmadı''<ref name="KAYTR"/>
+| {{bayraksimge|SCO}} [[Livingston FC]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}} [[Euro simgesi|€]]1.400.000
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Kartal Kayra Yılmaz]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Beşiktaş (futbol takımı)|Beşiktaş]]
+|-
+|{{bayraksimge|GHA}} [[Joseph Attamah]]
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Çorum FK|Çorum]]
+|-
+|{{bayraksimge|GRE}} [[Dimitrios Koloveçios]]
+| Bedelsiz<ref name="KAYTR"/> 
+|{{bayraksimge|TUR}} [[Sakaryaspor]] 
+|-
+|{{bayraksimge|TUR}} [[Ahmet Kağan Malatyalı]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Erciyes 38 FSK|Erciyes 38]]
+|-
+|{{bayraksimge|TUR}} [[Murat Eren Arıkan]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Erciyes 38 FSK|Erciyes 38]]
+|-
+|{{bayraksimge|TUR}} [[Hasan Ali Kaldırım]]
+| Bedelsiz<ref name="KAYTR"/> 
+|{{bayraksimge|TUR}} [[Amed SFK|Amed]] 
+|-
+|{{bayraksimge|HAI}} [[Duckens Nazon]]
+| [[Euro simgesi|€]]850.000<ref name="KAYTR"/>
+| {{bayraksimge|IRN}} [[BFV İstiklâl|İstiklâl]]
+|-
+|{{bayraksimge|TUR}} [[Gökhan Sazdağı]]
+| [[Euro simgesi|€]]1.500.000<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Beşiktaş (futbol takımı)|Beşiktaş]]
+|-
+|{{bayraksimge|TUR}} Bilal Ceylan
+| Bedelsiz<ref name="KAYTR"/> 
+| {{bayraksimge|TUR}} [[Balıkesir Büyükşehir Belediyespor]]
+|-
+|{{bayraksimge|MAR}} [[Mehdi Bourabia]]
+| Sözleşme bitimi<ref name="KAYTR"/> 
+| 
+|-
+|{{bayraksimge|CMR}} [[Stéphane Bahoken]]
+| Sözleşme bitimi<ref name="KAYTR"/> 
+| 
+|-
+|{{bayraksimge|GUI}} [[Julian Jeanvier]]
+| Sözleşme bitimi<ref name="KAYTR"/> 
+| 
+|-
+| {{bayraksimge|İran}} [[Ali Karimi (1994 doğumlu futbolcu)|Ali Karimi]]
+| Sözleşme feshi<ref name="KAYTR"/>
+| 
+|-
+|{{bayraksimge|NGR}} [[Anthony Uzodimma]]
+| Sözleşme bitimi<ref name="KAYTR"/> 
+|{{bayraksimge|KKTC}} [[Yeniboğaziçi DSK]]
+|-
+|{{bayraksimge|TUR}} [[Baran Ali Gezek]]
+| Kiralık<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Berkan Aslan]]
+| Sözleşme feshi<ref name="KAYTR"/>
+| 
+|-
+|{{bayraksimge|TUR}} [[Burak Kapacak]]
+| Kiralıktı, geri döndü<ref name="KAYTR"/>
+| {{bayraksimge|TUR}} [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+|-
+|{{bayraksimge|GHA}} [[Yaw Ackah]]
+| Bedelsiz<ref name="KAYTR"/>
+| {{bayraksimge|ISR}} [[MK Hapoel İroni Kiryat Şmona|Hapoel Haifa]]
+|-
+| {{bayraksimge|TUR}} [[Şamil Öztürk]]
+| ''Bilinmiyor''<ref name="KAYTR"/>
+|{{bayraksimge|TUR}} [[Göztepe (futbol takımı)|Göztepe]] 
+|-
+| {{bayraksimge|TUR}} [[Arif Kocaman]]
+| Kiralık<ref name="KAYTR"/>
+|{{bayraksimge|TUR}} [[Sakaryaspor]] 
+|-
+| {{bayraksimge|GER}} [[Aaron Opoku]]
+| €200,000<ref name="KAYTR"/>
+| {{bayraksimge|GER}} [[Eintracht Braunschweig]]
+|-
+|}Toplam gelir: {{Artış}} € 2,550.000</td></tr></table> <section end=KAY/>
+
+== [[Kocaelispor]] ==
+<section begin=KOC/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Haşim Arda Sarman|Haşim Sarman]]
+| Kiralıktı, geri döndü<ref name="KOCTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/kocaelispor/transfers/verein/120/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Kocaelispor - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivtarihi=22 Aralık 2025|arşivurl=https://web.archive.org/web/20251222230658/https://www.transfermarkt.com.tr/kocaelispor/transfers/verein/120/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|ölüurl=evet}}</ref>
+| {{bayraksimge|TUR}} [[Gebzespor]]
+|-
+|{{bayraksimge|TUR}} [[Ümitcan Ekşi]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Gebzespor]]
+|-
+|{{bayraksimge|TUR}} [[Bedirhan Yıldız]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Gebzespor]]
+|-
+|{{bayraksimge|TUR}} [[Furkan Özyapı]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Bursaspor (futbol takımı)|Bursaspor]]
+|-
+|{{bayraksimge|NGR}} [[Toheeb Emmanuel Lawal|Toheeb Lawal]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|KKTC}} [[Alsancak Yeşilova SK|Alsancak Yeşilova]]
+|-
+|{{bayraksimge|ANG}} [[Show (futbolcu)|Show]]
+| Kiralık<ref name="KOCTR"/>
+| {{bayraksimge|ISR}} [[Makkabi Hayfa]]
+|-
+|{{bayraksimge|ENG}} [[Dan Agyei]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|ENG}} [[Leyton Orient FC|Leyton Orient]]
+|-
+|{{bayraksimge|MLI}} [[Massadio Haïdara]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|FRA}} [[Stade Brestois 29|Brest]]
+|-
+|{{bayraksimge|BEL}} [[Joseph Nonge]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|ITA}} [[Juventus FC|Juventus B]]
+|-
+|{{bayraksimge|SRB}} [[Aleksandar Jovanović (Aralık 1992 doğumlu futbolcu)|Aleksandar Jovanović]]
+| Açıklanmadı<ref name="KOCTR"/>
+| {{bayraksimge|SRB}} [[FK Partizan|Partizan]]
+|-
+|{{bayraksimge|CRO}} [[Bruno Petković]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Batuhan Şen]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Galatasaray (futbol takımı)|Galatasaray]]
+|-
+|{{bayraksimge|BRA}} [[Marcão (1994 doğumlu futbolcu)|Marcão]]
+| Kiralıktı, geri döndü<ref name="KOCTR"/>
+| {{bayraksimge|SAU}} [[El-Ehli (Suudi Arabistan)|El-Ehli]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Yılmaz (1995 doğumlu futbolcu)|Mehmet Yılmaz]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Elazığspor]]
+|-
+|{{bayraksimge|TUR}} [[Caner Osmanpaşa]]
+| Bedelsiz<ref name="KOCTR"/>
+|{{bayraksimge|TUR}} [[Çorum FK|Çorum]]
+|-
+|{{bayraksimge|TUR}} [[Yunus Emre Gedik|Emre Gedik]]
+| Bedelsiz<ref name="KOCTR"/>
+|{{bayraksimge|TUR}} [[Esenler Erokspor]] 
+|-
+|{{bayraksimge|TUR}} [[Furkan Özyapı]]
+| Bedelsiz<ref name="KOCTR"/>
+| {{bayraksimge|TUR}} [[Adana 01 FK|Adana 01]]
+|-
+|{{bayraksimge|TUR}} [[Haşim Arda Sarman|Haşim Sarman]]
+| Açıklanmadı<ref name="KOCTR"/> 
+| {{bayraksimge|TUR}} [[Gebzespor]]
+|-
+|{{bayraksimge|HRV}} [[Josip Vuković]]
+| Sözleşme bitimi<ref name="KOCTR"/>
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=KOC/>
+
+== [[Konyaspor]] ==
+<section begin=KON/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Semih Kocatürk]]
+|Kiralıktı, geri döndü<ref name="KONTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/konyaspor/transfers/verein/2293/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Konyaspor - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivtarihi=25 Aralık 2025|arşivurl=https://web.archive.org/web/20251225171641/https://www.transfermarkt.com.tr/konyaspor/transfers/verein/2293/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|ölüurl=evet}}</ref>
+| {{bayraksimge|TUR}} [[1922 Konyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Berke Çelik]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Büyükçekmece Tepecikspor|Tepecikspor]]
+|-
+|{{bayraksimge|TUR}} [[Yaşar Kavas]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Erciyes 38 FSK|Erciyes 38]]
+|-
+|{{bayraksimge|TUR}} [[Hüseyin Mert Uyanıker]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Karaman FK|Karaman]]
+|-
+|{{bayraksimge|TUR}} [[Mert Korkmaz (2001 doğumlu futbolcu)|Mert Korkmaz]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[1922 Konyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Çağdaş Şendur]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[1922 Konyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Nafican Yardımcı]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Şanlıurfaspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Güneş]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Ümraniyespor]]
+|-
+|{{bayraksimge|TUR}} [[Ahmet Karademir]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[1922 Konyaspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Ali Büyüksayar]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Ali Büyüksayar]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+|{{bayraksimge|TUR}} [[Adem Eren Kabak]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|-
+|{{bayraksimge|TUR}} [[Metehan Mert]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+|{{bayraksimge|TUR}} [[Emrehan Gedikli]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|BEL}} [[KAS Eupen|Eupen]]
+|-
+|{{bayraksimge|TUR}} [[Bahadır Güngördü]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Iğdır FK|Iğdır]]
+|-
+|{{bayraksimge|TUR}} [[Ufuk Akyol]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Esenler Erokspor]]
+|-
+|{{bayraksimge|SEN}} [[Bouly Sambou]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Şanlıurfaspor]]
+|-
+|{{bayraksimge|CGO}} [[Yhoan Andzouana]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|SVK}} [[FC DAC 1904 Dunajská Streda|Dunajská Streda]]
+|-
+|{{bayraksimge|MKD}} [[Enis Bardhi]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Bodrum FK|Bodrum]]
+|-
+|{{bayraksimge|KOR}} [[Jin-ho Jo]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|SRB}} [[FK Radnički Niš|Radnički Niš]]
+|-
+|{{bayraksimge|COD}} [[Jackson Muleka]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|SAU}} [[Al-Kholood]]
+|- 
+|{{bayraksimge|TUR}} [[Mücahit İbrahimoğlu]]
+| €170.000<ref name="KONTR"/>
+| {{bayraksimge|AUT}} [[SK Rapid|Rapid II]]
+|-
+|{{bayraksimge|ROU}} [[Marius Ștefănescu]]
+| €300.000<ref name="KONTR"/>
+| {{bayraksimge|ROU}} [[FCSB]]
+|-
+|{{bayraksimge|TUR}} [[Emir Bars]]
+| €200.000<ref name="KONTR"/>
+| {{bayraksimge|NLD}} [[Jong PSV]]
+|- 
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Mehmet Kaya (2004 doğumlu futbolcu)|Mehmet Kaya]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[68 Aksaray Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Deniz Türüç]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[İstanbul Başakşehir FK|İstanbul Başakşehir]]
+|- 
+|{{bayraksimge|NOR}} [[Sander Svendsen]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|NOR}} [[Viking FK|Viking]]
+|-
+|{{bayraksimge|TUR}} [[Arif Boşluk]]
+|Kiralık<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|TUR}} [[Berkan Kutlu]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Galatasaray (futbol takımı)|Galatasaray]]
+|-
+|{{bayraksimge|SLO}} [[Blaž Kramer]]
+|Kiralıktı, geri döndü<ref name="KONTR"/>
+|{{bayraksimge|SAU}} [[El-Okhdood]]
+|-
+|{{bayraksimge|BFA}} [[Adamo Nagalo]]
+|Kiralık<ref name="KONTR"/>
+| {{bayraksimge|NLD}} [[PSV]]
+|-
+|{{bayraksimge|NGR}} [[Kazeem Olaigbe]]
+|€3.020.000<br>{{kayma|Kiralık bedeli}}<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|TUR}} [[Rayyan Baniya]]
+|€1.000.000<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|POR}} [[Diogo Gonçalves]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|ABD}} [[Real Salt Lake]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: €4.690.000 {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|- 
+|{{bayraksimge|TUR}} [[Mert Korkmaz (2001 doğumlu futbolcu)|Mert Korkmaz]]
+|''Bilinmiyor''<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Gaziemir GOG SY|Tire 2021]]
+|-
+|{{bayraksimge|TUR}} [[Nafican Yardımcı]]
+|''Bilinmiyor''<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Mardin 1969 SK|Mardin 1969]]
+|-
+|{{bayraksimge|TUR}} [[Berke Çelik]]
+|''Bilinmiyor''<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Erzincanspor (1984)|24 Erzincanspor]]
+|-
+|{{bayraksimge|TUR}} [[Ahmet Karademir]]
+|''Bilinmiyor''<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Pendikspor]]
+|-
+|{{bayraksimge|TUR}} [[Rıdvan Dönmez]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Isparta 32 SK|Isparta 32]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Güneş (futbolcu)|Mehmet Güneş]]
+|''Bilinmiyor''<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Karşıyaka (futbol takımı)|Karşıyaka]]
+|-
+|{{bayraksimge|TUR}} [[Ahmet Daş]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Sebatspor|Sebat Gençlikspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Kaya (2004 doğumlu futbolcu)|Mehmet Kaya]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[68 Aksaray Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Adem Eren Kabak]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Erzurumspor FK|Erzurumspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Ali Büyüksayar]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Ali Büyüksayar]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Kırklarelispor]]
+|-
+|{{bayraksimge|TUR}} [[Metehan Mert]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Sarıyer SK|Sarıyer]]
+|-
+|{{bayraksimge|TUR}} [[Abdurrahman Üresin]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Boluspor]]
+|-
+|{{bayraksimge|TUR}} [[Emir Bars]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Vanspor FK|Vanspor]]
+|- 
+|{{bayraksimge|TUR}} [[Hüseyin Mert Uyanıker]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|TUR}} [[Karadeniz Ereğli 1980 SK|Kdz. Ereğli Belediyespor]]
+|-
+|{{bayraksimge|TUR}} [[Çağdaş Şendur]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Kırşehir Futbol SK|Kırşehir]]
+|-
+|{{bayraksimge|TUR}} [[Yaşar Kavas]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Alanya 1221 FSK|Alanya 1221]]
+|-
+|{{bayraksimge|TUR}} [[Semih Kocatürk]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Karabük İdman Yurdu]]
+|-
+|{{bayraksimge|FRA}} [[Hamidou Keyta]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|AZE}} [[Araz-Nahçıvan PFK|Araz-Nahçıvan]]
+|-
+|{{bayraksimge|DEN}} [[Louka Prip]]
+|Bedelsiz<ref name="KONTR"/>
+| {{bayraksimge|POL}} [[Jagiellonia Białystok]]
+|-
+|{{bayraksimge|TUR}} [[Yusuf Erdoğan]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Çorum FK|Çorum]]
+|-
+|{{bayraksimge|POL}} [[Jakub Słowik]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|JPN}} [[Yokohama FC|Yokohama]] 
+|-
+|{{bayraksimge|SRB}} [[Danijel Aleksić]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Çorum FK|Çorum]] 
+|-
+|{{bayraksimge|SEN}} [[Bouly Sambou]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|IRQ}} [[Duhok (spor kulübü)|Duhok]]
+|-
+|{{bayraksimge|SRB}} [[Nikola Boranijašević]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|SRB}} [[FK Mladost Lučani|Mladost Lučani]] 
+|-
+|{{bayraksimge|TUR}} [[Emrehan Gedikli]]
+| €100.700<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Bursaspor (futbol takımı)|Bursaspor]]
+|-
+|{{bayraksimge|TUR}} [[Oğulcan Ülgün]]
+| €158.000<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|-
+|{{bayraksimge|SLO}} [[Blaž Kramer]]
+| €644.000 Kiralık bedeli<ref name="KONTR"/>
+|{{bayraksimge|SAU}} [[El-Okhdood]]
+|-
+|{{bayraksimge|TUR}} [[Ata Berk Karababa]]
+| Sözleşme bitimi<ref name="KONTR"/>
+| 
+|-
+|{{bayraksimge|SRB}} [[Filip Damjanović]]
+| Sözleşme feshi<ref name="KONTR"/>
+| 
+|-
+|{{bayraksimge|GHA}} [[Emmanuel Boateng (1997 doğumlu futbolcu)|Emmanuel Boateng]]
+| Sözleşme feshi<ref name="KONTR"/>
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|{{bayraksimge|SEN}} [[Alassane Ndao]]
+| Sözleşme feshi<ref name="KONTR"/>
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Utku Eriş]]
+|kiralık<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Batman Petrolspor]]
+|-
+|{{bayraksimge|TUR}} [[Mücahit İbrahimoğlu]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|TUR}} [[Mehmet Kaya (2004 doğumlu futbolcu)|Mehmet Kaya]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Orduspor 1967]]
+|-
+|{{bayraksimge|TUR}} [[Melih Bostan]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|TUR}} [[Kaan Akyazı]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Bandırmaspor]]
+|-
+|{{bayraksimge|TUR}} [[Umut Nayir]]
+|Bedelsiz<ref name="KONTR"/>
+|{{bayraksimge|TUR}} [[Trabzonspor (futbol takımı)|Trabzonspor]]
+|-
+|{{bayraksimge|BRA}} [[Pedrinho (1996 doğumlu futbolcu)|Pedrinho]]
+| Sözleşme feshi<ref name="KONTR"/>
+| 
+|-
+|}Toplam gelir: €908.000 {{Artış}}</td></tr></table> <section end=KON/>
+
+== [[Samsunspor (futbol takımı)|Samsunspor]] ==
+<section begin=SAM/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Enes Albak]]
+| Kiralıktı, geri döndü<ref name="SAMTR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/samsunspor/transfers/verein/152/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Samsunspor - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivtarihi=7 Ocak 2026|arşivurl=https://web.archive.org/web/20260107035054/https://www.transfermarkt.com.tr/samsunspor/transfers/verein/152/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|ölüurl=evet}}</ref>
+| {{bayraksimge|TUR}} [[Ankara Demirspor]]
+|-
+|{{bayraksimge|TUR}} [[Mustafa Tan]]
+| Kiralıktı, geri döndü<ref name="SAMTR"/>
+| {{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|TUR}} [[Ali Kılıç (2004 doğumlu futbolcu)|Ali Kılıç]]
+| Kiralıktı, geri döndü<ref name="SAMTR"/>
+| {{bayraksimge|TUR}} [[Çankayaspor]]
+|-
+|{{bayraksimge|TUR}} [[Polat Yaldır]]
+| Kiralıktı, geri döndü<ref name="SAMTR"/>
+| {{bayraksimge|TUR}} [[Karaman FK|Karaman]]
+|-
+|{{bayraksimge|TUR}} [[Ali Ülgen]]
+| Kiralıktı, geri döndü<ref name="SAMTR"/>
+| {{bayraksimge|TUR}} [[Boluspor]]
+|-
+|{{bayraksimge|AUT}} [[Ercan Kara]]
+| Kiralıktı, geri döndü<ref name="SAMTR"/>
+| {{bayraksimge|AUT}} [[SK Rapid|Rapid]]
+|-
+|{{bayraksimge|ISL}} [[Logi Tómasson]]
+| €700.000<ref name="SAMTR"/>
+| {{bayraksimge|NOR}} [[Strømsgodset Toppfotball|Strømsgodset]]
+|-
+|{{bayraksimge|CGO}} [[Antoine Makoumbou]]
+| €1.500.000<ref name="SAMTR"/>
+| {{bayraksimge|ITA}} [[Cagliari Calcio|Cagliari]]
+|-
+|{{bayraksimge|SWE}} [[Joe Mendes]]
+| €1.200.000<ref name="SAMTR"/>
+| {{bayraksimge|POR}} [[SC Braga|Braga]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: €3.400.000 {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|ENG}} [[Marc Bola]]
+| Bedelsiz<ref name="SAMTR"/>
+| {{bayraksimge|ENG}} [[Watford FC|Watford]]
+|-
+|{{bayraksimge|AUT}} [[Ercan Kara]]
+| €350.000<ref name="SAMTR"/>
+| {{bayraksimge|AUT}} [[SK Rapid|Rapid]]
+|-
+|{{bayraksimge|GHA}} [[Kingsley Schindler]]
+| Sözleşme Bitimi<ref name="SAMTR"/>
+| 
+|-
+|{{bayraksimge|MAR}} [[Youssef Aït Bennasser]]
+| Sözleşme Bitimi<ref name="SAMTR"/>
+| 
+|-
+|{{bayraksimge|GNB}} [[Nanu]]
+| Sözleşme Bitimi<ref name="SAMTR"/>
+| 
+|-
+|{{bayraksimge|TUR}} [[Halil Yeral]]
+| Sözleşme Bitimi<ref name="SAMTR"/>
+| 
+|-
+|{{bayraksimge|FRA}} [[Flavien Tait]]
+| Sözleşme feshi<ref name="SAMTR"/>
+| 
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: {{Artış}}</td></tr></table> <section end=SAM/>
+
+== [[Trabzonspor (futbol takımı)|Trabzonspor]] ==
+<section begin=TRA/>
+<table style="font-size:100% "><tr><td valign=top>
+{| class='wikitable'
+|-
+!Gelenler [[Dosya:Human-edit-redo.svg|14px]]
+!Bonservis bedeli
+!Geldiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|TUR}} [[Zekeriya Bulut]]
+|Kiralıktı, geri döndü<ref name="TRATR">{{Web kaynağı|url=https://www.transfermarkt.com.tr/trabzonspor/transfers/verein/449/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|başlık=Trabzonspor - Transferler 25/26|erişimtarihi=16 Haziran 2025|arşivengelli=evet|dil=Türkçe|çalışma=transfermarkt.com.tr|arşivtarihi=23 Aralık 2025|arşivurl=https://web.archive.org/web/20251223013200/https://www.transfermarkt.com.tr/trabzonspor/transfers/verein/449/saison_id/2025/pos//detailpos/0/w_s//plus/1#zugaenge|ölüurl=evet}}</ref>
+|{{bayraksimge|TUR}} [[Sebatspor|Sebat Gençlikspor]]
+|-
+|{{bayraksimge|TUR}} [[Veysel Sönmezsoy]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Sebatspor|Sebat Gençlikspor]]
+|-
+|{{bayraksimge|TUR}} [[Süleyman Cebeci]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Karaman FK|Karaman]]
+|-
+|{{bayraksimge|TUR}} [[Kerem Şen]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[İstanbulspor]]
+|-
+|{{bayraksimge|TUR}} [[Serkan Asan]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Iğdır FK|Iğdır]]
+|-
+|{{bayraksimge|HRV}} [[Borna Barišić]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|ESP}} [[CD Leganés|Leganés]]
+|-
+|{{bayraksimge|TUR}} [[Göktan Gürpüz]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Fatih Karagümrük SK|Fatih Karagümrük]]
+|-
+|{{bayraksimge|HRV}} [[Tonio Teklić]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Erzurumspor FK|Erzurumspor]]
+|-
+|{{bayraksimge|TUR}} [[Poyraz Yıldırım]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Ümraniyespor]]
+|-
+|{{bayraksimge|TUR}} [[Rayyan Baniya]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|ITA}} [[Palermo FC|Palermo]]
+|-
+|{{bayraksimge|EGY}} [[Trézéguet (Mısırlı futbolcu)|Trézéguet]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|QAT}} [[Er-Reyyan (spor kulübü)|Er-Reyyan]]
+|-
+|{{bayraksimge|CPV}} [[Wagner Pina]]
+|€3.000.000<ref name=TRATR/>
+|{{bayraksimge|POR}} [[GD Estoril Praia|Estoril]]
+|-
+|{{bayraksimge|NGR}} [[Paul Onuachu]]
+|€5.670.000<ref name=TRATR/>
+|{{bayraksimge|ENG}} [[Southampton FC|Southampton]]
+|-
+|{{bayraksimge|BRA}} [[Felipe Augusto (2004 doğumlu futbolcu)|Felipe Augusto]]
+|€5.000.000<ref name=TRATR/>
+|{{bayraksimge|BEL}} [[Cercle Brugge KSV|Cercle Brugge]]
+|-
+|{{bayraksimge|CIV}} [[Christ Inao Oulaï]]
+|€5.500.000<ref name=TRATR/>
+|{{bayraksimge|FRA}} [[SC Bastia|Bastia]]
+|-
+|{{bayraksimge|BEL}} [[Kazeem Olaigbe]]
+|€5.000.000<ref name=TRATR/>
+|{{bayraksimge|FRA}} [[Stade Rennais FC|Stade Rennais]]
+|-
+|{{bayraksimge|MAR}} [[Benjamin Bouchouari]]
+|€4.000.000<ref name=TRATR/>
+|{{bayraksimge|FRA}} [[AS Saint-Étienne|Saint-Étienne]]
+|-
+|{{bayraksimge|ALB}} [[Ernest Muçi]]
+|€1.000.000 Kiralık bedeli<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Beşiktaş (futbol takımı)|Beşiktaş]]
+|-
+|{{bayraksimge|CMR}} [[André Onana]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|ENG}} [[Manchester United FC|Manchester United]]
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|NGR}} [[Chibuike Nwaiwu]]
+|€5.500.000<ref name=TRATR/>
+|{{bayraksimge|AUT}} [[Wolfsberger AC|Wolfsberger]]
+|-
+|{{bayraksimge|ROU}} [[Denis Drăguș]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+| {{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Poyraz Yıldırım]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Antalyaspor (futbol takımı)|Antalyaspor]]
+|-
+|{{bayraksimge|NOR}} [[Mathias Fjørtoft Løvik|Mathias Løvik]]
+|€4.000.000<ref name=TRATR/>
+|{{bayraksimge|ITA}} [[Parma Calcio 1913|Parma]]
+|-
+|{{bayraksimge|TUR}} [[Umut Nayir]]
+|Bedelsiz<ref name="TRATR"/>
+|{{bayraksimge|TUR}} [[Konyaspor]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|- -->
+|}
+Toplam harcama: €38.670.000 {{azalış}}
+</td><td valign=top>
+{| class='wikitable'
+!Gidenler [[Dosya:Human-edit-undo.svg|14px]]
+!Bonservis bedeli
+!Gittiği takım
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Sun01.svg|10px]] Sezon öncesi</small>
+|-
+|{{bayraksimge|COD}} [[Simon Banza]]
+|Kiralıktı, geri döndü<ref name=TRATR/>
+|{{bayraksimge|POR}} [[SC Braga|Braga]]
+|-
+|{{bayraksimge|TUR}} [[Kerem Şen]]
+|Açıklanmadı<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Serikspor]]
+|-
+|{{bayraksimge|ROU}} [[Denis Drăguș]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Eyüpspor]]
+|-
+|{{bayraksimge|TUR}} [[Ali Şahin Yılmaz]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[İstanbulspor]]
+|-
+|{{bayraksimge|TUR}} [[Göktan Gürpüz]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|-
+|{{bayraksimge|TUR}} [[Poyraz Yıldırım]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Antalyaspor (futbol takımı)|Antalyaspor]]
+|-
+|{{bayraksimge|ENG}} [[John Lundstram]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|ENG}} [[Hull City AFC|Hull City]]
+|-
+|{{bayraksimge|TUR}} [[Muhammet Taha Tepe]]
+|Bedelsiz<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Iğdır FK|Iğdır]]
+|-
+|{{bayraksimge|TUR}} [[Serkan Asan]]
+|Bedelsiz<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Iğdır FK|Iğdır]]
+|-
+|{{bayraksimge|HRV}} [[Tonio Teklić]]
+|Bedelsiz<ref name=TRATR/>
+|{{bayraksimge|POL}} [[RTS Widzew Łódź|Widzew Łódź]]
+|-
+|{{bayraksimge|TUR}} [[Enis Destan]]
+|Bedelsiz<ref name=TRATR/>
+|{{bayraksimge|ENG}} [[Hull City AFC|Hull City]]
+|-
+|{{bayraksimge|TUR}} [[Süleyman Cebeci]]
+|€21.000<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Karaman FK|Karaman]]
+|-
+|{{bayraksimge|EGY}} [[Trézéguet (Mısırlı futbolcu)|Trézéguet]]
+|€1.600.000<ref name=TRATR/>
+|{{bayraksimge|EGY}} [[El-Ehli (Mısır)|El-Ehli]]
+|-
+|{{bayraksimge|POR}} [[Pedro Malheiro]]
+|€6.130.000<ref name=TRATR/>
+|{{bayraksimge|BAE}} [[El-Vasl]]
+|-
+|{{bayraksimge|TUR}} [[Uğurcan Çakır]]
+|€27.500.000<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Galatasaray (futbol takımı)|Galatasaray]]
+|-
+|{{bayraksimge|FRA}} [[Batista Mendy]]
+|€250.000 Kiralık bedeli<ref name=TRATR/>
+|{{bayraksimge|ESP}} [[Sevilla FC|Sevilla]]
+|-
+|{{bayraksimge|AUT}} [[Muhammed Cham]]
+|€600.000 Kiralık bedeli<ref name=TRATR/>
+|{{bayraksimge|CZE}} [[SK Slavia Praha|Slavia Prag]]
+|-
+|{{bayraksimge|HRV}} [[Borna Barišić]]
+|Sözleşme feshi<ref name=TRATR/>
+|
+|-
+!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon ortası</small>
+|-
+|{{bayraksimge|TUR}} [[Arif Boşluk]]
+| Kiralık<ref name="TRATR"/>
+| {{bayraksimge|TUR}} [[Konyaspor]]
+|-
+|{{bayraksimge|ROU}} [[Denis Drăguș]]
+| Kiralık<ref name="TRATR"/>
+| {{bayraksimge|TUR}} [[Gaziantep FK|Gaziantep]]
+|-
+|{{bayraksimge|TUR}} [[Serdar Saatçı]]
+| Kiralık<ref name="TRATR"/>
+| {{bayraksimge|UAE}} [[En-Nasr (Birleşik Arap Emirlikleri)|El-Nasr]]
+|-
+|{{bayraksimge|TUR}} [[Poyraz Yıldırım]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Sakaryaspor]]
+|-
+|{{bayraksimge|TUR}} [[Cihan Çanak]]
+|Kiralık<ref name=TRATR/>
+|{{bayraksimge|TUR}} [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+|-
+|{{bayraksimge|UKR}} [[Danilo Sikan]]
+|€4.000.000<ref name=TRATR/>
+|{{bayraksimge|BEL}} [[RSC Anderlecht|Anderlecht]]
+|-
+<!--!style="text-align:center" colspan="3" | <small>[[Dosya:Temperature down.svg|10px]] Sezon arası</small>
+|-
+|
+| 
+| 
+|- -->
+|}Toplam gelir: €40.101.000 {{Artış}}</td></tr></table> <section end=TRA/>
+
+== Kaynakça ==
+{{kaynakça}}
+
+{{2025-26 sezonunda Türkiye'de futbol}}
+
+[[Kategori:2025-26 sezonunda Türkiye'de futbol]]
+[[Kategori:Türkiye'de futbol transferleri]]
