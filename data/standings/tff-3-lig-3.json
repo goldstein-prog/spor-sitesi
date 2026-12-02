@@ -33,6 +33,12 @@
    "p": 29
   },
   {
+   "team": "Yeni Mersin İdmanyurdu",
+   "o": 14,
+   "av": 9,
+   "p": 28
+  },
+  {
    "team": "Kırıkkale FK",
    "o": 14,
    "av": 11,
@@ -43,12 +49,6 @@
    "o": 14,
    "av": 12,
    "p": 26
-  },
-  {
-   "team": "Yeni Mersin İdmanyurdu",
-   "o": 13,
-   "av": 7,
-   "p": 25
   },
   {
    "team": "Kırşehir FSK",
@@ -100,8 +100,8 @@
   },
   {
    "team": "Karaman FK",
-   "o": 13,
-   "av": -29,
+   "o": 14,
+   "av": -31,
    "p": 6
   },
   {

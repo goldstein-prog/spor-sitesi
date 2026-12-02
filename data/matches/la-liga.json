@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:25+00:00",
+ "updated": "2026-12-02T17:24+00:00",
  "matches": [
   {
    "id": "401882791",
@@ -133,7 +133,7 @@
    "as": null,
    "venue": "Reale Arena",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -143,50 +143,50 @@
       "pos": "G"
      },
      {
-      "name": "Jon Aramburu",
-      "jersey": "2",
+      "name": "Héctor Fort",
+      "jersey": "22",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
-      "name": "Sergio Gómez",
-      "jersey": "17",
+      "name": "Aihen Muñoz",
+      "jersey": "3",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
       "name": "Carlos Soler",
       "jersey": "18",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
       "name": "Jon Martín",
       "jersey": "6",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Mamadou Sarr",
       "jersey": "19",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Takefusa Kubo",
-      "jersey": "14",
+      "name": "Pablo Marín",
+      "jersey": "15",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
-      "name": "Jon Gorrotxategi",
-      "jersey": "4",
+      "name": "Beñat Turrientes",
+      "jersey": "8",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
-      "name": "Orri Óskarsson",
-      "jersey": "9",
+      "name": "Mikel Oyarzabal",
+      "jersey": "10",
       "place": 9,
       "pos": "F"
      },
@@ -194,18 +194,16 @@
       "name": "Luka Sucic",
       "jersey": "24",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
-      "name": "Gonçalo Guedes",
-      "jersey": "11",
+      "name": "Job Ochieng",
+      "jersey": "12",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
-    "out": [
-     "Igor Zubeldia"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",
@@ -216,7 +214,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -229,43 +227,43 @@
       "name": "Federico Valverde",
       "jersey": "8",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Marc Cucurella",
       "jersey": "17",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
-      "name": "Aurélien Tchouaméni",
-      "jersey": "14",
+      "name": "Eduardo Camavinga",
+      "jersey": "6",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
-      "name": "Ibrahima Konaté",
-      "jersey": "16",
+      "name": "Antonio Rüdiger",
+      "jersey": "22",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Dean Huijsen",
       "jersey": "4",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Brahim Díaz",
-      "jersey": "21",
+      "name": "Yan Diomande",
+      "jersey": "25",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
-      "name": "Arda Güler",
-      "jersey": "15",
+      "name": "Aurélien Tchouaméni",
+      "jersey": "14",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Kylian Mbappé",
@@ -274,10 +272,16 @@
       "pos": "F"
      },
      {
+      "name": "Arda Güler",
+      "jersey": "15",
+      "place": 10,
+      "pos": "M"
+     },
+     {
       "name": "Vinícius Júnior",
       "jersey": "7",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
     "out": [],
