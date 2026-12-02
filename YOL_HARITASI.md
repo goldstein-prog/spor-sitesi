@@ -38,7 +38,7 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
 ## Eklenenler (2 Ara 2026)
 - **Karşılaştır**: oyuncu-oyuncu, kulüp-kulüp, lig-lig (farklı tür seçilince uyarı); alt bantta seçim; /karsilastir/ sayfası API'den okur.
 
-## Yarın (2 Ara 2026): değer çarpanı sorunu
+## Değer çarpanı sorunu (2 Ara 2026) — YAPILDI
 - Örnek: Başakşehir kadro toplamı €26,9 mn, en değerlisi Skov Olsen €2,9 mn: gerçekçi değil.
 - Teşhis: kulüp gücü Başakşehir'de sorun değil (x1,18). Sorun Süper Lig tabanının ortanca kulüp için çok düşük
   olması (0,91; TFF 1. Lig tabanı 1,06'dan bile düşük) ve kulüp gücü üssünün dik olması (GS x8,1).
@@ -47,3 +47,7 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
   oyuncu değerini kısmen taşır; (2) kulüp gücü üssünü yumuşatıp tabanı yeniden uydurmak; (3) bedelsiz transferleri
   kalibrasyondan çıkarıp yalnız ödenmiş bonservislerle uydurmak; (4) milli takım oyuncusu çarpanı (veri kaynağı aranacak).
 - Ölçüt: kişisel görüş değil; ödenmiş bedellerle uyum (hata) ve lig toplamı/dağılımı birlikte.
+- **Sonuç (2 Ara gece)**: 231 ödenmiş bedelle test. Kulüp gücü üssü 0,92 en iyi (yumuşatmak hatayı artırıyor).
+  Yeni çarpan: milli oyuncu x1,11. Lig tabanları bedellere göre: SL x1,13, Championship x0,46, Serie A x0,75, diğer
+  üst ligler x0,79-0,87. Yaş/mevki küçük düzeltmeler. Dışarıda bırakmalı doğrulama RMS 0,629 -> 0,566.
+  Başakşehir 26,9 -> 31,8 mn; bedel verisi orta sınıf SL için daha fazlasını desteklemiyor.
