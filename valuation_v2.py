@@ -7,7 +7,21 @@ Değer = Lig tabanı x Oyuncu kalitesi x Rol x Piyasa
   (v1'de kulüp gücü kadronun herkesine tam uygulanıyordu; hiç oynamayan genç bir Galatasaray oyuncusu da x8 alıyordu).
 Her parametre tools/fit.py ile ödenmiş bedellere karşı test edilir (2 Aralık 2026: 231 bedel).
 """
+import json, os
 import valuation as v1
+
+# Bedel kanıtı (tools/level_check.py): oyuncu bedelini ödeyen kulüpteyse, bedelin ima ettiği seviye.
+# Orta kural (2 Ara 2026, kullanıcı onayı): 25 yaş ve üstü %50, daha genç %25 ağırlıkla editör seviyesiyle harmanlanır.
+_EP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "level_evidence.json")
+EVID = json.load(open(_EP, encoding="utf-8")) if os.path.exists(_EP) else {}
+
+
+def level(p, club):
+    e = EVID.get(f"{p.get('_key', '')}@{club.get('slug', '')}")
+    if not e:
+        return p["class"]
+    wgt = .5 if p["age"] >= 25 else .25
+    return round((p["class"] * (1 - wgt) + e["kanit"] * wgt) * 2) / 2
 
 P = {
     "perf_slope": .30, "perf_lo": .80, "perf_hi": 1.30,   # v1: .45, .80, 1.60 (yıldızlarda aşırı katlanma)
@@ -41,7 +55,7 @@ def value(p, club, base):
         "Mevki": v1.POS[p["pos"]],
         "Oynama süresi": t,
         "Performans": perf_f(p, club),
-        "Seviye": P["class_k"] ** (p["class"] - 5),
+        "Seviye": P["class_k"] ** (level(p, club) - 5),
     }
     if p.get("intl"):
         parts["Milli oyuncu"] = P["intl"]

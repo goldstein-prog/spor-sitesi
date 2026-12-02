@@ -45,16 +45,18 @@ if __name__ == "__main__":
                 k = (p["name"], c["slug"])
                 if k not in best or best[k][3] < season:  # en yeni bedel
                     best[k] = (p, c, fee, season)
-    flags, checked = {}, 0
+    flags, checked, evid = {}, 0, {}
     for (nm, cs), (p, c, fee, season) in best.items():
         if fee < .3:
             continue
         checked += 1
         imp = round(implied(p, c, fee, season) * 2) / 2
+        evid[f"{key(nm)}@{cs}"] = {"kanit": imp, "bedel": fee, "sezon": season}
         if abs(p["class"] - imp) > 1:
             flags.setdefault(c["league"]["id"], []).append({"oyuncu": nm, "kulup": cs, "editor": p["class"], "kanit": imp,
                                                            "bedel": fee, "sezon": season, "yas": p["age"], "mac": p.get("apps")})
     json.dump(flags, open(os.path.join(ROOT, "data", "level_flags.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(evid, open(os.path.join(ROOT, "data", "level_evidence.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"bedel kanıtı olan oyuncu: {checked}; seviyesi 1'den fazla sapan: {sum(len(v) for v in flags.values())}")
     for lid, L in sorted(flags.items(), key=lambda t: -len(t[1])):
         print(f"  {lid:22} {len(L)}")

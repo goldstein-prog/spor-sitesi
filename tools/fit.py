@@ -30,6 +30,7 @@ def load_world():
             c["league"] = lg
             for p in c["players"]:
                 p["intl"] = f"{key(p['name'])}@{c['slug']}" in INTL
+                p["_key"] = key(p["name"])
         world[lg["id"]] = (lg, cl)
     return world
 
