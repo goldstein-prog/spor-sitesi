@@ -1,0 +1,635 @@
+[
+ {
+  "id": "super-lig",
+  "name": "Trendyol Süper Lig",
+  "short": "Süper Lig",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 1.19,
+  "zones": {
+   "cl": 2,
+   "el": 5,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 1.03
+ },
+ {
+  "id": "premier-lig",
+  "name": "Premier Lig",
+  "short": "Premier Lig",
+  "country": "İngiltere",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "base": 20.97,
+  "zones": {
+   "cl": 4,
+   "el": 5,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 21.97
+ },
+ {
+  "id": "la-liga",
+  "name": "La Liga",
+  "short": "La Liga",
+  "country": "İspanya",
+  "flag": "🇪🇸",
+  "base": 13.26,
+  "zones": {
+   "cl": 4,
+   "el": 6,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 14.38
+ },
+ {
+  "id": "serie-a",
+  "name": "Serie A",
+  "short": "Serie A",
+  "country": "İtalya",
+  "flag": "🇮🇹",
+  "base": 10.51,
+  "zones": {
+   "cl": 4,
+   "el": 6,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 11.4
+ },
+ {
+  "id": "bundesliga",
+  "name": "Bundesliga",
+  "short": "Bundesliga",
+  "country": "Almanya",
+  "flag": "🇩🇪",
+  "base": 12.39,
+  "zones": {
+   "cl": 4,
+   "el": 6,
+   "rel": 2
+  },
+  "base_src": "bedel",
+  "base_v1": 12.79
+ },
+ {
+  "id": "ligue-1",
+  "name": "Ligue 1",
+  "short": "Ligue 1",
+  "country": "Fransa",
+  "flag": "🇫🇷",
+  "base": 11.74,
+  "zones": {
+   "cl": 3,
+   "el": 5,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 12.4
+ },
+ {
+  "id": "liga-portugal",
+  "name": "Liga Portugal",
+  "short": "Liga Portugal",
+  "country": "Portekiz",
+  "flag": "🇵🇹",
+  "base": 8.34,
+  "zones": {
+   "cl": 2,
+   "el": 4,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 8.61
+ },
+ {
+  "id": "tff-1-lig",
+  "name": "Trendyol 1. Lig",
+  "short": "1. Lig",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 1.38,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 4
+  },
+  "base_v1": 1.2,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "tff-2-lig-beyaz",
+  "name": "Nesine 2. Lig Beyaz Grup",
+  "short": "2. Lig Beyaz",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.41,
+  "tier": 3,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  },
+  "base_v1": 0.36,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "tff-2-lig-kirmizi",
+  "name": "Nesine 2. Lig Kırmızı Grup",
+  "short": "2. Lig Kırmızı",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.41,
+  "tier": 3,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  },
+  "base_v1": 0.36,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "tff-3-lig-1",
+  "name": "Nesine 3. Lig 1. Grup",
+  "short": "3. Lig 1. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.18,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  },
+  "base_v1": 0.16,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "tff-3-lig-2",
+  "name": "Nesine 3. Lig 2. Grup",
+  "short": "3. Lig 2. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.18,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  },
+  "base_v1": 0.16,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "tff-3-lig-3",
+  "name": "Nesine 3. Lig 3. Grup",
+  "short": "3. Lig 3. Grup",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "base": 0.18,
+  "tier": 4,
+  "zones": {
+   "cl": 1,
+   "el": 5,
+   "rel": 3
+  },
+  "base_v1": 0.16,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "championship",
+  "name": "Championship",
+  "short": "Championship",
+  "country": "İngiltere",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "base": 4.62,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 3
+  },
+  "base_src": "bedel",
+  "base_v1": 5.55
+ },
+ {
+  "id": "laliga-2",
+  "name": "LaLiga 2",
+  "short": "LaLiga 2",
+  "country": "İspanya",
+  "flag": "🇪🇸",
+  "base": 2.6,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 6,
+   "rel": 4
+  },
+  "base_v1": 3.02,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "serie-b",
+  "name": "Serie B",
+  "short": "Serie B",
+  "country": "İtalya",
+  "flag": "🇮🇹",
+  "base": 2.06,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 8,
+   "rel": 3
+  },
+  "base_v1": 2.39,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "2-bundesliga",
+  "name": "2. Bundesliga",
+  "short": "2. Bundesliga",
+  "country": "Almanya",
+  "flag": "🇩🇪",
+  "base": 3.75,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 3,
+   "rel": 2
+  },
+  "base_v1": 4.14,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "ligue-2",
+  "name": "Ligue 2",
+  "short": "Ligue 2",
+  "country": "Fransa",
+  "flag": "🇫🇷",
+  "base": 2.53,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 5,
+   "rel": 2
+  },
+  "base_v1": 2.86,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "liga-portugal-2",
+  "name": "Liga Portugal 2",
+  "short": "Liga Portugal 2",
+  "country": "Portekiz",
+  "flag": "🇵🇹",
+  "base": 1.19,
+  "tier": 2,
+  "zones": {
+   "cl": 2,
+   "el": 3,
+   "rel": 2
+  },
+  "base_v1": 1.32,
+  "base_src": "tahmin"
+ },
+ {
+  "id": "eredivisie",
+  "name": "Eredivisie",
+  "short": "Eredivisie",
+  "country": "Hollanda",
+  "flag": "🇳🇱",
+  "base": 6.15,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 2,
+   "el": 4,
+   "rel": 2
+  },
+  "base_src": "bedel",
+  "base_v1": 6.0
+ },
+ {
+  "id": "belcika-pro-lig",
+  "name": "Belçika Pro Lig",
+  "short": "Belçika",
+  "country": "Belçika",
+  "flag": "🇧🇪",
+  "base": 4.38,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "bedel",
+  "base_v1": 4.45
+ },
+ {
+  "id": "iskocya-premiership",
+  "name": "İskoçya Premiership",
+  "short": "İskoçya",
+  "country": "İskoçya",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "base": 4.32,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 1
+  },
+  "base_src": "bedel",
+  "base_v1": 4.15
+ },
+ {
+  "id": "avusturya-bundesliga",
+  "name": "Avusturya Bundesliga",
+  "short": "Avusturya",
+  "country": "Avusturya",
+  "flag": "🇦🇹",
+  "base": 2.14,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 1
+  },
+  "base_src": "bedel",
+  "base_v1": 2.52
+ },
+ {
+  "id": "yunanistan-super-lig",
+  "name": "Yunanistan Süper Lig",
+  "short": "Yunanistan",
+  "country": "Yunanistan",
+  "flag": "🇬🇷",
+  "base": 4.39,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "bedel",
+  "base_v1": 4.11
+ },
+ {
+  "id": "danimarka-superliga",
+  "name": "Danimarka Superliga",
+  "short": "Danimarka",
+  "country": "Danimarka",
+  "flag": "🇩🇰",
+  "base": 3.55,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin",
+  "base_v1": 3.61
+ },
+ {
+  "id": "eliteserien",
+  "name": "Norveç Eliteserien",
+  "short": "Norveç",
+  "country": "Norveç",
+  "flag": "🇳🇴",
+  "base": 2.79,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin",
+  "base_v1": 2.84
+ },
+ {
+  "id": "allsvenskan",
+  "name": "İsveç Allsvenskan",
+  "short": "İsveç",
+  "country": "İsveç",
+  "flag": "🇸🇪",
+  "base": 2.61,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 2
+  },
+  "base_src": "tahmin",
+  "base_v1": 2.66
+ },
+ {
+  "id": "rusya-premier-lig",
+  "name": "Rusya Premier Ligi",
+  "short": "Rusya",
+  "country": "Rusya",
+  "flag": "🇷🇺",
+  "base": 4.22,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  },
+  "base_src": "tahmin",
+  "base_v1": 4.3
+ },
+ {
+  "id": "mls",
+  "name": "MLS",
+  "short": "MLS",
+  "country": "ABD",
+  "flag": "🇺🇸",
+  "base": 4.22,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 4.3
+ },
+ {
+  "id": "brezilya-serie-a",
+  "name": "Brezilya Série A",
+  "short": "Brezilya",
+  "country": "Brezilya",
+  "flag": "🇧🇷",
+  "base": 5.91,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 4
+  },
+  "base_v1": 6.02
+ },
+ {
+  "id": "arjantin-lpf",
+  "name": "Arjantin Liga Profesional",
+  "short": "Arjantin",
+  "country": "Arjantin",
+  "flag": "🇦🇷",
+  "base": 3.38,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 3.44
+ },
+ {
+  "id": "meksika-liga-mx",
+  "name": "Liga MX",
+  "short": "Meksika",
+  "country": "Meksika",
+  "flag": "🇲🇽",
+  "base": 6.25,
+  "base_src": "bedel",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 6.06
+ },
+ {
+  "id": "kolombiya-primera-a",
+  "name": "Kolombiya Primera A",
+  "short": "Kolombiya",
+  "country": "Kolombiya",
+  "flag": "🇨🇴",
+  "base": 2.53,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 2.58
+ },
+ {
+  "id": "sili-primera",
+  "name": "Şili Primera División",
+  "short": "Şili",
+  "country": "Şili",
+  "flag": "🇨🇱",
+  "base": 2.11,
+  "base_src": "tahmin",
+  "group": "Amerika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  },
+  "base_v1": 2.15
+ },
+ {
+  "id": "suudi-pro-lig",
+  "name": "Suudi Pro Lig",
+  "short": "Suudi Arabistan",
+  "country": "Suudi Arabistan",
+  "flag": "🇸🇦",
+  "base": 6.75,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 3
+  },
+  "base_v1": 6.87
+ },
+ {
+  "id": "j1-lig",
+  "name": "J1 Lig",
+  "short": "Japonya",
+  "country": "Japonya",
+  "flag": "🇯🇵",
+  "base": 3.38,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 3
+  },
+  "base_v1": 3.44
+ },
+ {
+  "id": "cin-super-lig",
+  "name": "Çin Süper Lig",
+  "short": "Çin",
+  "country": "Çin",
+  "flag": "🇨🇳",
+  "base": 2.53,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 2
+  },
+  "base_v1": 2.58
+ },
+ {
+  "id": "a-league",
+  "name": "A-League",
+  "short": "Avustralya",
+  "country": "Avustralya",
+  "flag": "🇦🇺",
+  "base": 2.11,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 2.15
+ },
+ {
+  "id": "hindistan-super-lig",
+  "name": "Hindistan Süper Lig",
+  "short": "Hindistan",
+  "country": "Hindistan",
+  "flag": "🇮🇳",
+  "base": 1.27,
+  "base_src": "tahmin",
+  "group": "Asya ve Okyanusya ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 0
+  },
+  "base_v1": 1.29
+ },
+ {
+  "id": "guney-afrika-premiership",
+  "name": "Güney Afrika Premiership",
+  "short": "Güney Afrika",
+  "country": "Güney Afrika",
+  "flag": "🇿🇦",
+  "base": 2.11,
+  "base_src": "tahmin",
+  "group": "Afrika ligleri",
+  "zones": {
+   "cl": 0,
+   "el": 0,
+   "rel": 1
+  },
+  "base_v1": 2.15
+ }
+]

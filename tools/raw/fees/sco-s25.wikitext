@@ -1,0 +1,1989 @@
+{{Short description|none}}
+This is a list of '''Scottish football transfers''', featuring at least one [[2025–26 Scottish Premiership]] club or one [[2025–26 Scottish Championship]] club, which were completed during the summer 2025 transfer window. In a change from previous summers an additional transfer window was created between 1 June and 10 June, allowing clubs involved in the [[2025 FIFA Club World Cup]] to register players.<ref name = windows/> The main window was open from 16 June to 1 September.<ref name = windows>{{cite web |url=Https://www.bbc.co.uk/sport/football/articles/cm26rqqpqryo |title=Transfers - June 2025 |website=BBC Sport |date=2 June 2025 |accessdate=3 June 2025 |quote=The summer 2025 transfer window is, unusually, split into two parts. It will initially open on Sunday, 1 June and close nine days later. The early window allows teams participating in the [[2025 FIFA Club World Cup|Club World Cup]] the chance to sign players before the tournament begins. The window will reopen on Monday, 16 June, before closing on Monday, 1 September at 19:00 BST for [[Premier League]], [[English Football League|EFL]] and [[Scottish Premiership]] clubs.}}</ref>
+
+==List==
+<!----------------------------------------------------------------------------------------------
+ -- Do NOT add new players before their signing is officially announced by the club
+ -- This is Wikipedia, not a football gazette.
+ -- SOURCE ALL TRANSFERS!!!!!!
+ -- Any unconfirmed and unsourced signing/transfer will be reverted at sight. 
+ – Thanks in advance.
+ ----------------------------------------------------------------------------------------------->
+<!-- If you wish to add a transfer; please make sure it follows the notability guidelines. It must involve at least one Premiership club or one Championship club. Also, please add a reference next to the transfer, otherwise you have no proof for it, and you should therefore not add it!--> 
+{{expand list|date=May 2025}}
+{| class="wikitable sortable"
+|-
+! style="width:115px;"|Date
+! style="width:190px;"|Name
+! style="width:190px;"|Moving from
+! style="width:190px;"|Moving to
+! style="width:150px;"|Fee
+|-
+|rowspan=2|{{dts|format=dmy|2025|05|07}}
+|{{sortname|Victor|Wanyama}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/>
+|-
+|{{sortname|Omar|Taylor-Clarke}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/>
+|-
+|rowspan=2|{{dts|format=dmy|2025|05|09}}
+|{{sortname|Craig|Wighton}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Montrose F.C.|Montrose]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{cite web|url=https://montrosefc.co.uk/2025/05/09/gable-endies-secure-wighton-on-permanent-deal/ | title=Gable Endies secure Wighton on permanent deal |website=Montrose FC |date=9 May 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Innes|Murray}}
+|[[Arbroath F.C.|Arbroath]]
+|[[Kelty Hearts F.C.|Kelty Hearts]]
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/><ref>{{cite web|url=https://keltyhearts.co.uk/welcome-innes-murray/ | title=Innes Murray Becomes First Summer Signing |website=Kelty Hearts FC |date=9 May 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|05|16}}
+|{{sortname|Kieran|McKechnie}}
+|[[Arbroath F.C.|Arbroath]]
+|[[Crusaders F.C.|Crusaders]]
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/><ref>{{cite web|url=https://www.belfasttelegraph.co.uk/sport/football/irish-league/former-rangers-winger-signs-for-crusaders-he-will-give-us-real-quality-in-wide-areas/a1503449906.html| title=Former Rangers winger signs for Crusaders: ‘He will give us real quality in wide areas’ |website=Belfast Telegraph |date=16 May 2025 |accessdate=25 June 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|05|19}}
+|{{sortname|Barry|Douglas}}
+|[[St Johnstone F.C.|St Johnstone]]
+|Free agent
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/>
+|-
+|{{sortname|Max|Kucheriavyi}}
+|[[St Johnstone F.C.|St Johnstone]]
+|Free agent
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/>
+|-
+|{{dts|format=dmy|2025|5|20}}
+|{{sortname|David|Babunski}}
+|[[Dundee United F.C.|Dundee United]]
+|[[FK Vardar|Vardar]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025">{{Cite news |url=https://www.dundeeunitedfc.co.uk/news/8917/SQUAD-UPDATE--MAY-2025.html |title=Squad Update May 2025 |publisher=Dundee United FC |date=20 May 2025 |access-date=20 May 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|05|22}}
+|{{sortname|Gallagher|Lennon}}
+|[[St Mirren F.C.|St Mirren]]
+|Free agent
+|{{ntsh|0}}Free<ref name="SMFC Squad Update"/>
+|-
+|{{dts|format=dmy|2025|05|24}}
+|{{sortname|Connall|Ewan|nolink=1}}
+|[[Ross County F.C.|Ross County]]
+|[[Elgin City F.C.|Elgin City]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.elgincity.net/news/latest-news/its-great-to-be-back-connall-ewan-returns-to-elgin-city-fc |title="It's Great to Be Back" – Connall Ewan Returns to Elgin City FC |website=elgincity.net |publisher=Elgin City FC |date=24 May 2025 |accessdate=29 May 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|05|26}}
+|{{sortname|Sean|Welsh}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[The Spartans F.C.|The Spartans]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=New Signing: Sean Welsh signs for The Spartans |publisher=The Spartans FC |website=spartansfc.com |url=https://spartansfc.com/2025/05/26/new-signing-sean-welsh-signs-for-the-spartans/ |date=26 May 2025 |access-date=9 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|05|28}}
+|{{sortname|Mark|Ferrie}}
+|[[Motherwell F.C.|Motherwell]]
+|Free agent
+|{{ntsh|0}}Free<ref name="MFC Squad Update"/>
+|-
+|{{sortname|Scott|Allardice}}
+|[[Ross County F.C.|Ross County]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Allardice and Brown">{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-scott-allardice-james-brown |title=Squad Update: Scott Allardice & James Brown |website=rosscountyfootballclub.co.uk |publisher=Ross County FC |date=28 May 2025 |accessdate=29 May 2025}}</ref>
+|-
+|{{sortname|Logan|Sinclair|nolink=1}}
+|[[Falkirk F.C.|Falkirk]]
+|Free agent
+|{{ntsh|0}}Free<ref name="FFC Squad Update"/>
+|-
+|rowspan=3|{{dts|format=dmy|2025|05|29}}
+|{{sortname|Dwight|Gayle}}
+|[[Hibernian F.C.|Hibernian]]
+|''Retired''
+|{{ntsh|0}}Free<ref name = hibsretained>{{cite web |url=https://www.hibernianfc.co.uk/news/2025/may/29/2024-25-retained-list-confirmed/ |publisher=Hibernian FC |title=2024/25 Retained List Confirmed |date=29 May 2025 |accessdate=29 May 2025}}</ref>
+|-
+|{{sortname|Reuben|McAllister}}
+|[[Hibernian F.C.|Hibernian]]
+|Free agent
+|{{ntsh|0}}Free<ref name = hibsretained/>
+|-
+|{{sortname|Murray|Aiken}}
+|[[Hibernian F.C.|Hibernian]]
+|Free agent
+|{{ntsh|0}}Free<ref name = hibsretained/>
+|-
+|rowspan=4|{{dts|format=dmy|2025|05|30}}
+|{{sortname|Josh|Hinds}}
+|[[Queen's Park F.C.|Queen's Park]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Squad Update"/>
+|-
+|{{sortname|Max|Thompson|dab=footballer, born 2002}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Chorley F.C.|Chorley]]
+|{{ntsh|0}}Free<ref name="Squad Update"/>
+|-
+|{{sortname|Lewis|Reid|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Stranraer F.C.|Stranraer]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Lewis Reid |publisher=Stranraer FC |website=stranraerfc.org |url=https://stranraerfc.org/tag/lewis-reid/ |date=30 May 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Jack|MacKenzie|dab=footballer, born 2000}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Plymouth Argyle F.C.|Plymouth Argyle]]
+|{{ntsh|0}}Free<ref name = afcrelease>{{cite web |url=https://www.bbc.co.uk/sport/articles/c8xgddqklyxo |title=Defender Jack MacKenzie among Aberdeen departures |website=BBC Sport |date=29 May 2025 |accessdate=30 May 2025}}</ref><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cd7gzn4405yo |title=Plymouth sign former Aberdeen defender MacKenzie |website=BBC Sport |date=30 May 2025 |accessdate=31 May 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|5|31}}
+|{{sortname|Oisin|McEntee}}
+|[[Walsall F.C.|Walsall]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cy4eg1dd2jzo |title=Walsall midfielder McEntee joins Hearts |website=BBC Sport |date=31 May 2025 |accessdate=31 May 2025}}</ref>
+|-
+|{{sortname|Billy|King|dab=footballer, born 1994}}
+|[[Arbroath F.C.|Arbroath]]
+|[[Bonnyrigg Rose F.C.|Bonnyrigg Rose]]
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/><ref>{{cite web|url=https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-transfer-news-latest-former-star-targeted-sheffield-united-5155137 | title=Hearts transfer news latest as former star targeted by Sheffield United and ex ace seals Bonnyrigg Rose move |website=Edinburgh Evening News |date=31 May 2025 |accessdate=25 June 2025}}</ref>
+|-
+|rowspan=21|{{dts|format=dmy|2025|6|1}}
+|{{sortname|Matthew |Clarke|dab=footballer, born 1994}}
+|[[Livingston F.C.|Livingston]]
+|[[Ballymena United F.C.|Ballymena United]]
+|{{ntsh|0}}Free<ref name = LiviSquadUpdate>{{Cite news |url=https://livingstonfc.co.uk/2025-26-squad-update/ |title=2025/26 Squad Update |publisher=Livingston FC |date=20 June 2025 |accessdate=21 June 2025}}</ref><ref>{{Cite news |url=https://www.ballymenaguardian.co.uk/football/2025/06/01/gallery/ballymena-united-sign-ex-livingston-and-linfield-defender-matthew-clarke-57751/ |title=Ballymena United sign ex-Livingston and Linfield defender Matthew Clarke |publisher=Ballymena Guardian |date=1 June 2025 |accessdate=21 June 2025}}</ref>
+|-
+|{{sortname|Jordan|Allan}}
+|[[Falkirk F.C.|Falkirk]]
+|[[Queen of the South F.C.|Queen of the South]]
+|{{ntsh|0}}Free<ref name="FFC Squad Update"/><ref>{{cite web |title=Jordan Allan Signs |website=Queen of the South FC |url=https://www.qosfc.com/news-6669 |date=8 May 2025 |access-date=15 June 2025}}</ref>
+|-
+|{{sortname|Jamie|McGrath}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|0}}Free<ref name = afcrelease/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/czdnl4rr2n9o  |title=Hibernian transfers: Midfielder Jamie McGrath to join when Aberdeen deal expires |website=BBC Sport |date=25 February 2025 |accessdate=20 May 2025}}</ref>
+|-
+|{{sortname|Nick|Suman}}
+|[[Cove Rangers F.C.|Cove Rangers]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/ce39ew494dwo |title=Aberdeen agree deal for Cove Rangers goalkeeper Nick Suman |website=BBC Sport |date=30 May 2025 |accessdate=30 May 2025}}</ref>
+|-
+|{{sortname|Killian|Phillips}}
+|[[Crystal Palace F.C.|Crystal Palace]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref name="SMFC Squad Update"/>
+|-
+|{{sortname|Roland|Idowu}}
+|[[Shrewsbury Town F.C.|Shrewsbury Town]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref name="SMFC Squad Update"/>
+|-
+|{{sortname|Elton|Kabangu}}
+|[[Royale Union Saint-Gilloise|Union SG]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|250}}£250,000<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c3v5n00g522o |title=Hearts: Elton Kabangu signs on permanent deal from Union Saint-Gilloise |website=BBC Sport |date=28 May 2025 |accessdate=28 May 2025}}</ref><ref>{{cite news |url=https://www.edinburghnews.scotsman.com/sport/football/hearts/elton-kabangu-joins-hearts-in-a-six-figure-transfer-deal-from-union-saint-gilloise-5149240 |title=Elton Kabangu joins Hearts in a six-figure transfer deal from Union Saint-Gilloise |first=Barry |last=Anderson |newspaper=Edinburgh Evening News |date=28 May 2025 |accessdate=19 July 2025}}</ref>
+|-
+|{{sortname|Christian|Borchgrevink}}
+|[[Vålerenga Fotball|Vålerenga]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cgjll3vj54qo|title=Hearts make right-back Borchgrevink first summer signing|work=bbc.co.uk|publisher=BBC Sport |date=10 April 2025 |accessdate=17 April 2025}}</ref>
+|-
+|{{sortname|Alexandros|Kyziridis}}
+|[[MFK Zemplín Michalovce|Zemplin Michalovce]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c20xxr9q4pzo |title=Prolific winger Kyziridis to join Hearts from Zemplin |work=bbc.co.uk|publisher=BBC Sport |date=21 May 2025 |accessdate=21 May 2025}}</ref>
+|-
+|{{sortname|Ianis|Hagi}}
+|[[Rangers F.C.|Rangers]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Rangers Confirm Departing Mens First Team Players"/>
+|-
+|{{sortname|Tom|Lawrence}}
+|[[Rangers F.C.|Rangers]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Rangers Confirm Departing Mens First Team Players"/>
+|-
+|{{sortname|Lyall|Cameron}}
+|[[Dundee F.C.|Dundee]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|1}}Compensation<ref>{{cite news|url=https://www.rangers.co.uk/article/lyall-cameron-signs-pre-contract-agreement/73Bo9R9ALRyLkGuYBrVsK2|title=Lyall Cameron signs pre-contract agreement|work=Rangers FC|publisher=rangers.co.uk|date=3 February 2025}}</ref>
+|-
+|{{sortname|Óscar|Cortés|dab=footballer, born 2003}}
+|[[RC Lens|Lens]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|4500}}£4,500,000<ref>{{cite news|url=https://www.bbc.co.uk/sport/football/articles/czvvy4e5z9ko|title=Cortes returns to Rangers for second loan from Lens|work=BBC Sport|publisher=bbc.co.uk|date=3 June 2024}}</ref>
+|-
+|{{sortname|Bobby|Wales}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Swansea City A.F.C.|Swansea City]]
+|{{ntsh|1}}Compensation<ref>{{cite web|url=https://www.swanseacity.com/news/swansea-city-agree-signing-bobby-wales|title=Swansea City agree signing of Bobby Wales|website=swanseacity.com|date=18 May 2025|accessdate=18 May 2025}}</ref><ref name = killieooc/>
+|-
+|{{sortname|Innes|Cameron}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Barrow A.F.C.|Barrow]]
+|{{ntsh|0}}Free<ref name = killieooc>{{cite web|url=https://www.bbc.co.uk/sport/articles/cyvm15pjvy2o |title=Kilmarnock: Kyle Vassell and Danny Armstrong among 12 summer exits |website=BBC Sport |date=3 June 2025|accessdate=4 June 2025}}</ref><ref>{{cite web|url=https://www.barrowafc.com/news/2025/june/02/innes-cameron-signs-/ |title=Innes Cameron Signs! |website=barrowafc.com |date=1 June 2025|accessdate=1 June 2025}}</ref>
+|-
+|{{sortname|Craig|Ross|nolink=1}}
+|[[Stranraer F.C.|Stranraer]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref> {{cite tweet|user=AirdrieoniansFC |number=1927333975917297914 |title=We are delighted to announce that defender Craig Ross has agreed terms on a deal to join the club, and will become an Airdrie player on expiry of his Stranraer contract subject to SFA clearance. |date=27 May 2025|accessdate=27 May 2025}}</ref>
+|-
+|{{sortname|Jack|Baird}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.perthstjohnstonefc.co.uk/news/article/jack-baird-signs-for-saints |title=Jack Baird signs for the Saints! |website=St Johnstone FC |date=27 May 2025 |accessdate=27 May 2025}}</ref>
+|-
+|{{sortname|Morgan|Boyes}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.perthstjohnstonefc.co.uk/news/article/morgan-boyes-signs-for-saints |title=Morgan Boyes signs for Saints! |website=St Johnstone FC |date=29 May 2025 |accessdate=29 May 2025}}</ref>
+|-
+|{{sortname|Jamie|Gullan}}
+|[[Raith Rovers F.C.|Raith Rovers]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.perthstjohnstonefc.co.uk/news/article/jamie-gullan-signs-for-saints |title=Jamie Gullan signs for the Saints! |website=St Johnstone FC |date=30 May 2025 |accessdate=30 May 2025}}</ref>
+|-
+|{{sortname|Jordan|McGhee}}
+|[[Dundee F.C.|Dundee]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c74mxge9n8xo |first=Nick |last=McPheat |title=Jordan McGhee: Motherwell agree pre-contract with versatile Dundee player |website=BBC Sport |date=16 January 2025 |accessdate=2 June 2025}}</ref>
+|-
+|{{sortname|Ryan|Leak}}
+|[[Ross County F.C.|Ross County]]
+|Free agent
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-ryan-leak |title=Squad Update: Ryan Leak |website=Ross County FC |date=1 June 2025 |accessdate=4 June 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|6|3}}
+|{{sortname|Scott|Bain}}
+|[[Celtic F.C.|Celtic]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c365zkrz9jgo |title=Bain 'will always support' Celtic after seven-year stay ends |website=BBC Sport |date=29 May 2025 |accessdate=29 May 2025}}</ref><ref>{{cite web |title=Bain joins Falkirk after Celtic exit |url=https://www.bbc.co.uk/sport/articles/cdr5m3ryj70o |website=BBC Sport |date=3 June 2025 |accessdate=3 June 2025}}</ref>
+|-
+|{{sortname|Nicolas|Milanovic}}
+|[[Western Sydney Wanderers FC|Western Sydney Wanderers]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|385}}£385,000<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cr583dmr5v0o |title=Aberdeen sign 'exciting' Australian winger Milanovic |website=BBC Sport |date=15 May 2025 |accessdate=9 June 2025}}</ref>
+|-
+|{{sortname|Glenn|Middleton}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Doncaster Rovers F.C.|Doncaster Rovers]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Glenn Middleton: Doncaster Rovers sign Dundee United winger |url=https://www.bbc.co.uk/sport/football/articles/czdy7r418y8o |website=BBC Sport |date=3 June 2025 |accessdate=4 June 2025}}</ref>
+|-
+|{{sortname|Kyle|Vassell}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|Free agent
+|{{ntsh|0}}Free<ref name = killieooc/>
+|-
+|{{dts|format=dmy|2025|6|4}}
+|{{sortname|David|Mitchell|dab=footballer, born 1990}}
+|[[Partick Thistle F.C.|Partick Thistle]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ayrunitedfc.co.uk/david-mitchell-joins-the-honest-men |title=David Mitchell joins the Honest Men |website=Ayr United FC |date=4 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|rowspan=6|{{dts|format=dmy|2025|6|5}}
+|{{sortname|Jack|McConnell|nolink=1}}
+|[[Arbroath F.C.|Arbroath]]
+|Free agent
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/>
+|-
+|{{sortname|Jason|Thomson}}
+|[[Arbroath F.C.|Arbroath]]
+|Free agent
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/>
+|-
+|{{sortname|Keith|Watson|dab=footballer}}
+|[[Arbroath F.C.|Arbroath]]
+|Free agent
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate/>
+|-
+|{{sortname|Raphael|Sallinger}}
+|[[TSV Hartberg]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c20n2l5nyeno |title=Hibs sign goalkeeper Sallinger from Austria |website=BBC Sport |date=5 June 2025 |accessdate=5 June 2025}}</ref>
+|-
+|{{sortname|Sean|McGinty}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://www.airdriefc.com/2526news/250605/defender-mcginty-agrees-terms | title=Defender McGinty agrees terms | work=Airdrieonians FC | date=5 June 2025 | accessdate=5 June 2025}}</ref>
+|-
+|{{sortname|Josh|Nisbet}}
+|[[Ross County F.C.|Ross County]]
+|[[Roda JC Kerkrade|Roda JC]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-josh-nisbet |title=Squad Update: Josh Nisbet |website=Ross County FC |date=5 June 2025 |accessdate=6 June 2025}}</ref><ref>{{cite web |url=https://www.pressandjournal.co.uk/fp/sport/football/ross-county/6773085/ross-county-josh-nisbet-leaves/ |title=Josh Nisbet and Charlie Telfer depart Ross County |website=Ross County FC |date=5 June 2025 |accessdate=17 June 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|6|6}}
+|{{sortname|Declan|Gallagher}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025"/><ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/declan-gallagher-joins-the-staggies |title=Declan Gallagher joins the Staggies! |website=Ross County FC |date=6 June 2025 |accessdate=6 June 2025}}</ref>
+|-
+|{{sortname|Joe|Wright|dab=footballer, born 1995}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Bradford City A.F.C.|Bradford City]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{Cite news |url=https://www.bradfordcityafc.com/news/2025/june/06/wright-excited-to-be-a-bantam/ |title=Wright excited to be a Bantam |publisher=Bradford City AFC |date=6 June 2025 |accessdate=6 June 2025}}</ref>
+|-
+|{{sortname|Emmanuel|Gyamfi|dab=footballer, born 2004}}
+|[[FC Schalke 04|Schalke]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cn7z5mkv1pxo |title=Aberdeen buy 'dynamic' Schalke left-back Gyamfi |website=BBC Sport |date=6 June 2025 |accessdate=8 June 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|6|8}}
+|{{sortname|Kusini|Yengi}}
+|[[Portsmouth F.C.|Portsmouth]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cj42k2ry8dzo |title=Aberdeen sign striker Yengi after Portsmouth exit |website=BBC Sport |date=8 June 2025 |accessdate=9 June 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|6|9}}
+|{{sortname|Fraser|Murray}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Wigan Athletic F.C.|Wigan Athletic]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c780gp0pez1o |title=Fraser Murray: Wigan Athletic sign Kilmarnock midfielder |website=BBC Sport |date=9 June 2025 |accessdate=10 June 2025}}</ref>
+|-
+|{{sortname|Connor|McLennan}}
+|[[Ayr United F.C.|Ayr United]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name =BrandonMcLennan/>
+|-
+|rowspan=6|{{dts|format=dmy|2025|6|10}}
+|{{sortname|Zac|Sapsford}}
+|[[Western Sydney Wanderers FC|Western Sydney Wanderers]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|1}}Undisclosed<ref name = sapsford>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cpvkelx3x18o |title=Dundee United: Iurie Iovu and Zac Sapsford sign for Premiership club |website=BBC Sport |date=10 June 2025 |accessdate=11 June 2025}}</ref>
+|-
+|{{sortname|Iurie|Iovu}}
+|[[NK Istra 1961]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Free<ref name = sapsford/>
+|-
+|{{sortname|Kieran|Tierney}}
+|[[Arsenal F.C.|Arsenal]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|0}}Free<ref>{{Cite web|url=https://www.bbc.com/sport/articles/c15z988kpw2o.amp|title=Kieran Tierney: What player are Celtic getting six years after his exit?|date=11 February 2025|website=BBC Sport}}</ref><ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/articles/clyzm439d28o |title=Kieran Tierney: Celtic defender agrees five-year deal on return from Arsenal|date=10 June 2025 |accessdate=10 June 2025|website=BBC Sport}}</ref>
+|-
+|{{sortname|Jamie|Brandon}}
+|[[Livingston F.C.|Livingston]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name =BrandonMcLennan>{{cite web |url=https://www.bbc.co.uk/sport/articles/crlj7y6jpeeo |title=Brandon departs Livingston as McLennan joins |website=BBC Sport |date=9 June 2025 |accessdate=10 June 2025}}</ref><ref>{{Cite news |url=https://kilmarnockfc.co.uk/news/jamie-brandon-signs-two-year-deal/ |title=Jamie Brandon signs two-year deal |publisher=Kilmarnock FC |date=10 June 2025 |accessdate=10 June 2025}}</ref>
+|-
+|{{sortname|Gary|Mackay-Steven}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{Cite news |url=https://www.rosscountyfootballclub.co.uk/news-items/gms-returns-to-the-staggies |title=GMS returns to the Staggies! |publisher=Ross County FC |date=10 June 2025 |accessdate=10 June 2025}}</ref>
+|-
+|{{sortname|Graham|Carey}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name="SJFC Squad Update">{{cite web |title=Squad Update: End of season 24/25 |url=https://www.perthstjohnstonefc.co.uk/news/article/squad-update-end-of-season-2425 |website=perthstjohnstonefc.co.uk |publisher=St Johnstone FC |date=19 May 2025 |access-date=20 May 2025}}</ref><ref>{{cite tweet |user=LiviFCOfficial |number=1932392405581361662 |title=Graham Carey Joins |date=10 June 2025 |accessdate=12 June 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|6|11}}
+|{{sortname|Stevie|May}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/><ref>{{cite tweet |user=LiviFCOfficial |number=1932754800954814542 |title=He's Back! |date=11 June 2025 |accessdate=12 June 2025}}</ref>
+|-
+|{{sortname|Aidan|Connolly}}
+|[[Raith Rovers F.C.|Raith Rovers]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref>{{cite web |title=He's Back! Aidan Connolly re-joins Queen's Park |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/queens-park-aidan-connolly-transfer-sean-crighton/ |date=11 June 2025 |access-date=12 June 2025}}</ref>
+|-
+|{{sortname|Euan|Henderson|dab=footballer}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://hamiltonacciesfc.co.uk/charlie-albinson-departs/ | title=Euan Henderson Departs | work=Hamilton Academical FC | date=12 June 2025 | accessdate=12 June 2025}}</ref><ref>{{cite web | url=https://www.airdriefc.com/2526news/250611/henderson-joins-the-diamonds | title=Henderson joins the Diamonds | work=Airdrieonians FC | date=11 June 2025 | accessdate=12 June 2025}}</ref>
+|-
+|rowspan=9|{{dts|format=dmy|2025|6|12}}
+|{{sortname|Craig|Clay}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Kelty Hearts F.C.|Kelty Hearts]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{Cite news |url=https://keltyhearts.co.uk/welcome-craig-clay/ |title=Welcome Craig Clay |publisher=ICT FC |date=12 June 2025 |access-date=14 July 2025}}</ref>
+|-
+|{{sortname|Jack|Turner|dab=footballer, born 2002}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Woking F.C.|Woking]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Jack Turner Joins |publisher=Woking FC |website=wokingfc.co.uk |url=https://www.wokingfc.co.uk/news/article/8931/jack-turner-joins/ |date=12 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Will|Tizzard}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Sutton United F.C.|Sutton United]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Tizzard Touches Down |publisher=Sutton United FC |website=suttonunited.net |url=https://www.suttonunited.net/official-tizzard-touches-down-sutton/ |date=12 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Zak|Rudden}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref>{{cite tweet |title=Rudden Signs |user=LiviFCOfficial |number=1933117167647547486 |date=12 June 2025 |access-date=12 June 2025}}</ref>
+|-
+|{{sortname|Michael|Ruth}}
+|[[Dumbarton F.C.|Dumbarton]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Queen’s Park bring former Aberdeen striker back to join First team squad |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/queens-park-michael-ruth-aberdeen-falkirk-striker/ |date=12 June 2025 |access-date=12 June 2025}}</ref>
+|-
+|{{sortname|Drey|Wright}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://dundeefc.co.uk/news/wright-signs/ |title=The Wright Signing |website=dundeefc.co.uk |date=12 June 2025 |accessdate=12 June 2025}}</ref>
+|-
+|{{sortname|Logan|O’Boy|nolink=1}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|Free agent
+|{{ntsh|0}}Free<ref name="GMFC Squad Update"/>
+|-
+|{{sortname|Lamar|Reynolds}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|Free agent
+|{{ntsh|0}}Free<ref name="GMFC Squad Update"/>
+|-
+|{{sortname|Paul|Digby}}
+|[[Cambridge United F.C.|Cambridge United]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c753p953x5po |title=New midfielder Digby 'hungry for success' with Dundee |website=BBC Sport |date=12 June 2025 |accessdate=13 June 2025}}</ref>
+|-
+|rowspan=7|{{dts|format=dmy|2025|6|13}}
+|{{sortname|Jamie|Hislop|nolink=1}}
+|[[Ayr United F.C.|Ayr United]]
+|[[East Stirlingshire F.C.|East Stirlingshire]]
+|{{ntsh|0}}Free<ref name="Ayr Cooperation Agreement">{{cite web |title=Cooperation Agreement - Ayr United & East Stirlingshire |website=Ayr United FC |url=https://ayrunitedfc.co.uk/cooperation-agreement-ayr-united-east-stirlingshire |date=13 June 2025 |access-date=18 June 2025}}</ref>
+|-
+|{{sortname|Kenzie|Mitchell|nolink=1}}
+|[[Ayr United F.C.|Ayr United]]
+|[[East Stirlingshire F.C.|East Stirlingshire]]
+|{{ntsh|0}}Free<ref name="Ayr Cooperation Agreement"/>
+|-
+|{{sortname|Lucas|McRoberts|nolink=1}}
+|[[Ayr United F.C.|Ayr United]]
+|[[East Stirlingshire F.C.|East Stirlingshire]]
+|{{ntsh|0}}Free<ref name="Ayr Cooperation Agreement"/>
+|-
+|{{sortname|Shane|Blaney}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name="MFC Squad Update">{{cite web |title=Shaney Blaney among 13 Motherwell departures as six players remain in talks |website=BBC Sport |url=https://www.bbc.co.uk/sport/articles/cp3qd0dld39o |date=28 May 2025 |access-date=28 May 2025}}</ref><ref>{{cite tweet |title=Blaney Signs Up |user=LiviFCOfficial |number=1933479651097084023 |date=13 June 2025 |access-date=13 June 2025}}</ref>
+|-
+|{{sortname|Carlo|Pignatiello}}
+|[[Dumbarton F.C.|Dumbarton]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Welcome to Queen’s Park - Carlo Pignatiello |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/queens-park-new-signing-carlo-pignatiello/ |date=13 June 2025 |access-date=13 June 2025}}</ref>
+|-
+|{{sortname|Richard|Taylor|dab=footballer, born 2000}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Bolton Wanderers F.C.|Bolton Wanderers]]
+|{{ntsh|0}}Free<ref name="SMFC Squad Update">{{cite web |title='Creative outlet' Idowu signs permanent St Mirren deal as eight depart |website=BBC Sport |url=https://www.bbc.co.uk/sport/articles/cdj9x2yv9d2o |date=22 May 2025 |access-date=22 May 2025}}</ref><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c89p4yvx8k7o|website=BBC Sport |title=Bolton sign defender Taylor and forward Warren |date=13 June 2025 |access-date=13 June 2025}}</ref>
+|-
+|{{sortname|Brian|Graham|dab=footballer}}
+|[[Partick Thistle F.C.|Partick Thistle]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c628p84j45wo |title=Veteran striker Graham switches Thistle for Bairns |website=BBC Sport |date=13 June 2025 |accessdate=13 June 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|6|14}}
+|{{sortname|Cammy|Kerr}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c4g2nd0v1z2o |title=Full-back Kerr returns to Premiership with Livi |website=BBC Sport |date=14 June 2025 |accessdate=15 June 2025}}</ref>
+|-
+|{{sortname|Dan|Casey|dab=footballer}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Wycombe Wanderers F.C.|Wycombe Wanderers]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cg71790n057o |title=Wycombe sign Motherwell defender Casey |website=BBC Sport |date=14 June 2025 |accessdate=16 June 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|6|15}}
+|{{sortname|Cláudio|Braga|nolink=1}}
+|[[Aalesunds FK|Aalesunds]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Hearts buy striker Braga from Aalesunds |url=https://www.bbc.co.uk/sport/football/articles/cwyjy87dk06o |website=BBC Sport |date=15 June 2025 |accessdate=16 June 2025}}</ref>
+|-
+|rowspan=13|{{dts|format=dmy|2025|6|16}}
+|{{sortname|Logan|Ross|nolink=1}}
+|[[Ross County F.C.|Ross County]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Free<ref name =SamuelRoss/><ref>{{cite web |title=Logan Ross Signs for ICTFC |website=Inverness CT |url=https://ictfc.com/logan-ross-signs-for-ictfc/ |date=16 June 2025 |access-date=18 June 2025}}</ref>
+|-
+|{{sortname|Liam|Dick}}
+|[[Raith Rovers F.C.|Raith Rovers]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ayrunitedfc.co.uk/liam-dick-joins-the-honest-men |title=Liam Dick joins the Honest Men |website=Ayr United FC |date=16 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Shaun|Want}}
+|[[Larne F.C.|Larne]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ayrunitedfc.co.uk/shaun-want-arrives-at-somerset-park |title=Shaun Want arrives at Somerset Park |website=Ayr United FC |date=16 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Caolan|Boyd-Munce}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Wycombe Wanderers F.C.|Wycombe Wanderers]]
+|{{ntsh|0}}Free<ref name="SMFC Squad Update"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c3656gdlleko |title=Wycombe sign Northern Ireland's Boyd-Munce |website=BBC Sport |date=16 June 2025 |accessdate=16 June 2025}}</ref>
+|-
+|{{sortname|Aidan|Glavin|nolink=1}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Raith Rovers F.C.|Raith Rovers]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{Cite news |url=https://www.raithrovers.net/welcome-aidan-glavin/ |title=Welcome Aidan Glavin! |publisher=Raith Rovers FC |date=16 June 2025 |accessdate=16 June 2025}}</ref>
+|-
+|{{sortname|Zeke|Cameron|nolink=1}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025"/><ref>{{Cite news |url=https://dafc.co.uk/zeke-cameron-signs/ |title=Zeke Cameron Signs |publisher=Dunfermline Athletic FC |date=16 June 2025 |access-date=16 June 2025}}</ref>
+|-
+|{{sortname|Ross|Docherty}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025"/><ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/ross-docherty-becomes-our-third-summer-addition |title=Ross Docherty becomes our third summer addition |website=Ross County FC |date=16 June 2025 |accessdate=16 June 2025}}</ref>
+|-
+|{{sortname|Josh|Fowler|nolink=1}}
+|[[Dubai City F.C.|Dubai City]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Josh Fowler joins Queen's Park from Dubai City |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/josh-fowler-joins-queens-park-dubai-city-beith-juniors/ |date=16 June 2025 |access-date=16 June 2025}}</ref>
+|-
+|{{sortname|Harry|Paton|dab=soccer}}
+|[[Motherwell F.C.|Motherwell]]
+|Free agent
+|{{ntsh|0}}Free<ref name="16-06-25 Contracts"/>
+|-
+|{{sortname|Davor|Zdravkovski}}
+|[[Motherwell F.C.|Motherwell]]
+|[[AEL Limassol]]
+|{{ntsh|0}}Free<ref name="16-06-25 Contracts"/>
+|-
+|{{sortname|Moses|Ebiye}}
+|[[Motherwell F.C.|Motherwell]]
+|Free agent
+|{{ntsh|0}}Free<ref name="16-06-25 Contracts"/>
+|-
+|{{sortname|Matthew|Smith|dab=footballer, born 1999}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Newport County A.F.C.|Newport County]]
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c9940v39xn9o |title=Matt Smith: Wales midfielder joins Newport County after St Johnstone exit |website=BBC Sport |date=16 June 2025 |accessdate=17 June 2025}}</ref>
+|-
+|{{sortname|David|Craig|nolink=1}}
+|[[Ayr United F.C.|Ayr United]]
+|[[Glenafton Athletic F.C.|Glenafton Athletic]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.facebook.com/AyrUnitedFC1910/posts/the-club-can-confirm-that-david-craig-has-signed-his-first-professional-contract/1300203022113963/ |title=David Craig |website=Ayr United FC |date=16 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|rowspan=15|{{dts|format=dmy|2025|6|17}}
+|{{sortname|Patrick|Reading}}
+|[[Ayr United F.C.|Ayr United]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Free<ref>{{Cite web|url=https://ptfc.co.uk/ptfc-news/partick-thistle-sign-paddy-reading-from-ayr-united/ |title=Partick Thistle sign Paddy Reading from Ayr United |publisher=Partick Thistle FC |date=17 June 2025 |access-date=25 June 2025}}</ref>
+|-
+|{{sortname|Ben|Wilson|dab=footballer, born 2001}}
+|[[Airdrieonians F.C.|Airdrieonians]]
+|[[The New Saints F.C.|The New Saints]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web | url=https://www.airdriefc.com/2526news/250617/striker-wilson-heads-to-wales | title=Striker Wilson heads to Wales | work=Airdrieonians FC | date=17 June 2025 | accessdate=23 June 2025}}</ref>
+|-
+|{{sortname|Lewis|McGregor|nolink=1}}
+|[[Airdrieonians F.C.|Airdrieonians]]
+|[[Coleraine F.C.|Coleraine]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web | url=https://www.airdriefc.com/2526news/250617/mcgregor-completes-coleraine-move | title=McGregor completed Coleraine move | work=Airdrieonians FC | date=17 June 2025 | accessdate=23 June 2025}}</ref>
+|-
+|{{sortname|Ross|Munro|dab=footballer}}
+|[[Falkirk F.C.|Falkirk]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Free<ref name="FFC Squad Update">{{cite web |title=Squad Update May 2025 |website=Falkirk FC |url=https://www.falkirkfc.co.uk/2025/05/28/squad-update-may-2025/ |date=28 May 2025 |access-date=4 June 2025}}</ref><ref>{{cite web |title=Ross Munro Signs for ICTFC |website=Inverness CT |url=https://ictfc.com/ross-munro-signs-for-ictfc/ |date=17 June 2025 |access-date=18 June 2025}}</ref>
+|-
+|{{sortname|Richard|King|dab=footballer}}
+|[[Cavalier F.C.|Cavalier]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c98w491j8w9o |title=Richard King: St Mirren sign Jamaica international defender on two-year deal |website=BBC Sport |date=17 June 2025 |accessdate=17 June 2025}}</ref>
+|-
+|{{sortname|Greg|Kiltie}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cj612nkd298o |title=Greg Kiltie returns to Kilmarnock from St Mirren on two-year deal |website=BBC Sport |date=17 June 2025 |accessdate=17 June 2025}}</ref>
+|-
+|{{sortname|Jack|Thomson|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Jack Thomson joins Kilmarnock |publisher=Kilmarnock FC |website=kilmarnockfc.co.uk |url=https://kilmarnockfc.co.uk/news/jack-thomson-joins-kilmarnock-on-two-year-deal/ |date=17 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Matthew|Shiels}}
+|[[Dumbarton F.C.|Dumbarton]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Matthew Shiels is a Spider |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/matthew-shiels-joins-queens-park/ |date=17 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Sam|Stanton}}
+|[[Raith Rovers F.C.|Raith Rovers]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |title=San Stanton signs for Saints |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/sam-stanton-joins-the-saints |date=17 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Josh|Rae}}
+|[[St Johnstone F.C.|St Johnstone]] 
+|[[Raith Rovers F.C.|Raith Rovers]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Welcome Back Josh Rae! |publisher=Raith Rovers FC |website=raithrovers.net |url=https://www.raithrovers.net/welcome-back-josh-rae/ |date=17 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Reghan|Tumilty}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Reghan Tumilty joins the Saints |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/reghan-tumilty-joins-the-saints |date=17 June 2025 |access-date=17 June 2025}}</ref>
+|-
+|{{sortname|Mason|Hancock}}
+|[[Airdrieonians F.C.|Airdrieonians]]
+|[[Walsall F.C.|Walsall]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://www.bbc.co.uk/sport/football/articles/cp82n4ed718o | title=Mason Hancock: Walsall sign Airdrieonians defender on two-year deal |website=BBC Sport | date=17 June 2025 | accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Scott|Fraser|dab=footballer, born 1995}}
+|[[Dundee F.C.|Dundee]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Dundee Retained List">{{cite web |url=https://dundeefc.co.uk/news/dfc-retained-list-25/ |title=Dundee FC retained list 2025 |website=BBC Sport |date=17 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Antonio|Portales}}
+|[[Dundee F.C.|Dundee]]
+|Free agent
+|{{ntsh|0}}Free<ref name="Dundee Retained List"/>
+|-
+|{{sortname|Joe|Shaughnessy}}
+|[[Dundee F.C.|Dundee]]
+|[[Newcastle Jets FC|Newcastle Jets]]
+|{{ntsh|0}}Free<ref name="Dundee Retained List"/>
+|-
+|rowspan=6|{{dts|format=dmy|2025|6|18}}
+|{{sortname|Joe|Chalmers}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{Cite news |url=https://ictfc.com/joe-chalmers-signs-for-ictfc/ |title=Joe Chalmers signs for ICTFC |publisher=ICT FC |date=18 June 2025 |access-date=11 July 2025}}</ref>
+|-
+|{{sortname|Aaron|Muirhead}}
+|[[Partick Thistle F.C.|Partick Thistle]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1935367420266316068 |title=He's back for more! |date=18 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Craig|Watson|dab=footballer, born 1995}}
+|[[Airdrieonians F.C.|Airdrieonians]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1935398165404074174 |title=Watson joins The Lichties! |date=18 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Scott|Tiffoney}}
+|[[Dundee F.C.|Dundee]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name="Dundee Retained List"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c74z8ljn4wzo |first=Nick |last=McPheat |title=Scott Tiffoney: Midfielder joins Kilmarnock after Dundee exit |website=BBC Sport |date=18 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Stuart|Bannigan}}
+|[[Partick Thistle F.C.|Partick Thistle]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ayrunitedfc.co.uk/bannigan-is-a-honest-man-agin |title=Stuart Bannigan is an Honest Man Again! |website=Ayr United FC |date=4 June 2025 |accessdate=18 June 2025}}</ref>
+|-
+|{{sortname|Jayden|Richardson}}
+|[[Boreham Wood F.C.|Boreham Wood]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c62dmgn6k3no |title='All attributes are there' for Jayden Richardson to succeed at St Mirren, says Stephen Robinson |website=BBC Sport |date=18 June 2025 |accessdate=19 June 2025}}</ref>
+|-
+|rowspan=5|{{dts|format=dmy|2025|6|19}}
+|{{sortname|Ben|Crompton|nolink=1}}
+|[[Sunderland A.F.C.|Sunderland]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/ben-crompton-joins-the-staggies |title=Ben Crompton joins the Staggies |website=Ross County FC |date=19 June 2025 |accessdate=21 June 2025}}</ref>
+|-
+|{{sortname|Stuart|Findlay}}
+|[[Oxford United F.C.|Oxford United]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c9vrp04pnm7o |title=Stuart Findlay joins Hearts on loan from Oxford United |website=BBC Sport |date=19 June 2025 |accessdate=19 June 2025}}</ref>
+|-
+|{{sortname|George|Stanger}}
+|[[Ayr United F.C.|Ayr United]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref>{{cite web |title=George Stanger will 'bring presence' to Kilmarnock defence |website=BBC Sport |url=https://www.bbc.co.uk/sport/articles/cr4wxp2dkqvo |date=19 June 2025 |access-date=19 June 2025}}</ref>
+|-
+|{{sortname|Euan|Murray|dab=footballer}}
+|[[Raith Rovers F.C.|Raith Rovers]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Championship winning defender Euan Murray joins Queen’s Park |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/queens-park-sign-championship-winning-defender-euan-murray/ |date=19 June 2025 |access-date=20 June 2025}}</ref>
+|-
+|{{sortname|James|McGarry|dab=footballer}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Brisbane Roar FC|Brisbane Roar]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Aberdeen: James McGarry makes move to Brisbane Roar |website=BBC Sport |url=https://www.bbc.co.uk/sport/articles/clyx71pgvx9o |date=19 June 2025 |access-date=19 June 2025}}</ref>
+|-
+|rowspan=7|{{dts|format=dmy|2025|6|20}}
+|{{sortname|Leon|Balogun}}
+|[[Rangers F.C.|Rangers]]
+|[[Aris Limassol FC|Aris Limassol]]
+|{{ntsh|0}}Free<ref name="Rangers Confirm Departing Mens First Team Players">{{cite news|url=https://www.rangers.co.uk/article/rangers-confirm-departing-mens-first-team-players/1nK8JCx6Ijy6UpwI0RFa0f|title=Rangers Confirm Departing Mens First Team Players|work=Rangers FC|publisher=rangers.co.uk|date=20 May 2025}}</ref>
+|-
+|{{sortname|Nikolay|Todorov|dab=footballer, born 1996}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1936092341938298979 |title=Todorov Joins! |date=20 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Marcus|Dackers}}
+|[[Salford City F.C.|Salford City]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Marcus Dackers: Kilmarnock sign 6ft 7in striker |website=BBC Sport |url=https://www.bbc.co.uk/sport/articles/c4g8xe0d4pxo |date=20 June 2025 |access-date=20 June 2025}}</ref>
+|-
+|{{sortname|Ross|Doohan}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|0}}Free<ref name = afcrelease/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cy0wgvz15k2o |website=BBC Sport |title=Doohan returns to Celtic as free agent |date=20 June 2025 |access-date=21 June 2025}}</ref>
+|-
+|{{sortname|Panutche|Camara}}
+|[[Crawley Town F.C.|Crawley Town]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cg4rl3kg3wyo |website=BBC Sport |title=Dundee United sign Camara on two-year deal |date=20 June 2025 |access-date=21 June 2025}}</ref>
+|-
+|{{sortname|Jamie|Barjonas}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://www.airdriefc.com/2526news/250620/midfielder-barjonas-checks-in | title=Midfielder Barjonas Checks in | work=Airdrieonians FC | date=20 June 2025 | accessdate=23 June 2025}}</ref>
+|-
+|{{sortname|Adam|Frizzell}}
+|[[Airdrieonians F.C.|Airdrieonians]]
+|[[Derry City F.C.|Derry City]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://www.derrycityfc.net/2025/06/city-welcome-adam-frizzell/ | title=City Welcome Adam Frizzell | work=Derry City FC | date=20 June 2025 | accessdate=25 June 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|6|21}}
+|{{sortname|Josh|Scott|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Darlington F.C.|Darlington]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Quakers sign Josh Scott |publisher=Darlington FC |website=darlingtonfc.co.uk |url=https://darlingtonfc.co.uk/news/quakers-sign-josh-scott |date=21 June 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Dylan|Vente}}
+|[[Hibernian F.C.|Hibernian]]
+|[[SC Heerenveen|Heerenveen]]
+|{{ntsh|1000}}Undisclosed<ref>{{cite news |url=https://www.edinburghnews.scotsman.com/sport/football/hibs/hibs-ps1-million-fee-striker-5188066 |title=Hibs transfer news: Done deal as £1 million-plus sale of striker confirmed - with club 'happy' to turn profit |first=John |last=Greechan |newspaper=Edinburgh Evening News |date=21 June 2025 |accessdate=21 June 2025}}</ref>
+|-
+|{{sortname|Arron|Lyall}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref name="GMFC Squad Update">{{cite web |title=Squad Update |url=https://gmfc.net/squad-update-3/ |website=gmfc.net |publisher=Greenock Morton FC |date=12 June 2025 |access-date=13 June 2025}}</ref><ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/arron-lyall-joins-the-staggies |title=Arron Lyall joins the Staggies |website=Ross County FC |date=21 June 2025 |accessdate=21 June 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|6|23}}
+|{{sortname|Emile|Acquah}}
+|[[Barrow A.F.C.|Barrow]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cren8wpx1yyo |title='Big man' Emile Acquah joins Dundee from Barrow |website=BBC Sport |date=23 June 2025 |accessdate=24 June 2025}}</ref>
+|-
+|{{sortname|Liam|Donnelly|dab=footballer}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c78nw9q64wno |title=St Mirren: Northern Ireland international Liam Donnelly joins from Kilmarnock |website=BBC Sport |date=23 June 2025 |accessdate=24 June 2025}}</ref>
+|-
+|{{sortname|Alex|King|nolink=1}}
+|[[Crusaders F.C.|Crusaders]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://www.airdriefc.com/2526news/250623/alex-is-king-of-diamonds | title=Alex is King of Diamonds | work=Airdrieonians FC | date=23 June 2025 | accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Dean|Cornelius}}
+|[[Harrogate Town A.F.C.|Harrogate Town]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/dean-cornelius-joins-the-staggies |title=Dean Cornelius joins the Staggies |website=Ross County FC |date=23 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|6|24}}
+|{{sortname|David|Wotherspoon|dab=footballer, born 1990}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{Cite news |url=https://ictfc.com/david-wotherspoon-signs-for-ictfc-2/ |title=David Wotherspoon signs for ICTFC |publisher=ICT FC |date=24 June 2025 |access-date=11 July 2025}}</ref>
+|-
+|{{sortname|Mohamed|Sylla|dab=footballer, born 1993}}
+|[[Dundee F.C.|Dundee]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref name="Dundee Retained List"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c23gnzl0z54o |title=Scottish transfers: Mo Sylla joins Livingston from Dundee |website=BBC Sport |date=24 June 2025 |accessdate=24 June 2025}}</ref>
+|-
+|{{sortname|Dom|Thomas}}
+|[[Derry City F.C.|Derry City]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ayrunitedfc.co.uk/dom-thomas-joins-ayr-united |title=Dom Thomas Joins Ayr United |website=Ayr United FC |date=24 June 2025 |accessdate=24 June 2025}}</ref>
+|-
+|{{sortname|Steve|Seddon}}
+|[[Motherwell F.C.|Motherwell]]
+|[[AFC Wimbledon|Wimbledon]]
+|{{ntsh|0}}Free<ref name="16-06-25 Contracts">{{cite web |title=Player departures |url=https://www.motherwellfc.co.uk/2025/06/16/player-departures/ |website=motherwellfc.co.uk |publisher=Motherwell F.C. |access-date=16 June 2025 |date=16 June 2025}}</ref><ref>{{cite web |url=https://www.afcwimbledon.co.uk/news/2025/june/24/steve-signs-for-third-spell/ |title=Steve signs for third spell |publisher=AFC Wimbledon |date=24 June 2025 |access-date=24 June 2025}}</ref>
+|-
+|rowspan=6|{{dts|format=dmy|2025|6|25}}
+|{{sortname|Stephen|Kelly|dab=Scottish footballer}}
+|[[Livingston F.C.|Livingston]]
+|[[Orange County SC]]
+|{{ntsh|0}}Free<ref name = LiviSquadUpdate/><ref>{{Cite news |url=https://www.orangecountysoccer.com/news/2025/06/25/ocsc-sign-scottish-international-stephen-kelly/ |title=Orange County SC Sign Former Scottish International Stephen Kelly |publisher=Orange County SC |date=25 June 2025 |accessdate=9 July 2025}}</ref>
+|-
+|{{sortname|Jackson|Longridge}}
+|[[Hamilton Academical F.C.|Hamilton Academical]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Free<ref>{{cite web | url=https://gmfc.net/jackson-longridge-checks-in-at-cappielow/ | title=Jackson Longridge checks in at Cappielow | work=Greenock Morton FC | date=25 June 2025 | accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Robbie|Mutch}}
+|[[Ayr United F.C.|Ayr United]]
+|[[Cove Rangers F.C.|Cove Rangers]]
+|{{ntsh|0}}Free<ref>{{Cite web|url=https://coverangersfc.com/2025/06/25/welcome-to-cove-robbie-mutch/ |title=Welcome To Cove – Robbie Mutch |publisher=Cove Rangers FC|date=25 June 2025 |access-date=26 June 2025}}</ref>
+|-
+|{{sortname|Max|Aarons}}
+|[[AFC Bournemouth|Bournemouth]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c4gkz7d5j3zo |title=Rangers sign Bournemouth's Max Aarons on loan |website=BBC Sport |date=25 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Jannik|Wanner}}
+|[[SKU Amstetten]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://livingstonfc.co.uk/squad-update-jannik-wanner-signs-up/ |title=Jannik Wanner signs up! |website=Livingston FC |date=25 June 2025 |accessdate=25 June 2025}}</ref>
+|-
+|{{sortname|Yevhen|Kucherenko}}
+|[[FC LNZ Cherkasy|LNZ Cherkasy]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c93kn9gpj31o |title=Dundee United: New goalkeeper Kucherenko can be 'long-term asset' |website=BBC Sport |date=25 June 2025 |accessdate=26 June 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|6|26}}
+|{{sortname|Elliot|Watt}}
+|[[Burton Albion F.C.|Burton Albion]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.motherwellfc.co.uk/2025/06/26/elliot-watt-becomes-our-latest-signing/ |title=Elliot Watt becomes our latest signing |website=Motherwell FC |date=26 June 2025 |accessdate=26 June 2025}}</ref>
+|-
+|{{sortname|Jack|Newman|dab=footballer}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Peterhead F.C.|Peterhead]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.peterheadfc.co.uk/2025/06/26/welcome-back-to-balmoor-jack-newman/ |title=Welcome back to Balmoor Jack Newman |website=Peterhead FC |date=26 June 2025 |accessdate=7 July 2025}}</ref>
+|-
+|rowspan=13|{{dts|format=dmy|2025|6|27}}
+|{{sortname|Archie|Graham|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Stenhousemuir F.C.|Stenhousemuir]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite tweet |title=Archie Makes it Two |user=StenhousemuirFC |number=1938568831531712663 |date=27 June 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Layton|Bisland|nolink=1}}
+|[[Arbroath F.C.|Arbroath]]
+|[[Cove Rangers F.C.|Cove Rangers]]
+|{{ntsh|0}}Free<ref name =ArbroathSquadUpdate>{{cite tweet |user=ArbroathFC |number=1930581583653744770 |title=Squad Update 2025/26 |date=5 June 2025 |accessdate=25 June 2025}}</ref><ref>{{cite web |url=https://coverangersfc.com/2025/06/27/bisland-checks-in-at-balmoral/ |title=Bisland Checks in at Balmoral |website=Cove Rangers FC |date=27 June 2025 |accessdate=1 July 2025}}</ref>
+|-
+|{{sortname|Ross|Callachan}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref name="MFC Squad Update"/><ref>{{cite tweet|user=ArbroathFC |number=1938629311621374211 |title=Callachan Signs On! |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Benjamin|Nygren}}
+|[[FC Nordsjælland|Nordsjaelland]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|2000}}£2,000,000<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/c8jg4p8l712o |title=Benjamin Nygren: Celtic buy Sweden winger from Nordsjaelland |website=BBC Sport |date=27 June 2025 |accessdate=27 June 2025}}</ref><ref>{{cite web|url=https://www.skysports.com/transfer/news/11787/13385045/celtic-transfer-news-benjamin-nygren-joins-scottish-champions-from-fc-nordsjaelland-on-five-year-deal |title=Celtic transfer news: Benjamin Nygren joins Scottish champions from FC Nordsjaelland on five-year deal |website=Sky Sports |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Josh|Mulligan}}
+|[[Dundee F.C.|Dundee]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|1}}Compensation<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/c80p7dkg3v0o |title=Hibernian: Josh Mulligan joins after Dundee exit |website=BBC Sport |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Nathan|Moriah-Welsh}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Mansfield Town F.C.|Mansfield Town]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/crl0d2n3k42o |title=Mansfield sign Hibernian midfielder Moriah-Welsh |website=BBC Sport |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Owen|Oseni}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Plymouth Argyle F.C.|Plymouth Argyle]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cr5v2v42r7lo |title=Owen Oseni: Plymouth Argyle sign St Mirren forward for undisclosed fee |website=BBC Sport |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Plamen|Galabov}}
+|[[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c3r989n2vyqo |title=Dundee: Bulgaria international Plamen Galabov joins 'family' club |website=BBC Sport |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Michee|Efete}}
+|[[Ross County F.C.|Ross County]]
+|Free agent
+|{{ntsh|0}}Free<ref name = EfeteLamie>{{cite web|url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-michee-efete-ricki-lamie |title=Squad Update: Michee Efete & Ricki Lamie |website=Ross County FC |date=27 June 2025 |accessdate=27 June 2025}}</ref>
+|-
+|{{sortname|Ricki|Lamie}}
+|[[Ross County F.C.|Ross County]]
+|Free agent
+|{{ntsh|0}}Free<ref name = EfeteLamie/>
+|-
+|{{sortname|Ryan|Mullen|nolink=1}}
+|[[Greenock Morton F.C.|Greenock Morton]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c4ge8wldz29o |title=Mullen 'ready to take number one jersey' after signing for Buddies |website=BBC Sport |date=27 June 2025 |accessdate=28 June 2025}}</ref>
+|-
+|{{sortname|Macaulay|Tait}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Hearts midfielder Tait returns to Livi on loan |url=https://www.bbc.co.uk/sport/articles/cj3rxv57d1eo |website=BBC Sport |date=27 June 2025 |accessdate=28 June 2025}}</ref>
+|-
+|{{sortname|Bert|Esselink}}
+|[[Stal Mielec]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cz9k5vwp0n9o |title=United sign 'transformative' Dutch defender Esselink |website=BBC Sport |date=27 June 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|6|29}}
+|{{sortname|Daniel|Armstrong|dab=footballer, born 1997}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[FC Dinamo București|Dinamo București]]
+|{{ntsh|0}}Free<ref name = killieooc/><ref>{{cite web |title=Armstrong joins Dinamo Bucharest after Kilmarnock exit |url=https://www.bbc.co.uk/sport/articles/cy8gq8e4lx0o |website=BBC Sport |date=29 June 2025 |accessdate=29 June 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|6|30}}
+|{{sortname|Jair|Tavares}}
+|[[Hibernian F.C.|Hibernian]]
+|[[FK Kauno Žalgiris|Kauno Žalgiris]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.hibernianfc.co.uk/news/2025/june/30/jair-tavares-departs-hibs/ |title=Jair Tavares Departs Hibs |publisher=Hibernian FC |date=30 June 2025 |accessdate=30 June 2025}}</ref>
+|-
+|{{sortname|Jordan|Amissah}}
+|[[Ross County F.C.|Ross County]]
+|[[Burton Albion F.C.|Burton Albion]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cj3rrmym15no |title=Burton re-sign keeper Amissah from Ross County |publisher=BBC Sport |date=30 June 2025 |accessdate=30 June 2025}}</ref>
+|-
+|{{sortname|Callum|Osmand}}
+|[[Fulham F.C.|Fulham]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|1}}Compensation<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cq85n20xlx9o |title=Celtic sign striker Callum Osmand from Fulham |website=BBC Sport |date=30 June 2025 |accessdate=1 July 2025}}</ref>
+|-
+|rowspan=5|{{dts|format=dmy|2025|7|1}}
+|{{sortname|Meshack|Ubochioma}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Kazincbarcikai SC]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ubochioma leaves United to 'pursue other opportunities' |url=https://www.bbc.co.uk/sport/articles/c20p1xpr9rzo |website=BBC Sport |date=1 July 2025 |accessdate=7 July 2025}}</ref>
+|-
+|{{sortname|Lukas|Fadinger}}
+|[[SC Rheindorf Altach|Rheindorf Altach]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cwy75nj7lkko |title=Michael Wimmer says son's face 'was beaming with joy' after Motherwell exit |website=BBC Sport |date=27 May 2025 |accessdate=27 May 2025}}</ref>
+|-
+|{{sortname|Greg|Taylor|dab=Scottish footballer}}
+|[[Celtic F.C.|Celtic]]
+|[[PAOK FC|PAOK]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c8rpp4dn5n5o |title=Greg Taylor signs for PAOK after rejecting Celtic stay |website=BBC Sport |date=1 July 2025 |accessdate=1 July 2025}}</ref>
+|-
+|{{sortname|George|Harmon|dab=footballer}}
+|[[Ross County F.C.|Ross County]]
+|[[Cheltenham Town F.C.|Cheltenham Town]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.rosscountyfootballclub.co.uk/news-items/george-harmon-departs |title=George Harmon departs |website=Ross County FC |date=1 July 2025 |accessdate=2 July 2025}}</ref>
+|-
+|{{sortname|Tony|Yogane}}
+|[[Brentford F.C.|Brentford]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cvgnnrjznv4o |title=Winger Yogane joins Dundee on loan from Brentford |website=BBC Sport |date=1 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|7|2}}
+|{{sortname|Joe|Rothwell}}
+|[[AFC Bournemouth|Bournemouth]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|1}}Undisclosed<ref name = fernandez>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c3enz4l8qepo |title=Rangers sign Bournemouth's Rothwell and Peterborough's Fernandez |website=BBC Sport |date=3 July 2025 |accessdate=2 July 2025}}</ref><ref name = fernandez2/><ref>{{cite news |url=https://www.glasgowtimes.co.uk/sport/25280699.rangers-agree-joe-rothwell-deal-transfer-details-emerge/ |title=Rangers 'agree' Joe Rothwell deal as transfer details emerge |newspaper=Glasgow Times |date= |accessdate=3 July 2025 |first=Blair |last=Meikle}}</ref>
+|-
+|{{sortname|Emmanuel|Fernandez|dab=footballer}}
+|[[Peterborough United F.C.|Peterborough United]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|3500}}£3,500,000<ref name = fernandez/><ref name = fernandez2>{{cite web |url=https://www.skysports.com/football/news/11788/13391554/joe-rothwell-rangers-sign-midfielder-from-bournemouth-on-three-year-deal |title=Joe Rothwell: Rangers sign midfielder from Bournemouth on three-year deal on same day Emmanuel Fernandez joins from Peterborough |website=Sky Sports |date=2 July 2025 |accessdate=3 July 2025}}</ref>
+|-
+|{{sortname|Nohan|Kenneh}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Tranmere Rovers F.C.|Tranmere Rovers]]
+|{{ntsh|0}}Free<ref name = hibsretained/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/clyl77z3klro |title=Tranmere sign ex-Hibs midfielder Kenneh |website=BBC Sport |date=2 July 2025 |accessdate=3 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|3}}
+|{{sortname|Matty|Foulds}}
+|[[Harrogate Town A.F.C.|Harrogate Town]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Matty Foulds signs for Saints! |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/matty-foulds-signs-for-saints |date=3 July 2025 |access-date=4 July 2025}}</ref>
+|-
+|{{sortname|Brad|Foster|dab=footballer}}
+|[[Wrexham A.F.C.|Wrexham]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/brad-foster-joins-the-club |title=Brad Foster joins the club |website=Ross County FC |date=3 July 2025 |accessdate=3 July 2025}}</ref>
+|-
+|{{sortname|Kjartan Mar|Kjartansson|nolink=1}}
+|[[Stjarnan (men's football)|Stjarnan]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/crmve20n9ezo |title=Aberdeen buy Iceland youth Kjartansson from Stjarnan|website=BBC Sport |date=3 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{sortname|Isaac|Pappoe|nolink=1}}
+|[[Ferencvárosi TC|Ferencváros]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cm2z872e8plo |title=United sign midfielder Pappoe on loan from Hungarian champions |website=BBC Sport |date=3 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|rowspan=13|{{dts|format=dmy|2025|7|4}}
+|{{sortname|Alex|Fairlie|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Beith Juniors F.C.|Beith Juniors]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite tweet |title=New Signing Alex Fairlie |user=BeithJuniorsFC |number=1941171342621180054 |date=4 July 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Rocco|Hickey-Fugaccia}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite tweet |user=ArbroathFC |number=1941165833092542563 |title=Welcome Rocco! |date=4 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{sortname|Arran|Pettifer}}
+|[[Cliftonville F.C.|Cliftonville]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1941201791699517566 |title=Pettifer pens a deal! |date=4 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{sortname|Robbie|Hemfrey}}
+|[[Arbroath F.C.|Arbroath]]
+|Free agent
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1941142538058133682 |title=Hemfrey Departs! |date=4 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{sortname|Max|Stryjek}}
+|[[Jagiellonia Białystok]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://kilmarnockfc.co.uk/news/max-stryjek-signs-with-kilmarnock/ |title=Max Stryjek signs with Kilmarnock |website=Kilmarnock FC |date=4 July 2025 |accessdate=4 July 2025}}</ref>
+|-
+|{{sortname|Dario|Naamo}}
+|[[SKN St. Pölten|St. Pölten]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.dundeeunitedfc.co.uk/news/8973/DUNDEE-UNITED-SWOOP-FOR-FINNISH-U21-INTERNATIONAL-DARIO-NAAMO.html |website=Dundee United FC |title=Dundee United Swoop for Finnish U21 international Dario Naamo |date=4 July 2025 |access-date=4 July 2025}}</ref>
+|-
+|{{sortname|Hayato|Inamura}}
+|[[Albirex Niigata]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|1}}Undisclosed<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/articles/cq5339xn91qo |title=New Celtic signing Inamura could be sent out on loan |date=4 July 2025 |accessdate=6 July 2025|website=BBC Sport}}</ref>
+|-
+|{{sortname|Ashley|Hay|dab=footballer}}
+|[[Brentford F.C.|Brentford]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cy9xn5xng3yo |title=New signing Hay 'couldn't wait' to join Pressley's Dundee |website=BBC Sport |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Alfons|Amade}}
+|[[PFC Septemvri Sofia|Septemvri Sofia]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://dafc.co.uk/alfons-arrives-in-dunfermline/  |title=Alfons Arrives in Dunfermline |website=DAFC |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Kris|Moore|nolink=1}}
+|[[Leeds United F.C.|Leeds United]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://gmfc.net/welcome-to-morton-kris-moore/ |title=Welcome to Morton, Kris Moore |website=GMFC |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Cammy|Logan}}
+|[[Forfar Athletic F.C.|Forfar Athletic]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://ptfc.co.uk/ptfc-news/cammy-logan-arrives-at-the-wyre-stadium-at-firhill/ |title=Cammy Logan arrives at the Wyre Stadium at Firhill |website=PTFC |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Len|O'Sullivan|nolink=1}}
+|[[Glenavon F.C.|Glenavon]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.rosscountyfootballclub.co.uk/news-items/len-osullivan-joins-the-staggies |title=Len O'Sullivan joins the Staggies |website=Ross County Football Club |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Adam|Emslie|nolink=1}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.rosscountyfootballclub.co.uk/news-items/adam-emslie-joins-the-staggies |title=Adam Emslie joins the Staggies |website=Ross County Football Club |date=4 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|7|5}}
+|{{sortname|James|Penrice}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[AEK Athens F.C.|AEK Athens]]
+|{{ntsh|2000}}£2,000,000<ref>{{cite web|url=https://www.heartsfc.co.uk/blogs/news/penrice-moves-on |title=Penrice moves on |website=Hearts FC |date=5 July 2025 |accessdate=5 July 2025}}</ref><ref>{{cite news |url=https://www.edinburghnews.scotsman.com/sport/football/hearts/james-penrices-ps2m-transfer-from-hearts-to-aek-athens-goes-through-with-a-sell-on-clause-5210544 |title=James Penrice's £2m transfer from Hearts to AEK Athens goes through with a sell-on clause |first=Barry |last=Anderson |date=5 July 2025 |accessdate=6 July 2025 |newspaper=Edinburgh Evening News}}</ref>
+|-
+|{{sortname|Thelo|Aasgaard}}
+|[[Luton Town F.C.|Luton Town]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|3500}}£3,500,000<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cpd1jggz5wzo |title=Rangers buy Norway's Thelo Aasgaard from Luton |website=BBC Sport |date=5 July 2025 |accessdate=5 July 2025}}</ref>
+|-
+|{{sortname|Maik|Nawrocki}}
+|[[Celtic F.C.|Celtic]]
+|[[Hannover 96]]
+|{{ntsh|0}}Loan<ref>{{Cite web|url=https://www.bbc.co.uk/sport/articles/c4g8krv8v9eo |title=Nawrocki seals loan switch to Hannover |date=5 July 2025 |accessdate=6 July 2025|website=BBC Sport}}</ref>
+|-
+|{{dts|format=dmy|2025|7|6}}
+|{{sortname|Adil|Aouchiche}}
+|[[Sunderland A.F.C.|Sunderland]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|0}}Loan<ref>{{Cite web|url=https://www.bbc.co.uk/sport/articles/cvg874zv6j4o |title='Technically gifted' Aouchiche joins Dons on loan from Sunderland |date=6 July 2025 |accessdate=7 July 2025|website=BBC Sport}}</ref>
+|-
+|rowspan=7|{{dts|format=dmy|2025|7|7}}
+|{{sortname|Sonny|Hart}}
+|[[Swindon Town F.C.|Swindon Town]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://gmfc.net/sonny-hart-joins-the-ton-on-loan/ |title=Sonny Hart joins the Ton on loan |website=Greenock Morton FC |date=7 July 2025 |accessdate=9 July 2025}}</ref>
+|-
+|{{sortname|Liam|Sole}}
+|[[Livingston F.C.|Livingston]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Loan<ref>{{Cite web|url=https://ictfc.com/liam-sole-signs-for-ictfc-on-loan/ |title=Liam Sole signs for ICTFC on Loan |date=7 July 2025 |accessdate=7 July 2025|website=ICT FC}}</ref>
+|-
+|{{sortname|Lewis|Neilson}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Falkirk sign Hearts defender Neilson on season-long loan |url=https://www.bbc.co.uk/sport/articles/cx2k3rr7130o |website=BBC Sport |date=7 July 2025 |accessdate=8 July 2025}}</ref>
+|-
+|{{sortname|Eseosa|Sule}}
+|[[West Bromwich Albion F.C.|West Bromwich Albion]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Motherwell sign Eseosa Sule on a season-long loan from West Brom |url=https://www.bbc.co.uk/sport/articles/c9qxe0g000yo |website=BBC Sport |date=7 July 2025 |accessdate=8 July 2025}}</ref>
+|-
+|{{sortname|Djenairo|Daniels}}
+|[[Cork City F.C.|Cork City]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name = daniels>{{cite web |title=Kilmarnock sign striker Djenairo Daniels from Cork City on two-year deal |url=https://www.bbc.co.uk/sport/articles/cvg81pmj1peo |website=BBC Sport |date=7 July 2025 |accessdate=8 July 2025}}</ref>
+|-
+|{{sortname|Tom|Lowery}}
+|[[Portsmouth F.C.|Portsmouth]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name = daniels/>
+|-
+|{{sortname|Cheick|Diabate|dab=footballer, born 2002}}
+|[[Exeter City F.C.|Exeter City]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Cheick Diabate signs for Saints! |url=https://www.perthstjohnstonefc.co.uk/news/article/cheick-diabate-signs-for-saints |publisher=St Johnstone FC |date=7 July 2025 |accessdate=8 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|7|8}}
+|{{sortname|Joseph|Smith|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Linlithgow Rose F.C.|Linlithgow Rose]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=New Signing Joseph Smith |publisher=Linlithgow Rose FC |website=facebook.com |url=https://www.facebook.com/linlithgowrose/photos/%EF%B8%8Fnew-signing%EF%B8%8Fthe-club-are-delighted-to-announce-that-after-his-impressive-trial-/1820725728742541/?_rdr |date=8 July 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Gustaf|Lagerbielke|dab=footballer}}
+|[[Celtic F.C.|Celtic]]
+|[[S.C. Braga|Braga]]
+|{{ntsh|2200}}£2,200,000<ref>{{cite web |title=Defender Gustaf Lagerbielke departs Celtic for Braga |url=https://www.bbc.co.uk/sport/articles/cy0wp097dv4o |website=BBC Sport |date=8 July 2025 |accessdate=9 July 2025}}</ref>
+|-
+|{{sortname|Toby|Steward}}
+|[[Portsmouth F.C.|Portsmouth]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Toby Steward joins on loan |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/toby-steward-joins-on-loan |date=8 July 2025 |access-date=9 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|9}}
+|{{sortname|Scott|Honeyman|nolink=1}}
+|[[Falkirk F.C.|Falkirk]]
+|[[Dumbarton F.C.|Dumbarton]]
+|{{ntsh|0}}Free<ref name="FFC Squad Update"/><ref>{{cite web |title=Honeyman adds a buzz to the rock |website=Dumbarton FC |url=https://dumbartonfootballclub.com/honeyman-adds-a-buzz-to-the-rock/ |date=9 July 2025 |access-date=9 July 2025}}</ref>
+|-
+|{{sortname|Tony|Watt}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025"/><ref>{{cite web |url=https://ptfc.co.uk/ptfc-news/tony-watt-arrives-in-maryhill/ |title=Tony Watt arrives in Maryhill |website=Partick Thistle |date=9 July 2025 |accessdate=15 July 2025}}</ref>
+|-
+|{{sortname|Nasser|Djiga}}
+|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c9qxpy5pel4o |title=Rangers: Nasser Djiga on loan from Wolves |website=BBC Sport |date=9 July 2025 |accessdate=9 July 2025}}</ref>
+|-
+|{{sortname|Elijah|Just}}
+|[[AC Horsens|Horsens]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/ckg3vjp1xxzo |title=New Zealand's Just will add 'tempo & speed' to Well attack |website=BBC Sport |date=9 July 2025 |accessdate=10 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|10}}
+|{{sortname|Jorge|Grant}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[Salford City F.C.|Salford City]]
+|{{ntsh|0}}Free<ref name="Duos">{{cite web |url=https://www.bbc.co.uk/sport/articles/cn5y44q9yevo|title=Grant & McKay will leave Hearts at end of season|work=bbc.co.uk/sport|publisher=BBC Sport |date=13 May 2025 |accessdate=13 May 2025}}</ref><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c8e4gl882p0o |title=Salford sign midfielder Grant on two-year deal |work=bbc.co.uk/sport|publisher=BBC Sport |date=10 July 2025 |accessdate=10 July 2025}}</ref>
+|-
+|{{sortname|Lennon|Connolly|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite tweet |user=ArbroathFC |number=1943356294297002211 |title=Lennon's a Lichtie |date=10 July 2025 |accessdate=10 July 2025}}</ref>
+|-
+|{{sortname|Brooklyn|Kabongolo}}
+|[[Aveley F.C.|Aveley]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=LiviFCOfficial |number=1943354701367361542 |title=Kabongolo signs up |date=10 July 2025 |accessdate=10 July 2025}}</ref>
+|-
+|{{sortname|Emmanuel|Longelo}}
+|[[Birmingham City F.C.|Birmingham City]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cx2k48e8042o |title=Longelo will bring 'power, strength & speed' to Well left |first=Nick |last=McPheat|website=BBC Sport |date=10 July 2025 |accessdate=11 July 2025}}</ref>
+|-
+|rowspan=7|{{dts|format=dmy|2025|7|11}}
+|{{sortname|Nicolas|Kühn}}
+|[[Celtic F.C.|Celtic]]
+|[[Como 1907|Como]]
+|{{ntsh|16300}}£16,300,000<ref>{{cite web |title='Exact fit' Kuhn completes Como move from Celtic |url=https://www.bbc.co.uk/sport/football/articles/cr5vzvv172mo |website=BBC Sport |date=11 July 2025 |accessdate=11 July 2025}}</ref><ref>{{cite news |title=Nicolas Kuhn set for Como transfer as fee agreed with Celtic |url=https://www.glasgowtimes.co.uk/sport/25295539.nicolas-kuhn-set-como-transfer-fee-agreed-celtic/ |newspaper=Glasgow Times |first=Martin |last=McMillan |date=7 July 2025 |accessdate=11 July 2025}}</ref>
+|-
+|{{sortname|Rory|MacLeod}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://dafc.co.uk/rory-macleod/ |title=Rory Macleod |publisher=Dunfermline Athletic FC |date=11 July 2025 |accessdate=11 July 2024}}</ref>
+|-
+|{{sortname|Alasdair|Davidson|nolink=1}}
+|[[Celtic F.C.|Celtic]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://dafc.co.uk/alasdair-davidson-joins/ |title=Alasdair Davidson Joins |publisher=Dunfermline Athletic FC |date=11 July 2025 |accessdate=11 July 2024}}</ref>
+|-
+|{{sortname|Shea|Kearney|nolink=1}}
+|[[Cliftonville F.C.|Cliftonville]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://dafc.co.uk/shea-kearney-joins-dunfermline-athletic/ |title=Shea Kearney joins Dunfermline Athletic |publisher=Dunfermline Athletic FC |date=11 July 2025 |accessdate=12 July 2024}}</ref>
+|-
+|{{sortname|Henry|Cartwright|nolink=1}}
+|[[Leicester City F.C.|Leicester City]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web |title='Gritty & steely' Cartwright joins on season-long loan from Leicester |url=https://www.bbc.co.uk/sport/articles/c8rp14j15gyo |website=BBC Sport |date=11 July 2025 |accessdate=12 July 2025}}</ref>
+|-
+|{{sortname|Eddie|Beach}}
+|[[Chelsea F.C.|Chelsea]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Goalkeeper Beach joins Kilmarnock on two-year deal |url=https://www.bbc.co.uk/sport/articles/cr5vl990l1eo |website=BBC Sport |date=11 July 2025 |accessdate=12 July 2025}}</ref>
+|-
+|{{sortname|Ibrahim|Said|dab=footballer, born 2002}}
+|[[Viborg FF|Viborg]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|115}}£115,000<ref>{{cite web |title=Well sign 'exciting & versatile' winger Said |url=https://www.bbc.co.uk/sport/articles/cj3r27jjze6o |website=BBC Sport |date=11 July 2025 |accessdate=12 July 2025}}</ref><ref>{{cite web |title=Motherwell agree deal for Nigerian winger |url=https://www.skysports.com/football/live-blog/31771/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours?postid=9863840#liveblog-body |website=Sky Sports |date=11 July 2025 |accessdate=12 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|12}}
+|{{sortname|Michael|Nottingham}}
+|[[Livingston F.C.|Livingston]]
+|[[Brackley Town F.C.|Brackley Town]]
+|{{ntsh|0}}Free<ref name = LiviSquadUpdate/>
+|-
+|{{sortname|Zach|Balfour|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Annan Athletic F.C.|Annan Athletic]]
+|{{ntsh|0}}Free<ref name="Squad Update">{{cite web |title=Squad Update |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/queens-park-fc-squad-update-season2425/ |date=30 May 2025 |access-date=30 May 2025}}</ref><ref>{{cite web |title=New Signing: Zach Balfour |publisher=Annan Athletic FC |website=annanathleticfc.com |url=https://www.annanathleticfc.com/new-signing-zach-balfour/ |date=12 July 2025 |access-date=7 August 2025}}</ref>
+|-
+|{{sortname|Freddie|Owens|nolink=1}}
+|[[Hibernian F.C.|Hibernian]]
+|[[East Kilbride F.C.|East Kilbride]]
+|{{ntsh|0}}Loan<ref name="hibsek">{{cite web |title=Hibs Academy Pair Join East Kilbride On Loan! |publisher=Hibernian FC |url=https://www.hibernianfc.co.uk/news/2025/july/12/hibs-academy-pair-join-east-kilbride-on-loan-/ |date=12 July 2025 |access-date=12 July 2025}}</ref>
+|-
+|{{sortname|Dean|Cleland|nolink=1}}
+|[[Hibernian F.C.|Hibernian]]
+|[[East Kilbride F.C.|East Kilbride]]
+|{{ntsh|0}}Loan<ref name="hibsek"/>
+|-
+|{{dts|format=dmy|2025|7|13}}
+|{{sortname|Thibault|Klidjé}}
+|[[FC Luzern|Luzern]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|1000}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c5ykwwk9984o |title=Hibs break transfer record for Togo striker Klidje |website=BBC Sport |date=13 July 2025 |accessdate=13 July 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|7|14}}
+|{{sortname|Louis|Lloyd}}
+|[[Caernarfon Town F.C.|Caernarfon Town]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Louis Lloyd signs for Saints!  |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/louis-lloyd-signs-for-saints |date=14 July 2025 |access-date=14 July 2025}}</ref>
+|-
+|{{sortname|Amar|Fatah}}
+|[[ES Troyes AC|Troyes]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cddzpryz6r5o |title=Dundee Utd loan for winger Fatah 'a real coup' |website=BBC Sport |date=14 July 2025 |accessdate=15 July 2025}}</ref>
+|-
+|rowspan=8|{{dts|format=dmy|2025|7|15}}
+|{{sortname|Kyle|McClelland}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Glenavon F.C.|Glenavon]]
+|{{ntsh|0}}Free<ref name = hibsretained/>
+|-
+|{{sortname|Elvis|Bwomono}}
+|[[St Mirren F.C.|St Mirren]]
+|[[ÍBV men's football|ÍBV]]
+|{{ntsh|0}}Free<ref name="SMFC Squad Update"/><ref> {{cite web|url=https://ibvsport.is/read/2025-07-15/elvis-bwonomo-aftur-til-ibv/|trans-title=Elvis Bwonomo returns to ÍBV|title=Elvis Bwonomo aftur til ÍBV|language=Icelandic|website=ibvsport.is|date=15 July 2025|accessdate=26 July 2025}}</ref>
+|-
+|{{sortname|Tsoanelo|Letsosa}}
+|[[Lommel S.K.|Lommel]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://ptfc.co.uk/ptfc-news/tsoanelo-letsosa-joins-partick-thistle/ |title=Tsoanelo Letsosa joins Partick Thistle |website=Partick Thistle FC |date=15 July 2025 |accessdate=15 July 2025}}</ref>
+|-
+|{{sortname|Krisztián|Keresztes|nolink=1}}
+|[[Nyíregyháza Spartacus FC|Nyíregyháza Spartacus]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.dundeeunitedfc.co.uk/news/8987/DUNDEE-UNITED-SNAP-UP-TOWERING-HUNGARIAN-DEFENDER-KRISZTIAN-KERESZTES.html |title=Dundee United snap up towering Hungarian defender Krisztián Keresztes|website=Dundee United FC |date=15 July 2025 |accessdate=15 July 2025}}</ref>
+|-
+|{{sortname|Andre|Raymond}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Ilves (football)|Ilves]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Andre Raymond departs |publisher=St Johnstone FC |website=perthstjohnstonefc.co.uk |url=https://www.perthstjohnstonefc.co.uk/news/article/andre-raymond-departs |date=15 July 2025 |access-date=15 July 2025}}</ref>
+|-
+|{{sortname|Djeidi|Gassama}}
+|[[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|2200}}£2,200,000<ref>{{cite web|url=https://www.skysports.com/football/news/11788/13394901/djeidi-gassama-joins-rangers-from-sheffield-wednesday-on-four-year-deal-in-2-2m-switch-to-scottish-premiership-club |title=Djeidi Gassama joins Rangers from Sheffield Wednesday on four-year deal in £2.2m switch to Scottish Premiership club |website=Sky Sports |date=15 July 2025 |accessdate=16 July 2025}}</ref>
+|-
+|{{sortname|Callum|Jones|dab=footballer, born 2001}}
+|[[Hull City A.F.C.|Hull City]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c98w2ywdj7yo |website=BBC Sport |title=Dundee recruit 'box-to-box' midfielder Jones |date=15 July 2025 |accessdate=16 July 2025}}</ref>
+|-
+|{{sortname|Alfie|Stewart|dab=Scottish footballer}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Loan<ref>{{Cite web |date=2025-07-15 |title=Aberdeen teenager rejoins Caley Thistle on loan |url=https://www.inverness-courier.co.uk/sport/aberdeen-teenager-rejoins-caley-thistle-on-loan-387183/ |access-date=2025-07-15 |website=Inverness Courier |language=en}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|7|16}}
+|{{sortname|Harry|Cochrane}}
+|[[Queen of the South F.C.|Queen of the South]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Free<ref>{{cite tweet |user=ArbroathFC |number=1945518030982676510 |title=Welcome Harry! |date=16 July 2025 |accessdate=17 July 2025}}</ref>
+|-
+|{{sortname|Luke|Kenny|nolink=1}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Loan<ref>{{cite tweet |user=ArbroathFC |number=1945544528632393970 |title=Luke on loan |date=16 July 2025 |accessdate=17 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|17}}
+|{{sortname|Dennis|Adeniran}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Barnet F.C.|Barnet]]
+|{{ntsh|0}}Free<ref name="SMFC Squad Update"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cn41nxl7d33o |website=BBC Sport |title=Barnet bring in ex-St Mirren midfielder Adeniran |date=17 July 2025 |accessdate=18 July 2025}}</ref>
+|-
+|{{sortname|Nicky|Clark}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/><ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/nicky-clark-joins-the-staggies |title=Nicky Clark joins the Staggies |website=Ross County FC |date=17 July 2025 |accessdate=18 July 2025}}</ref>
+|-
+|{{sortname|Stevie|Mallan|dab=footballer, born 1996}}
+|[[Salford City F.C.|Salford City]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.perthstjohnstonefc.co.uk/news/article/stephen-mallan-signs-for-saints |title=Stephen Mallan signs for Saints! |website=St Johnstone FC |date=17 July 2025 |accessdate=18 July 2025}}</ref>
+|-
+|{{sortname|Kevin|Holt}}
+|[[Derry City F.C.|Derry City]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|1}}Undisclosed<ref>{{cite tweet |user=AyrUnitedFC |number=1945847224291774969 |title=Kevin Holt Signs |date=17 July 2025 |accessdate=18 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|18}}
+|{{sortname|Max|Watters}}
+|[[Barnsley F.C.|Barnsley]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref name = dufcloans>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cvg6v0237g2o |website=BBC Sport |title='Hungry' Watters & 'Fearless' Dolcek join United |date=18 July 2025 |accessdate=19 July 2025}}</ref>
+|-
+|{{sortname|Ivan|Dolček}}
+|[[FC DAC 1904 Dunajská Streda|Dunajska Streda]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref name = dufcloans/>
+|-
+|{{sortname|Reece|McAlear}}
+|[[Livingston F.C.|Livingston]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c04dk2lvklqo |title=Livingston sell midfielder McAlear to St Johnstone |website=BBC Sport |date=18 July 2025 |accessdate=19 July 2025}}</ref>
+|-
+|{{sortname|Jamie|Lindsay|dab=footballer, born 1995}}
+|[[Bristol Rovers F.C.|Bristol Rovers]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/jamie-lindsay-rejoins-the-staggies |website=Ross County FC |title=Jamie Lindsay rejoins the Staggies! |date=18 July 2025 |accessdate=19 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|19}}
+|{{sortname|Shin|Yamada}}
+|[[Kawasaki Frontale]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|1500}}£1,500,000<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/articles/crenlx12831o |title=Japan forward Yamada joins Celtic on four-year deal |date=19 July 2025 |accessdate=19 July 2025|website=BBC Sport}}</ref><ref>{{Cite web|url=https://www.skysports.com/football/news/11787/13397420/shin-yamada-transfer-celtic-sign-japan-striker-from-j-league-side-kawasaki-frontale-on-four-year-deal |title=Shin Yamada transfer: Celtic sign Japan striker from J-League side Kawasaki Frontale on four-year deal |date=19 July 2025 |accessdate=19 July 2025|website=Sky Sports}}</ref>
+|-
+|{{sortname|Alfie|Dorrington}}
+|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|0}}Loan<ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/articles/ckg5vr7z121o |title='No brainer' as Dorrington returns to Dons on loan |publisher=BBC Sport |date=19 July 2025 |access-date=19 July 2025}}</ref>
+|-
+|{{sortname|Allan|Delferrière}}
+|[[Hibernian F.C.|Hibernian]]
+|Free agent
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c20n9pnnd26o |title=Delferriere leaves Hibs by mutual consent |publisher=BBC Sport |date=19 July 2025 |accessdate=20 July 2025}}</ref>
+|-
+|{{sortname|Tunmise|Sobowale}}
+|[[Swindon Town F.C.|Swindon Town]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c07dlk3vlepo |title=Sobowale will bring 'real quality' to St Mirren |website=BBC Sport |date=19 July 2025 |accessdate=20 July 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|7|21}}
+|{{sortname|Luis|Palma}}
+|[[Celtic F.C.|Celtic]]
+|[[Lech Poznań]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Palma joins Polish champions Lech Poznan on season-long loan |url=https://www.bbc.co.uk/sport/articles/c873zyer4l9o |website=BBC Sport |date=21 July 2025 |accessdate=21 July 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|7|22}}
+|{{sortname|Sabah|Kerjota}}
+|[[AS Sambenedettese|Sambenedettese]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|120}}£120,000<ref>{{cite news |url=https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-transfer-done-as-six-figure-signing-completes-his-move-to-tynecastle-5235091 |title=Hearts transfer done as six-figure signing completes his move to Tynecastle |first=Barry |last=Anderson |newspaper=Edinburgh Evening News |date=22 July 2025 |accessdate=23 July 2025}}</ref>
+|-
+|{{sortname|Jalmaro|Calvin}}
+|[[Cavalier F.C.|Cavalier]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c8j14yvgykzo |title=Calvin will bring 'real pace & energy' to St Mirren attack |website=BBC Sport |date=22 July 2025 |accessdate=23 July 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|7|23}}
+|{{sortname|Benjamin Mbunga|Kimpioka}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Sivasspor]]
+|{{ntsh|0}}Free<ref name="SJFC Squad Update"/><ref>{{cite web |url=https://www.sivasspor.org.tr/benjamin-kimpioka-saglik-kontrolunden-gecti/ |title=Benjamin Kimpioka Sağlık Kontrolünden Geçti |website=sivasspor.org.tr | language=Turkish |date=23 July 2025 |accessdate=11 August 2025}}</ref>
+|-
+|{{sortname|Vicente|Besuijen}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[HJK Helsinki]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cm2ljvvnlzvo |title=Aberdeen: Winger Vicente Besuijen joins HJK Helsinki on six-month loan |website=BBC Sport |date=23 July 2025 |accessdate=23 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|24}}
+|{{sortname|Louis|Moult}}
+|[[Dundee United F.C.|Dundee United]]
+|[[Crewe Alexandra F.C.|Crewe Alexandra]]
+|{{ntsh|0}}Free<ref name="Squad Update May 2025"/><ref>{{cite web |url=https://www.crewealex.net/news/2025/july/24/signing---louis-has-landed-/ |title=Signing – Louis has landed! |website=Crewe Alexandra FC |date=24 July 2025 |accessdate=11 August 2025}}</ref>
+|-
+|{{sortname|Shamal|George}}
+|[[Wycombe Wanderers F.C.|Wycombe Wanderers]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c98j83161vgo |title=New recruit George St Mirren's 'best available' keeper |website=BBC Sport |date=24 July 2025|accessdate=24 July 2025}}</ref>
+|-
+|{{sortname|Miguel|Freckleton}}
+|[[Sheffield United F.C.|Sheffield United]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.stmirren.com/all-news/5944-miguel-freckleton-joins-on-two-year-deal|title=Miguel Freckleton joins on two-year deal|website=www.stmirren.com|date=24 July 2025|accessdate=24 July 2025}}</ref>
+|-
+|{{sortname|Rhys|Breen}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[East Kilbride F.C.|East Kilbride]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025">{{Cite news |url=https://dafc.co.uk/squad-update-07-05-2025/ |title=Squad Update 07/05/2025 |publisher=Dunfermline Athletic FC |date=7 May 2025 |access-date=11 July 2025}}</ref><ref>{{Cite tweet|user=officialEKFC |number=1948458250862546953 |title=Rhys Breen |date=24 July 2025 |access-date=24 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|7|25}}
+|[[Kwon Hyeok-kyu]]
+|[[Celtic F.C.|Celtic]]
+|[[FC Nantes|Nantes]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/czryrjk4006o |title=Kwon leaves Celtic to join Nantes |website=BBC Sport |date=25 July 2025|accessdate=25 July 2025}}</ref>
+|-
+|{{sortname|Adam|Montgomery}}
+|[[Celtic F.C.|Celtic]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c5ykyz2z18no |title=Montgomery joins Livingston on loan from Celtic |website=BBC Sport |date=25 July 2025|accessdate=25 July 2025}}</ref>
+|-
+|{{sortname|Oscar|MacIntyre}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cwyrydk6w85o |title=Hibs youngster MacIntyre joins Inverness CT |website=BBC Sport |date=25 July 2025|accessdate=25 July 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|7|26}}
+|{{sortname|Robin|Propper}}
+|[[Rangers F.C.|Rangers]]
+|[[FC Twente|Twente]]
+|{{ntsh|1500}}£1,500,000<ref>{{Cite web|url=https://www.bbc.co.uk/sport/articles/cj9wl2kp17mo |title=Propper returns to FC Twente for 'undisclosed fee' |date=26 July 2025 |accessdate=26 July 2025|website=BBC Sport}}</ref><ref>{{Cite news|url=https://www.dailyrecord.co.uk/sport/football/football-transfer-news/robin-propper-twente-contract-rangers-35616236 |title=Robin Propper's exact Twente contract details revealed as Rangers exit fast tracked with final hurdle cleared |date=25 July 2025 |accessdate=26 July 2025|newspaper=Daily Record}}</ref>
+|-
+|{{sortname|Aidan|Denholm}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/ckgd14gd015o |title=Denholm completes Livi switch from Hearts |website=BBC Sport |date=26 July 2025|accessdate=29 July 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|7|28}}
+|{{sortname|Corrie|Ndaba}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[US Lecce|Lecce]]
+|{{ntsh|430}}Undisclosed<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/articles/cjw6390dl1xo |title=Ndaba completes move from Kilmarnock to Lecce |date=28 July 2025 |accessdate=29 July 2025|website=BBC Sport}}</ref><ref>{{Cite news|url=https://www.independent.ie/sport/soccer/corrie-ndaba-becomes-latest-irish-addition-to-italian-serie-a-with-move-to-lecce/a607473648.html |title=Corrie Ndaba becomes latest Irish addition to Italian Serie A with move to Lecce |first=Aidan |last=Fitzmaurice |date=28 July 2025 |accessdate=29 July 2025|newspaper=Irish Independent |quote=It’s believed that Lecce have paid an initial fee in the region of €500,000 with scope for that to rise depending on appearances.}}</ref>
+|-
+|{{sortname|Peter|Urminský}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Glentoran F.C.|Glentoran]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cp8ze0n32pyo |title=Urminsky joins Glentoran on loan |website=BBC Sport |date=28 July 2025|accessdate=29 July 2025}}</ref>
+|-
+|{{sortname|Jeremy|Bokila}}
+|[[Willem II Tilburg|Willem II]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cd0dzpjmyl3o |title=Livingston sign veteran striker Bokila |website=BBC Sport |date=28 July 2025|accessdate=29 July 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|7|31}}
+|{{sortname|Max|Boruc}}
+|[[Hibernian F.C.|Hibernian]]
+|[[FC Helsingør|Helsingør]]
+|{{ntsh|0}}Free<ref name = hibsretained/>
+|-
+|{{sortname|Malik|Dijksteel}}
+|[[Cork City F.C.|Cork City]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Exciting' Dijksteel arrives early at St Mirren |url=https://www.bbc.co.uk/sport/football/articles/cwy536dg79yo |website=BBC Sport |date=31 July 2025 |accessdate=1 August 2025}}</ref>
+|-
+|{{sortname|Richard|Jensen|dab=footballer}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Panionios F.C.|Panionios]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cedv8veyp79o |website=BBC Sport |title=Defender Jensen leaves Aberdeen |date=31 July 2025 |accessdate=1 August 2025}}</ref><ref>https://www.facebook.com/groups/434521823342378/posts/10082650481862749/</ref>
+|-
+|{{sortname|Ewan|McLeod|nolink=1}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[East Fife F.C.|East Fife]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://dafc.co.uk/mason-munn-moves-to-dunfermline-on-loan/ |title=Mason Munn moves to Dunfermline on loan |publisher=Dunfermline Athletic FC |date=26 July 2025 |accessdate=26 July 2025}}</ref>
+|-
+|rowspan=7|{{dts|format=dmy|2025|8|1}}
+|{{sortname|Eamonn|Brophy}}
+|[[Ross County F.C.|Ross County]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://gmfc.net/eamonn-brophy-signs-for-the-ton/ |title=Eamonn Brophy Signs for the Ton |website=Greenock Morton FC |date=1 August 2025 |accessdate=1 August 2025}}</ref>
+|-
+|{{sortname|Billy|Terrell}}
+|[[AFC Bournemouth|Bournemouth]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://dafc.co.uk/welcome-billy-terrell/ |title=Welcome Billy Terrell |publisher=Dunfermline Athletic FC |date=1 August 2025 |accessdate=7 August 2025}}</ref>
+|-
+|{{sortname|Taylor|Sutherland}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Clyde F.C.|Clyde]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.clydefc.co.uk/news/2025/08/loan-signing-taylor-sutherland-2/ |title=Loan Signing: Taylor Sutherland |publisher=Clyde FC |date=1 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|{{sortname|Mikey|Moore}}
+|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|0}}Loan<ref>{{Cite web |url=https://www.bbc.co.uk/sport/football/articles/c3r4x77yrlzo |title=Spurs teenager Moore joins Rangers on loan |publisher=BBC Sport |date=1 August 2025 |access-date=1 August 2025}}</ref>
+|-
+|{{sortname|Pape Habib|Guèye}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|850}}£850,000<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cger9w89pvro |website=BBC Sport |title=Gueye exits Aberdeen for 'significant fee' |date=1 August 2025 |accessdate=1 August 2025}}</ref><ref>{{cite news |url=https://www.dailyrecord.co.uk/sport/football/aberdeen-agree-pape-gueye-transfer-35648779 |newspaper=Daily Record |title=Aberdeen agree Pape Gueye transfer exit as they land hefty profit after deal with Kasimpasa brokered |first=Scott |last=Burns|date=31 July 2025 |accessdate=1 August 2025}}</ref>
+|-
+|{{sortname|Alfie|Bavidge}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Inverness Caledonian Thistle F.C.|Inverness Caledonian Thistle]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.afc.co.uk/2025/08/01/alfie-bavidge-heads-north-on-loan/|title=Alfie Bavidge Heads North On Loan/|website=Aberdeen FC|date=1 August 2025|accessdate=7 August 2025}}</ref>
+|-
+|{{sortname|Ross|McCausland}}
+|[[Rangers F.C.|Rangers]]
+|[[Aris Limassol FC|Aris Limassol]]
+|{{ntsh|0}}Loan<ref>{{Cite web |url=https://www.bbc.co.uk/sport/articles/c36jeg3d3y5o |title=McCausland joins Aris Limassol on loan |publisher=BBC Sport |date=1 August 2025 |access-date=2 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|2}}
+|{{sortname|Michael|O'Halloran|dab=footballer}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{Cite web |url=https://gmfc.net/michael-ohalloran-signs-a-one-year-deal/ |title=Michael O’Halloran signs a one-year deal |publisher=Greenock Morton FC |date=2 August 2025 |access-date=11 August 2025}}</ref>
+|-
+|{{sortname|Dominic|Thompson|dab=footballer}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref>{{Cite web |url=https://www.bbc.co.uk/sport/articles/c80d5p2rny2o |title=Thompson joins Kilmarnock after Motherwell exit |publisher=BBC Sport |date=2 August 2025 |access-date=3 August 2025}}</ref>
+|-
+|rowspan=5|{{dts|format=dmy|2025|8|4}}
+|{{sortname|Reece|Evans|nolink=1}}
+|[[Queen's Park F.C.|Queen's Park]]
+|[[Reading F.C.|Reading]]
+|{{ntsh|0}}Free<ref name="Squad Update"/><ref>{{cite web |title=Three New Additions To Scott's U21s |publisher=Reading FC |website=readingfc.co.uk |url=https://www.readingfc.co.uk/news/2025/august/04/young-royals-new-signing/ |date=4 August 2025 |access-date=7 August 2025}}</ref>
+|-
+|{{sortname|Ben|McPherson|dab=Scottish footballer}}
+|[[Celtic F.C.|Celtic]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://ptfc.co.uk/ptfc-news/ben-mcpherson-makes-maryhill-loan-move/ |title=Ben McPherson makes Maryhill loan move |website=Partick Thistle FC |date=4 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|{{sortname|Lewis|Miller|dab=soccer}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Blackburn Rovers F.C.|Blackburn Rovers]]
+|{{ntsh|1000}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c14gj5md75mo |title=Blackburn sign Hibernian full-back Miller |website=BBC Sport |date=4 August 2025 |accessdate=4 August 2025}}</ref><ref>{{cite news |url=https://www.lancashiretelegraph.co.uk/sport/25358971.blackburn-rovers-confirm-lewis-miller-signing-hibernian/ |title=Blackburn Rovers confirm Lewis Miller signing from Hibernian |newspaper=Lancashire Telegraph |quote=The 24-year-old has signed a three-year deal at Ewood Park with the option of a further 12 months. The fee is undisclosed but believed to be in the region of £1million, all-in. |first=Elliott |last=Jackson |date=4 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|{{sortname|Oliver|Antman}}
+|[[Go Ahead Eagles]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|3000}}£3,000,000<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cdxy2zqxjl0o |title=Antman will add 'new dimension' to Rangers |website=BBC Sport |date=4 August 2025 |accessdate=4 August 2025}}</ref><ref>{{cite news |url=https://www.dailyrecord.co.uk/sport/football/football-transfer-news/oliver-antman-rangers-transfer-details-35667597 |title=Oliver Antman to Rangers transfer details emerge as fee and contract for Go Ahead Eagles man 'revealed' |newspaper=Daily Record |quote=The state that the Ibrox side will shell out an initial £3million payment and that deal could rise by a further million if all add-on clauses are hit in the coming seasons. |first=Alan |last=Galindo |date=3 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|{{sortname|Tómas Bent|Magnússon}}
+|[[Valur (men's football)|Valur]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c98l4q84693o |title=Magnusson will bring 'height & aggression' to Hearts |website=BBC Sport |date=4 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|8|5}}
+|{{sortname|Jake|Sutherland|nolink=1}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Forfar Athletic F.C.|Forfar Athletic]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.forfarathletic.co.uk/item/6584-welcome-to-the-loons-jake-sutherland |title=Welcome to the Loons - Jake Sutherland |publisher=Forfar Athletic FC |date=1 August 2025 |accessdate=4 August 2025}}</ref>
+|-
+|{{sortname|Jahmai|Simpson-Pusey}}
+|[[Manchester City F.C.|Manchester City]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|0}}Loan<ref>{{Cite web|url=https://www.bbc.co.uk/sport/football/articles/c5y34gn3pgjo |title=Manchester City defender Jahmai Simpson-Pusey ready to 'show talents' on loan at Celtic |date=5 August 2025 |accessdate=5 August 2025|website=BBC Sport}}</ref>
+|-
+|{{sortname|Grant|Hanley}}
+|[[Birmingham City F.C.|Birmingham City]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c70xz87rykko |title=Hibs sign Scotland's Hanley on two-year deal |website=BBC Sport |date=5 August 2025 |accessdate=5 August 2025}}</ref>
+|-
+|{{sortname|Joe|Westley}}
+|[[Burnley F.C.|Burnley]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cn921v98nd8o |title=Dundee sign striker Westley from Burnley |website=BBC Sport |date=5 August 2025 |accessdate=5 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|6}}
+|{{sortname|Pierre Landry|Kabore}}
+|[[JK Narva Trans|Narva Trans]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c620jerndwdo |title='Versatile' Kabore's prolonged Hearts move complete |website=BBC Sport |date=6 August 2025 |accessdate=6 August 2025}}</ref>
+|-
+|{{sortname|Jort|van der Sande}}
+|[[Dundee United F.C.|Dundee United]]
+|[[SC Cambuur]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c3v397y53qvo |title=Van der Sande leaves United for SC Cambuur |website=BBC Sport |date=6 August 2025 |accessdate=6 August 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|8|7}}
+|{{sortname|Keanu|Baccus}}
+|[[Mansfield Town F.C.|Mansfield Town]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cpqvev3elneo |title=Baccus 'buzzing' to return to St Mirren |website=BBC Sport |date=7 August 2025|accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|Adam|Forrester}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cn84z1vnmezo |title=Hearts seal cooperation deal with St Johnstone as Forrester goes on loan |website=BBC Sport |date=7 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|Matthew|Connelly|nolink=1}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c5ykgkevxv0o |title=Goalkeeper Connelly joins Airdrie on loan|website=BBC Sport |date=7 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|rowspan=5|{{dts|format=dmy|2025|8|8}}
+|{{sortname|Alex|Iacovitti}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/iacovitti-returns-to-ross-county |title=Iacovitti returns to Ross County! |website=rosscountyfootballclub.co.uk |publisher=Ross County FC |date=8 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|Marvin|Ekpiteta}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Milton Keynes Dons F.C.|Milton Keynes Dons]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cx2970n9exvo |title=MK Dons sign Hibernian defender Ekpiteta |website=BBC Sport |date=8 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|Miguel|Chaiwa}}
+|[[BSC Young Boys|Young Boys]]
+|[[Hibernian F.C.|Hibernian]] 
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cvgnvg15pwyo |title=Hibs fend off 'lot of interest' to sign Young Boys midfielder Chaiwa |website=BBC Sport |date=8 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|Yan|Dhanda}}
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/czery5wyd3jo |title=Dhanda joins Dundee after 'seven times a day' Murray calls |website=BBC Sport |date=8 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|{{sortname|James|Scott|dab=footballer, born 2000}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Ross County F.C.|Ross County]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cewydvp5450o |title=Scott joins County on loan to 'get his confidence back' |website=BBC Sport |date=8 August 2025 |accessdate=8 August 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|8|12}}
+|{{sortname|Zac|Williams|dab=Welsh footballer}}
+|[[Crewe Alexandra F.C.|Crewe Alexandra]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Loan<ref>{{Cite news |url=https://kilmarnockfc.co.uk/news/zac-williams-joins-on-one-year-loan-deal/ |title=Zac Williams joins on one-year loan deal |publisher=Kilmarnock FC |date=12 August 2025 |accessdate=12 August 2025}}</ref>
+|-
+|{{sortname|Alex|Samuel}}
+|[[Ross County F.C.|Ross County]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Free<ref name =SamuelRoss>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-alex-samuel-and-logan-ross |title=Squad Update: Alex Samuel and Logan Ross |website=Ross County FC |date=4 June 2025 |accessdate=4 June 2025}}</ref><ref>{{cite web |url=https://ptfc.co.uk/ptfc-news/alex-samuel-becomes-a-jag/ |title=Alex Samuel becomes a Jag |website=Partick Thistle |date=12 August 2025 |accessdate=12 August 2025}}</ref>
+|-
+|{{sortname|Lennon|Miller}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Udinese Calcio|Udinese]]
+|{{ntsh|4750}}£4,750,000<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cvgppn28zxzo |title=Motherwell's Miller completes £4.75m Udinese move |website=BBC Sport |date=12 August 2025 |accessdate=12 August 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|8|13}}
+|{{sortname|Julius|Eskesen}}
+|[[FK Haugesund|Haugesund]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c2djnyz2e4no |website=BBC Sport |title=New recruit Eskesen aims to showcase 'technical skills'|date=13 August 2025 |access-date=14 August 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|8|14}}
+|{{sortname|Kenan|Bilalovic}}
+|[[IFK Värnamo|Varnamo]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c74100dllpvo |title=Bilalovic chooses Aberdeen over 'options across continent' |website=BBC Sport |date=14 August 2025 |accessdate=14 August 2025}}</ref>
+|-
+|{{sortname|Dario|Naamo}}
+|[[SKN St. Pölten|St. Pölten]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|1}}Undisclosed<ref name = stephenson>{{cite web |url=https://www.bbc.co.uk/sport/articles/c9d06xg998do |website=BBC Sport |title=United complete 'priority' loan return of Stephenson |date=14 August 2025 |access-date=14 August 2025}}</ref>
+|-
+|{{sortname|Luca|Stephenson}}
+|[[Liverpool F.C.|Liverpool]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|0}}Loan<ref name = stephenson/>
+|-
+|rowspan=4|{{dts|format=dmy|2025|8|15}}
+|{{sortname|Matthew|Warbrick|nolink=1}}
+|[[St Cadoc's Y.C.|St Cadoc's]]
+|[[Ayr United F.C.|Ayr United]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.friendsoffootballnz.com/2025/08/18/new-zealand-winger-lands-contract-with-scottish-championship-club-ayr-united/ |title=New Zealand winger lands contract with Scottish Championship club Ayr United |website=Friends of Football |date=18 August 2025 |accessdate=30 August 2025}}</ref>
+|-
+|{{sortname|Esapa|Osong}}
+|[[Nottingham Forest F.C.|Nottingham Forest]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cwy3p4wx9e7o |title='Highly talented' Forest forward joins on loan |website=BBC Sport |date=15 August 2025 |accessdate=15 August 2025}}</ref>
+|-
+|{{sortname|Robbie|Fraser|dab=footballer}}
+|[[Rangers F.C.|Rangers]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cx295pnvggzo |title=Defender Fraser moves to Dunfermline |website=BBC Sport |date=16 August 2025 |accessdate=16 August 2025}}</ref>
+|-
+|{{sortname|Jefferson|Cáceres}}
+|[[Sheffield United F.C.|Sheffield United]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://dafc.co.uk/pars-sign-peruvian-attacker-jefferson-caceres/ |title=Pars Sign Peruvian Attacker Jefferson Cáceres |website=Dunfermline Athletic FC |date=15 August 2025 |accessdate=16 August 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|8|16}}
+|{{sortname|Rory|Whittaker}}
+|[[Hibernian F.C.|Hibernian]]
+|[[Southampton F.C.|Southampton]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/czxpn95k7rxo |title=Whittaker secures 'undisclosed transfer' to Southampton |website=BBC Sport |date=16 August 2025 |accessdate=16 August 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|8|17}}
+|{{sortname|Jayden|Meghoma}}
+|[[Brentford F.C.|Brentford]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cqxgy49qn34o |title=Meghoma joins Rangers on loan from Brentford |website=BBC Sport |date=17 August 2025 |accessdate=17 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|18}}
+|{{sortname|Callum|Hendry}}
+|[[Milton Keynes Dons F.C.|Milton Keynes Dons]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c70xlyz8pd5o |title=Hendry brings 'energy & strong finishing' to Motherwell |website=BBC Sport |date=18 August 2025 |accessdate=18 August 2025}}</ref>
+|-
+|{{sortname|Marko|Lazetić}}
+|[[AC Milan]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cg500ny91e5o |title=Lazetic 'loves the energy' as he joins Aberdeen |website=BBC Sport |date=18 August 2025 |accessdate=18 August 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|8|20}}
+|{{sortname|Slobodan|Rubežić}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Korona Kielce]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c8ry4dg437po |title=Rubezic completes move to Korona Kielce for undisclosed fee |website=BBC Sport |date=20 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|{{dts|format=dmy|2025|8|21}}
+|[[Jefté]]
+|[[Rangers F.C.|Rangers]]
+|[[SE Palmeiras|Palmeiras]]
+|{{ntsh|6000}}£6,000,000<ref>{{cite web |title=Rangers sell left-back Jefte to Palmeiras |url=https://www.bbc.co.uk/sport/football/articles/c9vdjp7pr2wo |website=BBC Sport |date=21 August 2025 |accessdate=21 August 2025}}</ref><REF>{{ cite news | url=https://www.heraldscotland.com/sport/football/25406195.jefte-rangers-transfer-exit-confirmed-club-bank-profit/ | title=Jefte Rangers transfer exit confirmed as club bank profit  | first=David | last=Irvine | work=The Herald | date=20 August 2025 }}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|8|22}}
+|{{sortname|Regan|Charles-Cook}}
+|[[KAS Eupen]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cg7jprpe9eno |title=Motherwell sign former County forward Charles-Cook |website=BBC Sport |date=22 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|{{sortname|Cameron|Congreve}}
+|[[Swansea City A.F.C.|Swansea City]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c3r42qpy45do |title=Congreve signs new Swansea deal and leaves on loan |website=BBC Sport |date=22 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|{{sortname|Shaun|Donnellan}}
+|[[Livingston F.C.|Livingston]]
+|[[Truro City F.C.|Truro City]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cn47pzxvz22o |title=Truro sign Donnellan on loan from Livingston |website=BBC Sport |date=22 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|{{sortname|Jose|Cifuentes}}
+|[[Rangers F.C.|Rangers]]
+|[[Toronto FC]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cn85plwd5gpo |title=Cifuentes returns to MLS on loan |website=BBC Sport |date=22 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|8|23}}
+|{{sortname|Ben|Davies|dab=footballer, born 1995}}
+|[[Rangers F.C.|Rangers]]
+|[[Oxford United F.C.|Oxford United]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/ckglpxvp1zdo |title=Oxford sign Rangers defender Davies on loan |website=BBC Sport |date=23 August 2025 |accessdate=23 August 2025}}</ref>
+|-
+|{{sortname|Ridvan|Yilmaz}}
+|[[Rangers F.C.|Rangers]]
+|[[Beşiktaş J.K.|Besiktas]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cpdjp7lnp5zo |title=Yilmaz leaves Rangers for former club Besiktas |website=BBC Sport |date=23 August 2025 |accessdate=24 August 2025}}</ref>
+|-
+|{{sortname|Nikolaj|Möller}}
+|[[FC St. Gallen|St Gallen]]
+|[[Dundee United F.C.|Dundee United]]
+|{{ntsh|1}}Undisclosed<ref>{{cite news |url=https://www.thecourier.co.uk/fp/sport/football/dundee-united/5316920/dundee-united-nikolaj-moller-addresses-zlatan-comparison/ |title=Nikolaj Moller addresses Zlatan comparison as Dundee United new boy eyes dream derby debut |first=Alan |last=Temple |newspaper=The Courier |date=24 August 2025 |accessdate=25 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|25}}
+|{{sortname|Marco|Tilio}}
+|[[Celtic F.C.|Celtic]]
+|[[SK Rapid Wien|Rapid Vienna]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c1mpy48y7xeo |title=Tilio leaves Celtic for Rapid Vienna |website=BBC Sport |date=25 August 2025 |accessdate=25 August 2025}}</ref>
+|-
+|{{sortname|Kai|Fotheringham}}
+|[[Dundee United F.C.|Dundee United]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cy086r18p80o |title=Fotheringham joins St Johnstone from Dundee United |website=BBC Sport |date=25 August 2025 |accessdate=25 August 2025}}</ref>
+|-
+|rowspan=3|{{dts|format=dmy|2025|8|26}}
+|{{sortname|Lewis|McCann}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Fleetwood Town F.C.|Fleetwood Town]]
+|{{ntsh|0}}Free<ref name="McCann Mebude">{{Cite news |url=https://dafc.co.uk/squad-update-lewis-mccann-dapo-mebude/ |title=Squad Update – Lewis McCann & Dapo Mebude |publisher=Dunfermline Athletic FC |date=12 June 2025 |access-date=11 July 2025}}</ref><ref>{{Cite news |url=https://www.bbc.co.uk/sport/football/articles/c99m87g7er7o |title=Fleetwood sign striker McCann from Dunfermline |publisher=BBC Sport |date=26 August 2025 |access-date=27 August 2025}}</ref>
+|-
+|{{sortname|Ethan|Hamilton}}
+|[[Lincoln City F.C.|Lincoln City]]
+|[[Dundee F.C.|Dundee]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/c14g1e1r5evo |title='High-energy' midfielder Hamilton joins Dundee from Lincoln |website=BBC Sport |date=26 August 2025 |accessdate=26 August 2025}}</ref>
+|-
+|{{sortname|Oscar|Priestman|nolink=1}}
+|[[Western Sydney Wanderers FC|Western Sydney Wanderers]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cgqn5799k2eo |title='Big talent & potential' - Motherwell buy Australian midfielder Priestman |website=BBC Sport |date=26 August 2025 |accessdate=26 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|27}}
+|{{sortname|Charlie|Telfer}}
+|[[Ross County F.C.|Ross County]]
+|[[Airdrieonians F.C.|Airdrieonians]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.rosscountyfootballclub.co.uk/news-items/squad-update-charlie-telfer |title=Squad Update: Charlie Telfer |website=Ross County FC |date=5 June 2025 |accessdate=6 June 2025}}</ref><ref>{{cite web |url=https://www.airdriefc.com/2526news/250827/charlie-checks-back-in |title=Charlie checks back in |website=Airdrieonians |date=27 August 2025 |accessdate=27 August 2025}}</ref>
+|-
+|{{sortname|Liam|Smith|dab=footballer, born 1996}}
+|[[Bohemian F.C.|Bohemians]]
+|[[St Johnstone F.C.|St Johnstone]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.perthstjohnstonefc.co.uk/news/article/liam-smith-joins-the-saints/ |title=Liam Smith joins the Saints! |publisher=St Johnstone FC |date=27 August 2025 |accessdate=27 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|28}}
+|{{sortname|Zak|Rudden}}
+|[[Livingston F.C.|Livingston]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web |title=Welcome to Dunfermline, Zak Rudden |publisher=Dunfermline Athletic FC |website=dafc.co.uk |url=https://dafc.co.uk/welcome-to-dunfermline-zak-rudden/ |date=28 August 2025 |access-date=29 August 2025}}</ref>
+|-
+|{{sortname|Michel-Ange|Balikwisha}}
+|[[Royal Antwerp F.C.|Royal Antwerp]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|4500}}£4,500,000<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cwy5z05yg2wo |title='Important' Balikwisha signs five-year Celtic deal |website=BBC Sport |date=28 August 2025 |accessdate=29 August 2025}}</ref><ref>{{cite news |url=https://www.dailyrecord.co.uk/sport/football/football-transfer-news/michel-ange-balikwisha-celtic-transfer-35788085 |title=Michel Ange Balikwisha's first words as Celtic player as £4.5m transfer from Antwerp rubber-stamped |first=Mark |last=Pirie |newspaper=Daily Record |date=28 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|rowspan=8|{{dts|format=dmy|2025|8|29}}
+|{{sortname|Hamza|Igamane}}
+|[[Rangers F.C.|Rangers]]
+|[[Lille OSC|Lille]]
+|{{ntsh|10400}}£10,400,000<ref>{{cite web |url=https://www.skysports.com/football/news/11788/13419295/hamza-igamane-leaves-rangers-lille-sign-striker-in-10-4m-deal-after-injury-controversy-at-st-mirren |title=Hamza Igamane leaves Rangers: Lille sign striker in £10.4m deal after 'injury' controversy at St Mirren |website=Sky Sports |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|{{sortname|Eduardo|Ageu}}
+|[[CD Santa Clara|Santa Clara]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|1000}}Undisclosed<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cj6yjkl7ngko |title=Hearts sign midfielder Ageu for record fee |website=BBC Sport |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|{{sortname|Taylor|Steven|nolink=1}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Arbroath F.C.|Arbroath]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Welcome Taylor! |publisher=Arbroath FC |website=facebook.com |url=https://www.facebook.com/watch/?v=1696678871003331 |date=29 August 2025 |access-date=1 September 2025}}</ref>
+|-
+|{{sortname|Kyrell|Wilson|nolink=1}}
+|[[Swansea City A.F.C.|Swansea City]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cewyexw2qrqo |title=Falkirk sign Swansea winger Wilson on loan |website=BBC Sport |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|{{sortname|Rocco|Friel|nolink=1}}
+|[[Queens Park Rangers F.C.|Queens Park Rangers]]
+|[[Queen's Park F.C.|Queen's Park]]
+|{{ntsh|0}}Loan<ref>{{cite web |title=Rocco Friel joins The Spiders |publisher=Queens Park FC |website=queensparkfc.co.uk |url=https://queensparkfc.co.uk/rocco-friel-qpr-queens-park-loan/ |date=29 August 2025 |access-date=30 August 2025}}</ref>
+|-
+|{{sortname|Robby|McCrorie}}
+|[[Kilmarnock F.C.|Kilmarnock]]
+|[[Esbjerg fB|Esbjerg]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cnv70qylgpeo |title=McCrorie departs to join Esbjerg on loan |website=BBC Sport |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|{{sortname|Ewan|Wilson}}
+|[[Motherwell F.C.|Motherwell]]
+|[[Raith Rovers F.C.|Raith Rovers]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/cwy1vgz77zeo |title=Wilson joins Raith Rovers on loan |website=BBC Sport |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|{{sortname|Marcelo|Saracchi}}
+|[[Boca Juniors]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/c9qyz041514o |title=Saracchi ready to 'thrive' under Celtic 'pressure' |website=BBC Sport |date=29 August 2025 |accessdate=29 August 2025}}</ref>
+|-
+|rowspan=4|{{dts|format=dmy|2025|8|30}}
+|{{sortname|Bojan|Miovski}}
+|[[Girona FC|Girona]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|2600}}£2,600,000<ref>{{cite web |url=https://www.skysports.com/football/news/11788/13421044/bojan-miovski-rangers-sign-striker-from-girona-as-former-aberdeen-player-returns-to-scottish-premiership |title=Bojan Miovski: Rangers sign striker from Girona as former Aberdeen player returns to Scottish Premiership |website=Sky Sports |date=30 August 2025 |accessdate=30 August 2025}}</ref>
+|-
+|{{sortname|James|Brown|dab=footballer, born June 1998}}
+|[[Ross County F.C.|Ross County]]
+|[[Kilmarnock F.C.|Kilmarnock]]
+|{{ntsh|0}}Free<ref name="Allardice and Brown"/><ref>{{cite web |url=https://www.bbc.co.uk/sport/articles/ckgdjpnxxdzo |title=Kilmarnock sign ex-County full-back Brown on short-term deal |website=BBC Sport |date=30 August 2025 |accessdate=30 August 2025}}</ref>
+|-
+|{{sortname|Mitchel|Frame}}
+|[[Celtic F.C.|Celtic]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|250}}£250,000<ref>{{cite web|url=https://www.aberdeenlive.news/sport/football/aberdeen-beat-premier-league-giants-10463533 |title=Aberdeen beat Premier League giants in Mitchel Frame transfer battle with deal finalised |website=Aberdeen Live |first1=Scott |last1=Burns |first2=Ruaraidh |last2=Britton |date=30 August 2025 |accessdate=30 August 2025}}</ref>
+|-
+|{{sortname|Trey|Samuel-Ogunsuyi}}
+|[[Sunderland A.F.C.|Sunderland]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web |url=https://www.falkirkfc.co.uk/2025/08/30/falkirk-fc-sign-trey-samuel-ogunsuyi-on-loan/ |title=Falkirk FC sign Trey Samuel-Ogunsuyi on loan |website=Falkirk FC |date=30 August 2025 |accessdate=30 August 2025}}</ref>
+|-
+|rowspan=2|{{dts|format=dmy|2025|8|31}}
+|{{sortname|Alexander|Schwolow}}
+|[[FC Union Berlin|Union Berlin]]
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]
+|{{ntsh|0}}Free<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/articles/cly4mz3j7zjo |title=Schwolow signing takes Hearts up to six goalkeepers |website=BBC Sport |date=31 August 2025 |accessdate=31 August 2025}}</ref>
+|-
+|{{sortname|Ethan|Williams|dab=footballer}}
+|[[Manchester United F.C.|Manchester United]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{Cite web |last= |first= |date=31 August 2025 |title=ETHAN WILLIAMS JOINS ON LOAN FROM MANCHESTER UNITED |website=www.falkirkfc.co.uk |url=https://www.falkirkfc.co.uk/2025/08/31/ethan-williams-joins-on-loan-from-manchester-united/ |access-date=31 August 2025 |publisher=Falkirk FC |language=en-GB}}</ref>
+|-
+|rowspan=22|{{dts|format=dmy|2025|9|1}}
+|{{sortname|Aaron|Comrie}}
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|[[Greenock Morton F.C.|Greenock Morton]]
+|{{ntsh|0}}Free<ref name="Squad Update 07/05/2025"/><ref>{{Cite web |url=https://gmfc.net/aaron-comrie-signs-for-the-ton/ |title=Aaron Comrie signs for the Ton |publisher=Greenock Morton FC |date=1 September 2025 |access-date=7 October 2025}}</ref>
+|-
+|{{sortname|Shayden|Morris}}
+|[[Aberdeen F.C.|Aberdeen]]
+|[[Luton Town F.C.|Luton Town]]
+|{{ntsh|600}}Undisclosed<ref>{{cite news |url=https://www.pressandjournal.co.uk/fp/sport/football/aberdeen-fc/6840674/aberdeen-fc-shayden-morris-transfer-luton-town/ |title=Transfer deadline day latest: Aberdeen winger Shayden Morris exits Pittodrie as boss Jimmy Thelin reveals his plans for transfer fee |newspaper=Press & Journal |date=1 September 2025 |accessdate=1 September 2025|first=Sean |last=Wallace}}</ref>
+|-
+|{{sortname|Kevin|Nisbet}}
+|[[Millwall F.C.|Millwall]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|300}}£300,000<ref name = nisbet>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cx292x2y5xwo |title=Aberdeen buy Kevin Nisbet and take Bologna's Jesper Karlsson on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Jesper|Karlsson}}
+|[[Bologna FC 1909|Bologna]]
+|[[Aberdeen F.C.|Aberdeen]]
+|{{ntsh|0}}Loan<ref name = nisbet/>
+|-
+|{{sortname|Óscar|Cortés|dab=footballer, born 2003}}
+|[[Rangers F.C.|Rangers]]
+|[[Sporting Gijon]]
+|{{ntsh|0}}Loan<ref name = chermiti>{{cite web|url=https://www.skysports.com/football/news/11788/13423145/youssef-chermiti-rangers-to-sign-striker-from-everton-in-10m-deal-on-transfer-deadline-day|title=Youssef Chermiti: Rangers sign striker from Everton in £10m deal as Derek Cornelius joins from Marseille on loan |publisher=Sky Sports |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Derek|Cornelius}}
+|[[Olympique de Marseille|Marseille]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|0}}Loan<ref name = chermiti/>
+|-
+|{{sortname|Youssef|Chermiti}}
+|[[Everton F.C.|Everton]]
+|[[Rangers F.C.|Rangers]]
+|{{ntsh|8000}}£8,000,000<ref name = chermiti/>
+|-
+|{{sortname|Cyriel|Dessers}}
+|[[Rangers F.C.|Rangers]]
+|[[Panathinaikos F.C.|Panathinaikos]]
+|{{ntsh|3700}}£3,700,000<ref name = chermiti/>
+|-
+|{{sortname|Junior|Robinson|dab=footballer}}
+|[[West Ham United F.C.|West Ham United]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c14g33rvkxro |title=West Ham youngster Robinson joins Livi on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=1 September 2025}}</ref>
+|-
+|{{sortname|Mahamadou|Susoho}}
+|[[Manchester City F.C.|Manchester City]]
+|[[Livingston F.C.|Livingston]]
+|{{ntsh|0}}Loan<ref>{{Cite web|url=https://www.mancity.com/news/eds-academy/mahamadou-susoho-livingston-loan-63892341 |title=Susoho makes Livingston loan switch |first=Holly |last=Percival |date=1 September 2025 |accessdate=1 September 2025 |website=www.mancity.com |publisher=Manchester City FC}}</ref>
+|-
+|{{sortname|Makenzie|Kirk}}
+|[[St Johnstone F.C.|St Johnstone]]
+|[[Portsmouth F.C.|Portsmouth]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cwyp5yr5yw2o |title=Portsmouth sign Bursik and Kirk on deadline day |first=Dan |last=George |publisher=BBC Sport |date=1 September 2025 |accessdate=1 September 2025}}</ref>
+|-
+|{{sortname|Stephen|Welsh}}
+|[[Celtic F.C.|Celtic]]
+|[[Motherwell F.C.|Motherwell]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/c0l6lpdz3ewo |title=Celtic's Stephen Welsh joins Motherwell on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Adam|Idah}}
+|[[Celtic F.C.|Celtic]]
+|[[Swansea City A.F.C.|Swansea City]]
+|{{ntsh|6000}}£6,000,000<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/cd0d1993gx8o |title=Swansea complete deal for Celtic striker Idah |publisher=BBC Sport |date=1 September 2025 |accessdate=1 September 2025}}</ref>
+|-
+|{{sortname|Sebastian|Tounekti}}
+|[[Hammarby IF|Hammarby]]
+|[[Celtic F.C.|Celtic]]
+|{{ntsh|5200}}£5,200,000<ref>{{cite web|title=Sebastian Tounekti: Celtic complete signing of winger from Hammarby IF for £5.2m on disappointing Deadline Day|publisher=Sky Sports |url=https://www.skysports.com/football/news/11787/13423289/sebastian-tounekti-celtic-complete-signing-of-winger-from-hammarby-if-for-5-2m-on-disappointing-deadline-day |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Dan|Nlundulu}}
+|[[Bolton Wanderers F.C.|Bolton Wanderers]]
+|[[St Mirren F.C.|St Mirren]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cx292vgxx25o |title=St Mirren sign Bolton striker Dan Nlundulu |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Oisin|Smyth}}
+|[[St Mirren F.C.|St Mirren]]
+|[[Partick Thistle F.C.|Partick Thistle]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c39d9l8kggro |title=Oisin Smyth joins Partick Thistle on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Filip|Lissah|nolink=1}}
+|[[Swansea City A.F.C.|Swansea City]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c39d9l8kggro |title=Swansea defender Filip Lissah signed on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Sam|Hart}}
+|[[Port Vale F.C.|Port Vale]]
+|[[Falkirk F.C.|Falkirk]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/cr70rnmvgv0o |title=Defender Sam Hart joins Falkirk on loan from Port Vale |publisher=BBC Sport |date=3 September 2025 |accessdate=4 September 2025}}</ref>
+|-
+|{{sortname|Daniel|Barlaser}}
+|[[Middlesbrough F.C.|Middlesbrough]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c6262l7d3mdo |title=Middlesbrough midfielder Daniel Barlaser joins Hibernian on loan |publisher=BBC Sport |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Zach|Mitchell}}
+|[[Charlton Athletic F.C.|Charlton Athletic]]
+|[[Hibernian F.C.|Hibernian]]
+|{{ntsh|0}}Loan<ref>{{cite web|url=https://www.bbc.co.uk/sport/articles/c3w5pdlj872o |title=Hibs sign Charlton defender Mitchell on loan |publisher=BBC Sport |date=5 September 2025 |accessdate=5 September 2025}}</ref>
+|-
+|{{sortname|Richard|Odada}}
+|[[Dundee United F.C.|Dundee United]]
+|Free agent
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.dundeeunitedfc.co.uk/news/9076/RICHARD-ODADA-DEPARTS.html |title=Richard Odada departs |publisher=Dundee United FC |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|{{sortname|Nurudeen|Abdulai|nolink=1}}
+|[[Medeama S.C.|Medeama SC]]
+|[[Dunfermline Athletic F.C.|Dunfermline Athletic]]
+|{{ntsh|1}}Undisclosed<ref>{{cite web|url=https://dafc.co.uk/pars-secure-signing-of-ghanaian-defender-nurudeen-abdulia/ |title=Pars secure signing of Ghanaian defender Nurudeen Abdulai |publisher=Dunfermline Athletic FC |date=1 September 2025 |accessdate=2 September 2025}}</ref>
+|-
+|}
+
+==See also==
+* [[List of Scottish football transfers winter 2024–25]]
+* [[List of Scottish football transfers winter 2025–26]]
+
+==References==
+{{reflist}}
+
+{{2025–26 in Scottish football}}
+{{Scottish football transfers}}
+{{European football transfers summer 2025}}
+
+{{DEFAULTSORT:List of Scottish football transfers summer 2025}}
+[[Category:2025–26 in Scottish men's football|Transfers summer]]
+[[Category:Football transfers summer 2025|Scottish]]
+[[Category:Lists of Scottish football transfers|2025 summer]]

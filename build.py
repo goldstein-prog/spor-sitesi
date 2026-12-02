@@ -10,7 +10,8 @@ data/value_history.json -> yeni oyuncu ve yeniden değerlemede değer kaydı (de
 """
 import hashlib, json, os, re, shutil, sys, unicodedata, html
 from datetime import date
-from valuation import value, fmt, POS_NAME
+from valuation import fmt, POS_NAME
+from valuation_v2 import value  # formül v2 (2 Ara 2026)
 import kits
 import match_pages
 import club_strength
@@ -137,6 +138,7 @@ for lg in leagues:
     for c in _lc:  # bu sezon A milli takımda oynayanlar (data/intl.json, ESPN)
         for p in c["players"]:
             p["intl"] = f"{_nkey(p['name'])}@{c['slug']}" in _INTL
+            p["_key"] = _nkey(p["name"])
     _raw = {}
     for c in _lc:  # kulüp gücü olmadan kadro değeri: göstergeli liglerde çarpanın ne kadar uygulanacağını belirler
         c["strength"] = 1.0
@@ -625,16 +627,18 @@ self.addEventListener("fetch", e => {
 
 METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <p>Kramponomi'deki her değer, herkesin görebileceği bir formülle hesaplanır. Bir oyuncunun sayfasında değerin hangi çarpanlardan oluştuğunu tek tek görebilirsiniz.</p>
-<div class="card formula">Değer = Lig tabanı × Yaş × Mevki × Oynama süresi × Performans × Seviye × Milli oyuncu × Kulüp gücü</div>
+<div class="card formula">Değer = Lig tabanı × Seviye × Yaş × Mevki × Oynama süresi × Performans × Milli oyuncu × Kulüp gücü</div>
+<p>Formül <b>2 Aralık 2026</b>'da yenilendi (v2). Her çarpan, 2024 yazından bu yana fiilen ödenmiş bonservis bedelleriyle test edildi: bir değişiklik ancak bu bedelleri daha iyi açıklıyorsa formüle girdi. Başka sitelerin piyasa değerleri hiçbir aşamada kullanılmaz.</p>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin ekonomik büyüklüğü ve transfer piyasası. Tabanlar, 2026 yazında fiilen ödenmiş <b>231 bonservis bedeline</b> göre ayarlanır (son kalibrasyon: 2 Aralık 2026; bedel kaynakları: kulüp açıklamaları ve Vikipedi transfer listeleri; yalnız Transfermarkt'a dayanan bedeller kullanılmaz). Premier Lig 21,97 · La Liga 14,38 · Bundesliga 12,79 · Ligue 1 12,4 · Serie A 11,4 · Liga Portugal 8,61 · Eredivisie 6 · Championship 5,55 · Belçika 4,45 · İskoçya 4,15 · Yunanistan 4,11 · Liga MX 6,06 · Avusturya 2,52. Az bedel olan liglerde düzeltme bedel sayısına göre küçültülür (n/(n+5)). Bedel bulunamayan liglerin tabanları <b>tahminidir</b>: ikinci ligler ana ligin ve Championship'in kanıtına göre, TFF alt ligleri Süper Lig'e göre, diğerleri genel düzeyle birlikte güncellenir. Suudi, MLS ve Brezilya kulüplerinin Avrupa'dan aldığı oyuncuların bedelleri Avrupa piyasasını yansıttığı için taban ayarında kullanılmaz. Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li>
-<li><b>Milli oyuncu:</b> Bu sezon A milli takımda oynamış oyuncular ×1,11. Aynı lig içinde, milli oyuncuların ödenmiş bedelleri formülün tahmininden ortalama %11 daha yüksek çıktığı için eklendi. Kaynak: ESPN oyuncu istatistikleri (Dünya Kupası, Uluslar Ligi, hazırlık maçları vb.). TFF alt liglerinde bu veri yoktur.</li>
-<li><b>Kulüp gücü:</b> Aynı seviyedeki iki oyuncu, büyük ve küçük bir kulüpte piyasada çok farklı fiyatlanır. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: çarpan = (kulübün limiti / lig ortancası)^0,92. Galatasaray ×8,1, ortadaki kulüpler ×1 civarı, Alanyaspor ×0,64. Ortanca kulüp için Süper Lig tabanı 1,03. Üs, Süper Lig'de bu yaz ödenmiş 41 bonservis bedeliyle test edildi: 0 ile 1,1 arasındaki üsler içinde en az hatayı 0,92 verdi (daha yumuşak bir kulüp gücü bedelleri daha kötü açıklıyor). Resmî bütçe verisi olmayan liglerde kulübün büyüklüğünü stat kapasitesi ve puan sırasıyla tahmin ediyoruz (bu gösterge Süper Lig'de resmî limitlerle karşılaştırıldı; TFF alt liglerinde yalnızca puan sırası). Bu liglerde çarpan yalnızca aşağı çeker ve yalnızca görece düşük değerli kulüplere uygulanır: kadro değeri ligin üst çeyreğinde olan kulüpler ×1 kalır; altındakilerde çarpanın etkisi kadro değeri düştükçe artar, ligin en düşük kadrosunda tamamen uygulanır. Böylece küçük kulüplerin değerleri şişmez, kötü bir sezon geçiren büyük kulüp de cezalandırılmaz.</li>
-<li><b>Yaş:</b> Değer 21-26 yaş arasında zirve yapar. 20 yaş ve altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır; 33 yaş üstünde düşüş bedellere göre biraz yumuşatıldı.</li>
-<li><b>Mevki:</b> Transfer piyasasında forvetler en, kaleciler en düşük fiyatlanır: Forvet 1,27 · Orta saha 1,25 · Defans 0,88 · Kaleci 0,76 (2 Aralık 2026'da bedellere göre güncellendi).</li>
-<li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı. Hiç oynamayan oyuncu 0,60, takımın vazgeçilmezi 1,20 alır.</li>
-<li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55 katkı beklenir). En az 3 maç gerekir; veri yoksa ya da maç ve gol sayıları farklı turnuvaları kapsıyorsa nötr (1,00) kalır. Sınırlar: 0,80 - 1,60. Defans oyuncularında gol az olduğu için birkaç gol oranı çok oynatır; bu yüzden etkisi yarıya indirilir ve sınırlar 0,90 - 1,30'dur.</li>
-<li><b>Seviye (1-10):</b> Oyuncunun gerçek kalitesi: geçmiş kulüpleri, milli takım düzeyi, uluslararası itibar ve gelişim potansiyeli. 5, kendi liginin ortalama oyuncusudur; her +1 puan değeri yaklaşık 1,39 katına çıkarır (bu çarpan da gerçek bonservis bedellerine göre belirlendi). Bu puanı editörümüz belirler ve sakatlık, form ve haberlere göre günceller.</li></ul>
+<li><b>Lig tabanı:</b> Ligin piyasa büyüklüğü; 2026 yazında ödenmiş 231 bedele göre ayarlanır (kaynak: kulüp açıklamaları ve Vikipedi transfer listeleri; yalnız Transfermarkt'a dayanan bedeller alınmaz). Premier Lig 20,97 · La Liga 13,26 · Bundesliga 12,39 · Ligue 1 11,74 · Serie A 10,51 · Liga Portugal 8,34 · Eredivisie 6,15 · Championship 4,62 · Süper Lig 1,19 (ortanca kulüp için). Az bedel olan liglerde düzeltme bedel sayısına göre küçültülür. Bedel bulunamayan liglerin tabanları <b>tahminidir</b>: ikinci ligler ana lige ve Championship kanıtına, TFF alt ligleri Süper Lig'e göre belirlenir. Suudi, MLS ve Brezilya kulüplerinin Avrupa'dan aldığı oyuncuların bedelleri Avrupa piyasasını yansıttığı için kullanılmaz.</li>
+<li><b>Seviye:</b> Oyuncunun kalitesi; 5 kendi liginin ortalama oyuncusudur ve her +1 puan değeri 1,43 katına çıkarır. Seviye önce editörce verilir, sonra <b>bedel kanıtıyla denetlenir</b>: oyuncu için son iki yılda ödenmiş bir bonservis varsa ve oyuncu hâlâ o kulüpteyse, bedelin ima ettiği seviye hesaplanır ve editör seviyesiyle harmanlanır (25 yaş ve üstünde %50, daha gençlerde %25; gençler hızla geliştiği için eski bedel onlarda daha az belirleyicidir).</li>
+<li><b>Yaş:</b> Değer 21-26 yaş arasında zirve yapar. 20 yaş ve altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
+<li><b>Mevki:</b> Forvet 1,27 · Orta saha 1,25 · Defans 0,88 · Kaleci 0,76.</li>
+<li><b>Oynama süresi:</b> Oyuncunun kulübündeki en çok oynayan oyuncuya göre süre payı: hiç oynamayan 0,60, takımın vazgeçilmezi 1,20.</li>
+<li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55). Etkisi ölçülüdür: sınırlar 0,80 - 1,30; defansta etkisi yarıya iner. En az 3 maç gerekir, veri yoksa nötr (1,00). Eski formülde üst sınır 1,60'tı; çok gol atan yıldızlarda çarpanlar üst üste binip değeri şişiriyordu.</li>
+<li><b>Milli oyuncu:</b> Bu sezon A milli takımda oynamış oyuncular ×1,11. Aynı lig içinde milli oyuncuların ödenmiş bedelleri formülün tahmininden ortalama %11 yüksek çıktığı için eklendi. Kaynak: ESPN (Dünya Kupası, Uluslar Ligi, hazırlık maçları); TFF alt liglerinde bu veri yoktur.</li>
+<li><b>Kulüp gücü:</b> Büyük kulüpler aynı oyuncuya daha fazla öder. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: güç = (kulübün limiti / lig ortancası)^0,92 (Galatasaray 8,1, ortadaki kulüpler 1 civarı, Alanyaspor 0,64; üs 41 Süper Lig bedeliyle test edildi, en iyisi 0,92). Bu güç <b>oyuncunun takımdaki rolüne göre</b> uygulanır: üs × (0,6 + 0,4 × süre payı). Düzenli oynayan tam prim alır; yedek ve gençler kısmen alır, hiç oynamayan genç bir oyuncu büyük kulüpte olduğu için değer kazanmaz. Resmî bütçe verisi olmayan liglerde büyüklük stat kapasitesi ve puan sırasıyla tahmin edilir ve yalnız görece küçük kulüpleri aşağı çeker.</li>
+<li><b>Üst sınır:</b> Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li></ul>
 <h2 id="mac">Maç kazanma ihtimali</h2>
 <p>Maç sayfalarındaki ihtimaller kendi modelimizle hesaplanır, bahis oranı kullanılmaz. Her takıma bir güç puanı verilir: <b>0,55 × ln(kadro değeri / lig ortalaması) + 0,45 × maç başı averaj</b>. İki takımın güç farkından beklenen goller bulunur (ev sahibi için ortalama 1,45, deplasman için 1,15 gol, güç farkına göre artar ya da azalır) ve ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti ihtimalleri Poisson dağılımıyla hesaplanır. Muhtemel 11, takımın son maçtaki ilk 11'idir; resmî 11 açıklanınca o kullanılır. Son 3 maçın en az 2'sinde ilk 11'de olup son maçın kadrosunda bulunmayan oyuncular ayrıca belirtilir.</p>
 <h2>Değerler ne zaman güncellenir?</h2>

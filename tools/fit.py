@@ -5,7 +5,7 @@ import json, math, os, sys, statistics as S
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, ROOT); sys.path.insert(0, os.path.dirname(__file__))
 from update_squad import key  # noqa: E402
-import valuation, club_strength  # noqa: E402
+import valuation, valuation_v2, club_strength  # noqa: E402
 from calibrate import BEDELLER  # noqa: E402
 
 EXTRA = [("Kodai Sano", 14.5), ("Sven Mijnans", 13.5), ("Marcos Leonardo", 19.5), ("Caio Henrique", 10), ("Nacho Ferri", 9),
@@ -30,6 +30,7 @@ def load_world():
             c["league"] = lg
             for p in c["players"]:
                 p["intl"] = f"{key(p['name'])}@{c['slug']}" in INTL
+                p["_key"] = key(p["name"])
         world[lg["id"]] = (lg, cl)
     return world
 
@@ -65,14 +66,14 @@ def model(world, strength_fn=None, value_fn=None):
         raw = {}
         for c in cl:
             c["strength"] = 1.0
-            raw[c["slug"]] = sum((value_fn or valuation.value)(p, c, lg["base"])[0] for p in c["players"])
+            raw[c["slug"]] = sum((value_fn or valuation_v2.value)(p, c, lg["base"])[0] for p in c["players"])
         st = (strength_fn or club_strength.strengths)(lid, cl, raw)
         for c in cl:
             c["strength"] = st.get(c["slug"], 1.0)
 
 
 def report(world, rows, value_fn=None, P=1.15):
-    vf = value_fn or valuation.value
+    vf = value_fn or valuation_v2.value  # sitedeki formül (v2)
     res = []
     for r in rows:
         v = vf(r["p"], r["c"], r["c"]["league"]["base"])[0]

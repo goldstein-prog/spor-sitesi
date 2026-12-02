@@ -64,11 +64,11 @@ def fee(c):
     return round(v * RATE[m.group(1)], 3) if v > 0 else None
 
 
-def parse_tr_sl():
+def parse_tr_sl(path=None):
     """tr.wikipedia '2026-27 Süper Lig transferleri': kulüp bölümleri, Gelenler/Gidenler tabloları. Kaynağı yalnız
     Transfermarkt olan satırlar alınmaz (kural: Transfermarkt referans alınmaz)."""
-    p = os.path.join(RAW, "tr-sl.wikitext")
-    if not os.path.exists(p):
+    p = path or os.path.join(RAW, "tr-sl.wikitext")
+    if not path and not os.path.exists(p):
         title, txt = wiki.wikitext("2026-27 Süper Lig transferleri", "tr")
         open(p, "w", encoding="utf-8").write(txt)
     t = open(p, encoding="utf-8").read()
@@ -132,5 +132,40 @@ def parse():
     print(len(uniq), "bedel")
 
 
+def generic(path):
+    out = []
+    txt = open(path, encoding="utf-8").read()
+    for tb in re.findall(r"\{\|.*?\n\|\}", txt, re.S):
+        for row in tb.split("\n|-")[1:]:
+            cells = [x.strip() for x in re.split(r"\n\||\|\|", "\n" + row.strip("\n")) if x.strip() != ""]
+            cells = [x for x in cells if not x.startswith("}")]
+            if len(cells) < 4:
+                continue
+            f = fee(cells[-1])
+            if f is None:
+                continue
+            pl = re.split(r"\||\}\}", clean(cells[-4]))[0].strip()
+            if pl:
+                out.append({"player": pl, "from": clean(cells[-3]), "to": clean(cells[-2]), "fee_eur_m": f})
+    return out
+
+
+def history():
+    """Geçmiş dönemler (2024 yaz - 2025/26): oyuncunun son ödenen bedeli -> data/fees_history.json"""
+    SEASON = {"s24": 2024.6, "w25": 2025.1, "s25": 2025.6, "trsl-24": 2024.6, "trsl-25": 2025.6}
+    rows = []
+    for f in sorted(os.listdir(RAW)):
+        k = f.replace(".wikitext", "")
+        tag = next((t for t in SEASON if k.endswith(t) or k == t), None)
+        if not tag:
+            continue
+        rs = parse_tr_sl(os.path.join(RAW, f)) if k.startswith("trsl") else generic(os.path.join(RAW, f))
+        for r in rs:
+            r["season"] = SEASON[tag]; r["page"] = k
+        rows += rs
+    json.dump(rows, open(os.path.join(ROOT, "data", "fees_history.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(len(rows), "geçmiş bedel")
+
+
 if __name__ == "__main__":
-    {"fetch": fetch, "parse": parse}[sys.argv[1]]()
+    {"fetch": fetch, "parse": parse, "history": history}[sys.argv[1]]()

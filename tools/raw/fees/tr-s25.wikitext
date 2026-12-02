@@ -1,0 +1,1577 @@
+{{Short description|List of Turkish football transfers in the summer 2025 transfer window}}
+{{Use dmy dates|date=May 2025}}
+
+This is a list of [[Football in Turkey|Turkish football]] transfers for the summer sale prior to the 2025–26 season. Only moves featuring at least one [[Süper Lig]] club are listed.
+
+The summer transfer window officially runs between 30 June 2025 and  12 September 2025.<ref>{{cite web |title=2025-2026 Sezonu Transfer ve Tescil Dönemleri Belirlendi|url=https://www.tff.org/Default.aspx?pageId=200&ftxtId=47516 |website=www.tff.org |publisher=Turkish Football Federation |access-date=30 May 2025 |language=tr}}</ref> Players without a club may join one at any time. Additionally, clubs may sign players on loan, and a transfer may be completed after the deadline if paperwork is submitted in time.
+
+== Transfers ==
+{| class="wikitable sortable" style="text-align:left"
+! Date !! Player !! Moving from !! Moving to !! Fee
+|-
+| 15 March 2025 || {{flagicon|NGA}} [[Fisayo Dele-Bashiru]] || [[Hatayspor]] || {{flagicon|ITA}} [[S.S. Lazio|Lazio]] || €3.45m<ref>{{cite web |title=Lazio activate purchase option for Dele-Bashiru |url=https://www.cumhuriyet.com.tr/spor/lazio-dele-bashirunun-opsiyonunu-kullandi-2310225 |website=Cumhuriyet |date=15 March 2025 |access-date=30 May 2025}}</ref><ref>{{cite web |title=Official: Lazio confirm Dele-Bashiru signing from Hatayspor |url=https://football-italia.net/official-lazio-confirm-dele-bashiru-signing/ |website=Football Italia |date=6 July 2024 |access-date=30 May 2025}}</ref>
+|-
+| 1 June 2025
+|{{flagg|cxx|EGY}} {{sortname|Mahmoud|Trezeguet}}
+|[[Trabzonspor]]
+|{{flagg|cxx|EGY}} [[Al Ahly SC|Al Ahly]]
+|{{ntsh|0}}€1.6m<ref>{{cite web |title=Trabzonsporlu Trezeguet Al Ahly'de |url=https://www.ntv.com.tr/sporskor/trabzonsporlu-trezeguet-al-ahlyde,nSTWEREIgU6hzVqhz0pKAA |website=www.ntv.com.tr |access-date=16 June 2025 |language=tr}}</ref><ref>{{cite web |title=Mahmoud Trezeguet Joins Al Ahly after the end of the season |url=https://www.alahlyegypt.com/en/news/article/alahly-ydm-tryzygyh-lmd-5-snoat |website=www.alahlyegypt.com |publisher=Al Ahly SC |access-date=16 June 2025 |language=en}}</ref>
+|-
+| 10 June 2025
+|{{flagg|cxx|POR}} {{sortname|Pedro|Malheiro}}
+|[[Trabzonspor]]
+|{{flagg|cxx|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|{{ntsh|0}}$7m<ref>{{cite web |title=KAP |url=https://www.kap.org.tr/tr/Bildirim/1446604 |website=www.kap.org.tr |access-date=16 June 2025 |language=tr}}</ref><ref>{{cite web |title=Portuguese right-back Pedro Malheiro is Al Wasl's third signing in the transfer market |url=https://www.alwaslsc.ae/en-gb/news-details/Pedro-Malheir-becomes-Alwasl-third-signing-in-the-transfer-market |website=www.alwaslsc.ae |publisher=Al Wasl SC |access-date=16 June 2025 |date=10 June 2025}}</ref>
+|-
+|20 June 2025
+|{{sortname|Onur|Bulut}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Hoşgeldin Onut Bulut |url=https://ibfk.com.tr/haberler/hos-geldin-onur-bulut |publisher=IBFK |access-date=25 June 2025 |language=tr}}</ref>
+|-
+| rowspan=33 | 1 July 2025 
+|{{flagg|cxx|SUR}} [[Myenty Abena]]
+|{{flagg|cxx|RUS}} [[FC Spartak Moscow|Spartak Moscow]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Free<ref>{{cite web |title=TRANSFER - MYENTY ABENA GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-myenty-abena-gazi-antep-te |website=www.gaziantepfk.org |access-date=15 October 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ENG}} {{sortname|Dan|Agyei}}
+|{{flagg|cxx|ENG}} [[Leyton Orient F.C.|Leyton Orient]]
+|[[Kocaelispor]] 
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Dan Agyei: Leyton Orient forward moves to Turkish club Kocaelispor |url=https://www.bbc.com/sport/football/articles/c0k7x372dlvo |website=BBC Sport |access-date=27 June 2025 |date=27 June 2025}}</ref>
+|-
+|[[Gökhan Akkan]]
+|[[Bodrum F.K.|Bodrum]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Gökhan Akkan Gençlerbirliği’mizde |url=https://genclerbirligi.org.tr/haberler/gokhan-akkan-genclerbirligimizde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ENG}} {{sortname|Marc|Bola}}
+|[[Samsunspor]]
+|{{flagg|cxx|ENG}} [[Watford F.C.|Watford]]
+|{{ntsh|0}}Free<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/articles/c2e3yd4v3ezo|title=Watford sign ex-Middlesbrough defender Bola|publisher=BBC Sport|date=6 June 2025|accessdate=6 June 2025}}</ref>
+|-
+|{{sortname|Tiago|Çukur}}
+|{{flagg|cxx|NED}} [[Roda JC Kerkrade|Roda JC]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Allan Godoi Göztepe'mizde |url=https://www.goztepe.org.tr/Haberler/futbol/2025/6/27/allan-godoi-goztepe-mizde |publisher=Göztepe SK |access-date=30 June 2025 |date=27 June 2025}}</ref>
+|-
+|{{flagg|cxx|CPV}} [[Nuno da Costa]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Free<ref>{{cite web |title=HOŞ GELDİN NUNO DA COSTA |url=https://ibfk.com.tr/haberler/hos-geldin-nuno-da-costa |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POL}} [[Przemysław Frankowski]]
+|{{flagg|cxx|FRA}} [[RC Lens|Lens]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Przemyslaw Adam Frankowski Galatasaray'da! |url=https://www.galatasaray.org/haber/gs-sportif-a-s/przemyslaw-adam-frankowski-galatasarayda/57211 |website=www.galatasaray.org |access-date=10 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BRA}} {{sortname|Allan|Godói}}
+|{{flagg|cxx|BRA}} [[Operário Ferroviário Esporte Clube|Operário Ferroviário]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Allan Godoi Göztepe'mizde |url=https://www.goztepe.org.tr/Haberler/futbol/2025/6/27/allan-godoi-goztepe-mizde |publisher=Göztepe SK |access-date=30 June 2025 |date=27 June 2025}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Janderson (footballer, born May 1999)|Janderson]]
+|{{flagg|cxx|POR}} [[Vitória S.C.|Vitória]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=JANDERSON DE CARVALHO COSTA GÖZTEPE'MİZDE - Göztepe Spor Kulübü |url=https://www.goztepe.org.tr/Haberler/futbol/2025/6/30/janderson-de-carvalho-costa-goztepe-mizde |website=www.goztepe.org.tr |publisher=Göztepe SK |access-date=12 September 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SRB}} {{sortname|Aleksandar|Jovanović|Aleksandar Jovanović (footballer, born December 1992)}}
+|{{flagg|cxx|SRB}} [[FK Partizan|Partizan]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Büyük camiamıza hoş geldin Aleksandar Jovanović |url=https://kocaelispor.com.tr/buyuk-camiamiza-hos-geldin-aleksandar-jovanovi---hd-572 |publisher=Kocaelispor |access-date=20 June 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|FRA}} [[Hamidou Keyta]]
+|[[Konyaspor]]
+|{{flagg|cxx|AZE}} [[Araz-Naxçıvan PFK|Araz-Naxçıvan]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Komandamızdan növbəti transfer |url=https://anpfc.az/xeberler/Klub-x%C9%99b%C9%99rl%C9%99ri/Komandamızdan-növb%C9%99ti-transfer |website=www.anpfc.az |access-date=11 November 2025 |language=az}}</ref>
+|-
+|{{flagg|cxx|ALB}} {{sortname|Arda Okan|Kurtulan}}
+|[[Adana Demirspor]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Free<ref>{{cite web |last1=Yeniev |first1=Evren |title=Arda Okan Kurtulan Göztepe'mizde - Göztepe Spor Kulübü |url=https://www.goztepe.org.tr/Haberler/futbol/2025/6/13/arda-okan-kurtulan-goztepe-mizde |website=www.goztepe.org.tr |publisher=Göztepe SK |access-date=20 June 2025 |language=tr}}</ref>
+|-
+|{{sortname|Kubilay|Kanatsızkuş}}
+|[[Göztepe S.K.|Göztepe]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Kasımpaşa, Kubilay Kanatsızkuş'u kadrosuna kattı |url=https://www.aa.com.tr/tr/futbol/kasimpasa-kubilay-kanatsizkusu-kadrosuna-katti/3600169 |website=www.aa.com.tr |publisher=Anadolu Agency |access-date=20 June 2025 |language=tr |date=16 June 2025}}</ref>
+|-
+|{{flagg|cxx|ISR}} [[Eden Kartsev]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|CHN}} [[Shenzhen Peng City F.C.|Shenzhen Peng City]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=EDEN KARZEV, SHENZHEN PENG CITY’DE |url=https://ibfk.com.tr/haberler/eden-karzev-shenzhen-peng-cityde |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{sortname|İbrahim|Kaya}}
+|[[Bandırmaspor]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=İbrahim Kaya Corendon Alanyaspor'umuzda |url=http://alanyaspor.org.tr/Haber/ibrahim-kaya-corendon-alanyasporumuzda |website=Alanyaspor.org.tr |publisher=Alanyaspor |access-date=27 June 2025 |language=tr |date=26 June 2025}}</ref>
+|-
+|[[Ali Yavuz Kol]]
+|[[Adana Demirspor]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ali Yavuz Kol Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/kulupten-haberler/ali-yavuz-kol-kasimpasamizda_5655.html |website=www.kasimpasa.com.tr |access-date=22 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POR}} [[João Mário (footballer, born January 1993)|João Mário]]
+|{{flagg|cxx|POR}} [[S.L. Benfica|Benfica]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|2000000}}€2m<ref>{{cite web |title=João Mário com vários clubes interessados na Arábia Saudita |url=https://www.abola.pt/noticias/joao-mario-com-varios-clubes-interessados-na-arabia-saudita-2025061715592895894 |website=www.abola.pt |access-date=11 October 2025 |language=pt}}</ref>
+|- 
+|{{flagg|cxx|BIH}} [[Nihad Mujakić]]
+|{{flagg|cxx|SRB}} [[FK Partizan|Partizan]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Free
+|-
+|{{flagg|cxx|URU}} {{sortname|Fernando|Muslera}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ARG}} [[Estudiantes de La Plata|Estudiantes (LP)]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Muslera es el primer refuerzo Estudiantes de La Plata |url=https://estudiantesdelaplata.com/muslera-es-el-primer-refuerzo/ |website=estudiantesdelaplata.com |publisher=Estudiantes de la Plata |access-date=27 June 2025 |language=es |format=24 June 2025}}</ref>
+|-
+|{{flagg|cxx|DEN}} {{sortname|Lasse|Nielsen|Lasse Nielsen (footballer, born 1988)}}
+|[[Göztepe S.K.|Göztepe]]
+|{{flagg|cxx|DEN}} [[Vejle Boldklub|Vejle]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Vejle Boldklub henter erfaren forsvarsspiller {{!}} Vejle Boldklub |url=https://vejle-boldklub.dk/vejle-boldklub-henter-erfaren-forsvarsspiller |website=vejle-boldklub.dk |access-date=27 June 2025 |language=da-DK |date=12 June 2025}}</ref>
+|-
+|{{flagg|cxx|NGR}} [[Uchenna Ogundu]]
+|[[Şanlıurfaspor]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Free
+|-
+|{{flagg|cxx|NGR}} {{sortname|Paul|Onuachu}}
+|{{flagg|cxx|ENG}} [[Southampton F.C.|Southampton]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Terms agreed for transfer of striker Paul Onuachu from Southampton to Trabzonspor {{!}} Southampton FC {{!}} News |url=https://www.southamptonfc.com/en/news/article/terms-agreed-with-trabzonspor-for-onuachu-transfer |website=www.southamptonfc.com |publisher=Southampton FC |access-date=27 June 2025 |language=en-gb |date=27 June 2025}}</ref>
+|-
+|{{sortname|Furkan|Orak}}
+|[[Esenler Erokspor]]
+|[[Çaykur Rizespor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Rizespor ilk transferini sağ beke yaptı {{!}} NTVSpor |url=https://www.ntvspor.net/transfer/rizespor-ilk-transferini-sag-beke-yapti-405134 |website=NTVSpor.net |access-date=27 June 2025 |language=tr |date=21 June 2025}}</ref>
+|-
+|[[Emir Ortakaya]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Free
+|-
+|[[Yasin Özcan]] 
+|[[Kasımpaşa S.K.|Kasımpaşa]] 
+|{{flagicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|{{ntsh|5830000}}£5.83m<ref>{{Cite news |last=Joseph |first=Sam |last2=Tanswell |first2=Jacob |date=10 February 2025 |title=Aston Villa confirm signing of defender Yasin Ozcan on pre-contract agreement |url=https://www.nytimes.com/athletic/6126232/2025/02/10/aston-villa-yasin-ozcan-transfer |access-date=12 February 2025 |work=The New York Times |language=en-US |issn=0362-4331}}</ref><ref>{{cite web |last1=Club |first1=Aston Villa Football |title=Aston Villa announce Yasin Ozcan deal |url=https://www.avfc.co.uk/news/2025/february/10/villa-confirm-ozcan-signing/ |website=Aston Villa Football Club |date=10 February 2025}}</ref>
+|-
+|{{flagg|cxx|CPV}} {{sortname|Wagner|Pina}}
+|{{flagg|cxx|POR}} [[G.D. Estoril Praia|Estoril]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kamuoyuna Duyuru - Trabzonspor Kulübü Resmi Web Sitesi |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-10-21-06-2025 |website=Trabzonspor.org.tr |publisher=Trabzonspor |access-date=27 June 2025 |language=tr |date=21 June 2025}}</ref>
+|-
+|{{flagg|cxx|DEN}} [[Louka Prip]]
+|[[Konyaspor]]
+|{{flagg|cxx|POL}} [[Jagiellonia Białystok]]
+|{{ntsh|0}}Free<ref>{{cite web |title=LOUKA PRIP ZAWODNIKIEM JAGIELLONII BIAŁYSTOK |url=https://www.jagiellonia.pl/aktualnosci/louka-prip-zawodnikiem-jagiellonii-biaystok-1751293988030/ |website=www.jagiellonia.pl |access-date=15 October 2025 |language=pl}}</ref>
+|-
+|{{flagg|cxx|JOR}} [[Ibrahim Sabra]]
+|{{flagg|cxx|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=IBRAHIM SABRA GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/6/30/ibrahim-sabra-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagicon|GER}} [[Leroy Sané]] 
+|{{flagicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|[[Galatasaray S.K. (football)|Galatasaray]] 
+|{{ntsh|0}}Free<ref>{{cite web |title=Leroy Sané Galatasaray'da! |url=https://www.galatasaray.org/haber/gs-sportif-a-s/leroy-sane-galatasarayda/57945 |website=www.galatasaray.org |publisher=Galatasaray SK |access-date=13 June 2025 |language=tr |date=12 June 2025}}</ref>
+|-
+|[[Luca Stančić]]
+|{{flagg|cxx|GER}} [[FC Bayern Munich|Bayern Munich]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN LUCA EKREM STANCİC |url=https://ibfk.com.tr/haberler/hos-geldin-luca-ekrem-stancic |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagicon|ISL}} [[Logi Tómasson]] 
+|{{flagicon|NOR}} [[Strømsgodset Toppfotball|Strømsgodset]] 
+|[[Samsunspor]] 
+|{{ntsh|700000}}€700k<ref>{{cite web |title=Enighet om Logi Tómasson |url=https://www.godset.no/nyheter/enighet-om-logi-tomasson |website=Strømsgodset |access-date=16 June 2025 |language=nb-no}}</ref><ref>{{cite web |title=LOGI TÓMASSON SAMSUNSPOR'DA |url=https://www.samsunspor.com.tr/haber-detay/20250613/logi-tomasson-samsunspor-da |website=www.samsunspor.com.tr |access-date=16 June 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ALG}} {{sortname|Ahmed|Touba}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|GRE}} [[Panathinaikos F.C.|Panathinaikos]] 
+|{{ntsh|0}}Free<ref>{{cite web |title=Ahmed Touba is Green! |url=https://www.pao.gr/en/transfer/ahmed-touba-is-green/ |website=ΠΑΕ ΠΑΝΑΘΗΝΑΪΚΟΣ |publisher=Panathinaikos FC |access-date=27 June 2025 |language=el |date=16 June 2025}}</ref>
+|-
+|{{flagg|cxx|AUT}} [[Cem Üstündag|Cem Üstündağ]]
+|{{flagg|cxx|AUT}} [[WSG Tirol]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Cem Üstündağ Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/kulupten-haberler/cem-ustundag-kasimpasamizda_5654.html |website=www.kasimpasa.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+| rowspan=4 | 2 July 2025
+|[[İzzet Çelik]]
+|[[Adana Demirspor]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref name=Ogundu/>
+|-
+|{{flagg|cxx|GER}} [[Kerem Demirbay]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kerem Demirbay'ın yeni adresi açıklandı |url=https://beinsports.com.tr/haber/kerem-demirbayin-yeni-adresi-aciklandi |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|[[Serdar Gürler]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Serdar Gürler'den 2 yıllık imza |url=https://beinsports.com.tr/haber/serdar-gurlerden-2-yillik-imza |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|NGA}} [[Uchenna Ogundu]]
+|[[Şanlıurfaspor]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref name=Ogundu>{{cite web |title=Yeni transferlerimiz Uchenna Ogundu ve İzzet Çelik için imza töreni düzenlendi |url=https://www.alanyaspor.org.tr/Haber/yeni-transferlerimiz-uchenna-ogundu-ve-izzet-celik-icin-imza-toreni-duzenlendi |website=www.alanyaspor.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+| rowspan=4 | 3 July 2025
+|[[Berkay Aslan]]
+|{{flagg|cxx|GER}} [[FC Augsburg]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN BERKAY ASLAN |url=https://ibfk.com.tr/haberler/hos-geldin-berkay-aslan |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ANG}} [[Maestro (footballer)|Maestro]]
+|[[Adana Demirspor]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Maestro Alanyaspor’umuzda |url=https://www.alanyaspor.org.tr/Haber/maestro-alanyasporumuzda |website=www.alanyaspor.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+|[[Bedirhan Özyurt]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Yeni transferlerimiz Bedirhan Özyurt ve Yunus Efe Sarıkaya için imza töreni düzenlendi |url=https://www.alanyaspor.org.tr/Haber/yeni-transferlerimiz-bedirhan-ozyurt-ve-yunus-efe-sarikaya-icin-imza-toreni-duzenlendi |website=www.alanyaspor.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Thalisson]]
+|[[Antalyaspor]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Thalisson Kelven Da Silva Gençlerbirliği’mizde |url=https://genclerbirligi.org.tr/haberler/thalisson-kelven-da-silva-genclerbirligimizde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 4 July 2025
+|{{flagg|cxx|NGA}} [[Bright Osayi-Samuel]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|ENG}} [[Birmingham City F.C.|Birmingham City]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Birmingham sign Osayi-Samuel from Fenerbahce |url=https://www.bbc.com/sport/football/articles/c3r9v9g1gx0o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+| rowspan=2 | 5 July 2025
+|{{flagg|cxx|MLI}} [[Moussa Kyabou]]
+|{{flagg|cxx|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Moussa Kyabou Gençlerbirliği’mizde |url=https://genclerbirligi.org.tr/haberler/moussa-kyabou-genclerbirligimizde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BEL}} [[Joseph Nonge]]
+|{{flagg|cxx|ITA}} [[Juventus FC|Juventus]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Anlaşma sağlandı! Kocaelispor'a Juventus'tan orta saha |url=https://beinsports.com.tr/haber/anlasma-saglandi-kocaelispora-juventustan-orta-saha |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 6 July 2025
+|{{flagg|cxx|BRA}} [[João Figueiredo (footballer)|João Figueiredo]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=TEŞEKKÜRLER JOAO FIGUEIREDO |url=https://ibfk.com.tr/haberler/tesekkurler-joao-figueiredo |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| 7 July 2025
+|{{flagg|cxx|CGO}} [[Yhoan Andzouana]]
+|{{flagg|cxx|SVK}} [[FC DAC 1904 Dunajská Streda|DAC 1904]]
+|[[Konyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Rešpektuje jeho ambície. DAC opúšťa kľúčový hráč, smeruje do Turecka |url=https://sportnet.sme.sk/spravy/futbal-yhoan-andzouana-prestup-dunajska-streda-konyaspor-turecko-2025-2026/ |website=www.sportnet.sme.sk |access-date=11 October 2025 |language=sk}}</ref>
+|-
+| rowspan=2 | 9 July 2025
+|{{flagg|cxx|MLI}} [[Massadio Haïdara]]
+|{{flagg|cxx|FRA}} [[Stade Brestois 29|Brest]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Mercato : l'ancien Brestois Massadio Haïdara signe à Kocaelispor |url=https://www.lequipe.fr/Football/Actualites/Mercato-l-ancien-brestois-massadio-haidara-signe-a-kocaelispor/1576796 |website=www.lequipe.fr |access-date=10 November 2025 |language=fr}}</ref>
+|-
+|{{flagg|cxx|CHI}} [[Enzo Roco]]
+|{{flagg|cxx|KSA}} [[Al-Riyadh SC|Al-Riyadh]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Fatih Karagümrük, Enzo Roco'y yeniden transfer etti! |url=https://beinsports.com.tr/haber/fatih-karagumruk-enzo-rocoy-yeniden-transfer-etti |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+| rowspan=5 | 10 July 2025
+|{{flagg|cxx|BIH}} [[Edin Džeko]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|ITA}} [[ACF Fiorentina|Fiorentina]]
+|{{ntsh|0}}Free<ref>{{cite web |title=EDIN DZEKO E’ UN NUOVO CALCIATORE VIOLA |url=https://www.acffiorentina.com/news/edin-dzeko-e’-un-nuovo-calciatore-viola |website=www.acffiorentina.com |access-date=15 October 2025 |language=it}}</ref>
+|-
+|{{flagg|cxx|ITA}} [[Ciro Immobile]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ITA}} [[Bologna FC 1909|Bologna]]
+|{{ntsh|0}}Free<ref>{{cite web |title=CIRO IMMOBILE AL BOLOGNA |url=https://www.bolognafc.it/ciro-immobile-al-bologna/ |website=www.bolognafc.it |access-date=15 October 2025 |language=it}}</ref>
+|-
+|{{flagg|cxx|Republic of Congo}} [[Antoine Makoumbou]]
+|{{flagg|cxx|ITA}} [[Cagliari Calcio|Cagliari]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Samsunspor yeni transferini resmen duyurdu! |url=https://beinsports.com.tr/haber/samsunspor-yeni-transferini-resmen-duyurdu |website=www.beinsports.com.tr |access-date=30 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SWE}} [[Joe Mendes]]
+|{{flagg|cxx|POR}} [[S.C. Braga|Braga]]
+|[[Samsunspor]]
+|{{ntsh|1200000}}€1.2m<ref>{{cite web |title=JOE MENDES TRANSFERIDO PARA O SAMSUNSPOR |url=https://scbraga.pt/joe-mendes-transferido-para-o-samsunspor/ |website=www.scbraga.pt |access-date=11 October 2025 |language=pt}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Rhaldney]]
+|{{flagg|cxx|BRA}} [[Atlético Clube Goianiense|Atlético Goianiense]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=RHALDNEY GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/7/10/rhaldney-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=6 | 11 July 2025
+|{{flagg|cxx|CUW}} [[Juninho Bacuna]]
+|{{flagg|cxx|KSA}} [[Al Wehda FC|Al Wehda]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=JUNINHO BACUNA GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-juninho-bacuna-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+|[[Yusuf Barası]]
+|[[Adana Demirspor]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Yusuf Barası Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/a-takim-haberleri/yusuf-barasi-kasimpasamizda_5656.html |website=www.kasimpasa.com.tr |access-date=22 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SEN}} [[Abdou Aziz Fall]]
+|{{flagg|cxx|SEN}} [[Essamaye FC|Essamaye]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Abdou Aziz Fall Fenerbahçe’de |url=https://www.fenerbahce.org/haberler/futbol/2025/7/abdou-aziz-fall-fenerbahce-de |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|GRE}} [[Dimitrios Goutas]]
+|{{flagg|cxx|WAL}} [[Cardiff City F.C.|Cardiff City]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Dimitrios Goutas Gençlerbirliği’mizde |url=https://genclerbirligi.org.tr/haberler/dimitrios-goutas-genclerbirligimizde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SUR}} [[Kenneth Paal]]
+|{{flagg|cxx|ENG}} [[Queens Park Rangers F.C.|Queens Park Rangers]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=QPR defender swaps West London for Turkish Süper Lig |url=https://sports.yahoo.com/article/qpr-defender-swaps-west-london-154500473.html?guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAEgyXqQ-gR6LGCi5LNHYxnvJjJGyMznzGicBVlbO20KM4WFeDMWZJhBEUMnsZH6gZ9n55GNJffbLhfWfYHQH3HdqhlyNRt2rCuUksqxu62QJCvRLed3x46tCUXRwbi2MyyCJyP-1imS_RIKoo787fk3gipOTWxEG2gwvDmlkt3Xq&guccounter=2 |website=www.sports.yahoo.com |access-date=18 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|GER}} [[Davie Selke]]
+|{{flagg|cxx|GER}} [[Hamburger SV]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Nach emotionalem HSV-Abschied: Selke wechselt zu Basaksehir |url=https://www.kicker.de/nach-emotionalem-hsv-abschied-selke-wechselt-zu-basaksehir-1131223/artikel |website=www.kicker.de |access-date=10 November 2025 |language=de}}</ref>
+|-
+| rowspan=5 | 12 July 2025
+|{{flagg|cxx|BRA}} [[Felipe Augusto (footballer, born 2004)|Felipe Augusto]]
+|{{flagg|cxx|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=FELIPE AUGUSTO VERLAAT CERCLE VOOR HET TURKSE TRABZONSPOR |url=https://cerclebrugge.be/news/articles/obrigadofelipe |website=www.cerclebrugge.be |access-date=10 November 2025 |language=nl}}</ref>
+|-
+|{{flagg|cxx|SLO}} [[Jure Balkovec]]
+|[[Alanyaspor]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Fatih Karagümrük, Jure Balkovec'i kadrosuna kattı! |url=https://beinsports.com.tr/haber/fatih-karagumruk-jure-balkoveci-kadrosuna-katti |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|MKD}} [[Enis Bardhi]]
+|[[Bodrum F.K.|Bodrum]]
+|[[Konyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=HOŞ GELDİN ENIS BARDHI |url=https://www.konyaspor.org.tr/haber/hos-geldin-enis-bardhi |website=www.konyaspor.org.tr |access-date=29 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ENG}} [[Archie Brown (footballer)|Archie Brown]]
+|{{flagg|cxx|BEL}} [[KAA Gent|Gent]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|7000000}}€7m<ref>{{cite web |title=Ailemize hoş geldin Archie Brown |url=https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-hos-geldin-archie-brown |website=www.fenerbahce.org |access-date=10 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|NED}} [[Anthony Musaba]]
+|{{flagg|cxx|ENG}} [[Sheffield Wednesday F.C.|Sheffield Wednesday]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Anthony Musaba leaves Owls |url=https://www.swfc.co.uk/news/2025/july/12/anthony-musaba-leaves-owls/ |website=www.swfc.co.uk |access-date=30 November 2025 |language=en}}</ref>
+|-
+| 13 July 2025
+|[[Tarık Çetin]]
+|[[Çaykur Rizespor]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ailemize yeniden hoş geldin Tarık Çetin |url=https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-yeniden-hos-geldin-tarik-cetin |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| 14 July 2025
+|{{flagg|cxx|POR}} [[Kévin Rodrigues]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=KEVIN RODRIGUES GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-kevin-rodrigues-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| 16 July 2025
+|{{flagg|cxx|KOR}} [[Jo Jin-ho (footballer)|Jo Jin-ho]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|[[Konyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=HOŞ GELDİN JIN-HO JO |url=https://www.konyaspor.org.tr/haber/hos-geldin-jin-ho-jo |website=www.konyaspor.org.tr |access-date=29 November 2025 |language=tr}}</ref>
+|-
+| 17 July 2025
+|{{flagg|cxx|GAM}} [[Ali Sowe]]
+|{{flagg|cxx|RUS}} [[FC Rostov|Rostov]]
+|[[Çaykur Rizespor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=ALİ SOWE YENİDEN ÇAYKUR RİZESPOR’DA |url=https://www.caykurrizespor.org.tr/Haber/Ali-Sowe-Yeniden-Caykur-Rizesporda-6156.html |website=www.caykurrizespor.org.tr |access-date=15 October 2025 |language=tr}}</ref>
+|-
+| rowspan=3 | 18 July 2025
+|{{flagg|cxx|BRA}} [[Lucas Calegari]]
+|{{flagg|cxx|BRA}} [[Fluminense FC|Fluminense]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Eyüpspor, Lucas Calegari'yi kadrosuna kattı! 3 yıllık imza |url=https://www.turkiyegazetesi.com.tr/spor/eyupspor-lucas-calegariyi-kadrosuna-katti-3-yillik-imza-1131821 |website=www.turkiyegazetesi.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ROU}} [[Valentin Mihăilă]]
+|{{flagg|cxx|ITA}} [[Parma Calcio 1913|Parma]]
+|[[Çaykur Rizespor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=VALENTIN MIHAILA AL ÇAYKUR RIZESPOR KULÜBÜ |url=https://www.parmacalcio1913.com/news/valentin-mihaila-al-caykur-rizespor-kulubu/ |website=www.parmacalcio1913.com |access-date=15 October 2025 |language=it}}</ref>
+|-
+|{{flagg|cxx|CRO}} [[Bruno Petković]]
+|{{flagg|cxx|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Kocaelispor, Hırvat golcü Bruno Petkovic ile anlaştı |url=https://beinsports.com.tr/haber/kocaelispor-hirvat-golcu-bruno-petkovic-ile-anlasti |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 20 July 2025
+|{{flagg|cxx|ALB}} [[Qazim Laçi]]
+|{{flagg|cxx|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|[[Çaykur Rizespor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=LACI PŘESTUPUJE DO RIZESPORU |url=https://sparta.cz/cs/novinky/43981-laci-prestupuje-do-rizesporu |website=www.sparta.cz |access-date=10 November 2025 |language=cs}}</ref>
+|-
+| 21 July 2025
+|{{flagg|cxx|NGA}} [[Henry Onyekuru]]
+|{{flagg|cxx|KSA}} [[Al-Fayha Club|Al-Fayha]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Henry Onyekuru Gençlerbirliği’mizde |url=https://genclerbirligi.org.tr/haberler/henry-onyekuru-genclerbirligimizde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 | 22 July 2025
+|{{flagg|cxx|CRO}} [[Tonio Teklić]]
+|[[Trabzonspor]]
+|{{flagg|cxx|POL}} [[Widzew Łódź]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=TONIO TEKLIĆ 2029! |url=https://widzew.com/aktualnosci/item/Tonio-Teklic-2029/ |website=www.widzew.com |access-date=15 October 2025 |language=pl}}</ref>
+|-
+|[[Emre Uzun]]
+|[[Antalyaspor]]
+|{{flagg|cxx|BEL}} [[K Beerschot VA|Beerschot]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=WELKOM EMRE UZUN |url=https://www.beerschot.be/nl/nieuws.php?nieuwsId=167 |website=www.beerschot.be |access-date=11 November 2025 |language=nl}}</ref>
+|-
+| 23 July 2025
+|{{flagg|cxx|TUN}} [[Amin Cherni]]
+|{{flagg|cxx|FRA}} [[Stade Lavallois|Laval]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=AMİN CHERNI GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/7/23/amin-cherni-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 | 24 July 2025
+|{{flagg|cxx|RUS}} [[Georgi Dzhikiya]]
+|{{flagg|cxx|RUS}} [[FC Khimki|Khimki]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title="Antalyaspor" Officially Announced the Transfer of Georgi Dzhikiya |url=https://sportnews.az/en/football/antalyaspor-officially-announced-the-transfer-of-georgi-dzhikiya |website=www.sportnews.az |access-date=18 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Pedro Pereira (footballer, born 1998)|Pedro Pereira]]
+|{{flagg|cxx|ITA}} [[AC Monza|Monza]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Pedro Pereira Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/pedro-pereira-genclerbirliginde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 25 July 2025
+|[[Oğulcan Ülgün]]
+|[[Konyaspor]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Oğulcan Ülgün Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/ogulcan-ulgun-genclerbirliginde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 | 26 July 2025
+|{{flagg|cxx|BEN}} [[Junior Olaitan]]
+|{{flagg|cxx|FRA}} [[Grenoble Foot 38|Grenoble]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=JUNIOR OLAITAN ISHOLA GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/7/26/junior-olaitan-ishola-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BIH}} [[Kenan Pirić]]
+|[[Antalyaspor]]
+|{{flagg|cxx|AZE}} [[Neftçi PFK|Neftçi]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Xoş gəldin, Kenan Piriç! |url=https://neftchi.az/az/news/neftchi-news-2025-07-26-164733 |website=www.neftchi.az |access-date=11 November 2025 |language=az}}</ref>
+|-
+| 27 July 2025
+|{{flagg|cxx|BIH}} [[Enver Kulašin]]
+|{{flagg|cxx|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=ENVER KULASIN GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-enver-kulasin-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| rowspan=4 | 28 July 2025
+|[[Metehan Altunbaş]]
+|[[Adanaspor]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=ikas Eyüpspor Metehan Altunbaş'ı renklerine bağlad |url=https://beinsports.com.tr/haber/ikas-eyupspor-metehan-altunbasi-renklerine-bagladi |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SUR}} [[Anfernee Dijksteel]]
+|{{flagg|cxx|ENG}} [[Middlesbrough F.C.|Middlesbrough]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Kocaelispor yeni transferini duyurdu |url=https://beinsports.com.tr/haber/kocaelispor-yeni-transferini-duyurdu-2 |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SWE}} [[Richie Omorowa]]
+|{{flagg|cxx|NED}} [[Excelsior Rotterdam|Excelsior]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=RICHIE OMOROWA VERTREKT NAAR SAMSUNSPOR |url=https://excelsiorrotterdam.nl/2025/07/richie-omorowa-vertrekt-naar-samsunspor/ |website=www.excelsiorrotterdam.nl |access-date=15 October 2025 |language=nl}}</ref>
+|-
+|{{flagg|cxx|KAZ}} [[Bakhtiyar Zaynutdinov]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|RUS}} [[FC Dynamo Moscow|Dynamo Moscow]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Bakhtiyor Zainutdinov, Dinamo Moskova Kulübü’ne Transfer Oldu |url=https://bjk.com.tr/tr/haber/92072/bakhtiyor-zainutdinov-dinamo-moskova-kulubune-transfer-oldu.html |website=www.bjk.com.tr |access-date=15 October 2025 |language=tr}}</ref>
+|-
+| rowspan=4 | 30 July 2025
+|{{flagg|cxx|ISL}} [[Andri Baldursson]]
+|{{flagg|cxx|ITA}} [[Bologna FC 1909|Bologna]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=BALDURSSON AL KASIMPAŞA |url=https://www.bolognafc.it/baldursson-al-kasimpasa/ |website=www.bolognafc.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|{{flagg|cxx|VEN}} [[Sergio Córdova]]
+|[[Alanyaspor]]
+|{{flagg|cxx|SUI}} [[BSC Young Boys|Young Boys]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=YB verpflichtet Sergio Cordova |url=https://www.bscyb.ch/news?nID=16858 |website=www.bscyb.ch |access-date=15 October 2025 |language=de}}</ref>
+|-
+|[[Kerem Atakan Kesgin]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Sivasspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kerem Atakan Kesgin, Sivasspor’a Transfer Oldu |url=https://bjk.com.tr/tr/haber/92100/kerem-atakan-kesgin-sivasspora-transfer-oldu.html |website=www.bjk.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ROU}} [[Marius Ștefănescu]]
+|{{flagg|cxx|ROU}} [[FCSB]]
+|[[Konyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN MARİUS STEFANESCU |url=https://www.konyaspor.org.tr/haber/hos-geldin-marius-stefanescu |website=www.konyaspor.org.tr |access-date=29 November 2025 |language=tr}}</ref>
+|-
+| rowspan=5 | 31 July 2025
+|{{flagg|cxx|UZB}} [[Abbosbek Fayzullaev]]
+|{{flagg|cxx|RUS}} [[PFC CSKA Moscow|CSKA Moscow]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN ABBOSBEK FAYZULLAEV |url=https://ibfk.com.tr/haberler/hos-geldin-abbosbek-fayzullaev |website=www.ibfk.comtr |access-date=15 October 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Gedson Fernandes]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|RUS}} [[FC Spartak Moscow|Spartak Moscow]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Добро пожаловать, Жедсон Фернандеш! |url=https://spartak.com/media/news/26eda45d-a835-4165-90fc-afd7ee89fbd7 |website=www.spartak.com |access-date=15 October 2025 |language=ru}}</ref>
+|-
+|{{flagg|cxx|NGA}} [[Victor Osimhen]]
+|{{flagg|cxx|ITA}} [[SSC Napoli|Napoli]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=UFFICIALE - OSIMHEN AL GALATASARAY |url=https://sscnapoli.it/ufficiale-osimhen-al-galatasaray/ |website=www.sscnapoli.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Nélson Semedo]]
+|{{flagg|cxx|ENG}} [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ailemize hoş geldin Nelson Semedo |url=https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-hos-geldin-nelson-semedo |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SVK}} [[Milan Škriniar]]
+|{{flagg|cxx|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=MILAN ŠKRINIAR TRANSFÉRÉ AU FENERBAHÇE SK |url=https://www.psg.fr/content/milan-skriniar-transfere-au-fenerbahce-sk |website=www.psg.fr |access-date=10 November 2025 |language=fr}}</ref>
+|-
+| rowspan=4 | 1 August 2025
+|[[Efkan Bekiroğlu]]
+|[[MKE Ankaragücü|Ankaragücü]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=EFKAN BEKİROĞLU GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/8/1/efkan-bekiroglu-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|[[Enis Destan]]
+|[[Trabzonspor]]
+|{{flagg|cxx|ENG}} [[Hull City A.F.C.|Hull City]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Hull City bring in forward Destan |url=https://www.bbc.com/sport/football/articles/cpqv9rpe4n5o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|SEN}} [[Pape Habib Guèye]]
+|{{flagg|cxx|SCO}} [[Aberdeen F.C.|Aberdeen]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Gueye exits Aberdeen for 'significant fee' |url=https://www.bbc.com/sport/football/articles/cger9w89pvro |website=www.bbc.com |access-date=15 October 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Ruan (footballer, born 1995)|Ruan]]
+|{{flagg|cxx|BRA}} [[Atlético Clube Goianiense|Atlético Goianiense]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=RUAN GREGÓRIO TEIXEIRA GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/8/1/ruan-gregorio-teixeira-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 2 August 2025
+|[[Abdurrahim Dursun]]
+|[[Antalyaspor]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Abdurrahim Dursun Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/abdurrahim-dursun-genclerbirliginde |website=www.gaziantepfk.org |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 3 August 2025
+|{{flagg|cxx|SLO}} [[David Tijanić]]
+|[[Göztepe S.K.|Göztepe]]
+|{{flagg|cxx|KSA}} [[Al-Najma SC (Saudi Arabia)|Al-Najma]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=KAMUOYUNUN BİLGİSİNE - DAVID TIJANIC |url=https://www.goztepe.org.tr/Haberler/futbol/2025/8/3/kamuoyunun-bilgisine-david-tijanic |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 | 4 August 2025
+|{{flagg|cxx|BEL}} [[Nikola Storm]]
+|{{flagg|cxx|BEL}} [[K.V. Mechelen|Mechelen]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=NIKOLA STORM NAAR ANTALYASPOR |url=https://kvmechelen.be/storm-naar-antalyaspor/ |website=www.kvmechelen.be |access-date=10 November 2025 |language=nl}}</ref>
+|-
+|{{flagg|cxx|SLO}} [[Miha Zajc]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Miha Zajc je novi igrač Dinama |url=https://www.index.hr/sport/clanak/miha-zajc-je-novi-igrac-dinama/2696504.aspx |website=www.index.hr |access-date=26 November 2025 |language=hr}}</ref>
+|-
+| rowspan=2 | 5 August 2025
+|{{flagg|cxx|GER}} [[Dilhan Demir]]
+|{{flagg|cxx|GER}} [[Wuppertaler SV]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Dilhan Demir Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/dilhan-demir-genclerbirliginde |website=www.genclerbirligi.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SEN}} [[Philippe Kény]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|SUI}} [[FC Zürich|Zürich]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=DER FC ZÜRICH VERPFLICHTET PHILIPPE KENY |url=https://www.fcz.ch/pages/news/der-fc-zurich-verpflichtet-philippe-keny |website=www.fcz.ch |access-date=15 October 2025 |language=de}}</ref>
+|-
+| rowspan=3 | 7 August 2025
+|{{flagg|cxx|NED}} [[Godfried Frimpong]]
+|{{flagg|cxx|POR}} [[Moreirense F.C.|Moreirense]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Godfried Frimpong Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/a-takim-haberleri/godfried-frimpong-kasimpasamizda_5665.html |website=www.kasimpasa.com.tr |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BEL}} [[Kazeem Olaigbe]]
+|{{flagg|cxx|FRA}} [[Stade Rennais FC|Rennes]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kazeem Olaigbe rejoint Trabzonspor |url=https://www.staderennais.com/actualites/mercato/kazeem-olaigbe-prete-a-trabzonspor |website=www.staderennais.com |access-date=10 November 2025 |language=fr}}</ref>
+|-
+|[[Nazım Sangaré]]
+|[[Göztepe S.K.|Göztepe]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=NAZIM SANGARE GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-nazim-sangare-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| 8 August 2025
+|{{flagg|cxx|NGA}} [[Wilfred Ndidi]]
+|{{flagg|cxx|ENG}} [[Leicester City F.C.|Leicester City]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Leicester midfielder Ndidi completes Besiktas move |url=https://www.bbc.com/sport/football/articles/cewyde5wpl7o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+| rowspan=6 | 9 August 2025
+|[[Abdülsamet Burak]]
+|[[Adana Demirspor]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8"/>
+|-
+|{{flagg|cxx|SUR}} [[Stefano Denswil]]
+|[[Trabzonspor]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8"/>
+|-
+|{{flagg|cxx|GER}} [[Gideon Jung]]
+|{{flagg|cxx|GER}} [[SpVgg Greuther Fürth|Greuther Fürth]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8">{{cite web |title=Kayserispor'da 8 transfer birden |url=https://www.trtspor.com.tr/haber/futbol/kayserisporda-8-transfer-birden-27214273 |website=www.trtspor.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POR}} [[João Mendes (footballer, born 1994)|João Mendes]]
+|{{flagg|cxx|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8"/>
+|-
+|{{flagg|cxx|GER}} [[Aaron Opoku]]
+|{{flagg|cxx|GER}} [[1. FC Kaiserslautern]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8"/>
+|-
+|[[Dorukhan Toköz]]
+|[[Eyüpspor]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref name="Kayserispor 8"/>
+|-
+| 10 August 2025
+|{{flagg|cxx|DRC}} [[Arthur Masuaku]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ENG}} [[Sunderland A.F.C.|Sunderland]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Sunderland make Masuaku 10th signing of summer |url=https://www.bbc.com/sport/football/articles/cd6ng6dxw99o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+| rowspan=2 | 13 August 2025
+|{{flagg|cxx|GAM}} [[Jesper Ceesay]]
+|{{flagg|cxx|SWE}} [[IFK Norrköping|Norrköping]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=JESPER CEESAY LÄMNAR IFK NORRKÖPING |url=https://ifknorrkoping.se/jesper-ceesay-lamnar-ifk-norrkoping/ |website=www.ifknorrkoping.se |access-date=15 October 2025 |language=sv}}</ref>
+|-
+|{{flagg|cxx|ARG}} [[Lautaro Giannetti]]
+|{{flagg|cxx|ITA}} [[Udinese Calcio|Udinese]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Giannetti ceduto all'Antalyaspor |url=https://www.udinese.it/news/squadra/giannetti-ceduto-all-antalyaspor |website=www.udinese.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+| rowspan=2 | 14 August 2025
+|{{flagg|cxx|POL}} [[Karol Linetty]]
+|{{flagg|cxx|ITA}} [[Torino FC|Torino]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Karol Linetty ma nowy klub. Reprezentant Polski zasilił szeregi tureckiego Kocaelisporu |url=https://sport.tvp.pl/88332612/karol-linetty-ma-nowy-klub-reprezentant-polski-zasilil-szeregi-tureckiego-kocaelisporu |website=www.sport.tvp.pl |access-date=26 November 2025 |language=pl}}</ref>
+|-
+|[[Berke Özer]]
+|[[Eyüpspor]]
+|{{flagg|cxx|FRA}} [[Lille OSC|Lille]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=L’INTERNATIONAL TURC BERKE ÖZER EST LE NOUVEAU GARDIEN DU LOSC |url=https://losc.fr/actualites/2025-08-14/linternational-turc-berke-ozer-est-le-nouveau-gardien-du-losc |website=www.losc.fr |access-date=10 November 2025 |language=fr}}</ref>
+|-
+| rowspan=4 | 15 August 2025
+|{{flagg|cxx|NGA}} [[David Akintola]]
+|[[Çaykur Rizespor]]
+|{{flagg|cxx|ENG}} [[Hull City A.F.C.|Hull City]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Hull City sign forward Akintola |url=https://www.bbc.com/sport/football/articles/cvg4qlg2gqzo |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|CRO}} [[Toni Borevković]]
+|{{flagg|cxx|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Borevković transferido para o Samsunspor |url=https://vitoriasc.pt/2025/08/15/borevkovic-transferido-para-o-samsunspor/?doing_wp_cron=1760182475.4936299324035644531250 |website=www.vitoriasc.pt |access-date=11 October 2025 |language=pt}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Rômulo Cardoso|Rômulo]]
+|[[Göztepe S.K.|Göztepe]]
+|{{flagg|cxx|GER}} [[RB Leipzig]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=RB LEIPZIG VERPFLICHTET ANGREIFER RÔMULO |url=https://rbleipzig.com/de/news/transfer-wechsel-vertrag-verpflichtung-rb-leipzig-goeztepe-romulo-brasilianischer-stuermer |website=www.rbleipzig.com |access-date=10 November 2025 |language=de}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Afonso Sousa]]
+|{{flagg|cxx|POL}} [[Lech Poznań]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Afonso Sousa odchodzi z Lecha |url=https://www.lechpoznan.pl/aktualnosci,2,afonso-sousa-odchodzi-z-lecha,46151.html |website=www.lechpoznan.pl |access-date=15 October 2025 |language=pl}}</ref>
+|-
+| 16 August 2025
+|{{flagg|cxx|GER}} {{sortname|Taylan|Bulut}}
+|{{flagg|cxx|GER}} [[FC Schalke 04|Schalke 04]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Taylan Bulut wechselt mit sofortiger Wirkung zu Besiktas Istanbul |url=https://schalke04.de/personal/taylan-bulut-wechselt-mit-sofortiger-wirkung-zu-besiktas-istanbul/ |website=www.schalke04.de |access-date=10 November 2025 |language=de}}</ref>
+|-
+| 18 August 2025
+|[[Emir Bars]]
+|{{flagg|cxx|NED}} [[Jong PSV]]
+|[[Konyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN EMIR BARS |url=https://www.konyaspor.org.tr/haber/hos-geldin-emir-bars-2 |website=www.konyaspor.org.tr |access-date=29 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 | 19 August 2025
+|{{flagg|cxx|GER}} [[Derrick Köhn]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|GER}} [[1. FC Union Berlin|Union Berlin]]
+|{{ntsh|4000000}}€4m<ref>{{cite web |title=Union holt Derrick Köhn nach Berlin |url=https://www.fc-union-berlin.de/de/meldungen/tempo-ueber-links-union-holt-derrick-koehn-nach-berlin-07TLDY |website=www.fc-union-berlin.de |access-date=10 November 2025 |language=de}}</ref>
+|-
+|{{flagg|cxx|MLI}} [[Dorgeles Nene]]
+|{{flagg|cxx|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Dorgeles Nene wechselt zu Fenerbahce |url=https://www.redbullsalzburg.at/de/aktuelles/news/dorgeles-nene-wechselt-zu-fenerbahce |website=www.redbullsalzburg.at |access-date=11 November 2025 |language=de}}</ref>
+|-
+|{{flagg|cxx|MLI}} [[Adama Traoré (footballer, born 5 June 1995)|Adama Traoré]]
+|{{flagg|cxx|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=TÁVOZIK ADAMA TRAORÉ |url=https://www.fradi.hu/labdarugas/elso-csapat/hirek/tavozik-adama-traore |website=www.fradi.hu |access-date=16 October 2025 |language=hu}}</ref>
+|-
+| rowspan=2 | 20 August 2025
+|{{flagg|cxx|COD}} [[Jackson Muleka]]
+|{{flagg|cxx|KSA}} [[Al-Kholood Club|Al-Kholood]]
+|[[Konyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN JACKSON MULEKA |url=https://www.konyaspor.org.tr/haber/hos-geldin-jackson-muleka-2 |website=www.konyaspor.org.tr |access-date=29 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|CIV}} [[Christ Inao Oulaï]]
+|{{flagg|cxx|FRA}} [[SC Bastia|Bastia]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kamuoyuna Duyuru |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-22-20-08-2025 |website=www.trabzonspor.org.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 | 21 August 2025
+|{{flagg|cxx|ESP}} [[Luis Pérez (footballer, born 1995)|Luis Pérez]]
+|{{flagg|cxx|ESP}} [[Real Valladolid|Valladolid]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Free<ref>{{cite web |title=LUIS PEREZ GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-luis-perez-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|DEN}} [[Mathias Ross]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ENG}} [[Plymouth Argyle F.C.|Plymouth Argyle]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Plymouth sign defender Ross on three-year deal |url=https://www.bbc.com/sport/football/articles/cg4x02wkz0ko |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+| 22 August 2025
+|[[Tayfur Bingöl]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Tayfur Bingöl, Kocaelispor’a Transfer Oldu |url=https://bjk.com.tr/tr/haber/92235/tayfur-bingol-kocaelispora-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| 23 August 2025
+|[[Rıdvan Yılmaz]]
+|{{flagg|cxx|SCO}} [[Rangers F.C.|Rangers]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Yilmaz leaves Rangers for former club Besiktas |url=https://www.bbc.com/sport/articles/cpdjp7lnp5zo |website=www.bbc.com |access-date=15 October 2025 |language=en}}</ref>
+|-
+| 25 August 2025
+|{{flagg|cxx|BRA}} [[Juan (footballer, born March 2002)|Juan]]
+|{{flagg|cxx|ENG}} [[Southampton F.C.|Southampton]]
+|[[Göztepe S.K.|Göztepe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=JUAN SANTOS DA SILVA 2029 YILINA DEK GÖZTEPE'MİZDE |url=https://www.goztepe.org.tr/Haberler/futbol/2025/8/25/juan-santos-da-silva-2029-yilina-dek-goztepe-mizde |website=www.goztepe.org.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 26 August 2025
+|{{flagg|cxx|BIH}} [[Dario Šarić (footballer)|Dario Šarić]]
+|{{flagg|cxx|ITA}} [[Palermo FC|Palermo]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Hoş Geldin Dario Šarić |url=https://www.antalyaspor.com.tr/tr/futbol-haberleri/hos-geldin-dario-saric.html |website=www.antalyaspor.com.tr |access-date=16 October 2025 |language=tr}}</ref>
+|-
+| 27 August 2025
+|{{flagg|cxx|POR}} [[Tiago Djaló]]
+|{{flagg|cxx|ITA}} [[Juventus FC|Juventus]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=UFFICIALE - TIAGO DJALO A TITOLO DEFINITIVO AL BESIKTAS |url=https://www.juventus.com/it/news/articoli/ufficiale-cessione-tiago-djalo-besiktas |website=www.juventus.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+| rowspan=3 | 28 August 2025
+|[[Melih Kabasakal]]
+|[[Eyüpspor]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=MELİH KABASAKAL GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-meli-h-kabasakal-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Lincoln (footballer, born 1998)|Lincoln]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|POR}} [[F.C. Alverca|Alverca]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=LINCOLN VESTE AS NOSSAS CORES |url=https://fcalvercafutebolsad.pt/lincoln-veste-as-nossas-cores/ |website=www.fcalvercafutebolsad.pt |access-date=11 October 2025 |language=pt}}</ref>
+|-
+|{{flagg|cxx|CIV}} [[Wilfried Singo]]
+|{{flagg|cxx|FRA}} [[AS Monaco FC|Monaco]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{ntsh|30800000}}€30.8m<ref>{{cite web |title=Galatasaray'a hoş geldin Wilfried Singo! |url=https://www.galatasaray.org/haber/futbol/galatasaraya-hos-geldin-wilfried-singo/58362 |website=www.galatasaray.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| 30 August 2025
+|{{flagg|cxx|SEN}} [[M'Baye Niang]]
+|{{flagg|cxx|ITA}} [[UC Sampdoria|Sampdoria]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Free<ref>{{cite web |title=M’baye Niang Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/mbaye-niang-genclerbirliginde |website=www.genclerbirligi.org.tr |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| rowspan=10 | 1 September 2025
+|[[Yusuf Akçiçek]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|KSA}} [[Al Hilal SFC|Al Hilal]]
+|{{ntsh|22000000}}€22m<ref>{{cite web |title=Yolun Açık Olsun Yusuf Akçiçek |url=https://www.fenerbahce.org/haberler/futbol/2025/8/yolun-acik-olsun-yusuf-akcicek |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|[[Efe Akman]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ESP}} [[FC Andorra|Andorra]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Efe Akman reforça el mig del camp |url=https://www.fcandorra.com/noticies/efe-akman-benvingut |website=www.fcandorra.com |access-date=15 October 2025 |language=ca}}</ref>
+|-
+|[[Kerem Aktürkoğlu]]
+|{{flagg|cxx|POR}} [[S.L. Benfica|Benfica]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|22500000}}€22.5m<ref>{{cite web |title=Ailemize hoş geldin Kerem Aktürkoğlu |url=https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-kerem-akturkoglu |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ESP}} [[Marco Asensio]]
+|{{flagg|cxx|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|8500000}}€8.5m<ref>{{cite web |title=Ailemize hoş geldin Marco Asensio |url=https://www.fenerbahce.org/haberler/futbol/2025/8/ailemize-hos-geldin-marco-asensio |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|CIV}} [[Drissa Camara]]
+|{{flagg|cxx|ITA}} [[Parma Calcio 1913|Parma]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=DRISSA CAMARA GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-drissa-camara-gazi-antep-te |website=www.gaziantepfk.org |access-date=24 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|MKD}} [[Darko Churlinov]]
+|{{flagg|cxx|ENG}} [[Burnley F.C.|Burnley]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Churlinov leaves for Turkish side Kocaelispor |url=https://www.bbc.com/sport/football/articles/c04r496y16yo |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Ederson (footballer, born 1993)|Ederson]]
+|{{flagg|cxx|ENG}} [[Manchester City F.C.|Manchester City]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Man City sign Donnarumma as Ederson joins Fenerbahce |url=https://www.bbc.com/sport/football/articles/c6262dv8712o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Ricardo Esgaio]]
+|{{flagg|cxx|POR}} [[Sporting CP]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Sporting Lizbon'dan Türkiye'ye transfer oldu! |url=https://beinsports.com.tr/haber/sporting-lizbondan-turkiyeye-transfer-oldu |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POR}} [[Rony Lopes]]
+|[[Alanyaspor]]
+|{{flagg|cxx|POR}} [[C.D. Tondela|Tondela]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=RONY LOPES É AURIVERDE |url=https://cdtondela.pt/noticia/4452 |website=www.cdtondela.pt |access-date=11 October 2025 |language=pt}}</ref>
+|-
+|{{flagg|cxx|SLO}} [[Andraž Šporar]]
+|[[Alanyaspor]]
+|{{flagg|cxx|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Raz belasý, navždy belasý: Andraž Šporar späť na Tehelnom poli! |url=https://www.skslovan.com/clanok12696-Raz_belasy_navzdy_belasy_Andraz_Sporar_spat_na_Tehelnom_poli.htm |website=www.skslovan.com |access-date=11 October 2025 |language=sk}}</ref>
+|-
+| rowspan=5 | 2 September 2025
+|{{flagg|cxx|ECU}} [[Keny Arroyo]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|BRA}} [[Cruzeiro EC|Cruzeiro]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Beşiktaşımıza Hoş Geldin Vaclav Cerny |url=https://bjk.com.tr/tr/haber/92313/besiktasimiza-hos-geldin-vaclav-cerny.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|[[Uğurcan Çakır]]
+|[[Trabzonspor]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{ntsh|27500000}}€27.5m<ref>{{cite web |title=Uğurcan Çakır Galatasaray'da! |url=https://www.galatasaray.org/haber/futbol/ugurcan-cakir-galatasarayda/58393 |website=www.galatasaray.org |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|CZE}} [[Václav Černý (footballer)|Václav Černý]]
+|{{flagg|cxx|GER}} [[VfL Wolfsburg]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Beşiktaşımıza Hoş Geldin Vaclav Cerny |url=https://bjk.com.tr/tr/haber/92313/besiktasimiza-hos-geldin-vaclav-cerny.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|FRA}} [[Tanguy Coulibaly]]
+|{{flagg|cxx|FRA}} [[Montpellier HSC|Montpellier]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Samsunspor, Tanguy Coulibaly'yi açıkladı! |url=https://beinsports.com.tr/haber/samsunspor-tanguy-coulibalyyi-acikladi |website=www.beinsports.com.tr |access-date=30 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|GER}} [[İlkay Gündoğan]]
+|{{flagg|cxx|ENG}} [[Manchester City F.C.|Manchester City]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Galatasaray sign Man City's Gundogan on free transfer |url=https://www.bbc.com/sport/football/articles/c9vdv0r0x4lo |website=www.bbc.com |access-date=18 November 2025 |language=en}}</ref>
+|-
+| rowspan=3 | 4 September 2025
+|{{flagg|cxx|MAR}} [[Youssef Aït Bennasser]]
+|[[Samsunspor]]
+|[[Kayserispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Kayserispor, Youssef Ait Bennasser’i kadrosuna kattı |url=https://www.turk360.tr/haber-kayserispor-youssef-ait-bennasseri-kadrosuna-katti-11905.html |website=www.turk360.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ROU}} [[Ianis Hagi]]
+|{{flagg|cxx|SCO}} [[Rangers F.C.|Rangers]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ianis Hagi Corendon Alanyaspor’umuzda |url=https://www.alanyaspor.org.tr/Haber/ianis-hagi-corendon-alanyasporumuzda |website=www.alanyaspor.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|ARG}} [[Matías Kranevitter]]
+|{{flagg|cxx|ARG}} [[Club Atlético River Plate|River Plate]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Mısırlı.com.tr Fatih Karagümrük, yeni transferini açıkladı! |url=https://beinsports.com.tr/haber/misirlicomtr-fatih-karagumruk-yeni-transferini-acikladi |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+| 5 September 2025
+|{{flagg|cxx|MAR}} [[Benjamin Bouchouari]]
+|{{flagg|cxx|FRA}} [[AS Saint-Étienne|Saint-Étienne]]
+|[[Trabzonspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kamuoyuna Duyuru |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-26-05-09-2025 |website=www.trabzonspor.org.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| 6 September 2025
+|{{flagg|cxx|ITA}} [[Franco Tongya]]
+|{{flagg|cxx|ITA}} [[US Salernitana 1919|Salernitana]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Franco Tongya Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/franco-tongya-genclerbirliginde |website=www.genclerbirligi.org.tr |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 | 9 September 2025
+|{{flagg|cxx|MLI}} [[Fousseni Diabaté]]
+|{{flagg|cxx|SUI}} [[FC Lausanne-Sport|Lausanne-Sport]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Fousseni Diabate Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/a-takim-haberleri/fousseni-diabate-kasimpasamizda_5671.html |website=www.kasimpasa.com.tr |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|GHA}} [[Alexander Djiku]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|RUS}} [[FC Spartak Moscow|Spartak Moscow]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Джику — игрок «Спартака»! |url=https://spartak.com/media/news/2b43c137-2cbd-4e7c-98a5-526803876ab1 |website=www.spartak.com |access-date=15 October 2025 |language=ru}}</ref>
+|-
+|{{flagg|cxx|POL}} [[Mateusz Łęgowski]]
+|{{flagg|cxx|ITA}} [[US Salernitana 1919|Salernitana]]
+|[[Eyüpspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Oficjalnie. Polak podpisał kontrakt w lidze tureckiej. Był bez klubu 9 dni |url=https://sportowefakty.wp.pl/pilka-nozna/1208957/oficjalnie-polak-podpisal-kontrakt-w-lidze-tureckiej-byl-bez-klubu-9-dni |website=www.sportowefakty.wp.pl |access-date=20 November 2025 |language=pl}}</ref>
+|-
+| 10 September 2025
+|{{flagg|cxx|SWE}} [[Sam Larsson]]
+|[[Antalyaspor]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Sam Larsson resmi imzayı attı |url=https://beinsports.com.tr/haber/fatih-karagumruk-isvecli-futbolcu-sam-larssonu-transfer-etti |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+| 11 September 2025
+|[[Tuğra Turhan]]
+|{{flagg|cxx|SUI}} [[Grasshopper Club Zürich|Grasshopper]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Free<ref>{{cite web |title=HOŞ GELDİN TUĞRA TURHAN |url=https://ibfk.com.tr/haberler/hos-geldin-tugra-turhan |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=11 | 12 September 2025
+|[[Doğan Alemdar]]
+|{{flagg|cxx|FRA}} [[Stade Rennais F.C.|Rennes]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref name="Doğan">{{cite web |title=HOŞ GELDİNİZ DOĞAN ALEMDAR VE BERTUĞ YILDIRIM |url=https://ibfk.com.tr/haberler/-2025-09-12 |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SUI}} [[Samuel Ballet]]
+|{{flagg|cxx|ITA}} [[Como 1907|Como]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Como, Ballet saluta e vola in Turchia: è un nuovo giocatore dell'Antalyaspor |url=https://www.tuttomercatoweb.com/serie-a/como-ballet-saluta-e-vola-in-turchia-e-un-nuovo-giocatore-dell-antalyaspor-2145145 |website=www.tuttomercatoweb.com |access-date=18 November 2025 |language=it}}</ref>
+|-
+|[[Serdar Dursun]]
+|{{flagg|cxx|IRN}} [[Persepolis F.C.|Persepolis]]
+|[[Kocaelispor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Serdar Dursun, Süper Lig'e döndü! 1 yıllık imza |url=https://beinsports.com.tr/haber/serdar-dursun-super-lige-dondu-1-yillik-imza |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|DRC}} [[Meschak Elia]]
+|{{flagg|cxx|SUI}} [[BSC Young Boys|Young Boys]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref name="Elia">{{cite web |title=Yeni transferlerimiz Steve Mounie, Elia Meschack ve Ruan Duarte için imza töreni düzenlendi |url=https://www.alanyaspor.org.tr/Haber/yeni-transferlerimiz-steve-mounie-elia-meschack-ve-ruan-duarte-icin-imza-toreni-duzenlendi |website=www.alanyaspor.com.tr |access-date=11 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|POL}} [[Jakub Kałuziński]]
+|[[Antalyaspor]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=HOŞ GELDİN JAKUB KALUZINSKI |url=https://ibfk.com.tr/haberler/hos-geldin-jakub-kaluzinski |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|SEN}} [[Cherif Ndiaye]]
+|{{flagg|cxx|SRB}} [[Red Star Belgrade]]
+|[[Samsunspor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Samsunspor, yeni golcüsünü duyurdu! Lige geri döndü |url=https://beinsports.com.tr/haber/samsunspor-yeni-golcusunu-duyurdu |website=www.beinsports.com.tr |access-date=30 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|BEL}} [[Rob Nizet]]
+|{{flagg|cxx|NED}} [[Willem II Tilburg|Willem II]]
+|[[Gaziantep F.K.|Gaziantep]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=ROB NIZET GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-rob-nizet-gazi-antep-te |website=www.gaziantepfk.org |access-date=24 November 2025 |language=tr}}</ref>
+|-
+|{{flagg|cxx|RUS}} [[German Onugkha]]
+|{{flagg|cxx|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|[[Kayserispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Officielt: FCK sælger German Onugkha |url=https://bold.dk/fodbold/klubber/fc-koebenhavn/nyheder/officielt-fck-saelger-german-onugkha |website=www.bold.dk |access-date=26 November 2025 |language=da}}</ref>
+|-
+|{{flagg|cxx|BRA}} [[Ruan (footballer, born 2005)|Ruan]]
+|{{flagg|cxx|POR}} [[Portimonense S.C.|Portimonense]]
+|[[Alanyaspor]]
+|{{ntsh|0}}Undisclosed<ref name="Elia"/>
+|-
+|[[Emre Taşdemir]]
+|[[Gaziantep F.K.|Gaziantep]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Emre Taşdemir Kasımpaşamızda |url=https://www.kasimpasa.com.tr/tr/haberler/a-takim-haberleri/emre-tasdemir-kasimpasamizda_5672.html |website=www.kasimpasa.com.tr |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|[[Bertuğ Yıldırım]]
+|{{flagg|cxx|FRA}} [[Stade Rennais F.C.|Rennes]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{ntsh|0}}Undisclosed<ref name="Doğan"/>
+|-
+| 14 September 2025
+|[[Deniz Dönmezer]]
+|[[Adana Demirspor]]
+|[[Kayserispor]]
+|{{ntsh|0}}Undisclosed<ref>{{cite web |title=Kayserispor'un yeni transferi Deniz Dönmezer, 3 yıllık sözleşme imzaladı |url=https://www.cnnturk.com/spor/futbol/kayserisporun-yeni-transferi-deniz-donmezer-3-yillik-sozlesme-imzaladi-2335499 |website=www.cnnturk.com |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| 15 September 2025
+|{{flagg|cxx|CIV}} [[Yohan Boli]]
+|{{flagg|cxx|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|[[Antalyaspor]]
+|{{ntsh|0}}Free<ref>{{cite web |title=Ivorian striker Yohan Boli chooses Antalyaspor for professionalism and ambition |url=https://africasoccer.com/ivorian-striker-yohan-boli-chooses-antalyaspor-for-professionalism-and-ambition/ |website=www.africasoccer.com |access-date=19 November 2025 |language=en}}</ref>
+|-
+|}
+
+== Loans ==
+{| class="wikitable sortable" style="text-align:left"
+! Start date !! End date !! Player !! Moving from !! Moving to !! Note
+|-
+| rowspan=3 |1 July 2025
+|30 June 2026
+|{{sortname|Batuhan|Çelik}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Ümraniyespor]]
+| <ref>{{cite web |title=BATUHAN ÇELİK ÜMRANİYESPOR’A KİRALANDI |url=https://ibfk.com.tr/haberler/batuhan-celik-umraniyespora-kiralandi-2025-06-30 |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|CZE}} {{sortname|David|Jurásek}}
+|{{flagg|cxx|POR}} [[S.L. Benfica|Benfica]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=Beşiktaşımıza Hoş Geldin David Jurasek |url=https://bjk.com.tr/tr/haber/91916/besiktasimiza-hos-geldin-david-jurasek.html |website=www.bjk.com.tr |access-date=15 October 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|BIH}} {{sortname|Nihad|Mujakić}}
+|{{flagg|cxx|SRB}} [[FK Partizan|Partizan]]
+|[[Eyüpspor]]
+| <ref>{{cite web |title=Nihad Mujakić je novi fudbaler Eyupspora |url=https://n1info.ba/sport/nogomet/nihad-mujakic-je-novi-fudbaler-eyupspora/ |website=www.n1info.ba |access-date=20 November 2025 |language=bs}}</ref>
+|-
+|3 July 2025
+|30 June 2026
+|{{flagg|cxx|ENG}} {{sortname|Tammy|Abraham}}
+|{{flagg|cxx|ITA}} [[AS Roma|Roma]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=TAMMY ABRAHAM JOINS BESIKTAS |url=https://www.asroma.com/en/news/73472/tammy-abraham-joins-besiktas |website=www.asroma.com |access-date=15 October 2025 |language=en}}</ref>
+|-
+|6 July 2025
+|30 June 2026
+|{{flagg|cxx|COL}} [[Jhon Durán]]
+|{{flagg|cxx|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| <ref>{{cite web |title=Ailemize hoş geldin Jhon Duran |url=https://www.fenerbahce.org/haberler/futbol/2025/7/ailemize-hos-geldin-jhon-duran |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|8 July 2025
+|30 June 2026
+|[[Halil Dervişoğlu]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|[[Çaykur Rizespor]]
+| <ref>{{cite web |title=Halil Dervişoğlu'nun geçici transferi hakkında |url=https://www.galatasaray.org/haber/futbol/halil-dervisoglunun-gecici-transferi-hakkinda/58085 |website=www.galatasaray.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |10 July 2025
+|30 June 2026
+|{{flagg|cxx|UZB}} {{sortname|Eldor|Shomurodov}}
+|{{flagg|cxx|ITA}} [[AS Roma|Roma]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+| <ref>{{cite web |title=ELDOR SHOMURODOV CEDUTO ALL'ISTANBUL BASAKSEHIR |url=https://www.asroma.com/it/notizie/73480/eldor-shomurodov-ceduto-allistanbul-basaksehir |website=www.asroma.it |access-date=15 October 2025 |language=it}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|ANG}} [[Show (footballer)|Show]]
+|{{flagg|cxx|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=Kocaelispor, Angolalı orta sahayla imzaladı |url=https://beinsports.com.tr/haber/kocaelispor-angolali-orta-sahayla-imzaladi |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |11 July 2025
+|30 June 2026
+|{{flagg|cxx|HUN}} {{sortname|Attila|Szalai}}
+|{{flagg|cxx|GER}} [[TSG 1899 Hoffenheim|TSG Hoffenheim]]
+|[[Kasımpaşa S.K.|Kasımpaşa]]
+| <ref>{{cite web |title=ATTILA SZALAI WECHSELT AUF LEIHBASIS ZU KASIMPAŞA SK |url=https://www.tsg-hoffenheim.de/aktuelles/news/2025/07/attila-szalai-wechselt-auf-leihbasis-zu-kasmpaa-sk |website=www.tsg-hoffenheim.de|access-date=10 November 2025 |language=de}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|GEO}} {{sortname|Nikoloz|Ugrekhelidze}}
+|{{flagg|cxx|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+| <ref>{{cite web |title=Fatih Karagümrük, Nikoloz Ugrekhelidze'yi transfer etti! |url=https://beinsports.com.tr/haber/fatih-karagumruk-nikoloz-ugrekhelidzeyi-transfer-etti |website=www.beinsports.com.tr |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|12 July 2025
+|30 June 2026
+|{{sortname|Orkun|Kökçü}}
+|{{flagg|cxx|POR}} [[S.L. Benfica|Benfica]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=Oficial: Kokçu tem novo clube |url=https://www.abola.pt/noticias/oficial-kokcu-tem-novo-clube-2025071212383004451#google_vignette |website=www.abola.pt |access-date=15 October 2025 |language=pt}}</ref>
+|-
+|14 July 2025
+|30 June 2026
+|{{sortname|Baran|Moğultay}}
+|{{flagg|cxx|GER}} [[Borussia Dortmund II]]
+|[[Alanyaspor]]
+| <ref>{{cite web |title=Baran Moğultay, Alanyaspor'da |url=https://www.antalyaekspres.com.tr/baran-mogultay-alanyasporda |website=www.antalyaekspres.com |access-date=11 November 2025 |language=tr}}</ref>
+|-
+|18 July 2025
+|30 June 2026
+|{{flagg|cxx|ROU}} {{sortname|Denis|Drăguș}}
+|[[Trabzonspor]]
+|[[Eyüpspor]]
+| <ref>{{cite web |title=Kamuoyuna Duyuru |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-15-18-07-2025 |website=www.trabzonspor.org.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 |21 July 2025
+|30 June 2026
+|{{sortname|Berkay|Aydoğmuş}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Sarıyer S.K.|Sarıyer]]
+| <ref>{{cite web |title=BERKAY AYDOĞMUŞ SARIYER’E KİRALANDI |url=https://ibfk.com.tr/haberler/berkay-aydogmus-sariyere-kiralandi |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{sortname|Emre|Kaplan}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Ümraniyespor]]
+| <ref>{{cite web |title=EMRE KAPLAN ÜMRANİYESPOR’A KİRALANDI |url=https://ibfk.com.tr/haberler/emre-kaplan-umraniyespora-kiralandi-2025-07-21 |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|CGO}} {{sortname|Francis|Nzaba}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Esenler Erokspor]]
+| <ref>{{cite web |title=FRANCIS NZABA EROKSPOR’A KİRALANDI |url=https://ibfk.com.tr/haberler/francis-nzaba-erokspora-kiralandi |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|22 July 2025
+|30 June 2026
+|[[Emre Demir]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|[[Sakaryaspor]]
+| <ref>{{cite web |title=Transfer Bilgilendirme |url=https://www.fenerbahce.org/haberler/futbol/2025/7/transfer-bilgilendirme |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|23 July 2025
+|30 June 2026
+|[[Göktuğ Baytekin]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Sakaryaspor]]
+| <ref>{{cite web |title=Göktuğ Baytekin Sakaryaspor’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92055/goktug-baytekin-sakaryaspora-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+|24 July 2025
+|30 June 2026
+|{{flagg|cxx|BIH}} {{sortname|Hamza|Ljukovac}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|CZE}} [[FK Teplice|Teplice]]
+| <ref>{{cite web |title=Přichází bosenský křídelník Hamza Ljukovac |url=https://www.fkteplice.cz/article/12003-Prichazi-bosensky-kridelnik-Hamza-Ljukovac |website=www.fkteplice.cz |access-date=10 November 2025 |language=cs}}</ref>
+|-
+| rowspan=2 |26 July 2025
+|30 June 2026
+|{{flagg|cxx|CZE}} {{sortname|Tomáš|Čvančara}}
+|{{flagg|cxx|GER}} [[Borussia Mönchengladbach]]
+|[[Antalyaspor]]
+| <ref>{{cite web |title=BORUSSIA VERLEIHT TOMÁŠ ČVANČARA AN ANTALYASPOR |url=https://www.borussia.de/news/borussia-verleiht-tomas-cvancara-an-antalyaspor |website=www.borussia.de |access-date=10 November 2025 |language=de}}</ref>
+|-
+|30 June 2026
+|{{sortname|Abdülkadir|Ömür}}
+|{{flagg|cxx|ENG}} [[Hull City A.F.C.|Hull City]]
+|[[Antalyaspor]]
+| <ref>{{cite web |title=Hull's Omur returns to Turkey on loan |url=https://www.bbc.com/sport/football/articles/cp3757kyy98o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|28 July 2025
+|31 December 2025
+|{{flagg|cxx|SWE}} {{sortname|Richie|Omorowa}}
+|[[Samsunspor]]
+|{{flagg|cxx|SWE}} [[Degerfors IF|Degerfors]]
+| <ref>{{cite web |title=Degerfors IF lånar Richie Omorowa |url=https://www.degerforsif.se/degerfors-if-lanar-richie-omorowa/ |website=www.degerforsif.se |access-date=15 October 2025 |language=sv}}</ref>
+|-
+| rowspan=2 |30 July 2025
+|30 June 2026
+|{{sortname|Berkay|Özcan}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+| <ref>{{cite web |title=BERKAY ÖZCAN FATİH KARAGÜMRÜK’E KİRALANDI |url=https://ibfk.com.tr/haberler/berkay-ozcan-fatih-karagumruke-kiralandi |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|POL}} {{sortname|Mateusz|Wieteska}}
+|{{flagg|cxx|ITA}} [[Cagliari Calcio|Cagliari]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=WIETESKA AL KOCAELISPOR |url=https://cagliaricalcio.com/news/wieteska-al-kocaelispor/ |website=www.cagliaricalcio.com |access-date=16 October 2025 |language=it}}</ref>
+|-
+|31 July 2025
+|30 June 2026
+|{{flagg|cxx|ENG}} {{sortname|John|Lundstram}}
+|[[Trabzonspor]]
+|{{flagg|cxx|ENG}} [[Hull City A.F.C.|Hull City]]
+| <ref>{{cite web |title=Hull City sign midfielder Lundstram on loan |url=https://www.bbc.com/sport/football/articles/cpqv9nln8pyo |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|3 August 2025
+|30 June 2026
+|{{sortname|Semih|Kılıçsoy}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ITA}} [[Cagliari Calcio|Cagliari]]
+| <ref>{{cite web |title=KILIÇSOY È DEL CAGLIARI |url=https://cagliaricalcio.com/news/semih-kilicsoy-al-cagliari/ |website=www.cagliaricalcio.com |access-date=16 October 2025 |language=it}}</ref>
+|-
+|5 August 2025
+|30 June 2026
+|{{flagg|cxx|POL}} {{sortname|Przemysław|Frankowski}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|FRA}} [[Stade Rennais FC|Rennes]]
+| <ref>{{cite web |title=Przemysław Frankowski est Rouge et Noir ! |url=https://www.staderennais.com/actualites/mercato/przemyslaw-frankowski-est-rouge-et-noir |website=www.staderennais.com |access-date=10 November 2025 |language=fr}}</ref>
+|-
+|7 August 2025
+|30 June 2026
+|{{flagg|cxx|CRO}} {{sortname|Ivo|Grbić|Ivo Grbić (footballer)}}
+|{{flagg|cxx|ENG}} [[Sheffield United F.C.|Sheffield United]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+| <ref>{{cite web |title=Goalkeeper Grbic heads to Turkey on loan again |url=https://www.bbc.com/sport/football/articles/c4gle2zqzk0o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|8 August 2025
+|30 June 2026
+|[[Arda Kılıç]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|SRB}} [[FK Novi Pazar|Novi Pazar]]
+| <ref>{{cite web |title=Yakup Arda Kılıç, FK Novi Pazar’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92116/yakup-arda-kilic-fk-novi-pazara-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |9 August 2025
+|30 June 2026
+|[[Burak Kapacak]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|[[Kayserispor]]
+| <ref name="Kayserispor 8"/>
+|-
+|30 June 2026
+|{{flagg|cxx|ALB}} {{sortname|Indrit|Tuci}}
+|{{flagg|cxx|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|[[Kayserispor]]
+| <ref>{{cite web |title=TUCI DO KAYSERISPORU |url=https://sparta.cz/cs/novinky/44021-tuci-do-kayserisporu |website=www.sparta.cz |access-date=10 November 2025 |language=cs}}</ref><ref name="Kayserispor 8"/>
+|-
+|13 August 2025
+|30 June 2026
+|{{flagg|cxx|AUT}} [[Can Keleş]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=Can Keleş, Kocaelispor’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92172/can-keles-kocaelispora-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 |14 August 2025
+|30 June 2026
+|[[Fahri Kerem Ay]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[İstanbulspor]]
+| <ref>{{cite web |title=Fahri Kerem Ay, İstanbulspor’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92180/fahri-kerem-ay-istanbulspora-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|POR}} {{sortname|Matchoi|Djaló}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|{{flagg|cxx|POL}} [[Wisła Płock]]
+| <ref>{{cite web |title=Matchoi Djaló kolejnym wzmocnieniem |url=https://www.wisla-plock.pl/pl/matchoi-djalo-kolejnym-wzmocnieniem-14175 |website=www.wisla-plock.pl |access-date=15 October 2025 |language=pl}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|EGY}} [[Omar Fayed (footballer)|Omar Fayed]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|POR}} [[F.C. Arouca|Arouca]]
+| <ref>{{cite web |title=Transfer Bilgilendirme |url=https://www.fenerbahce.org/haberler/futbol/2025/8/transfer-bilgilendirme |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |15 August 2025
+|30 June 2026
+|{{flagg|cxx|BRA}} [[Marcos Felipe]]
+|{{flagg|cxx|BRA}} [[Esporte Clube Bahia|Bahia]]
+|[[Eyüpspor]]
+| <ref>{{cite web |title=COMUNICADO |url=https://www.esporteclubebahia.com.br/comunicado-15/ |website=www.esporteclubebahia.com.br |access-date=20 November 2025 |language=pt}}</ref>
+|-
+|30 June 2026
+|[[Zafer Görgen]]
+|[[Çaykur Rizespor]]
+|[[Gaziantep F.K.|Gaziantep]]
+| <ref>{{cite web |title=ZAFER GÖRGEN GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-zafer-gorgen-gazi-antep-te |website=www.gaziantepfk.org |access-date=25 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |16 August 2025
+|30 June 2026
+|{{flagg|cxx|SVK}} {{sortname|László|Bénes}}
+|{{flagg|cxx|GER}} [[1. FC Union Berlin|Union Berlin]]
+|[[Kayserispor]]
+| <ref>{{cite web |title=László Bénes für ein Jahr zu Kayserispor |url=https://www.fc-union-berlin.de/de/meldungen/im-schatten-des-vulkans-erciyes-laszlo-benes-fuer-ein-jahr-zu-kayserispor-se8y24 |website=www.fc-union-berlin.de |access-date=10 November 2025 |language=de}}</ref>
+|-
+|15 January 2026
+|{{flagg|cxx|POL}} {{sortname|Albert|Posiadała}}
+|{{flagg|cxx|NOR}} [[Molde FK|Molde]]
+|[[Samsunspor]]
+| <ref>{{cite web |title=ALBERT POSIADALA LÅNES UT TIL SAMSUNSPOR |url=https://www.moldefk.no/nyheter/albert-posiadala-lanes-ut-til-samsunspor |website=www.moldefk.no |access-date=15 October 2025 |language=no}}</ref>
+|-
+|18 August 2025
+|30 June 2026
+|{{flagg|cxx|COL}} [[Élan Ricardo]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|BRA}} [[Club Athletico Paranaense|Athletico Paranaense]]
+| <ref>{{cite web |title=Elan Ricardo, Athletico Paranaense’ye Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92209/elan-ricardo-athletico-paranaenseye-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|20 August 2025
+|30 June 2026
+|{{flagg|cxx|MLI}} {{sortname|Sékou|Koïta}}
+|{{flagg|cxx|RUS}} [[PFC CSKA Moscow|CSKA Moscow]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+| <ref>{{cite web |title=Gençlerbirliği, Sekou Koita'yı opsiyonlu kiraladı! |url=https://www.milliyet.com.tr/skorer/genclerbirligi-sekou-koitayi-opsiyonlu-kiraladi-7430617 |website=www.milliyet.com.tr |access-date=15 October 2025 |language=tr}}</ref>
+|-
+|21 August 2025
+|30 June 2026
+|{{flagg|cxx|DEN}} {{sortname|Victor|Nelsson}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ITA}} [[Hellas Verona FC|Hellas Verona]]
+| <ref>{{cite web |title=Victor Nelsson è un nuovo difensore gialloblù! |url=https://www.hellasverona.it/news/victor-nelsson-e-un-nuovo-difensore-gialloblu |website=www.hellasverona.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|22 August 2025
+|30 June 2026
+|{{flagg|cxx|UKR}} {{sortname|Oleksandr|Syrota}}
+|{{flagg|cxx|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=Oleksandr Syrota loaned to Kocaelispor |url=https://fcdynamo.com/en/news/oleksandr-sirota-orendovanii-kodzaelisporom |website=www.fcdynamo.com |access-date=15 October 2025 |language=en}}</ref>
+|-
+|23 August 2025
+|30 June 2026
+|{{flagg|cxx|MEX}} {{sortname|Edson|Álvarez}}
+|{{flagg|cxx|ENG}} [[West Ham United F.C.|West Ham United]]
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| <ref>{{cite web |title=West Ham midfielder Alvarez loaned to Fenerbahce |url=https://www.bbc.com/sport/football/articles/cg4xpe30nqqo |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|24 August 2025
+|30 June 2026
+|[[Emrecan Terzi]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Serikspor]]
+| <ref>{{cite web |title=Serkan Emrecan Terzi, Serik Spor’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92241/serkan-emrecan-terzi-serik-spora-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|26 August 2025
+|30 June 2026
+|{{flagg|cxx|MLI}} {{sortname|El Bilal|Touré}}
+|{{flagg|cxx|ITA}} [[Atalanta BC|Atalanta]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=EL BILAL TOURÉ AL BEŞIKTAŞ |url=https://www.atalanta.it/news/el-bilal-toure-al-besiktas |website=www.atalanta.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|27 August 2025
+|30 June 2026
+|{{flagg|cxx|ALB}} {{sortname|Arbnor|Muja}}
+|[[Samsunspor]]
+|{{flagg|cxx|BEL}} [[Sint-Truidense V.V.|Sint-Truiden]]
+| <ref>{{cite web |title=STVV huurt Arbnor Muja van Samsunspor |url=https://stvv.com/nl/nieuws/artikel/stvv-huurt-arbnor-muja-van-samsunspor |website=www.stvv.com |access-date=10 November 2025 |language=nl}}</ref>
+|-
+|29 August 2025
+|30 June 2026
+|{{flagg|cxx|LBY}} [[Al-Musrati]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ITA}} [[Hellas Verona FC|Hellas Verona]]
+| <ref>{{cite web |title=Al-Musrati è un nuovo centrocampista gialloblù! |url=https://www.hellasverona.it/news/al-musrati-e-un-nuovo-centrocampista-gialloblu |website=www.hellasverona.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|30 August 2025
+|30 June 2026
+|{{flagg|cxx|AUT}} {{sortname|Muhammed|Cham}}
+|[[Trabzonspor]]
+|{{flagg|cxx|CZE}} [[SK Slavia Prague|Slavia Prague]]
+| <ref>{{cite web |title=Kamuoyuna Duyuru |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-23-30-08-2025 |website=www.trabzonspor.org.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 |31 August 2025
+|30 June 2026
+|{{flagg|cxx|GUI}} {{sortname|Mohamed|Bayo}}
+|{{flagg|cxx|FRA}} [[Lille OSC|Lille]]
+|[[Gaziantep F.K.|Gaziantep]]
+| <ref>{{cite web |title=MOHAMED BAYO GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-mohamed-bayo-gazi-antep-te |website=www.gaziantepfk.org |access-date=24 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|DEN}} {{sortname|Elias|Jelert}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ENG}} [[Southampton F.C.|Southampton]]
+| <ref>{{cite web |title=Defender Jelert joins Southampton on loan |url=https://www.bbc.com/sport/football/articles/cwy109lp0d0o |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{sortname|Emre|Saglam}}
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{flagg|cxx|AUS}} [[Melbourne Victory F.C.|Melbourne Victory]]
+| <ref>{{cite web |title=Victory to add five young talents to its 2025/26 campaign |url=https://melbournevictory.com.au/news/victory-to-add-five-young-talents-to-its-2025-26-campaign/ |website=www.melbournevictory.com.au |access-date=11 November 2025 |language=en}}</ref>
+|-
+| rowspan=7 |1 September 2025
+|30 June 2026
+|{{flagg|cxx|MAR}} {{sortname|Sofyan|Amrabat}}
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|ESP}} [[Real Betis]]
+| <ref>{{cite web |title=El Real Betis y el Fenerbahçe llegan a un acuerdo para la cesión de Sofyan Amrabat |url=https://www.realbetisbalompie.es/noticias/actualidad/el-real-betis-y-el-fenerbahce-llegan-a-un-acuerdo-para-la-cesion-de-sofyan-amrabat-31704 |website=www.realbetisbalompie.es |access-date=15 October 2025 |language=es}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|BRA}} {{sortname|Diego|Carlos|Diego Carlos (footballer, born 1993)}}
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|ITA}} [[Como 1907|Como]]
+| <ref>{{cite web |title=COMO 1907 SIGNS BRAZILIAN DEFENDER DIEGO CARLOS |url=https://comofootball.com/en/como-1907-signs-brazilian-defender-diego-carlos/ |website=www.comofotball.com |access-date=16 October 2025 |language=it}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|BIH}} {{sortname|Amir|Hadžiahmetović}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ENG}} [[Hull City A.F.C.|Hull City]]
+| <ref>{{cite web |title=Hull bring in midfielders Gyabi and Hadziahmetovic |url=https://www.bbc.com/sport/football/articles/c62w236020go |website=www.bbc.com |access-date=10 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|CRO}} {{sortname|Dominik|Livaković}}
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|ESP}} [[Girona FC|Girona]]
+| <ref>{{cite web |title=Livaković, nou mur a Montilivi |url=https://www.gironafc.cat/noticies/livakovic-nou-mur-a-montilivi |website=www.gironafc.cat |access-date=15 October 2025 |language=ca}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|FRA}} {{sortname|Batista|Mendy}}
+|[[Trabzonspor]]
+|{{flagg|cxx|ESP}} [[Sevilla FC|Sevilla]]
+| <ref>{{cite web |title=BATISTA MENDY, REFUERZO PARA EL CENTRO DEL CAMPO |url=https://sevillafc.es/actualidad/noticias/batista-mendy-fichaje-sevilla-fc |website=www.sevillafc.es |access-date=15 October 2025 |language=es}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|CMR}} {{sortname|Jean|Onana}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|ITA}} [[Genoa CFC|Genoa]]
+| <ref>{{cite web |title=UFFICIALE IL RITORNO DI JEAN ONANA |url=https://genoacfc.it/2025/09/01/genoa-e-ufficiale-il-ritorno-del-centrocampista-onana/ |website=www.genoacfc.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|ITA}} {{sortname|Nicolò|Zaniolo}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|ITA}} [[Udinese Calcio|Udinese]]
+| <ref>{{cite web |title=Benvenuto Nicolò! |url=https://www.udinese.it/news/squadra/benvenuto-nicolo |website=www.udinese.it |access-date=16 October 2025 |language=it}}</ref>
+|-
+|2 September 2025
+|31 December 2025
+|{{flagg|cxx|COL}} [[Carlos Cuesta (footballer)|Carlos Cuesta]]
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|{{flagg|cxx|BRA}} [[CR Vasco da Gama|Vasco da Gama]]
+| <ref>{{cite web |title=Carlos Cuesta'nın Vasco Da Gama'ya geçici transferi hakkında |url=https://www.galatasaray.org/haber/gs-sportif-a-s/carlos-cuestanin-vasco-da-gamaya-gecici-transferi-hakkinda/58392 |website=www.galatasaray.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |6 September 2025
+|30 June 2026
+|{{flagg|cxx|ALB}} {{sortname|Ernest|Muçi}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Trabzonspor]]
+| <ref>{{cite web |title=Kamuoyuna Duyuru |url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-27-06-09-2025 |website=www.trabzonspor.org.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|CRO}} {{sortname|Hrvoje|Smolčić}}
+|{{flagg|cxx|GER}} [[Eintracht Frankfurt]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=Hrvoje Smolcic leaves on loan |url=https://en.eintracht.de/news/abgang-hrvoje-smolcic-1-171173 |website=www.en.eintracht.de |access-date=27 November 2025 |language=en}}</ref>
+|-
+|7 September 2025
+|30 June 2026
+|{{sortname|Tayyip Talha|Sanuç}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[Gaziantep F.K.|Gaziantep]]
+| <ref>{{cite web |title=Tayyip Talha Sanuç, Gaziantep FK’ya Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92337/tayyip-talha-sanuc-gaziantep-fkya-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 |8 September 2025
+|30 June 2026
+|{{flagg|cxx|HUN}} {{sortname|Botond|Balogh}}
+|{{flagg|cxx|ITA}} [[Parma Calcio 1913|Parma]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=BOTOND BALOGH AL KOCAELISPOR KULÜBÜ |url=https://www.parmacalcio1913.com/news/botond-balogh-al-kocaelispor-kulubu/ |website=www.parmacalcio1913.com |access-date=16 October 2025 |language=it}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|SRB}} {{sortname|Ognjen|Mimović}}
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|{{flagg|cxx|CYP}} [[Pafos FC|Pafos]]
+| <ref>{{cite web |title=Transfer Bilgilendirme |url=https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-3 |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{sortname|Cengiz|Ünder}}
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=Transfer Bilgilendirme |url=https://www.fenerbahce.org/haberler/futbol/2025/9/transfer-bilgilendirme-2 |website=www.fenerbahce.org |access-date=21 November 2025 |language=tr}}</ref>
+|-
+| rowspan=2 |10 September 2025
+|30 June 2026
+|{{sortname|Mirza|Cihan}}
+|[[Gaziantep F.K.|Gaziantep]]
+|[[Sakaryaspor]]
+| <ref>{{cite web |title=BİLGİLENDİRME - MİRZA CİHAN |url=https://www.gaziantepfk.org/haberler/bi-lgi-lendi-rme-mi-rza-ci-han-2 |website=www.gaziantepfk.org |access-date=24 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|HUN}} {{sortname|Kevin|Csoboth}}
+|{{flagg|cxx|SUI}} [[FC St. Gallen|St. Gallen]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+| <ref>{{cite web |title=Kevin Csoboth Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/kevin-csoboth-genclerbirliginde |website=www.genclerbirligi.org.tr |access-date=25 November 2025 |language=tr}}</ref>
+|-
+|11 September 2025
+|30 June 2026
+|{{flagg|cxx|CMR}} {{sortname|André|Onana}}
+|{{flagg|cxx|ENG}} [[Manchester United F.C.|Manchester United]]
+|[[Trabzonspor]]
+| <ref>{{cite web |title=Man Utd keeper Onana moves to Trabzonspor on loan |url=https://www.bbc.com/sport/football/articles/cx20yrq3e9do |website=www.bbc.com |access-date=18 November 2025 |language=en}}</ref>
+|-
+| rowspan=14 |12 September 2025
+|30 June 2026
+|{{sortname|Eyüp|Aydın}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|[[Samsunspor]]
+| <ref>{{cite web |title=Galatasaray'dan Samsunspor'a transfer! İmzalar atıldı |url=https://beinsports.com.tr/haber/galatasaraydan-samsunspora-transfer-imzalar-atildi |website=www.beinsports.com.tr |access-date=30 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|ENG}} {{sortname|Tom|Dele-Bashiru}}
+|{{flagg|cxx|ENG}} [[Watford F.C.|Watford]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+| <ref>{{cite web |title=Official: Loan Move For Dele-Bashiru |url=https://www.watfordfc.com/news/2025/september/12/official--loan-move-for-dele-bashiru/ |website=www.watfordfc.com |access-date=18 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{sortname|Deniz|Dilmen}}
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|[[Pendikspor]]
+| <ref>{{cite web |title=DENİZ DİLMEN PENDİKSPOR’A KİRALANDI |url=https://ibfk.com.tr/haberler/deniz-dilmen-pendikspora-kiralandi |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|MAR}} {{sortname|Amine|Harit}}
+|{{flagg|cxx|FRA}} [[Olympique de Marseille|Marseille]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+| <ref>{{cite web |title=HOŞ GELDİN AMINE HARIT |url=https://ibfk.com.tr/haberler/hos-geldin-amine-harit |website=www.ibfk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|GER}} {{sortname|Yusuf|Kabadayı}}
+|{{flagg|cxx|GER}} [[FC Augsburg]]
+|[[Gaziantep F.K.|Gaziantep]]
+| <ref>{{cite web |title=YUSUF KABADAYI GAZİANTEP'TE! |url=https://www.gaziantepfk.org/haberler/transfer-yusuf-kabadayi-gazi-antep-te |website=www.gaziantepfk.org |access-date=24 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|MLI}} {{sortname|Habib|Keïta}}
+|{{flagg|cxx|FRA}} [[Clermont Foot 63|Clermont Foot]]
+|[[Kocaelispor]]
+| <ref>{{cite web |title=Kocaelispor orta saha transferini açıkladı! |url=https://beinsports.com.tr/haber/kocaelispor-orta-saha-transferini-acikladi |website=www.beinsports.com.tr |access-date=26 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|POR}} {{sortname|João|Mário|João Mário (footballer, born January 1993)}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|{{flagg|cxx|GRE}} [[AEK Athens F.C.|AEK Athens]]
+| <ref>{{cite web |title=Joao Mario joins AEK! |url=https://www.aekfc.gr/newsdetails/aaa-68-133124.htm?lang=en&path=551835382 |website=www.aekfc.gr |access-date=15 October 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|BEN}} {{sortname|Steve|Mounié}}
+|{{flagg|cxx|GER}} [[FC Augsburg]]
+|[[Alanyaspor]]
+| <ref name="Elia"/>
+|-
+|30 June 2026
+|{{flagg|cxx|ENG}} {{sortname|Jesurun|Rak-Sakyi}}
+|{{flagg|cxx|ENG}} [[Crystal Palace F.C.|Crystal Palace]]
+|[[Çaykur Rizespor]]
+| <ref>{{cite web |title=Jesurun Rak-Sakyi joins Rizespor |url=https://www.cpfc.co.uk/news/announcement/jesurun-rak-sakyi-joins-rizespor/ |website=www.cpfc.co.uk |access-date=18 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|POR}} {{sortname|Jota|Silva}}
+|{{flagg|cxx|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]]
+|[[Beşiktaş J.K.|Beşiktaş]]
+| <ref>{{cite web |title=JOTA SILVA DEPARTS ON LOAN |url=https://www.nottinghamforest.co.uk/news/2025/september/12/jota-silva-departs-on-loan/ |website=www.nottinghamforest.co.uk |access-date=18 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|MLI}} {{sortname|Adama|Traoré|Adama Traoré (footballer, born 5 June 1995)}}
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+|{{flagg|cxx|KSA}} [[Al-Ula FC|Al-Ula]]
+| <ref>{{cite web |title=Malian international Adama Traoré secures loan move to Saudi side Al-Ula |url=https://africasoccer.com/malian-international-adama-traore-secures-loan-move-to-saudi-side-al-ula/ |website=www.africasoccer.com |access-date=16 October 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{sortname|Emrecan|Uzunhan}}
+|[[Beşiktaş J.K.|Beşiktaş]]
+|[[İstanbulspor]]
+| <ref>{{cite web |title=Emrecan Uzunhan, İstanbulspor’a Geçici Transfer Oldu |url=https://bjk.com.tr/tr/haber/92369/emrecan-uzunhan-istanbulspora-gecici-transfer-oldu.html |website=www.bjk.com.tr |access-date=19 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|POR}} {{sortname|Ricardo|Velho}}
+|{{flagg|cxx|POR}} [[S.C. Farense|Farense]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+| <ref>{{cite web |title=Oficial: Ricardo Velho troca o Farense pela Turquia |url=https://www.abola.pt/noticias/oficial-ricardo-velho-troca-o-farense-pela-turquia-2025091222011331797#google_vignette |website=www.abola.pt |access-date=26 November 2025 |language=pt}}</ref>
+|-
+|30 June 2026
+|{{sortname|Jankat|Yılmaz}}
+|[[Galatasaray S.K. (football)|Galatasaray]]
+|[[Eyüpspor]]
+| <ref>{{cite web |title=Galatasaray'da ayrılık resmileşti! İşte yeni adresi |url=https://beinsports.com.tr/haber/galatasarayda-ayrilik-resmilesti-iste-yeni-adresi |website=www.beinsports.com.tr |access-date=20 November 2025 |language=tr}}</ref>
+|-
+| rowspan=3 |13 September 2025
+|30 June 2026
+|{{flagg|cxx|CIV}} {{sortname|David|Datro Fofana}}
+|{{flagg|cxx|ENG}} [[Chelsea F.C.|Chelsea]]
+|[[Fatih Karagümrük S.K.|Fatih Karagümrük]]
+| <ref>{{cite web |title=David Datro Fofana completes loan switch to Turkey |url=https://www.chelseafc.com/en/news/article/david-datro-fofana-completes-loan-switch-to-turkey |website=www.chelseafc.com |access-date=18 November 2025 |language=en}}</ref>
+|-
+|30 June 2026
+|{{sortname|Baran Ali|Gezek}}
+|[[Kayserispor]]
+|[[Eyüpspor]]
+| <ref>{{cite web |title=Baran Ali Gezek Eyüpspor'da: Kayserispor'dan Satın Alma Opsiyonlu Kiralandı |url=https://www.kayseripost.com/haber/210585/baran-ali-gezek-eyupspor-da-kayserispor-dan-satin-alma-opsiyonlu-kiralandi.html |website=www.kayserisport.com |access-date=21 November 2025 |language=tr}}</ref>
+|-
+|30 June 2026
+|{{flagg|cxx|BIH}} {{sortname|Dal|Varešanović}}
+|[[Çaykur Rizespor]]
+|[[Gençlerbirliği S.K.|Gençlerbirliği]]
+| <ref>{{cite web |title=Dal Varesanovic Gençlerbirliği’nde |url=https://genclerbirligi.org.tr/haberler/dal-varesanovic-genclerbirliginde |website=www.genclerbirligi.org.tr |access-date=25 November 2025 |language=tr}}</ref>
+|-
+|}
+
+== See also ==
+* [[2025–26 Süper Lig]]
+* [[List of Turkish football transfers winter 2024–25]]
+
+== References ==
+{{reflist}}
+
+{{2025–26 in Turkish football}}
+{{European football transfers summer 2025}}
+{{Turkish football transfers}}
+
+[[Category:2025–26 in Turkish football]]
+[[Category:Football transfers summer 2025]]
+[[Category:Lists of Turkish football transfers]]

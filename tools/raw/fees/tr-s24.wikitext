@@ -1,0 +1,396 @@
+{{Short description|none}}
+This is a list of Turkish football transfers in the 2024 summer transfer window by club. Only clubs in the [[2024–25 Süper Lig]] are included.
+
+==Süper Lig==
+
+===Galatasaray===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=20|nat=BRA|pos=MF|name=[[Gabriel Sara]]|other=from {{flagicon|ENG}} [[Norwich City F.C.|Norwich City]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/futbol/galatasaraya-hos-geldin-gabriel-sara/55881|title=Galatasaray'a hoş geldin Gabriel Sara!|trans-title=Welcome to Galatasaray, Gabriel Sara!|publisher=Galatasaray S.K.|date=5 August 2024|access-date=5 August 2024}}</ref>
+{{fs player|no=22|nat=MAR|pos=MF|name=[[Hakim Ziyech]]|other=from {{flagicon|ENG}} [[Chelsea F.C.|Chelsea]], previously on loan}}<ref>{{cite web|title=Hakim Ziyech completes permanent transfer |url=https://www.chelseafc.com/en/news/article/hakim-ziyech-completes-permanent-transfer |access-date=2024-06-28 |website=www.chelseafc.com |language=en-gb |archive-date=28 June 2024 |archive-url=https://web.archive.org/web/20240628180626/https://www.chelseafc.com/en/news/article/hakim-ziyech-completes-permanent-transfer |url-status=live }}</ref>
+{{fs player|no=24|pos=DF|nat=DEN|name=[[Elias Jelert]]|other=from {{flagicon|DEN}} [[F.C. Copenhagen|Copenhagen]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/futbol/galatasaray-a-hos-geldin-elias-jelert-kristensen/55833|title=Galatasaray'a hoş geldin Elias Jelert Kristensen!|trans-title=Welcome to Galatasaray, Elias Jelert Kristensen!|publisher=Galatasaray S.K.|date=25 July 2024|language=Turkish|access-date=25 July 2024}}</ref>
+{{fs player|no=44|nat=BEL|pos=FW|name=[[Michy Batshuayi]]|other=from [[Fenerbahçe S.K. (football)|Fenerbahçe]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/gs-sportif-a-s/michy-batshuayinin-transferi-hakkinda/55713|title=Michy Batshuayi'nin transferi hakkında|trans-title=About Michy Batshuayi's transfer|publisher=Galatasaray S.K.|date=1 July 2024|language=Turkish|access-date=1 July 2024}}</ref>
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=20|nat=BRA|pos=MF|name=[[Tetê]]|other=to {{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/gs-sportif-a-s/profesyonel-futbolcumuz-mateus-cardoso-lemos-martinsin-transferi-hakkinda/55828|title=Profesyonel futbolcumuz Mateus Cardoso Lemos Martins'in transferi hakkında|trans-title=About the transfer of our professional football player Mateus Cardoso Lemos Martins|publisher=Galatasaray S.K.|date=25 July 2024|language=Turkish|access-date=25 July 2024}}</ref><ref>{{cite web |date=25 July 2024|title=Στον Παναθηναϊκό ο Τετέ!|trans-title=Tete at Panathinaikos!|url=https://www.pao.gr/transfers/ston-panathinaiko-o-tete/|accessdate= 25 July 2024|publisher=pao.gr|language=el}}</ref>
+{{fs player|no=39|nat=TUR|pos=DF|name=[[Işık Kaan Arslan]]|other=to [[Boluspor]]}}<ref>{{Cite web|url=https://boluspor.org.tr/isik-kaan-arslan-bolusporda/|title=Işık Kaan Arslan Boluspor'da|trans-title=Işık Kaan Arslan in Boluspor|publisher=[[Boluspor]]|date=31 July 2024|language=tr|access-date=31 July 2024}}</ref>
+{{fs player|no=40|nat=TUR|pos=DF|name=[[Emin Bayram]]|other=to {{fbaicon|BEL}} [[K.V.C. Westerlo|Westerlo]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/gs-sportif-a-s/emin-bayramin-kvc-westerloya-transferi-hakkinda/55856|title=Emin Bayram'ın KVC Westerlo'ya transferi hakkında|trans-title=About Emin Bayram's transfer to KVC Westerlo|publisher=Galatasaray S.K.|date=30 July 2024|access-date=30 July 2024}}</ref>
+{{Fs player|no=47|nat=TUR|pos=MF|name=Siraçhan Nas|other=on loan to [[Boluspor]]}}<ref name="Boluspor">{{Cite web|url=https://ajansspor.com/haber/galatasarayda-iki-isim-kiralik-gitti-resmi-aciklama-geldi-673611|title=Boluspor Teknik Direktörü Serhat Gülpınar: Galatasaray'dan Siraçhan Nas ve Eren Aydın'ı kiraladık|trans-title=Galatasaray Boluspor Technical Director Serhat Gülpınar: We loaned Siraçhan Nas and Eren Aydın from Galatasaray|publisher=Galatasaray S.K.|date=27 August 2024|access-date=27 August 2024}}</ref>
+{{fs player|no=50|nat=TUR|pos=GK|name=[[Jankat Yılmaz]]|other=on loan to [[Adanaspor]]}}<ref>{{cite web |title=Jankat Yılmaz'ın geçici transferi hakkında|trans-title=About the temporary transfer of Jankat Yılmaz|url=https://www.galatasaray.org/haber/futbol/jankat-yilmaz-in-gecici-transferi-hakkinda/55851 |website=www.galatasaray.org |publisher=Galatasaray.org |access-date=29 July 2024 |language=tr}}</ref>
+{{fs player|no=56|nat=TUR|pos=FW|name=[[Baran Demiroğlu]]|other=on loan to [[Fatih Karagümrük S.K.|Karagümrük]]}}<ref>{{cite news |title=Galatasaray'da Bir Ayrılık Daha! Yeni Adresi Belli Oldu|trans-title=Another Separation in Galatasaray! New Address Announced|url=https://www.ulusalpost.com/spor/galatasarayda-bir-ayrilik-daha-yeni-adresi-belli-oldu-241200h|access-date=7 August 2024|work=Ulusal Post|date=7 August 2024 |language=tr}}</ref>
+{{Fs player|no=64|nat=TUR|pos=FW|name=Eren Aydın|other=on loan to [[Boluspor]]}}<ref name="Boluspor"/>
+{{fs player|no=81|nat=TUR|pos=MF|name=[[Hamza Akman]]|other=to {{flagicon|DEN}} [[Sønderjyske Fodbold|Sønderjyske]]}}<ref> {{cite web|url=https://soenderjyskefodbold.dk/soenderjyske-fodbold-henter-tyrkisk-talent/|trans-title=SØNDERJYSKE FODBOLD RECRUITS TURKISH TALENT|title=SØNDERJYSKE FODBOLD HENTER TYRKISK TALENT|language=Dutch|website=soenderjyskefodbold.dk|date=1 August 2024|accessdate=1 August 2024}}</ref>
+{{fs player|no=92|nat=CIV|pos=DF|name=[[Serge Aurier]]|other=released}}<ref>{{cite news |title=Serge Aurier Galatasaray'da!|trans-title=Serge Aurier is in Galatasaray!|url=https://www.galatasaray.org/haber/gs-sportif-a-s/serge-aurier-galatasarayda/54890|access-date=2 February 2024|work=Galatasaray S.K.|date=2 February 2024 |language=tr}}</ref>
+{{fs player|no=|nat=ITA|pos=MF|name=[[Nicolò Zaniolo]]|other=on loan to {{flagicon|ITA}} [[Atalanta BC|Atalanta]], previously on loan at {{flagicon|ENG}} [[Aston Villa]]}}<ref>{{cite web |title=Nicolò Zaniolo'nun Atalanta'ya geçici transferi hakkında|trans-title=On Nicolò Zaniolo's temporary transfer to Atalanta|url=https://www.galatasaray.org/haber/gs-sportif-a-s/nicolo-zaniolo-nun-atalanta-ya-gecici-transferi-hakkinda/55740 |website=www.galatasaray.org |publisher=Galatasaray.org |access-date=5 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=DEN|pos=DF|name=[[Mathias Ross]]|other=on loan to {{flagicon|CZE}} [[AC Sparta Prague|Sparta Prague]], previously on loan at {{flagicon|NED}} [[NEC Nijmegen|NEC]]}}<ref>{{cite web |title=Mathias Ross Jensen'in, Sparta Praha Kulübü'ne geçici transferi hakkında|trans-title=About Mathias Ross Jensen’s temporary transfer to Sparta Prague|url=https://www.galatasaray.org/haber/gs-sportif-a-s/mathias-ross-jensen-in-sparta-praha-kulubune-gecici-transferi-hakkinda/55794 |website=www.galatasaray.org |publisher=Galatasaray.org |access-date=16 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=[[Baran Aksaka]]|other=on loan to {{flagicon|BUL}} [[FC Arda Kardzhali|Arda Kardzhali]], previously on loan at [[Gençlerbirliği S.K.|Gençlerbirliği]]}}<ref>{{cite web|title=Özgür Baran Aksaka'nın geçici transferi hakkında|trans-title=About the temporary transfer of Özgür Baran Aksaka|url=https://www.galatasaray.org/haber/futbol/ozgur-baran-aksakanin-gecici-transferi-hakkinda/55797 |website=www.galatasaray.org |publisher=Galatasaray.org |access-date=17 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=[[Kazımcan Karataş]]|other=on loan to {{flagicon|RUS}} [[FC Orenburg|Orenburg]], previously on loan at [[MKE Ankaragücü|Ankaragücü]]}}<ref>{{cite web|title=Kazımcan Karataş'ın FC Orenburg'a geçici transferi hakkında|trans-title=About Kazımcan Karataş's temporary transfer to FC Orenburg|url=https://www.galatasaray.org/haber/kulup/kazimcan-karatasin-fc-orenburga-gecici-transferi-hakkinda/55853 |website=www.galatasaray.org |publisher=Galatasaray.org |access-date=29 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Emirhan Kayar|other=on loan to [[Çorluspor]], previously on loan at [[Beyoğlu Yeni Çarşı S.F.]]}}<ref>{{cite web|title=Çorluspor 1947'ye Galatasaray'dan fark yaratacak transfer|trans-title=A transfer from Galatasaray that will make a difference for Çorluspor 1947 |url=https://cerkezkoybakis.com.tr/corluspor-1947ye-galatasaraydan-fark-yaratacak-transfer|website=www.cerkezkoybakis.com.tr|publisher=Cerkezkoy Bakis.|access-date=10 August 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=Caner Doğan|other=to [[Çorluspor]], previously on loan at [[Sarıyer S.K.|Sarıyer]]}}<ref>{{cite web|title=Çorluspor 1947, Galatasaray'dan transfer yaptı|trans-title=Çorluspor 1947 made a transfer from Galatasaray|url=https://trakyagazetesi.com.tr/corluspor-1947-galatasaraydan-transfer-yapti|website=www.trakyagazetesi.com.tr|publisher=Trakya Gazetesi|access-date=31 July 2024 |language=tr}}</ref>
+{{Fs end}}
+{{col-end}}
+
+===Fenerbahçe===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=2|nat=TUR|pos=DF|name=[[Çağlar Söyüncü]]|other=from {{flagg|cxxlo|ESP}} [[Atlético Madrid]], previously on loan}}<ref name="Çağlar Söyüncü">{{cite web|title=Acuerdo con el Fenerbahçe para el traspaso de Söyüncü|trans-title=Agreement with Fenerbahçe for the transfer of Söyüncü|url=https://www.atleticodemadrid.com/noticias/acuerdo-con-el-fenerbah-e-para-el-traspaso-de-s-y-nc|website=www.atleticodemadrid.com|publisher=[[Atlético Madrid]]|date=1 July 2024|language=Spanish|access-date=1 July 2024}}</ref>
+{{fs player|no=19|nat=MAR|pos=FW|name=[[Youssef En-Nesyri]]|other=from {{flagg|cxxlo|ESP}} [[Sevilla FC|Sevilla]]}}<ref>{{cite web|title=Fenerbahçemize hoş geldin Youssef En-Nesyri|trans-title=Welcome to Fenerbahce Youssef En-Nesyri|url=https://www.fenerbahce.org/haberler/futbol/2024/7/fenerbahcemize-hos-geldin-youssef-en-nesyri|website=www.fenerbahce.org|publisher=[[Fenerbahçe S.K. (football)|Fenerbahçe]]|date=25 July 2024|language=Turkish|access-date=25 July 2024}}</ref>
+{{fs player|no=22|nat=TUR|pos=DF|name=[[Levent Mercan]]|other=from [[Fatih Karagümrük S.K.|Karagümrük]]}}<ref>{{cite web|url=https://fenerbahce.org/haberler/futbol/2024/6/bilgilendirme|title=Bilgilendirme |date=21 June 2024|accessdate=21 June 2024|publisher=Fenerbahçe S.K. |language=tr}}</ref>
+{{fs player|no=23|nat=TUR|pos=FW|name=[[Cenk Tosun]]|other=from [[Beşiktaş J.K.|Beşiktaş]]}}<ref>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/ailemize-hos-geldin-cenk-tosun |title=Ailemize hoş geldin Cenk Tosun |date=16 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=33|nat=BIH|pos=MF|name=[[Rade Krunić]]|other=from {{flagicon|ITA}} [[AC Milan]], previously on loan}}<ref name=Krunić>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/1/hos-geldin-krunic |title=Hoş geldin Krunic |date=13 January 2024 |publisher=Fenerbahçe S.K.|access-date=13 January 2024 |language=tr}}</ref> 
+{{fs player|no=70|nat=TUR|pos=MF|name=[[Oğuz Aydın]]|other=from [[Alanyaspor]]}}<ref>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/ailemize-hos-geldin-oguz-aydin |title=Ailemize hoş geldin Oğuz Aydın |date=16 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=97|nat=FRA|pos=FW|name=[[Allan Saint-Maximin]]|other=on loan from {{flagicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]}}<ref name=Maximin>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/fenerbahce-mize-hos-geldin-allan-saint-maximin |title=Fenerbahçe'mize hoş geldin Allan Saint-Maximin |date=17 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=4|nat=TUR|pos=DF|name=[[Serdar Aziz]]|other=released}}<ref>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/bilgilendirme |title=Bilgilendirme  |date=8 July 2024 |publisher=Fenerbahçe S.K. |access-date=8 July 2024 |language=tr}}</ref>
+{{fs player|no=7|pos=DF|nat=TUR|name=[[Ferdi Kadıoğlu]]|other=to {{flagicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]}}<ref>{{cite news |title=Ferdi Kadioglu: Brighton sign Turkey full-back from Fenerbahce for £25m |url=https://www.bbc.com/sport/football/articles/cly85ryg3z9o |work=BBC Sport |date=27 August 2024}}</ref>
+{{Fs player|no=15|nat=NOR|name=[[Joshua King (footballer, born 1992)|Joshua King]]|pos=FW|other=to {{flagicon|FRA}} [[Toulouse FC|Toulouse]]}}<ref>{{Cite web |title=Joshua King rejoint le TéFéCé ! |url=https://www.toulousefc.com/play/blog/2024/08-aout/joshua-king-rejoint-le-tefece |access-date=2024-08-29 |website=Toulouse FC |language=fr-FR}}</ref>
+{{fs player|no=19|nat=ITA|pos=DF|name=[[Leonardo Bonucci]]|other=retired}}<ref>{{cite web|url=https://www.fenerbahce.org/haberler/futbol/2024/5/takimimizdan-leonardo-bonucci-ye-veda |title=Takımımızdan Leonardo Bonucci'ye veda |date=25 May 2024 |publisher=Fenerbahçe S.K. |access-date=26 May 2024 |language=tr}}</ref>
+{{fs player|no=23|nat=BEL|pos=FW|name=[[Michy Batshuayi]]|other=to [[Galatasaray S.K. (football)|Galatasaray]]}}<ref>{{Cite web|url=https://www.galatasaray.org/haber/gs-sportif-a-s/michy-batshuayinin-transferi-hakkinda/55713|title=Michy Batshuayi'nin transferi hakkında|trans-title=About Michy Batshuayi's transfer|publisher=Galatasaray S.K.|date=1 July 2024|language=Turkish|access-date=1 July 2024}}</ref>
+{{fs player|no=|nat=ITA|pos=FW|name=[[João Pedro (footballer, born 1992)|João Pedro]]|other=released, previously on loan at {{flagicon|BRA}} [[Grêmio FBPA|Grêmio]]}}<ref>{{cite web|url=https://www.fenerbahce.org/haberler/futbol/2024/8/bilgilendirme|title=Bilgilendirme|trans-title=To inform|publisher=Fenerbahçe|date=20 August 2024|language=Turkish|access-date=20 August 2024}}</ref>
+{{fs player|no=|nat=KOR|pos=MF|name=[[Jo Jin-ho (footballer)|Jo Jin-ho]]|other=on loan to {{flagicon|SRB}} [[FK Radnički Niš|Radnički Niš]], previously on loan at {{flagicon|SRB}} [[FK Novi Pazar|Novi Pazar]]}}<ref>{{cite web|url=https://fkradnickinis.rs/novosti/%D1%92%D0%B8%D0%BD-%D1%85%D0%BE-%D1%92%D0%BE-%D0%BF%D0%BE%D1%98%D0%B0%D1%87%D0%B0%D0%BE-%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%81%D0%BA%D0%B8-%D0%BA%D0%BB%D1%83%D0%B1-%D1%80%D0%B0%D0%B4%D0%BD%D0%B8/ |title=Ђин-хо Ђо појачао Фудбалски клуб Раднички |date=2 July 2024 |publisher=FK Radnički Niš |access-date=21 July 2024 |language=sr}}</ref>
+{{fs player|no=|nat=POR|pos=MF|name=[[Miguel Crespo]]|other=to [[İstanbul Başakşehir F.K.|Başakşehir]], previously on loan at {{flagicon|ESP}} [[Rayo Vallecano]]}}<ref name="Miguel Crespo">{{Cite web|url=https://ibfk.com.tr/haberler/hos-geldin-miguel-crespo|title=HOŞ GELDİN MIGUEL CRESPO|trans-title=WELCOME MIGUEL CRESPO|publisher=İstanbul Başakşehir|date=19 August 2024|language=Turkish|access-date=19 August 2024}}</ref>
+{{fs player|no=|pos=DF|nat=TUR|name=[[Çağtay Kurukalıp]]|other=on loan to [[Fatih Karagümrük S.K.|Karagümrük]], previously on loan at [[İskenderunspor (1978)|İskenderunspor]]}}<ref>{{cite web|publisher=Kocaeli Gazetesu|url=https://www.kocaeligazetesi.com.tr/haber/21285567/fenerbahceden-fatih-karagumruke-iki-transfer|title=Fenerbahçe'den Fatih Karagümrük'e iki transfer!|trans-title=Two transfers from Fenerbahçe to Fatih Karagümrük!|date=10 August 2024|access-date=10 August 2024|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=[[Emre Demir]]|other=on loan to [[Sakaryaspor]], previously on loan at [[Ümraniyespor]]}}<ref>{{cite web|url=https://www.facebook.com/Sakaryaspor/videos/g%C3%BCc%C3%BCn%C3%BC-ge%C3%A7mi%C5%9Finden-al-sakaryaspora-ho%C5%9F-geldin-emre-demir-kenetlensakarya/492650693131213/ |title=Sakaryaspor'a hoş geldin Emre Demir! |date=12 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=[[Tiago Çukur]]|other=to {{flagicon|NED}} [[Roda JC Kerkrade|Roda JC]], previously on loan at [[Ümraniyespor]]}}<ref>{{cite web|url=https://www.fenerbahce.org/haberler/futbol/2024/7/tiago-cukur-roda-ya-transfer-oldu |title=Tiago Çukur, Roda'ya transfer oldu |date=15 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=[[Umut Nayir]]|other=to [[Konyaspor]], previously on loan at [[Pendikspor]]}}<ref>{{cite web|url=https://www.fenerbahce.org/haberler/futbol/2024/7/transfer-bilgilendirme-3 |title=Transfer Bilgilendirme |date=26 July 2023 |publisher=Fenerbahçe S.K. |access-date=26 July 2023 |language=tr}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=[[Emir Ortakaya]]|other=on loan to {{flagicon|BEL}} [[K.V.C. Westerlo|Westerlo]], previously on loan at [[Kocaelispor]]}}<ref>{{cite web|publisher=Westerlo|url=https://kvcwesterlo.be/2024/07/24/welkom-emir/|title=Welkom Emir|trans-title=Welcome Emir|date=24 July 2024|access-date=4 August 2024|language=nl}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=Yusuf Kocatürk|other=to [[Ümraniyespor]], previously on loan at [[İnegölspor]]}}<ref>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/yusuf-kocaturk-umraniyespor-a-transfer-oldu |title=Yusuf Kocatürk, Ümraniyespor'a transfer oldu |date=11 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=|pos=DF|nat=TUR|name=Yiğit Efe Demir|other=on loan to [[Fatih Karagümrük S.K.|Karagümrük]], previously on loan at [[Gençlerbirliği S.K.|Gençlerbirliği]]}}<ref>{{cite web|publisher=Kesın Karar|url=https://www.kesinkarar.com/karagumruke-fenerbahceden-takviye/|title=Karagümrük'e Fenerbahçe'den Takviye|trans-title=Fenerbahçe Reinforces Karagümrük|date=29 July 2024|access-date=29 July 2024|language=Turkish}}</ref>
+{{fs player|no=|pos=MF|nat=CIV|name=Marius Tresor Doh |other=on loan to [[Fatih Karagümrük S.K.|Karagümrük]]}}<ref>{{cite web|publisher=Kocaeli Gazetesu|url=https://www.kocaeligazetesi.com.tr/haber/21285567/fenerbahceden-fatih-karagumruke-iki-transfer|title=Fenerbahçe'den Fatih Karagümrük'e iki transfer!|trans-title=Two transfers from Fenerbahçe to Fatih Karagümrük!|date=10 August 2024|access-date=10 August 2024|language=Turkish}}</ref>
+{{fs player|no=|pos=MF|nat=TUR|name=Efekan Karayazı|other=on loan to {{flagicon|AUT}} [[Floridsdorfer AC]]}}<ref>{{cite web|publisher=Cumhuriyet|url=https://www.cumhuriyet.com.tr/spor/fenerbahcede-surpriz-ayrilik-resmen-aciklandi-2221718|title=Avusturya 2. Futbol Ligi ekibi FAC Wien, Fenerbahçe forması giyen genç oyuncu Efekan Karayazı'yı renklerine bağladığını açıkladı|trans-title=Austrian 2nd Football League team FAC Wien announced that it has signed young player Efekan Karayazı, who plays for Fenerbahçe|date=28 June 2024|access-date=28 June 2024|language=Turkish}}</ref>
+{{Fs end}}
+{{col-end}}
+
+===Trabzonspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=3|nat=CRO|pos=DF|name=[[Borna Barišić]]|other=from {{fbaicon|SCO}} [[Rangers F.C.|Rangers]]}}<ref>{{cite web |date=25 June 2024 |title=Yeni transferlerimiz Borna Barisic ve John Lundstram ile sözleşme imzaladık |url=https://www.trabzonspor.org.tr/tr/haberler/yeni-transferlerimiz-borna-barisic-ve-john-lundstram-ile-sozlesme-imzaladik-25-06-2024 |access-date=25 June 2024 |website=Trabzonspor.org.tr |publisher=[[Trabzonspor]] |language=tr}}</ref>
+{{fs player|no=5|nat=ENG|pos=MF|name=[[John Lundstram]]|other=from {{fbaicon|SCO}} [[Rangers F.C.|Rangers]]}}<ref>{{cite web |date=25 June 2024 |title=Yeni transferlerimiz Borna Barisic ve John Lundstram ile sözleşme imzaladık |url=https://www.trabzonspor.org.tr/tr/haberler/yeni-transferlerimiz-borna-barisic-ve-john-lundstram-ile-sozlesme-imzaladik-25-06-2024 |access-date=25 June 2024 |website=Trabzonspor.org.tr |publisher=[[Trabzonspor]] |language=tr}}</ref>
+{{fs player|no= 9|nat=NGR|pos=FW|name=[[Anthony Nwakaeme]]|other=from {{flagg|cxxlo|KSA}} [[Al-Fayha FC|Al-Fayha]]}}<ref>{{cite web|title=Yeni transferimiz Anthony Nwakaeme ile 2 yıllık sözleşme imzaladık|trans-title=We signed a 2-year contract with our new transfer Anthony Nwakaeme|url=https://www.trabzonspor.org.tr/tr/haberler/guncel-haberler/yeni-transferimiz-anthony-nwakaeme-ile-2-yillik-sozlesme-imzaladik-30-06-2024|website=www.trabzonspor.org.tr |language=tr|accessdate=30 June 2024}}</ref>
+{{fs player|no=11|nat=TUR|pos=FW|name=[[Ozan Tufan]]|other=from {{flagg|cxxlo|ENG}} [[Hull City A.F.C.|Hull City]]}}<ref>{{cite news|title=Tufan Departs|url=https://www.wearehullcity.co.uk/news/2024/june/27/tufan-departs/|date=27 June 2024|publisher=Hull City A.F.C.|accessdate=27 June 2024}}</ref>
+{{fs player|no=15|nat=MNE|pos=DF|name=[[Stefan Savić]]|other=from {{flagg|cxxlo|ESP}} [[Atlético Madrid]]}}<ref name="Stefan Savić">{{cite web|title=Trabzonspor stoperini Atletico Madrid'de buldu: 3 yıllık anlaşma|trans-title=Trabzonspor found its defender in Atletico Madrid: 3-year deal|url=https://www.gazeteduvar.com.tr/trabzonspor-stoperini-atletico-madridde-buldu-3-yillik-anlasma-haber-1707693|website=www.gazeteduvar.com.tr|date=22 July 2024|language=Turkish|access-date=22 July 2024}}</ref>
+{{Fs player|no=17|nat=AUT|name=[[Muhammed Cham]]|pos=MF|other=from {{flagicon|FRA}} [[Clermont Foot|Clermont]]}}<ref>{{cite web|title=Kamuoyuna açıklama|url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-aciklama-29-08-2024|date=29 August 2024|language=Turkish|access-date=29 August 2024}}</ref>
+{{fs player|no=35|nat=TUR|pos=MF|name=[[Okay Yokuşlu]]|other=from {{fbaicon|ENG}} [[West Bromwich Albion F.C.|West Bromwich Albion]]}}<ref> {{cite web|url=https://www.wba.co.uk/news/okay-yokuslu-joins-trabzonspor|title=OKAY YOKUSLU JOINS TRABZONSPOR|website=www.wba.co.uk|date=31 July 2024|accessdate=1 August 2024}}</ref>
+{{fs player|no=44|nat=UKR|pos=DF|name=[[Arseniy Batahov]]|other=from {{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]]}}<ref>{{cite web|url=https://beinsports.com.tr/haber/trabzonspor-bir-transferi-daha-bitirdi-iste-sozlesme-detaylari|title=Trabzonspor officially announced Arseniy Batagov! 4-year signature|website=beinsport.com|date=7 August 2024 }}</ref>
+{{fs player|no=61|nat=TUR|pos=FW|name=[[Cihan Çanak]]|other=from {{fbaicon|BEL}} [[Standard Liège]]}}<ref>{{cite web|publisher=Trabzonspor|url=https://www.trabzonspor.org.tr/tr/haberler/yeni-transferimiz-cihan-canak-ile-sozlesme-imzaladik-28-06-2024|title=Yeni transferimiz Cihan Çanak ile sözleşme imzaladık|trans-title=We signed a contract with our new transfer Cihan Çana|date=28 June 2024|access-date=2 August 2024|language=tr}}</ref>
+{{fs player|no=70|nat=ROU|pos=FW|name=[[Denis Drăguș]]|other=from {{fbaicon|BEL}} [[Standard Liège]]}}<ref>{{Cite web|url=https://www.aa.com.tr/tr/spor/trabzonspor-rumen-futbolcu-denis-dragusu-kadrosuna-katti/3257647|title=Trabzonspor, Rumen futbolcu Denis Dragus'u kadrosuna kattı|website=www.aa.com.tr}}</ref>
+{{fs player|no=79|nat=POR|pos=DF|name=[[Pedro Malheiro]]|other=from {{fbaicon|POR}} [[Boavista F.C.|Boavista]]}}<ref>{{Cite web|url=https://www.trtspor.com.tr/haber/futbol/pedra-malheiro-trabzonsporda-19428600|title=Pedra Malheiro Trabzonspor'da - TRT Spor|website=TRTSpor}}</ref>
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs player|no=2|nat=TUR|pos=DF|name=[[Rayyan Baniya]]|other=on loan to {{fbaicon|ITA}} [[Palermo FC|Palermo]]}}<ref>{{Cite web|url=https://www.palermofc.com/it/news/baniya-e-rosanero/|title=Baniya è Rosanero|trans-title=Baniya is Pink and Black|date=26 August 2024|website=[[Palermo FC|Palermo]]|access-date=26 August 2024}}</ref> 
+{{fs player|no=3|nat=ESP|pos=DF|name=[[Joaquín Fernández (footballer, born 1996)|Joaquín]]|other=to {{fbaicon|USA}} [[Sporting Kansas City]]}}<ref>{{Cite web|url=https://www.sportingkc.com/news/sporting-kc-signs-spanish-center-back-joaquin-fernandez|title=Sporting KC signs Spanish center back Joaquin Fernandez|date=13 August 2024|website=[[Sporting Kansas City]]|access-date=13 August 2024}}</ref> 
+{{fs player|no=12|nat=BEL|pos=DF|name=[[Thomas Meunier]]|other=to {{fbaicon|FRA}} [[Lille OSC|Lille]]}}<ref>{{cite web|title=Thomas Meunier, un Diable Rouge au LOSC|trans-title=Thomas Meunier, a Red Devil at LOSC|url=https://www.losc.fr/actualites/2024-07-19/thomas-meunier-un-diable-rouge-au-losc|website=www.losc.fr|date=19 July 2024|language=fr|access-date=19 July 2024}}</ref>
+{{Fs player|no=14|nat=GRE|pos=FW|name=[[Taxiarchis Fountas]]|other=to {{flagicon|GRE}} [[OFI Crete F.C.|OFI]]}}<ref>{{Cite web|url=https://www.instagram.com/reel/C_Pw_BuO-wm/?igsh=OGt0ZG9jMWQwaDQz|title=Fountas is here|date=29 August 2024|website=www.instagram.com/oficretefc?igsh=bDFtZXZ0Njh3NWtr|language=English}}</ref>
+{{fs player|no=16|nat=TUR|pos=FW|name=[[Kerem Şen]]|other=on loan to [[İstanbulspor]]}}<ref>{{Cite web|url=https://haberkibris.com/trabzonsporda-abdullah-avcinin-kadroda-dusunmedigi-15-isimle-yollar-ayrildi-1852-2024-08-05.html|title=Trabzonspor'da Abdullah Avcı'nın kadroda düşünmediği 15 isimle yollar ayrıldı|trans-title=Trabzonspor parted ways with 15 players that Abdullah Avcı did not consider in the squad|date=5 August 2024|website=www.haberkibris.com|language=Turkish}}</ref>
+{{fs player|no=29|nat=CIV|pos=FW|name=[[Nicolas Pépé]]|other=to {{flagg|cxxlo|ESP}} [[Villarreal CF|Villarreal]]}}<ref>{{cite web |title=Villarreal CF sign Nicolas Pépé! |url=https://villarrealcf.es/en/villarreal-cf-sign-nicolas-pepe/|publisher=[[Villarreal CF]] |access-date=4 August 2024 |date=4 August 2024}}</ref>    
+{{fs player|no=98|nat=TUR|pos=GK|name=[[Kağan Moradaoğlu]]|other=to [[Erzurumspor F.K.|Erzurumspor]]}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=[[Kerem Baykuş]]|other=to Kastamonuspor (GMG Kastamonuspor), previously on loan at [[1461 Trabzon FK|1461 Trabzon]]}}<ref>{{Cite web|url=https://haberkibris.com/trabzonsporda-abdullah-avcinin-kadroda-dusunmedigi-15-isimle-yollar-ayrildi-1852-2024-08-05.html|title=Trabzonspor'da Abdullah Avcı'nın kadroda düşünmediği 15 isimle yollar ayrıldı|trans-title=Trabzonspor parted ways with 15 players that Abdullah Avcı did not consider in the squad|date=5 August 2024|website=www.haberkibris.com|language=Turkish}}</ref>
+{{fs player|no=|nat=MAR|pos=MF|name=[[Montasser Lahtimi]]|other=released, previously on loan at {{flagg|cxxlo|MAR}} [[Wydad AC|Wydad]]}}<ref>{{Cite web|url=https://haberglobal.com.tr/spor/trabzonspor-montasser-lahtiminin-sozlesmesini-feshetti-361523|title=Trabzonspor, Montasser Lahtimi'nin sözleşmesini feshetti|first=Haber|last=Global|date=16 July 2024|website=haberglobal.com.tr}}</ref>
+{{fs player|no=|nat=URU|pos=FW|name=[[Maxi Gómez]]|other=released, previously on loan at {{flagg|cxxlo|ESP}} [[Cádiz CF|Cádiz]]}}<ref>{{Cite web|url=https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-19-08-2024|title=Kamuoyuna duyuru|trans-title=Announcement to the Public|date=19 August 2024|website=Trabzonspor}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=[[Hakan Yeşil]]|other=to [[Pendikspor]], previously on loan at [[1461 Trabzon F.K.|Trabzon]]}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporun-genc-oyuncusu-1-lig-ekibinde-resmen-aciklandi-h570384.html|title=Trabzonspor'da ayrılık! Yeni takımı transferi duyurdu|date=10 July 2024|website=Haber61}}</ref>
+{{fs player|no=|nat=BRA|pos=MF|name=[[Flávio Medeiros|Flávio]]|other=to  {{flagg|cxxlo|KSA}} [[Al Taawoun FC|Al Taawoun]], previously on loan}}<ref>{{cite web |title=التعاون وفلافيو.. عقد جديد «موسم واحد» |trans-title=Al Taawoun and Flavio.. A new contract “one season”|url=https://arriyadiyah.com/845528|language=Arabic}}</ref>
+{{fs player|no=|nat=AZE|pos=MF|name=[[Murat Akpınar]]|other=to [[Sakaryaspor]], previously on loan}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=GRE|pos=MF|name=[[Dimitrios Kourbelis]]|other=to {{flagg|cxxlo|KSA}} [[Al-Khaleej FC|Al-Khaleej]], previously on loan at [[Fatih Karagümrük S.K.|Karagümrük]]}}<ref>{{cite web|title=‏كوربيليس .. الدولي اليوناني خلجــاوي|trans-title=Korbelis.. The Greek international Khalajawi|url=https://www.instagram.com/p/C-5uDptNFXe/|date=20 August 2024|publisher=Al-Khaleej|language=Arabic}}</ref>
+{{fs player|no=|nat=MNE|pos=MF|name=Ognjen Bakić|other=to {{flagg|cxxlo|CRO}} [[HNK Šibenik|Šibenik]]}}<ref>{{cite web|title=Ognjen Bakić novi je igrač HNK Šibenik!|trans-title=Ognjen Bakić is the new player of HNK Šibenik!|url=https://www.hnk-sibenik.hr/2024/07/12/ognjen-bakic-novi-igrac-hnk-sibenik/|date=12 July 2024|website=www.hnk-sibenik.hr|language=Croatian}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=Abdurrahman Bayram|other=on loan to [[İnegölspor]]}}<ref>{{Cite web|url=https://www.kuzeyekspres.com.tr/haber/21288070/trabzonspor-genc-yetenegi-2-lige-gonderdi|title=Trabzonspor genç yeteneği 2. Lig'e gönderdi!|trans-title=Trabzonspor sent the young talent to the 2nd League!|date=11 August 2024|website=www.kuzeyekspres.com.tr|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Emirhan Zaman|other=to [[1461 Trabzon F.K.|1461 Trabzon]], previously on loan}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=GK|name=Hakan Aydın|other=on loan to Beykoz Ishakli Spor, previously on loan at Sebat Gençlik}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=Zekeriya Bulut|other=on loan to Sebat Gençlik, previously on loan at [[Çankaya F.K.|Çankaya]]}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Kadir Bakırtaş|other=to [[Karşıyaka S.K.|Karşıyaka]], previously on loan at [[Çankaya F.K.|Çankaya]]}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=Batuhan Kör|other=to [[Vanspor FK|Vanspor]], previously on loan at [[1461 Trabzon F.K.|1461 Trabzon]]}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=Yunus Emre Köse|other=to Orduspor (52 Orduspor FK), previously on loan}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Veysel Sönmezsoy|other=on loan to Sebat Gençlik}}<ref>{{Cite web|url=https://www.haber61.net/trabzonspor/trabzonsporda-9-genc-oyuncunun-akibeti-belli-oldu-iste-son-durumlari-h572827.html|title=Trabzonspor'da 9 genç oyuncunun akıbeti belli oldu! İşte son durumları|trans-title=The fate of 9 young players in Trabzonspor has been determined! Here is their latest status|date=3 August 2024|website=www.haber61.net|language=Turkish}}</ref>{{fs player|no=|nat=TUR|pos=FW|name=Emir Uzun|other=to Beykoz Ishakli, previously on loan at Sebat Gençlik}}<ref>{{Cite web|url=https://haberkibris.com/trabzonsporda-abdullah-avcinin-kadroda-dusunmedigi-15-isimle-yollar-ayrildi-1852-2024-08-05.html|title=Trabzonspor'da Abdullah Avcı'nın kadroda düşünmediği 15 isimle yollar ayrıldı|trans-title=Trabzonspor parted ways with 15 players that Abdullah Avcı did not consider in the squad|date=5 August 2024|website=www.haberkibris.com|language=Turkish}}</ref>
+{{Fs end}}
+{{col-end}}
+
+===Başakşehir===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=2|pos=MF|nat=TUR|name=[[Berat Özdemir]]|other=on loan from {{flagg|cxxlo|KSA}} [[Al-Ettifaq FC|Al-Ettifaq]], previously on loan at [[Trabzonspor]]}}<ref>{{cite web |title=HOŞ GELDİN BERAT ÖZDEMİR|trans-title=WELCOME BERAT ÖZDEMİR|url=https://ibfk.com.tr/haberler/hos-geldin-berat-ozdemir|language=Turkish|date=9 August 2024}}</ref>
+{{fs player|no=3|pos=DF|nat=GHA|name=[[Jerome Opoku]]|other=from {{flagg|cxxlo|POR}} [[FC Arouca|Arouca]], previously on loan}}<ref>{{cite web |title=JEROME OPOKU İLE 3 YIL DAHA|trans-title=3 MORE YEARS WITH JEROME OPOKU|url=https://ibfk.com.tr/haberler/jerome-opoku-ile-3-yil-daha|language=Turkish|date=26 June 2024}}</ref>
+{{fs player|no=13|nat=POR|pos=MF|name=[[Miguel Crespo]]|other=from [[Fenerbahçe S.K. (football)|Fenerbahçe]]}}<ref name="Miguel Crespo"/>
+{{fs player|no=22|pos=MF|nat=POR|name=[[Matchoi Djaló]]|other=from {{flagg|cxxlo|POR}} [[FC Paços de Ferreira|Paços Ferreira]]}}<ref>{{cite web |title=HOŞ GELDİN MATCHOI DJALO|trans-title=WELCOME MATCHOI DJALO|url=https://ibfk.com.tr/haberler/hos-geldin-matchoi-djalo|language=Turkish|date=12 March 2024}}</ref>
+{{fs player|no=27|pos=DF|nat=SEN|name=[[Ousseynou Ba]]|other=from {{flagg|cxxlo|GRE}} [[Olympiacos F.C.|Olympiacos]], previously on loan}}<ref>{{cite web |title=OUSSEYNOU BA İLE 3 YIL DAHA|trans-title=3 MORE YEARS WITH OUSSEYNOU BA|url=https://ibfk.com.tr/haberler/ousseynou-ba-ile-3-yil-daha|language=Turkish|date=13 July 2024}}</ref>
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=8|pos=MF|nat=SER|name=[[Danijel Aleksić]]|other=to [[Konyaspor]]}}<ref>{{cite web |title=Hoş geldin Danijel Aleksic|trans-title=Welcome Daniel Aleksic|url=https://www.konyaspor.org.tr/Haber/hos-geldin-danijel-aleksic/9603|website=www.konyaspor.org.tr|publisher=Konyaspor|language=Turkish|date=7 August 2024}}</ref>
+{{Fs player|no=19|pos=MF|nat=ALG|name=[[Mehdi Abeid]]|other=to {{flagg|cxxlo|KSA}} [[Al Raed FC|Al Raed]]}}<ref>{{cite web |title=دون الكشف عن التفاصيل.. الرائد يتعاقد مع لاعب الوسط الفرنسي "مهدي عبيد" |url=https://sabq.org/sports/vvpz4n7qoh}}</ref>
+{{fs player|no=21|pos=MF|nat=TUR|name=[[Mahmut Tekdemir]]|other=to [[MKE Ankaragücü|Ankaragücü]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/tesekkurler-mahmut-tekdemir|title=TEŞEKKÜRLER MAHMUT TEKDEMİR|trans-title=THANK YOU MAHMUT TEKDEMİR|publisher=İstanbul Başakşehir|language=Turkish|date=28 May 2024 |accessdate=28 May 2024}}</ref>
+{{fs player|no=89|pos=MF|nat=BRA|name=[[Josef de Souza|Souza]]|other=to {{flagg|cxxlo|BRA}} [[CR Vasco da Gama|Vasco da Gama]]}}<ref>{{cite web |url=https://ge.globo.com/futebol/times/vasco/noticia/2024/07/14/vasco-anuncia-contratacao-de-souza.ghtml |title=Com carta do filho, Vasco anuncia contratação de Souza: "Você me passou esse amor" |trans-title=With a letter from his son, Vasco announces the signing of Souza: "You passed this love on to me" |publisher=Globo Esporte |language=pt |date=14 July 2024 |accessdate=14 July 2024}}</ref>
+{{fs player|no=|pos=MF|nat=TUR|name=[[Ravil Tagir]]|other=to {{flagg|cxxlo|UAE}} [[Al Jazira Club|Al-Jazira]], previously on loan at {{flagg|cxxlo|BEL}} [[K.V.C. Westerlo|Westerlo]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/tesekkurler-ravil-tagir|title=TEŞEKKÜRLER RAVİL TAGiR|trans-title=THANK YOU RAVİL TAGiR|publisher=İstanbul Başakşehir|language=Turkish|date=12 August 2024 |accessdate=12 August 2024}}</ref>
+{{fs player|no=|pos=DF|nat=AZE|name=[[Mert Çelik]]|other=to {{flagg|cxxlo|AZE}} [[Sabail FK|Sabail]], previously on loan at [[Bandırmaspor]]}}<ref>{{cite web|url=https://www.sabailfc.az/news_details/199|title="Səbail" PFK Mert Çeliklə müqavilə imzalayıb|trans-title="Sabail" PFK signed a contract with Mert Çelik|publisher=[[Sabail FK|Sabail]]|language=Azerbaijani|date=14 July 2024 |accessdate=14 July 2024}}</ref>
+{{fs player|no=|pos=MF|nat=ISR|name=[[Eden Karzev]]|other=on loan to {{flagg|cxxlo|CHN}} [[Shenzhen Peng City F.C.|Shenzhen Peng City]], previously on loan at {{flagg|cxxlo|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/eden-karzev-kiralandi|title=EDEN KARZEV KİRALANDI|trans-title=EDEN KARZEV HAS BEEN RENTED|publisher=İstanbul Başakşehir|language=Turkish|date=8 July 2024 |accessdate=8 July 2024}}</ref>
+{{fs player|no=|pos=DF|nat=CGO|name=[[Francis Nzaba]]|other=on loan to [[Esenler Erokspor|Erokspor]], previously on loan at [[Gençlerbirliği S.K.|Gençlerbirliği]]}}<ref>{{cite web |url=https://www.cagdaskocaeli.com.tr/haber/21222326/erokspor-gucleniyor|title=Erokspor güçleniyor|trans-title=Erokspor is getting stronger|publisher=Erokspor|language=Turkish|date=8 August 2024|access-date=8 August 2024}}</ref>
+{{fs player|no=|pos=FW|nat=TUR|name=[[Muhammet Arslantaş]]|other=on loan to [[Elazığspor]], previously on loan at [[Şanlıurfaspor]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/muhammet-arslantas-elazigspora-kiralandi|title=MUHAMMET ARSLANTAŞ ELAZIĞSPOR'A KİRALANDI|trans-title=MUHAMMET ARSLANTAŞ WAS RENTED TO ELAZIGSPOR|publisher=İstanbul Başakşehir|language=Turkish|date=21 July 2024 |accessdate=21 July 2024}}</ref>
+{{fs player|no=|pos=DF|nat=TUR|name=[[Muhammed Emin Sarıkaya|Muhammed Sarıkaya]]|other=to [[1461 Trabzon F.K.|1461 Trabzon]], previously on loan at GMG Kastamonuspor}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/muhammet-emin-sarikaya-transfer-oldu|title=MUHAMMED EMİN SARİKAYA TRANSFER OLDU|trans-title=MUHAMMED EMİN TRANSFERRED TO SARIKAYA|publisher=İstanbul Başakşehir|language=Turkish|date=17 July 2024 |access-date=17 July 2024}}</ref>
+{{fs player|no=|pos=FW|nat=TUR|name=[[Efe Arda Koyuncu]]|other=on loan to [[Şanlıurfaspor]]}}<ref>{{cite web |url=https://www.fotomac.com.tr/birincilig/2024/07/29/sanlurfadan-transfer|title=Şanlurfa'dan transfer|trans-title=Transfer from Sanlurfa|publisher=Fotomac|language=Turkish|date=29 July 2024 |accessdate=29 July 2024}}</ref>
+{{fs player|no=|pos=DF|nat=TUR|name=Ayberk Kaygısız|other=to [[Vanspor FK|Vanspor]]}}<ref>{{cite web |url=https://www.wanhaber.com/van-sporlu-futbolculara-dogum-gunu-surprizi|title=Van Sporlu Futbolculara Doğum Günü Sürprizi|trans-title=Birthday Surprise for Van Spor Football Players|publisher=Wanhaber|language=Turkish|date=12 August 2024 |accessdate=29 July 2024}}</ref>
+{{fs player|no=|pos=DF|nat=TUR|name=Yağız Dilek|other=on loan to [[Bandirmaspor]]}}<ref>{{cite web |url=https://www.bandirmasehir.com/yasin-yagiz-dilek-bandirmasporda/|title=YASİN YAĞIZ DİLEK BANDIRMASPOR'DA|trans-title=YASİN YAĞIZ DİLEK IN BANDIRMASPOR|publisher=Bandirmasehir|language=Turkish|date=5 August 2024 |accessdate=5 August 2024}}</ref>
+{{fs player|no=|pos=FW|nat=TUR|name=Batuhan Çelik|other=on loan to [[Ümraniyespor]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/batuhan-celik-umraniyespora-kiralandi|title=BATUHAN ÇELİK ÜMRANİYESPOR'A KİRALANDI|trans-title=BATUHAN CELIK WAS RENTED TO UMRANIYESPOR|publisher=İstanbul Başakşehir|language=Turkish|date=12 July 2024 |accessdate=12 July 2024}}</ref>
+{{fs player|no=|pos=MF|nat=TUR|name=Berkay Aydoğmuş|other=on loan to [[Esenler Erokspor|Erokspor]]}}<ref>{{cite web |url=https://ajansspor.com/haber/esenler-erokspora-basaksehirden-2-transfer-671667|title=Esenler Erokspor, Başakşehir'den transfer yaptı|trans-title=Esenler Erokspor made a transfer from Başakşehir|publisher=Ajansspor|language=Turkish|date=6 August 2024 |accessdate=6 August 2024}}</ref>
+{{fs player|no=|pos=MF|nat=GUI|name=Sékou Tidiany Bangoura|other=on loan to {{flagg|cxxlo|ISR}} [[Kiryat Shmona]], previously on loan at [[Tuzlaspor]]}}<ref>{{cite web |url=https://ibfk.com.tr/haberler/sekou-bangoura-kiralandi|title=SEKOU BANGOURA KİRALANDI|trans-title=SEKOU BANGOURA RENTED|publisher=İstanbul Başakşehir|language=Turkish|date=12 July 2024 |accessdate=12 July 2024}}</ref>
+{{Fs end}}
+{{col-end}}
+
+===Kasımpaşa===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+
+{{Fs end}}
+{{col-2}}
+
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Beşiktaş===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=3|nat=BRA|pos=DF|name=[[Gabriel Paulista]]|other=from {{flagg|cxxlo|ESP}} [[Atlético Madrid]]}}<ref name="Gabriel Paulista">{{cite web|title=Beşiktaşımıza Hoş Geldin Gabriel Paulista|trans-title=Welcome to Beşiktaş, Gabriel Paulista|url=https://bjk.com.tr/tr/haber/89266/besiktasimiza-hos-geldin-gabriel-paulista.html|website=[[Beşiktaş J.K.|Beşiktaş]]|date=15 June 2024|language=Turkish|access-date=15 June 2024}}</ref>
+{{Fs player|no=14|nat=GER|pos=DF|name=[[Felix Uduokhai]]|other=on loan from {{flagg|cxxlo|GER}} [[FC Augsburg]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89639/besiktasimiza-hos-geldin-felix-uduokhai.html |title=Beşiktaşımıza Hoş Geldin Felix Uduokhai|publisher=Beşiktaş J.K. |access-date=27 August 2024}}</ref>
+{{fs player|no=17|nat=ITA|pos=FW|name=[[Ciro Immobile]]|other=from {{flagg|cxxlo|ITA}} [[SS Lazio|Lazio]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89371/besiktasimiza-hos-geldin-ciro-immobile.html |title=Beşiktaşımıza Hoş Geldin Ciro Immobile |trans-title=Welcome to Beşiktaş Ciro Immobile |language=tr |publisher=Beşiktaş J.K. |date=13 July 2024 |access-date=13 July 2024}}</ref>
+{{fs player|no=27|nat=POR|pos=MF|name=[[Rafa Silva]]|other=from {{flagg|cxxlo|POR}} [[S.L. Benfica|Benfica]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89284/rafael-alexandre-fernandes-ferreira-da-silva-istanbulda.html |title=Rafael Alexandre Fernandes Ferreira da Silva, İstanbul'da |publisher=Beşiktaş J.K. |language=tr |date=25 June 2024 }}</ref>
+{{fs player|no=28|nat=LBY|pos=MF|name=[[Al-Musrati]]|other=from {{flagg|cxxlo|POR}} [[S.C. Braga|Braga]], previously on loan}}<ref>{{cite web |url=https://www.ntvspor.net/futbol/besiktas-al-musrati-nin-opsiyonunu-kullandi-65cb8f7d15d2e0006321a317 |title=Beşiktaş, Al Musrati'nin opsiyonunu kullandı |publisher=ntvspor |access-date=13 February 2024}}</ref>
+{{fs player|no=53|nat=TUR|pos=DF|name=[[Emirhan Topçu]]|other=from [[Çaykur Rizespor]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89490/besiktasimiza-hos-geldin-emirhan-topcu.html|title=Beşiktaşımıza Hoş Geldin Emirhan Topçu |publisher=Beşiktaş J.K. |access-date=2 August 2024}}</ref>
+{{fs player|no=73|nat=ITA|pos=MF|name=[[Cher Ndour]]|other=on loan from {{flagg|cxxlo|FRA}} [[Paris Saint-Germain F.C.|Paris Saint-Germain]]}}<ref>{{cite web |title=Cher Ndour joins Beşiktaş JK on loan |url=https://en.psg.fr/teams/first-team/content/cher-ndour-joins-be%C5%9Fikta%C5%9F-jk-on-loan-paris-saint-germain-mercato-20242025 |publisher=[[Paris Saint-Germain F.C.]] |access-date=13 August 2024 |date=13 August 2024 }}</ref>
+{{fs player|no=77|nat=AUT|pos=MF|name=[[Can Keleş]]|other=from {{flagg|cxxlo|AUT}} [[FK Austria Wien|Austria Wien]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89426/besiktasimiza-hos-geldin-can-keles.html |title=Beşiktaşımıza Hoş Geldin Can Keleş |publisher=Beşiktaş J.K. |access-date=22 July 2024}}</ref>
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{fs player|no=7|nat=CRO|pos=FW|name=[[Ante Rebić]]|other=to {{flagg|cxxlo|ITA}} [[US Lecce|Lecce]]}}<ref>{{cite web |title=Rebić in giallorosso |url=https://www.uslecce.it/news/545961446918/rebic-in-giallorosso |publisher=US Lecce |access-date=26 August 2024 |language=Italian |date=26 August 2024 }}</ref><ref>{{Cite web|url=https://bjk.com.tr/tr/haber/89472/ante-rebicle-yollarimiz-ayrildi.html|title=Ante Rebic'le Yollarımız Ayrıldı|website=bjk.com.tr}}</ref>
+{{fs player|no=9|nat=TUR|pos=FW|name=[[Cenk Tosun]]|other=to [[Fenerbahçe S.K. (football)|Fenerbahçe]]}}<ref>{{cite web |url=https://www.fenerbahce.org/haberler/futbol/2024/7/ailemize-hos-geldin-cenk-tosun |title=Ailemize hoş geldin Cenk Tosun |date=16 July 2024 |publisher=Fenerbahçe S.K. |access-date=21 July 2024 |language=tr}}</ref>
+{{fs player|no=17|nat=ENG|pos=DF|name=[[Joe Worrall (footballer)|Joe Worrall]]|other=loan return to {{flagg|cxxlo|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]], later to {{flagg|cxxlo|ENG}} [[Burnley F.C.|Burnley]]}}<ref>{{Cite web|url=https://www.burnleyfootballclub.com/content/clarets-secure-worrall|title=CLARETS SECURE WORRALL &#124; BurnleyFC|website=www.burnleyfootballclub.com}}</ref><ref>{{Cite web|url=https://www.nottinghamforest.co.uk/news/2024/august/22/joe-worrall-departs/|title=Joe Worrall departs|date=22 August 2024|website=Nottingham Forest}}</ref>
+{{fs player|no=18|nat=ALG|pos=FW|name=[[Rachid Ghezzal]]|other=released}}<ref>{{cite web |url=https://www.trtspor.com.tr/haber/futbol/trendyol-super-lig/rachid-ghezzal-besiktasa-veda-etti-293751.html|title=Rachid Ghezzal, Beşiktaş'a veda etti|publisher=trtspor |access-date=2 June 2024}}</ref>
+{{fs player|no=19|nat=BIH|pos=MF|name=[[Amir Hadžiahmetović]]|other=on loan to [[Çaykur Rizespor]]}}<ref>{{cite news|url=https://faktor.ba/sport/fudbal/amir-hadziahmetovic-presao-iz-besiktasa-u-rizespor/195088|title=Amir Hadžiahmetović prešao iz Beşiktaşa u Rizespor|website=faktor.ba|date=10 August 2024|accessdate=10 August 2024|language=Bosnian}}</ref>
+{{fs player|no=40|nat=COD|pos=FW|name=[[Jackson Muleka]]|other=on loan to {{flagg|cxxlo|KSA}} [[Al-Kholood Club|Al-Kholood]]}}<ref>{{cite web|url=https://www.kamusonhaber.com.tr/besiktas-mulekayi-kiralik-gonderdi-143207h.htm|title=Beşiktaş, Muleka'yı kiralık gönderdi|trans-title=Beşiktaş sent Muleka on loan|language=Turkish|website=www.kamusonhaber.com.tr|date=22 August 2024|accessdate=22 August 2024}}</ref>
+{{fs player|no=75|nat=TUR|pos=DF|name=[[Tayfur Bingöl]]|other=on loan to [[Eyüpspor]]}}<ref>{{Cite web|url=https://www.aa.com.tr/tr/futbol/besiktas-tayfur-bingolu-eyupspora-kiraladi/3289424|title=Beşiktaş, Tayfur Bingöl'ü Eyüpspor'a kiraladı|website=www.aa.com.tr}}</ref>
+{{fs player|no=77|nat=TUR|pos=DF|name=[[Umut Meraş]]|other=to [[Eyüpspor]]}}<ref>{{cite web|url=https://www.ntv.com.tr/sporskor/eyupspor-umut-meras-ile-2-yillik-sozlesme-imzaladi,ENg_7GLJBEeG5Ovh-hSnOQ |title=Eyüpspor, Umut Meraş ile 2 yıllık sözleşme imzaladı|publisher=ntvspor |access-date=2 July 2024}}</ref>
+{{fs player|no=88|nat=SUI|pos=MF|name=[[Gökhan Inler]]|other=retired}}<ref>{{cite web|url=https://bjk.com.tr/tr/haber/89304/tesekkurler-gokhan-inler.html|title=Teşekkürler Gökhan İnler|publisher=Beşiktaş|access-date=30 June 2024}}</ref>
+{{fs player|no=|nat=FRA|pos=DF|name=[[Valentin Rosier]]|other=to {{fbaicon|ESP}} [[CD Leganés|Leganés]], previously on loan at {{fbaicon|FRA}} [[OGC Nice|Nice]]}}<ref>{{cite web|url=https://www.cdleganes.com/noticias/el-cd-leganes-incorpora-al-lateral-derecho-valentin-rosier|trans-title=CD Leganés signs right back Valentin Rosier|title=El C.D. Leganés incorpora al lateral derecho Valentin Rosier|language=Spanish|website=www.cdleganes.com|date=4 July 2024|accessdate=5 July 2024}}</ref>
+{{fs player|no=|nat=ESP|pos=DF|name=[[Javi Montero]]|other=released, previously on loan at {{flagg|cxxlo|POR}} [[F.C. Arouca|Arouca]]}}<ref>{{cite web|url=https://bjk.com.tr/tr/haber/89542/francisco-montero-ile-yollarimiz-ayrildi.html|trans-title=We Parted Ways with Francisco Montero|title=Francisco Montero ile Yollarımız Ayrıldı|language=Turkish|website=www.bjk.com.tr|date=12 August 2024|accessdate=12 August 2024}}</ref>
+{{fs player|no=|nat=BIH|pos=MF|name=[[Ajdin Hasić]]|other=to {{fbaicon|POL}} [[KS Cracovia|Cracovia]], previously on loan at {{fbaicon|BIH}} [[FK Sarajevo|Sarajevo]]}}<ref>{{cite news|url=https://faktor.ba/sport/fudbal/ajdin-hasic-predstavljen-u-novom-klubu/194401|title=Ajdin Hasić predstavljen u novom klubu|website=faktor.ba|date=1 August 2024|accessdate=1 August 2024|language=Bosnian}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=[[Erdoğan Kaya]]|other=to [[Kırklarelispor]], previously on loan at [[Beyoğlu Yeni Çarşı FK|Beyoğlu Yeni Çarşı]]}}<ref>{{cite web |url=https://www.msn.com/tr-tr/spor/other/be%C5%9Fikta%C5%9F-ta-erdo%C4%9Fan-kaya-k%C4%B1rklarelispor-a-transfer-oldu/ar-BB1r2xn8|title=Beşiktaş'ta Erdoğan Kaya, Kırklarelispor'a transfer oldu|publisher=MSN|access-date=9 August 2024|language=Turkish}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=[[Ahmet Gülay]]|other=to [[Balıkesirspor]], previously on loan at Alanya Kestelspor}}<ref>{{Cite web|url=https://www.ajansmanisa.com/haber-2456985-balikesirspor-ahmet-gulay-ve-huseyin-altintas-ile-sozlesme-imzaladi|title=Balıkesirspor, Ahmet Gülay ve Hüseyin Altıntaş ile sözleşme imzaladı|date=17 July 2024|website=Milliyet}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=[[Kerem Atakan Kesgin]]|other=on loan to [[Bandırmaspor]], previously on loan at [[Sivasspor]]}}<ref>{{cite web |url=https://www.takvim.com.tr/bugunku-takvim/2024/07/18/kerem-atakan-kesgin-bandirmasporda |title=Kerem Atakan Kesgin Bandırmaspor'da |publisher=Takvim|access-date=17 July 2024}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=[[Emrecan Uzunhan]]|other=on loan to [[Antalyaspor]], previously on loan}}<ref>{{Cite web|url=https://www.akdenizgercek.com.tr/antalyaspora-hos-geldin-emrecan-uzunhan|title=Antalyaspor'a Hoş Geldin Emrecan Uzunhan|date=7 August 2024|website=Milliyet}}</ref>
+{{fs player|no=|nat=TUR|pos=FW|name=[[Emrecan Bulut]]|other=to [[Çaykur Rizespor]], previously on loan at [[Ümraniyespor]]}}<ref>{{Cite web|url=https://www.bursadabugun.com/haber/besiktas-3-ayriligi-birden-duyurdu-1729272.html|title=Beşiktaş 3 ayrılığı birden duyurdu|date=13 July 2024|website=Milliyet}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=[[Aytuğ Batur Kömeç|Aytuğ Kömeç]]|other=on loan to {{fbaicon|SRB}} [[FK IMT|IMT]]}}<ref>{{cite web |url=https://bjk.com.tr/tr/haber/89369/aytug-batur-komec-sirbistandan-fk-imtye-gecici-transfer-oldu.html |title=Aytuğ Batur Kömeç, Sırbistan'dan FK IMT'ye Geçici Transfer Oldu |publisher=Beşiktaş J.K. |access-date=13 July 2024}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Azad Demir|other=on loan to [[Batman Petrolspor]]}}<ref>{{Cite web|url=https://www.bursadabugun.com/haber/besiktas-3-ayriligi-birden-duyurdu-1729272.html|title=Beşiktaş 3 ayrılığı birden duyurdu|date=13 July 2024|website=Milliyet}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Abdülmecid Dönmez|other=on loan to Adana (Adana 01 FK)}}<ref>{{Cite web|url=https://www.milliyet.com.tr/skorer/adana-01-fk-besiktastan-kiraladi-7158411|title=Adana 01 FK, Beşiktaş'tan kiraladı!|date=19 July 2024|website=Milliyet}}</ref>
+{{fs player|no=|nat=TUR|pos=DF|name=Bilal Ceylan|other=to [[Serik Belediyespor]], previously on loan at [[Karşıyaka S.K.|Karşıyaka]]}}<ref>{{Cite web|url=https://bjk.com.tr/tr/haber/89414/bilal-ceylan-serik-belediyespora-transfer-oldu.html|title=Bilal Ceylan, Serik Belediyespor'a Transfer Oldu|date=19 July 2024|website=Beşiktaş}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Necati Bilgiç|other=to GMG Kastamonu, previously on loan at Adana 1954 FK}}<ref>{{Cite web|url=https://bjk.com.tr/tr/haber/89448/necati-bilgic-gmg-kastamonuspora-transfer-oldu.html|title=Necati Bilgiç, GMG Kastamonuspor'a Transfer Oldu|date=26 July 2024|website=Beşiktaş}}</ref>
+{{fs player|no=|nat=TUR|pos=MF|name=Halil Çiçek|other=to [[Niğde Anadolu FK|Niğde Anadolu]], previously on loan at [[Silivrispor]]}}<ref>{{Cite web|url=https://bjk.com.tr/tr/haber/89485/halil-cicek-nigde-belediyespora-transfer-oldu.html|title=Halil Çiçek, Niğde Belediyespor'a Transfer Oldu|date=2 August 2024|website=Beşiktaş}}</ref>
+{{fs player|no=|nat=CIV|pos=DF|name=Badra Cissé|other=released, previously on loan at CSU Alba Iulia}}<ref>{{Cite web|url=https://bjk.com.tr/tr/haber/89507/badra-cisse-ile-yollarimiz-ayrildi.html|title=Badra Cisse ile Yollarımız Ayrıldı|date=6 August 2024|website=Beşiktaş}}</ref>
+{{fs end}}
+{{col-end}}
+
+===Sivasspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Alanyaspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Rizespor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Antalyaspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Gaziantep===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Adana Demirspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Samsunspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Kayserispor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Hatayspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Konyaspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Eyüpspor===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+
+===Göztepe===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+===Bodrum===
+
+{{col-begin}}
+{{col-2}}
+'''In:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-2}}
+'''Out:'''
+{{fs start|hidenote=yes}}
+{{Fs end}}
+{{col-end}}
+
+== References ==
+{{Reflist}}
+
+{{2024-25 in Turkish football}}
+{{European football transfers summer 2024}}
+{{Turkish football transfers}}
+
+{{DEFAULTSORT:Turkish Football Transfers Summer 2024}}
+[[Category:2024–25 in Turkish football|Transfers]]
+[[Category:Football transfers summer 2024|Turkey]]
+[[Category:Lists of Turkish football transfers|2023]]
