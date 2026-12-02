@@ -1,4 +1,5 @@
-"""Kramponomi oyuncu değer formülü.
+"""Kramponomi oyuncu değer formülü — v1 parçaları. 2 Aralık 2026'dan beri site valuation_v2.py'yi kullanır;
+buradaki yaş, mevki, süre, yuvarlama ve biçim fonksiyonları v2 tarafından da kullanılır.
 
 Değer (milyon €) = LİG_TABANI x yaş x mevki x süre x performans x seviye
 

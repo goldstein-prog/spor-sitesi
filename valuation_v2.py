@@ -1,4 +1,4 @@
-"""Kramponomi değer formülü v2 (TASLAK, siteye bağlı değil; lig lig onaydan sonra yayına alınacak).
+"""Kramponomi değer formülü v2 (2 Aralık 2026'dan beri sitede kullanılan formül; build.py bunu kullanır).
 
 Değer = Lig tabanı x Oyuncu kalitesi x Rol x Piyasa
 - Oyuncu kalitesi = seviye x yaş x mevki x performans x milli oyuncu

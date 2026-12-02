@@ -5,7 +5,7 @@
   "short": "Süper Lig",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 1.03,
+  "base": 1.19,
   "zones": {
    "cl": 2,
    "el": 5,
@@ -19,7 +19,7 @@
   "short": "Premier Lig",
   "country": "İngiltere",
   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-  "base": 21.97,
+  "base": 20.97,
   "zones": {
    "cl": 4,
    "el": 5,
@@ -33,7 +33,7 @@
   "short": "La Liga",
   "country": "İspanya",
   "flag": "🇪🇸",
-  "base": 14.38,
+  "base": 13.26,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -47,7 +47,7 @@
   "short": "Serie A",
   "country": "İtalya",
   "flag": "🇮🇹",
-  "base": 11.4,
+  "base": 10.51,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -61,7 +61,7 @@
   "short": "Bundesliga",
   "country": "Almanya",
   "flag": "🇩🇪",
-  "base": 12.79,
+  "base": 12.39,
   "zones": {
    "cl": 4,
    "el": 6,
@@ -75,7 +75,7 @@
   "short": "Ligue 1",
   "country": "Fransa",
   "flag": "🇫🇷",
-  "base": 12.4,
+  "base": 11.74,
   "zones": {
    "cl": 3,
    "el": 5,
@@ -89,7 +89,7 @@
   "short": "Liga Portugal",
   "country": "Portekiz",
   "flag": "🇵🇹",
-  "base": 8.61,
+  "base": 8.34,
   "zones": {
    "cl": 2,
    "el": 4,
@@ -103,13 +103,14 @@
   "short": "1. Lig",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 1.2,
+  "base": 1.38,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 6,
    "rel": 4
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "tff-2-lig-beyaz",
@@ -117,13 +118,14 @@
   "short": "2. Lig Beyaz",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.36,
+  "base": 0.41,
   "tier": 3,
   "zones": {
    "cl": 1,
    "el": 5,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "tff-2-lig-kirmizi",
@@ -131,13 +133,14 @@
   "short": "2. Lig Kırmızı",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.36,
+  "base": 0.41,
   "tier": 3,
   "zones": {
    "cl": 1,
    "el": 5,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "tff-3-lig-1",
@@ -145,13 +148,14 @@
   "short": "3. Lig 1. Grup",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.16,
+  "base": 0.18,
   "tier": 4,
   "zones": {
    "cl": 1,
    "el": 5,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "tff-3-lig-2",
@@ -159,13 +163,14 @@
   "short": "3. Lig 2. Grup",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.16,
+  "base": 0.18,
   "tier": 4,
   "zones": {
    "cl": 1,
    "el": 5,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "tff-3-lig-3",
@@ -173,13 +178,14 @@
   "short": "3. Lig 3. Grup",
   "country": "Türkiye",
   "flag": "🇹🇷",
-  "base": 0.16,
+  "base": 0.18,
   "tier": 4,
   "zones": {
    "cl": 1,
    "el": 5,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "championship",
@@ -187,7 +193,7 @@
   "short": "Championship",
   "country": "İngiltere",
   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-  "base": 5.55,
+  "base": 4.62,
   "tier": 2,
   "zones": {
    "cl": 2,
@@ -202,13 +208,14 @@
   "short": "LaLiga 2",
   "country": "İspanya",
   "flag": "🇪🇸",
-  "base": 3.02,
+  "base": 2.6,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 6,
    "rel": 4
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "serie-b",
@@ -216,13 +223,14 @@
   "short": "Serie B",
   "country": "İtalya",
   "flag": "🇮🇹",
-  "base": 2.39,
+  "base": 2.06,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 8,
    "rel": 3
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "2-bundesliga",
@@ -230,13 +238,14 @@
   "short": "2. Bundesliga",
   "country": "Almanya",
   "flag": "🇩🇪",
-  "base": 4.14,
+  "base": 3.75,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 3,
    "rel": 2
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "ligue-2",
@@ -244,13 +253,14 @@
   "short": "Ligue 2",
   "country": "Fransa",
   "flag": "🇫🇷",
-  "base": 2.86,
+  "base": 2.53,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 5,
    "rel": 2
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "liga-portugal-2",
@@ -258,13 +268,14 @@
   "short": "Liga Portugal 2",
   "country": "Portekiz",
   "flag": "🇵🇹",
-  "base": 1.32,
+  "base": 1.19,
   "tier": 2,
   "zones": {
    "cl": 2,
    "el": 3,
    "rel": 2
-  }
+  },
+  "base_src": "tahmin"
  },
  {
   "id": "eredivisie",
@@ -272,7 +283,7 @@
   "short": "Eredivisie",
   "country": "Hollanda",
   "flag": "🇳🇱",
-  "base": 6.0,
+  "base": 6.15,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 2,
@@ -287,7 +298,7 @@
   "short": "Belçika",
   "country": "Belçika",
   "flag": "🇧🇪",
-  "base": 4.45,
+  "base": 4.38,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -302,7 +313,7 @@
   "short": "İskoçya",
   "country": "İskoçya",
   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-  "base": 4.15,
+  "base": 4.32,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -317,7 +328,7 @@
   "short": "Avusturya",
   "country": "Avusturya",
   "flag": "🇦🇹",
-  "base": 2.52,
+  "base": 2.14,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -332,7 +343,7 @@
   "short": "Yunanistan",
   "country": "Yunanistan",
   "flag": "🇬🇷",
-  "base": 4.11,
+  "base": 4.39,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -347,7 +358,7 @@
   "short": "Danimarka",
   "country": "Danimarka",
   "flag": "🇩🇰",
-  "base": 3.61,
+  "base": 3.55,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -362,7 +373,7 @@
   "short": "Norveç",
   "country": "Norveç",
   "flag": "🇳🇴",
-  "base": 2.84,
+  "base": 2.79,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -377,7 +388,7 @@
   "short": "İsveç",
   "country": "İsveç",
   "flag": "🇸🇪",
-  "base": 2.66,
+  "base": 2.61,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 1,
@@ -392,7 +403,7 @@
   "short": "Rusya",
   "country": "Rusya",
   "flag": "🇷🇺",
-  "base": 4.3,
+  "base": 4.22,
   "group": "Diğer Avrupa ligleri",
   "zones": {
    "cl": 0,
@@ -407,7 +418,7 @@
   "short": "MLS",
   "country": "ABD",
   "flag": "🇺🇸",
-  "base": 4.3,
+  "base": 4.22,
   "base_src": "tahmin",
   "group": "Amerika ligleri",
   "zones": {
@@ -422,7 +433,7 @@
   "short": "Brezilya",
   "country": "Brezilya",
   "flag": "🇧🇷",
-  "base": 6.02,
+  "base": 5.91,
   "base_src": "tahmin",
   "group": "Amerika ligleri",
   "zones": {
@@ -437,7 +448,7 @@
   "short": "Arjantin",
   "country": "Arjantin",
   "flag": "🇦🇷",
-  "base": 3.44,
+  "base": 3.38,
   "base_src": "tahmin",
   "group": "Amerika ligleri",
   "zones": {
@@ -452,7 +463,7 @@
   "short": "Meksika",
   "country": "Meksika",
   "flag": "🇲🇽",
-  "base": 6.06,
+  "base": 6.25,
   "base_src": "bedel",
   "group": "Amerika ligleri",
   "zones": {
@@ -467,7 +478,7 @@
   "short": "Kolombiya",
   "country": "Kolombiya",
   "flag": "🇨🇴",
-  "base": 2.58,
+  "base": 2.53,
   "base_src": "tahmin",
   "group": "Amerika ligleri",
   "zones": {
@@ -482,7 +493,7 @@
   "short": "Şili",
   "country": "Şili",
   "flag": "🇨🇱",
-  "base": 2.15,
+  "base": 2.11,
   "base_src": "tahmin",
   "group": "Amerika ligleri",
   "zones": {
@@ -497,7 +508,7 @@
   "short": "Suudi Arabistan",
   "country": "Suudi Arabistan",
   "flag": "🇸🇦",
-  "base": 6.87,
+  "base": 6.75,
   "base_src": "tahmin",
   "group": "Asya ve Okyanusya ligleri",
   "zones": {
@@ -512,7 +523,7 @@
   "short": "Japonya",
   "country": "Japonya",
   "flag": "🇯🇵",
-  "base": 3.44,
+  "base": 3.38,
   "base_src": "tahmin",
   "group": "Asya ve Okyanusya ligleri",
   "zones": {
@@ -527,7 +538,7 @@
   "short": "Çin",
   "country": "Çin",
   "flag": "🇨🇳",
-  "base": 2.58,
+  "base": 2.53,
   "base_src": "tahmin",
   "group": "Asya ve Okyanusya ligleri",
   "zones": {
@@ -542,7 +553,7 @@
   "short": "Avustralya",
   "country": "Avustralya",
   "flag": "🇦🇺",
-  "base": 2.15,
+  "base": 2.11,
   "base_src": "tahmin",
   "group": "Asya ve Okyanusya ligleri",
   "zones": {
@@ -557,7 +568,7 @@
   "short": "Hindistan",
   "country": "Hindistan",
   "flag": "🇮🇳",
-  "base": 1.29,
+  "base": 1.27,
   "base_src": "tahmin",
   "group": "Asya ve Okyanusya ligleri",
   "zones": {
@@ -572,7 +583,7 @@
   "short": "Güney Afrika",
   "country": "Güney Afrika",
   "flag": "🇿🇦",
-  "base": 2.15,
+  "base": 2.11,
   "base_src": "tahmin",
   "group": "Afrika ligleri",
   "zones": {

@@ -51,3 +51,8 @@ Sıra kullanıcıyla birlikte belirlendi (1 Aralık 2026). Bir adım bitmeden so
   Yeni çarpan: milli oyuncu x1,11. Lig tabanları bedellere göre: SL x1,13, Championship x0,46, Serie A x0,75, diğer
   üst ligler x0,79-0,87. Yaş/mevki küçük düzeltmeler. Dışarıda bırakmalı doğrulama RMS 0,629 -> 0,566.
   Başakşehir 26,9 -> 31,8 mn; bedel verisi orta sınıf SL için daha fazlasını desteklemiyor.
+
+## Formül v2 yayında (2 Ara 2026)
+- Rol ağırlıklı kulüp gücü, performans 0,80-1,30, seviye 1,43, bedel kanıtıyla seviye harmanlama (orta kural), milli x1,11.
+- Araçlar: tools/fit.py (bedel testi), tools/fees.py (bedel verisi), tools/level_check.py (seviye kanıtı), tools/v2_bases.py, tools/v2_compare.py.
+- Sırada: lig lig gözden geçirme (kullanıcıyla), kanıtı olmayan oyuncuların seviyeleri.
