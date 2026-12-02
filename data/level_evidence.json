@@ -105,13 +105,18 @@
 "sezon": 2026.6
 },
 "sidiki cherif@coventry-city": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 24.5,
 "sezon": 2026.6
 },
 "dominik livakovic@barcelona": {
 "kanit": 2.5,
 "bedel": 2.0,
+"sezon": 2026.6
+},
+"alexey batrakov@galatasaray": {
+"kanit": 6.5,
+"bedel": 25.0,
 "sezon": 2026.6
 },
 "rafael leao@galatasaray": {
@@ -240,7 +245,7 @@
 "sezon": 2026.6
 },
 "zadok yohanna@brighton": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 24.94,
 "sezon": 2026.6
 },
@@ -250,7 +255,7 @@
 "sezon": 2026.6
 },
 "jan paul van hecke@tottenham-hotspur": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 60.32,
 "sezon": 2026.6
 },
@@ -355,7 +360,7 @@
 "sezon": 2026.6
 },
 "merlin rohl@everton": {
-"kanit": 5.0,
+"kanit": 4.5,
 "bedel": 20.068,
 "sezon": 2026.6
 },
@@ -410,12 +415,12 @@
 "sezon": 2026.6
 },
 "maxime esteve@rb-leipzig": {
-"kanit": 8.5,
+"kanit": 8.0,
 "bedel": 31.668,
 "sezon": 2026.6
 },
 "reigan heskey@fc-koln": {
-"kanit": 5.5,
+"kanit": 5.0,
 "bedel": 9.28,
 "sezon": 2026.6
 },
@@ -425,12 +430,12 @@
 "sezon": 2026.6
 },
 "tarik muharemovic@leeds-united": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 39.556,
 "sezon": 2026.6
 },
 "joao gomes@aston-villa": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 44.08,
 "sezon": 2026.6
 },
@@ -450,7 +455,7 @@
 "sezon": 2026.6
 },
 "elliot anderson@manchester-city": {
-"kanit": 9.0,
+"kanit": 8.5,
 "bedel": 134.56,
 "sezon": 2026.6
 },
@@ -490,12 +495,12 @@
 "sezon": 2026.6
 },
 "valentin barco@chelsea": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 39.44,
 "sezon": 2026.6
 },
 "gonzalo garcia@fulham": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 39.44,
 "sezon": 2026.6
 },
@@ -630,7 +635,7 @@
 "sezon": 2026.6
 },
 "ezri konsa@arsenal": {
-"kanit": 8.0,
+"kanit": 7.5,
 "bedel": 59.16,
 "sezon": 2026.6
 },
@@ -775,12 +780,12 @@
 "sezon": 2026.6
 },
 "marc guiu@rb-leipzig": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 16.936,
 "sezon": 2026.6
 },
 "taylor harwoodbellis@aston-villa": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 29.0,
 "sezon": 2026.6
 },
@@ -810,7 +815,7 @@
 "sezon": 2026.6
 },
 "brooke nortoncuffy@hull-city": {
-"kanit": 5.5,
+"kanit": 5.0,
 "bedel": 13.92,
 "sezon": 2026.6
 },
@@ -850,7 +855,7 @@
 "sezon": 2026.6
 },
 "jhon lucumi@juventus": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 20.1,
 "sezon": 2026.6
 },
@@ -940,7 +945,7 @@
 "sezon": 2024.6
 },
 "douglas luiz@juventus": {
-"kanit": 8.0,
+"kanit": 7.5,
 "bedel": 49.184,
 "sezon": 2024.6
 },
@@ -950,7 +955,7 @@
 "sezon": 2024.6
 },
 "tommy doyle@wolves": {
-"kanit": 4.5,
+"kanit": 5.0,
 "bedel": 4.988,
 "sezon": 2024.6
 },
@@ -1000,7 +1005,7 @@
 "sezon": 2024.6
 },
 "michael olise@bayern-munich": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 69.6,
 "sezon": 2024.6
 },
@@ -1020,7 +1025,7 @@
 "sezon": 2024.6
 },
 "max dean@kaa-gent": {
-"kanit": 3.5,
+"kanit": 3.0,
 "bedel": 2.32,
 "sezon": 2024.6
 },
@@ -1050,7 +1055,7 @@
 "sezon": 2024.6
 },
 "leny yoro@manchester-united": {
-"kanit": 8.5,
+"kanit": 8.0,
 "bedel": 60.32,
 "sezon": 2024.6
 },
@@ -1090,7 +1095,7 @@
 "sezon": 2024.6
 },
 "dominic solanke@tottenham-hotspur": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 63.8,
 "sezon": 2024.6
 },
@@ -1140,7 +1145,7 @@
 "sezon": 2024.6
 },
 "sander berge@fulham": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 29.0,
 "sezon": 2024.6
 },
@@ -1150,12 +1155,12 @@
 "sezon": 2024.6
 },
 "joachim andersen@fulham": {
-"kanit": 9.0,
+"kanit": 8.5,
 "bedel": 34.8,
 "sezon": 2024.6
 },
 "harvey blair@portsmouth": {
-"kanit": -1.5,
+"kanit": -2.0,
 "bedel": 0.348,
 "sezon": 2024.6
 },
@@ -1170,7 +1175,7 @@
 "sezon": 2024.6
 },
 "ferdi kadioglu@brighton": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 29.0,
 "sezon": 2024.6
 },
@@ -1195,7 +1200,7 @@
 "sezon": 2024.6
 },
 "billy gilmour@napoli": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 18.56,
 "sezon": 2024.6
 },
@@ -1230,7 +1235,7 @@
 "sezon": 2025.6
 },
 "jeremie frimpong@liverpool": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 34.22,
 "sezon": 2025.6
 },
@@ -1245,12 +1250,12 @@
 "sezon": 2025.6
 },
 "giorgi mamardashvili@liverpool": {
-"kanit": 8.0,
+"kanit": 7.5,
 "bedel": 33.64,
 "sezon": 2025.6
 },
 "mike penders@chelsea": {
-"kanit": 5.5,
+"kanit": 5.0,
 "bedel": 19.72,
 "sezon": 2025.6
 },
@@ -1260,7 +1265,7 @@
 "sezon": 2025.6
 },
 "mark flekken@bayer-leverkusen": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 12.76,
 "sezon": 2025.6
 },
@@ -1290,7 +1295,7 @@
 "sezon": 2025.6
 },
 "mathys tel@tottenham-hotspur": {
-"kanit": 6.0,
+"kanit": 5.5,
 "bedel": 34.8,
 "sezon": 2025.6
 },
@@ -1320,7 +1325,7 @@
 "sezon": 2025.6
 },
 "habib diarra@sunderland": {
-"kanit": 7.5,
+"kanit": 7.0,
 "bedel": 34.8,
 "sezon": 2025.6
 },
@@ -1390,7 +1395,7 @@
 "sezon": 2025.6
 },
 "mathias kvistgaarden@norwich-city": {
-"kanit": 4.5,
+"kanit": 5.0,
 "bedel": 8.004,
 "sezon": 2025.6
 },
@@ -1400,7 +1405,7 @@
 "sezon": 2025.6
 },
 "ramon sosa@palmeiras": {
-"kanit": 6.5,
+"kanit": 6.0,
 "bedel": 11.6,
 "sezon": 2025.6
 },
@@ -1415,7 +1420,7 @@
 "sezon": 2025.6
 },
 "anthony elanga@newcastle-united": {
-"kanit": 8.0,
+"kanit": 7.5,
 "bedel": 63.8,
 "sezon": 2025.6
 },
@@ -1455,7 +1460,7 @@
 "sezon": 2025.6
 },
 "hugo ekitike@liverpool": {
-"kanit": 8.0,
+"kanit": 7.5,
 "bedel": 80.04,
 "sezon": 2025.6
 },
@@ -1475,7 +1480,7 @@
 "sezon": 2025.6
 },
 "granit xhaka@sunderland": {
-"kanit": 7.0,
+"kanit": 6.5,
 "bedel": 15.08,
 "sezon": 2025.6
 },
@@ -1490,7 +1495,7 @@
 "sezon": 2025.6
 },
 "kieffer moore@wrexham": {
-"kanit": 6.0,
+"kanit": 6.5,
 "bedel": 2.32,
 "sezon": 2025.6
 },
@@ -1590,12 +1595,12 @@
 "sezon": 2025.6
 },
 "callum doyle@wrexham": {
-"kanit": 8.0,
+"kanit": 8.5,
 "bedel": 8.7,
 "sezon": 2025.6
 },
 "noah okafor@leeds-united": {
-"kanit": 4.0,
+"kanit": 3.5,
 "bedel": 20.88,
 "sezon": 2025.6
 },
@@ -1630,7 +1635,7 @@
 "sezon": 2025.6
 },
 "darnell furlong@ipswich-town": {
-"kanit": 4.0,
+"kanit": 3.5,
 "bedel": 4.64,
 "sezon": 2025.6
 },
@@ -1715,7 +1720,7 @@
 "sezon": 2025.6
 },
 "senne lammens@manchester-united": {
-"kanit": 5.0,
+"kanit": 4.5,
 "bedel": 20.996,
 "sezon": 2025.6
 },
@@ -1835,7 +1840,7 @@
 "sezon": 2025.6
 },
 "emmanuel fernandez@rangers": {
-"kanit": 3.5,
+"kanit": 4.0,
 "bedel": 4.06,
 "sezon": 2025.6
 },
@@ -1983,5 +1988,165 @@
 "kanit": 9.0,
 "bedel": 18.0,
 "sezon": 2025.6
+},
+"victor osimhen@galatasaray": {
+"kanit": 9.5,
+"bedel": 75,
+"sezon": 2026.6
+},
+"ismael saibari@bayern-munich": {
+"kanit": 7.0,
+"bedel": 50,
+"sezon": 2026.6
+},
+"nathaniel brown@bayern-munich": {
+"kanit": 7.5,
+"bedel": 50,
+"sezon": 2026.6
+},
+"konstantinos karetsas@borussia-dortmund": {
+"kanit": 6.5,
+"bedel": 30,
+"sezon": 2026.6
+},
+"guela doue@bayer-leverkusen": {
+"kanit": 8.0,
+"bedel": 28,
+"sezon": 2026.6
+},
+"moussa diaby@bayer-leverkusen": {
+"kanit": 7.5,
+"bedel": 30,
+"sezon": 2026.6
+},
+"goncalo ramos@milan": {
+"kanit": 8.5,
+"bedel": 70,
+"sezon": 2026.6
+},
+"diego moreira@milan": {
+"kanit": 7.5,
+"bedel": 50,
+"sezon": 2026.6
+},
+"mario gila@milan": {
+"kanit": 7.5,
+"bedel": 30,
+"sezon": 2026.6
+},
+"yan diomande@real-madrid": {
+"kanit": 9.5,
+"bedel": 125,
+"sezon": 2026.6
+},
+"morten hjulmand@atletico-madrid": {
+"kanit": 7.5,
+"bedel": 42,
+"sezon": 2026.6
+},
+"carlos espi@real-madrid": {
+"kanit": 6.5,
+"bedel": 25,
+"sezon": 2026.6
+},
+"karim adeyemi@barcelona": {
+"kanit": 5.5,
+"bedel": 22,
+"sezon": 2026.6
+},
+"ferran torres@psg": {
+"kanit": 7.5,
+"bedel": 48.5,
+"sezon": 2026.6
+},
+"maghnes akliouche@psg": {
+"kanit": 8.0,
+"bedel": 50,
+"sezon": 2026.6
+},
+"matthis abline@monaco": {
+"kanit": 6.5,
+"bedel": 25,
+"sezon": 2026.6
+},
+"mika godts@psg": {
+"kanit": 8.0,
+"bedel": 45,
+"sezon": 2026.6
+},
+"kodai sano@psv-eindhoven": {
+"kanit": 6.0,
+"bedel": 14.5,
+"sezon": 2026.6
+},
+"sven mijnans@psv-eindhoven": {
+"kanit": 5.5,
+"bedel": 13.5,
+"sezon": 2026.6
+},
+"marcos leonardo@ajax-amsterdam": {
+"kanit": 8.0,
+"bedel": 19.5,
+"sezon": 2026.6
+},
+"caio henrique@ajax-amsterdam": {
+"kanit": 7.0,
+"bedel": 10,
+"sezon": 2026.6
+},
+"nacho ferri@feyenoord-rotterdam": {
+"kanit": 4.5,
+"bedel": 9,
+"sezon": 2026.6
+},
+"sam lammers@psv-eindhoven": {
+"kanit": 2.5,
+"bedel": 2,
+"sezon": 2026.6
+},
+"rafiu durosinmi@racing-genk": {
+"kanit": 5.0,
+"bedel": 10.5,
+"sezon": 2026.6
+},
+"camilo duran@celtic": {
+"kanit": 4.0,
+"bedel": 7.0,
+"sezon": 2026.6
+},
+"luis balbo@sk-sturm-graz": {
+"kanit": 4.0,
+"bedel": 1.5,
+"sezon": 2026.6
+},
+"valmir matoshi@sk-sturm-graz": {
+"kanit": 1.0,
+"bedel": 0.7,
+"sezon": 2026.6
+},
+"bartosz slisz@brondby-if": {
+"kanit": 3.5,
+"bedel": 3.0,
+"sezon": 2026.6
+},
+"federico vinas@toluca": {
+"kanit": 5.5,
+"bedel": 11.1,
+"sezon": 2026.6
+},
+"elias montiel@atlas": {
+"kanit": 6.0,
+"bedel": 10.3,
+"sezon": 2026.6
+},
+"orbelin pineda@monterrey": {
+"kanit": 5.0,
+"bedel": 8,
+"sezon": 2026.6
+},
+"luis esteves@atlas": {
+"kanit": 3.5,
+"bedel": 6,
+"sezon": 2026.6
 }
 }

@@ -101,6 +101,16 @@
    "mac": 12
   },
   {
+   "oyuncu": "Alexey Batrakov",
+   "kulup": "galatasaray",
+   "editor": 8,
+   "kanit": 6.5,
+   "bedel": 25.0,
+   "sezon": 2026.6,
+   "yas": 21,
+   "mac": 10
+  },
+  {
    "oyuncu": "Matei Ilie",
    "kulup": "kasimpasa",
    "editor": 5.5,
@@ -296,7 +306,7 @@
    "oyuncu": "Maxime Estève",
    "kulup": "rb-leipzig",
    "editor": 6.5,
-   "kanit": 8.5,
+   "kanit": 8.0,
    "bedel": 31.668,
    "sezon": 2026.6,
    "yas": 24,
@@ -306,20 +316,10 @@
    "oyuncu": "Michael Olise",
    "kulup": "bayern-munich",
    "editor": 8.75,
-   "kanit": 7.5,
+   "kanit": 7.0,
    "bedel": 69.6,
    "sezon": 2024.6,
    "yas": 24,
-   "mac": 10
-  },
-  {
-   "oyuncu": "Mark Flekken",
-   "kulup": "bayer-leverkusen",
-   "editor": 5.5,
-   "kanit": 7.0,
-   "bedel": 12.76,
-   "sezon": 2025.6,
-   "yas": 33,
    "mac": 10
   },
   {
@@ -341,6 +341,16 @@
    "sezon": 2025.6,
    "yas": 22,
    "mac": 0
+  },
+  {
+   "oyuncu": "Guela Doué",
+   "kulup": "bayer-leverkusen",
+   "editor": 6.5,
+   "kanit": 8.0,
+   "bedel": 28,
+   "sezon": 2026.6,
+   "yas": 24,
+   "mac": 1
   }
  ],
  "la-liga": [
@@ -413,6 +423,26 @@
    "sezon": 2025.6,
    "yas": 28,
    "mac": 8
+  },
+  {
+   "oyuncu": "Yan Diomande",
+   "kulup": "real-madrid",
+   "editor": 8.0,
+   "kanit": 9.5,
+   "bedel": 125,
+   "sezon": 2026.6,
+   "yas": 20,
+   "mac": 13
+  },
+  {
+   "oyuncu": "Karim Adeyemi",
+   "kulup": "barcelona",
+   "editor": 7.5,
+   "kanit": 5.5,
+   "bedel": 22,
+   "sezon": 2026.6,
+   "yas": 24,
+   "mac": 13
   }
  ],
  "serie-a": [
@@ -603,16 +633,6 @@
    "mac": 4
   },
   {
-   "oyuncu": "Zadok Yohanna",
-   "kulup": "brighton",
-   "editor": 4.5,
-   "kanit": 6.0,
-   "bedel": 24.94,
-   "sezon": 2026.6,
-   "yas": 19,
-   "mac": 1
-  },
-  {
    "oyuncu": "Víctor Muñoz",
    "kulup": "liverpool",
    "editor": 7.0,
@@ -661,6 +681,16 @@
    "sezon": 2026.6,
    "yas": 20,
    "mac": 11
+  },
+  {
+   "oyuncu": "Merlin Röhl",
+   "kulup": "everton",
+   "editor": 6.0,
+   "kanit": 4.5,
+   "bedel": 20.068,
+   "sezon": 2026.6,
+   "yas": 24,
+   "mac": 8
   },
   {
    "oyuncu": "Jaidon Anthony",
@@ -763,16 +793,6 @@
    "mac": 9
   },
   {
-   "oyuncu": "Ezri Konsa",
-   "kulup": "arsenal",
-   "editor": 6.5,
-   "kanit": 8.0,
-   "bedel": 59.16,
-   "sezon": 2026.6,
-   "yas": 29,
-   "mac": 10
-  },
-  {
    "oyuncu": "Sávio",
    "kulup": "tottenham-hotspur",
    "editor": 7.5,
@@ -871,16 +891,6 @@
    "sezon": 2026.6,
    "yas": 21,
    "mac": 5
-  },
-  {
-   "oyuncu": "Taylor Harwood-Bellis",
-   "kulup": "aston-villa",
-   "editor": 6.0,
-   "kanit": 7.5,
-   "bedel": 29.0,
-   "sezon": 2026.6,
-   "yas": 24,
-   "mac": 2
   },
   {
    "oyuncu": "Ibrahim Mbaye",
@@ -1026,7 +1036,7 @@
    "oyuncu": "Joachim Andersen",
    "kulup": "fulham",
    "editor": 5.5,
-   "kanit": 9.0,
+   "kanit": 8.5,
    "bedel": 34.8,
    "sezon": 2024.6,
    "yas": 30,
@@ -1081,6 +1091,16 @@
    "sezon": 2025.6,
    "yas": 23,
    "mac": 10
+  },
+  {
+   "oyuncu": "Mathys Tel",
+   "kulup": "tottenham-hotspur",
+   "editor": 7.0,
+   "kanit": 5.5,
+   "bedel": 34.8,
+   "sezon": 2025.6,
+   "yas": 21,
+   "mac": 8
   },
   {
    "oyuncu": "Adrien Truffert",
@@ -1213,16 +1233,6 @@
    "mac": 2
   },
   {
-   "oyuncu": "Granit Xhaka",
-   "kulup": "sunderland",
-   "editor": 5.5,
-   "kanit": 7.0,
-   "bedel": 15.08,
-   "sezon": 2025.6,
-   "yas": 34,
-   "mac": 10
-  },
-  {
    "oyuncu": "Kiernan Dewsbury-Hall",
    "kulup": "everton",
    "editor": 6.5,
@@ -1266,7 +1276,7 @@
    "oyuncu": "Noah Okafor",
    "kulup": "leeds-united",
    "editor": 6.5,
-   "kanit": 4.0,
+   "kanit": 3.5,
    "bedel": 20.88,
    "sezon": 2025.6,
    "yas": 26,
@@ -1286,7 +1296,7 @@
    "oyuncu": "Darnell Furlong",
    "kulup": "ipswich-town",
    "editor": 5.5,
-   "kanit": 4.0,
+   "kanit": 3.5,
    "bedel": 4.64,
    "sezon": 2025.6,
    "yas": 31,
@@ -1346,7 +1356,7 @@
    "oyuncu": "Senne Lammens",
    "kulup": "manchester-united",
    "editor": 6.5,
-   "kanit": 5.0,
+   "kanit": 4.5,
    "bedel": 20.996,
    "sezon": 2025.6,
    "yas": 24,
@@ -1498,7 +1508,7 @@
    "oyuncu": "Harvey Blair",
    "kulup": "portsmouth",
    "editor": 4.5,
-   "kanit": -1.5,
+   "kanit": -2.0,
    "bedel": 0.348,
    "sezon": 2024.6,
    "yas": 23,
@@ -1578,7 +1588,7 @@
    "oyuncu": "Kieffer Moore",
    "kulup": "wrexham",
    "editor": 4.5,
-   "kanit": 6.0,
+   "kanit": 6.5,
    "bedel": 2.32,
    "sezon": 2025.6,
    "yas": 34,
@@ -1638,7 +1648,7 @@
    "oyuncu": "Callum Doyle",
    "kulup": "wrexham",
    "editor": 4.5,
-   "kanit": 8.0,
+   "kanit": 8.5,
    "bedel": 8.7,
    "sezon": 2025.6,
    "yas": 23,
@@ -1771,16 +1781,6 @@
    "mac": 13
   },
   {
-   "oyuncu": "Emmanuel Fernandez",
-   "kulup": "rangers",
-   "editor": 5.0,
-   "kanit": 3.5,
-   "bedel": 4.06,
-   "sezon": 2025.6,
-   "yas": 25,
-   "mac": 15
-  },
-  {
    "oyuncu": "Djeidi Gassama",
    "kulup": "rangers",
    "editor": 5.0,
@@ -1818,7 +1818,7 @@
    "oyuncu": "Max Dean",
    "kulup": "kaa-gent",
    "editor": 5.0,
-   "kanit": 3.5,
+   "kanit": 3.0,
    "bedel": 2.32,
    "sezon": 2024.6,
    "yas": 22,
@@ -1877,6 +1877,36 @@
    "sezon": 2025.6,
    "yas": 33,
    "mac": 14
+  },
+  {
+   "oyuncu": "Marcos Leonardo",
+   "kulup": "ajax-amsterdam",
+   "editor": 5.5,
+   "kanit": 8.0,
+   "bedel": 19.5,
+   "sezon": 2026.6,
+   "yas": 23,
+   "mac": 10
+  },
+  {
+   "oyuncu": "Caio Henrique",
+   "kulup": "ajax-amsterdam",
+   "editor": 5.5,
+   "kanit": 7.0,
+   "bedel": 10,
+   "sezon": 2026.6,
+   "yas": 29,
+   "mac": 7
+  },
+  {
+   "oyuncu": "Sam Lammers",
+   "kulup": "psv-eindhoven",
+   "editor": 5.5,
+   "kanit": 2.5,
+   "bedel": 2,
+   "sezon": 2026.6,
+   "yas": 29,
+   "mac": 1
   }
  ],
  "rusya-premier-lig": [
@@ -1889,6 +1919,18 @@
    "sezon": 2025.6,
    "yas": 27,
    "mac": 14
+  }
+ ],
+ "avusturya-bundesliga": [
+  {
+   "oyuncu": "Valmir Matoshi",
+   "kulup": "sk-sturm-graz",
+   "editor": 4.5,
+   "kanit": 1.0,
+   "bedel": 0.7,
+   "sezon": 2026.6,
+   "yas": 23,
+   "mac": 8
   }
  ]
 }
