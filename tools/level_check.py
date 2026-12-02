@@ -27,6 +27,7 @@ def implied(p, c, fee, season):
 
 
 if __name__ == "__main__":
+    V.EVID.clear()  # ima edilen seviye, eski kanıt harmanlaması olmadan hesaplanmalı (döngüsel olmasın)
     w = fit.load_world(); fit.model(w)
     idx = {}
     for lid, (lg, cl) in w.items():
@@ -38,10 +39,12 @@ if __name__ == "__main__":
         ev.append((f["player"], f["to"], f["fee_eur_m"], 2026.6))
     for f in json.load(open(os.path.join(ROOT, "data", "fees_history.json"), encoding="utf-8")):
         ev.append((f["player"], f["to"], f["fee_eur_m"], f["season"]))
+    ev += [(n, None, fee, 2026.6) for n, fee in fit.BEDELLER + fit.EXTRA]  # 2026 yazı çapaları (kulüp yazılı değil: ad tekse)
     best = {}
     for n, to, fee, season in ev:
-        for p, c in idx.get(key(n), []):
-            if same_club(c["name"], to) or same_club(to, c["name"]):
+        hits = idx.get(key(n), []) or idx.get(key(n).replace("aleksey", "alexey").replace("aleksandr", "alexander"), [])
+        for p, c in hits:
+            if (to is None and len(hits) == 1) or (to and (same_club(c["name"], to) or same_club(to, c["name"]))):
                 k = (p["name"], c["slug"])
                 if k not in best or best[k][3] < season:  # en yeni bedel
                     best[k] = (p, c, fee, season)
