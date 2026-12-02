@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-01T10:47+00:00",
+ "updated": "2026-12-02T07:55+00:00",
  "matches": [
-  {
-   "id": "401879237",
-   "league": "premier-lig",
-   "date": "2026-11-23T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "brentford",
-   "away": "everton",
-   "hs": "4",
-   "as": "0",
-   "venue": "Gtech Community Stadium"
-  },
   {
    "id": "401879225",
    "league": "premier-lig",
@@ -137,177 +125,13 @@
    "id": "401879221",
    "league": "premier-lig",
    "date": "2026-12-01T20:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "coventry-city",
    "away": "ipswich-town",
-   "hs": null,
-   "as": null,
-   "venue": "Coventry Building Society Arena",
-   "home_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Carl Rushworth",
-      "jersey": "19",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Milan van Ewijk",
-      "jersey": "27",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Jay Da Silva",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Stephen Mfuni",
-      "jersey": "12",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ethan Pinnock",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Bobby Thomas",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Frank Onyeka",
-      "jersey": "16",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gustavo Hamer",
-      "jersey": "38",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Sidiki Cherif",
-      "jersey": "49",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Tatsuhiro Sakamoto",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Jack Rudoni",
-      "jersey": "5",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Taiwo Awoniyi"
-    ],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Christian Walton",
-      "jersey": "28",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Abdoul Ouattara",
-      "jersey": "42",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Leif Davis",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Sasa Lukic",
-      "jersey": "23",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Issa Diop",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Dara O'Shea",
-      "jersey": "26",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Fatawu Issahaku",
-      "jersey": "7",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Exequiel Palacios",
-      "jersey": "25",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Emersonn",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Julio Enciso",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Jack Clarke",
-      "jersey": "47",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "B",
-     "M",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "2",
+   "as": "0",
+   "venue": "Coventry Building Society Arena"
   },
   {
    "id": "401879222",
@@ -2512,7 +2336,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "3-4-2-1",
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Carl Rushworth",
@@ -2524,73 +2348,71 @@
       "name": "Milan van Ewijk",
       "jersey": "27",
       "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Jay Da Silva",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LM"
+      "pos": "RB"
      },
      {
       "name": "Stephen Mfuni",
       "jersey": "12",
-      "place": 4,
-      "pos": "CD-L"
+      "place": 3,
+      "pos": "LB"
      },
      {
-      "name": "Ethan Pinnock",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD"
+      "name": "Matt Grimes",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
      },
      {
       "name": "Bobby Thomas",
       "jersey": "4",
-      "place": 6,
+      "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Frank Onyeka",
-      "jersey": "16",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gustavo Hamer",
-      "jersey": "38",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Sidiki Cherif",
-      "jersey": "49",
-      "place": 9,
-      "pos": "F"
+      "name": "Ethan Pinnock",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-L"
      },
      {
       "name": "Tatsuhiro Sakamoto",
       "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Victor Torp",
+      "jersey": "29",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Brandon Thomas-Asante",
+      "jersey": "23",
+      "place": 9,
+      "pos": "F"
      },
      {
       "name": "Jack Rudoni",
       "jersey": "5",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Yann Gboho",
+      "jersey": "34",
       "place": 11,
-      "pos": "CF-L"
+      "pos": "AM-L"
      }
     ],
-    "out": [
-     "Taiwo Awoniyi"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
      "M",
      "G",
-     "M"
+     "M",
+     "G"
     ]
    }
   },
@@ -2709,20 +2531,20 @@
       "pos": "LB"
      },
      {
-      "name": "Sasa Lukic",
-      "jersey": "23",
+      "name": "Exequiel Palacios",
+      "jersey": "25",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Issa Diop",
-      "jersey": "6",
+      "name": "Dara O'Shea",
+      "jersey": "26",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Dara O'Shea",
-      "jersey": "26",
+      "name": "Issa Diop",
+      "jersey": "6",
       "place": 6,
       "pos": "CD-L"
      },
@@ -2733,8 +2555,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Exequiel Palacios",
-      "jersey": "25",
+      "name": "Sasa Lukic",
+      "jersey": "23",
       "place": 8,
       "pos": "RM"
      },
@@ -2751,8 +2573,8 @@
       "pos": "AM"
      },
      {
-      "name": "Jack Clarke",
-      "jersey": "47",
+      "name": "Jaden Philogene",
+      "jersey": "11",
       "place": 11,
       "pos": "AM-L"
      }
@@ -2761,10 +2583,10 @@
     "banned": [],
     "form": [
      "B",
+     "M",
+     "M",
      "B",
-     "M",
-     "M",
-     "B"
+     "M"
     ]
    }
   },

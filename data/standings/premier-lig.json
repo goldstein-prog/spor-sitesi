@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "week": 12,
  "rows": [
   {
@@ -81,6 +81,12 @@
    "p": 15
   },
   {
+   "team": "Coventry City",
+   "o": 13,
+   "av": -9,
+   "p": 15
+  },
+  {
    "team": "Nottingham Forest",
    "o": 12,
    "av": -5,
@@ -88,14 +94,8 @@
   },
   {
    "team": "Ipswich Town",
-   "o": 12,
-   "av": -7,
-   "p": 12
-  },
-  {
-   "team": "Coventry City",
-   "o": 12,
-   "av": -11,
+   "o": 13,
+   "av": -9,
    "p": 12
   },
   {

@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-01T10:47+00:00",
+ "updated": "2026-12-02T07:55+00:00",
  "matches": [
-  {
-   "id": "401882802",
-   "league": "la-liga",
-   "date": "2026-11-23T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "levante",
-   "away": "elche",
-   "hs": "1",
-   "as": "1",
-   "venue": "Estadi Ciutat de València"
-  },
   {
    "id": "401882791",
    "league": "la-liga",
@@ -2228,6 +2216,180 @@
      "M",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401882849",
+   "league": "la-liga",
+   "date": "2026-12-09T19:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "rayo-vallecano",
+   "away": "athletic-club",
+   "hs": null,
+   "as": null,
+   "venue": "Estadio de Vallecas",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Emil Audero",
+      "jersey": "25",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Andrei Ratiu",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Adrià Pedrosa",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Unai López",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Florian Lejeune",
+      "jersey": "24",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pathé Ciss",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jorge de Frutos",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Gnangoro Bouare Samake",
+      "jersey": "36",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Sergio Camello",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Isi Palazón",
+      "jersey": "7",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Álvaro García",
+      "jersey": "18",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "M",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Unai Simón",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Hugo Rincón",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Yuri Berchiche",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Beñat Gerenabarrena",
+      "jersey": "24",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Aitor Paredes",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Aymeric Laporte",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Álex Berenguer",
+      "jersey": "7",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Iñigo Ruiz de Galarreta",
+      "jersey": "16",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Iñaki Williams",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Oihan Sancet",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Nico Williams",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "B",
+     "M",
+     "G"
     ]
    }
   }
