@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-02-bayern-hertha-kupa-urbig-sakatlik",
+ "source_id": "50661798",
+ "date": "2026-12-02T17:52:04Z",
+ "league": "bundesliga",
+ "title": "Bayern, Hertha'yı kupada 6-1 geçti ama kaleci Urbig sakatlandı",
+ "lead": "Almanya Kupası'nda Hertha Berlin'i 6-1 yenen Bayern Münih'te, sakat Manuel Neuer'in yerini dolduran kaleci Jonas Urbig kafasına aldığı darbe nedeniyle oyundan çıktı.",
+ "body": [
+  "Harry Kane'in de aralarında bulunduğu uzun bir sakat listesi ve üç maçlık galibiyetsizlikle sahaya çıkan Bayern, 2. Bundesliga lideri Hertha karşısında daha ikinci dakikada öne geçti. Ayak sakatlığından dönen Michael Olise'nin golünün ardından Joshua Kimmich doğrudan kornerden farkı ikiye çıkardı. Aleksandar Pavlovic üç gol attı, Tom Bischof'un şutu ise Dayot Upamecano'ya çarparak ağlara gitti. Hertha'nın tek golü Kevin Sessa'dan geldi.",
+  "Maçın ikinci yarısında topa çıkan Urbig, geç kalan Hertha forveti Gustaf Nilsson'un darbesini yüzüne aldı. Sersemleyen 23 yaşındaki kaleci yerini Sven Ulreich'a bıraktı. Kulüp çarşamba günü yaptığı kısa açıklamada oyuncunun kafatasında ezilme olduğunu bildirdi, ancak ne zaman dönebileceğine dair bilgi vermedi.",
+  "Bayern cuma günü Bundesliga'da Paderborn'u ağırlayacak. Kupadaki farklı skor, son üç maçında kazanamayan Bavyera ekibi için moral kaynağı oldu; ikinci ligi açık farkla önde götüren Hertha ise Münih'te varlık gösteremedi ve turnuvaya veda etti.",
+  "Kupanın diğer maçlarında iki ikinci lig ekibi sürpriz yaptı: 2. Bundesliga'da sondan ikinci sıradaki Holstein Kiel, Gyan de Regt'in üç golüyle 1. FC Köln'ü 5-2 yenerek çeyrek finale yükseldi; Darmstadt 98 ise Borussia Mönchengladbach deplasmanından 2-1 galibiyetle döndü. Stuttgart da Dynamo Dresden'i 2-1 mağlup etti."
+ ],
+ "players": [
+  "jonas-urbig",
+  "manuel-neuer",
+  "michael-olise",
+  "joshua-kimmich",
+  "aleksandar-pavlovic",
+  "tom-bischof",
+  "dayot-upamecano",
+  "kevin-sessa",
+  "gustaf-nilsson",
+  "sven-ulreich",
+  "harry-kane",
+  "gyan-de-regt"
+ ],
+ "clubs": [
+  "bayern-munich",
+  "hertha-berlin",
+  "holstein-kiel",
+  "fc-koln",
+  "sv-darmstadt",
+  "borussia-monchengladbach",
+  "sc-paderborn",
+  "vfb-stuttgart",
+  "dynamo-dresden"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup"
+ }
+}
