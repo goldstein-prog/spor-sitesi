@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:31+00:00",
+ "updated": "2026-12-03T21:30+00:00",
  "matches": [
   {
    "id": "401888241",
@@ -1688,6 +1688,184 @@
      "M",
      "G",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401888364",
+   "league": "super-lig",
+   "date": "2026-12-11T17:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "corum-fk",
+   "away": "amed-sportif-faaliyetler",
+   "hs": null,
+   "as": null,
+   "venue": "Çorum Sehir Stadyumu",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Marcos Felipe",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Alexandre Penetra",
+      "jersey": "5",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Andrei Borza",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Ylber Ramadani",
+      "jersey": "20",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Çaglar Söyüncü",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Serdar Saatci",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Cengiz Ünder",
+      "jersey": "7",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Mohammed Diomande",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jesús Ramírez",
+      "jersey": "19",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Ermin Mahmic",
+      "jersey": "26",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Alexandros Kyziridis",
+      "jersey": "89",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "Hrvoje Smolcic"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "M",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Alban Lafont",
+      "jersey": "40",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Amadou Cissé",
+      "jersey": "33",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Umut Meras",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Furkan Soyalp",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Mehmet Yesil",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "David Bates",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Rayan Lutin",
+      "jersey": "93",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Rayan Raveloson",
+      "jersey": "22",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Gift Orban",
+      "jersey": "99",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Dia Saba",
+      "jersey": "91",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Yira Sor",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Ermal Krasniqi"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "M",
+     "G"
     ]
    }
   }

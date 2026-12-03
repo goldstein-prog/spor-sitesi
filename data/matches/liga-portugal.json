@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:31+00:00",
+ "updated": "2026-12-03T21:30+00:00",
  "matches": [
   {
    "id": "401885389",
@@ -1673,6 +1673,182 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401885375",
+   "league": "liga-portugal",
+   "date": "2026-12-11T20:15Z",
+   "state": "pre",
+   "completed": false,
+   "home": "academico-de-viseu",
+   "away": "arouca",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio do Fontelo",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Ewerton",
+      "jersey": "98",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Robinho",
+      "jersey": "75",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Gu Costa",
+      "jersey": "57",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Soufiane Messeguem",
+      "jersey": "14",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Anthony Correia",
+      "jersey": "41",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Niklaos Michelis",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nils Mortimer",
+      "jersey": "22",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Luís Silva",
+      "jersey": "7",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "André Clóvis",
+      "jersey": "33",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Cihan Kahraman",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "João Guilherme",
+      "jersey": "31",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Miguel Ángel Brau"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Ignacio De Arruabarrena",
+      "jersey": "12",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tiago Esgaio",
+      "jersey": "28",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Orest Lebedenko",
+      "jersey": "18",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Taichi Fukui",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Javi Sánchez",
+      "jersey": "15",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "José Fontán",
+      "jersey": "3",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Alfonso Trezza",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Espen Van Ee",
+      "jersey": "6",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Barbero",
+      "jersey": "17",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Pablo Gozálbez",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Näis Djouahra",
+      "jersey": "7",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "M",
+     "B"
     ]
    }
   }

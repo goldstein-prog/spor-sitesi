@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:31+00:00",
+ "updated": "2026-12-03T21:30+00:00",
  "matches": [
   {
    "id": "401875004",
@@ -1876,6 +1876,182 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401874775",
+   "league": "serie-a",
+   "date": "2026-12-11T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "udinese",
+   "away": "frosinone",
+   "hs": null,
+   "as": null,
+   "venue": "Stadio Friuli",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Maduka Okoye",
+      "jersey": "40",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Mërgim Vojvoda",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Hassane Kamara",
+      "jersey": "11",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Oumar Solet",
+      "jersey": "28",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Christian Kabasele",
+      "jersey": "27",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "James Abankwah",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Sandi Lovric",
+      "jersey": "4",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Oier Zarraga",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jurgen Ekkelenkamp",
+      "jersey": "32",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Nicolò Zaniolo",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Jesper Karlström",
+      "jersey": "8",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [
+     "Jakub Piotrowski"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "M",
+     "M",
+     "B",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Lorenzo Palmisani",
+      "jersey": "22",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Anthony Oyono",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Gabriele Bracaglia",
+      "jersey": "79",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Giacomo Calo",
+      "jersey": "14",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Gabriele Calvani",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ilario Monterisi",
+      "jersey": "30",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Farès Ghedjemis",
+      "jersey": "7",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Patrizio Masini",
+      "jersey": "73",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Tomas Bobcek",
+      "jersey": "89",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Romano Schmid",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Giorgi Kvernadze",
+      "jersey": "17",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "M",
+     "G"
     ]
    }
   }

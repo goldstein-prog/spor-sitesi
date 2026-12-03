@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:31+00:00",
+ "updated": "2026-12-03T21:30+00:00",
  "matches": [
   {
    "id": "401876392",
@@ -1676,6 +1676,176 @@
      "G",
      "G",
      "M",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401876375",
+   "league": "ligue-1",
+   "date": "2026-12-11T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "auxerre",
+   "away": "toulouse",
+   "hs": null,
+   "as": null,
+   "venue": "Stade de l'Abbé-Deschamps",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Paul Nardi",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Marvin Senaya",
+      "jersey": "29",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Fredrik Oppegard",
+      "jersey": "22",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Telli Siwe",
+      "jersey": "13",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Sinaly Diomande",
+      "jersey": "20",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Naouirou Ahamada",
+      "jersey": "8",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Pierre Ekwah",
+      "jersey": "17",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Cameron Archer",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Romain Faivre",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Kévin Danois",
+      "jersey": "5",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [
+     "Axel Tuanzebe"
+    ],
+    "form": [
+     "B",
+     "M",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Guillaume Restes",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ismail Diallo",
+      "jersey": "94",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Christ Tapé",
+      "jersey": "12",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Niko Sigur",
+      "jersey": "14",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Mark McKenzie",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Rasmus Nicolaisen",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Thomas Jørgensen",
+      "jersey": "8",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Cristian Cásseres Jr.",
+      "jersey": "23",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Casper Tengstedt",
+      "jersey": "20",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Jacen Russell-Rowe",
+      "jersey": "13",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Sion Oppong",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "M",
+     "G",
+     "B",
      "G"
     ]
    }

@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Al Hilal",
-   "o": 12,
-   "av": 25,
-   "p": 33
+   "o": 13,
+   "av": 28,
+   "p": 36
   },
   {
    "team": "Al Qadsiah",
@@ -39,21 +39,21 @@
    "p": 22
   },
   {
-   "team": "Al Ettifaq",
+   "team": "Al Shabab",
    "o": 13,
-   "av": -1,
+   "av": 7,
+   "p": 20
+  },
+  {
+   "team": "Al Ettifaq",
+   "o": 14,
+   "av": -2,
    "p": 19
   },
   {
-   "team": "Al Shabab",
-   "o": 12,
-   "av": 6,
-   "p": 17
-  },
-  {
    "team": "Al Diriyah",
-   "o": 13,
-   "av": -3,
+   "o": 14,
+   "av": -6,
    "p": 16
   },
   {
@@ -100,14 +100,14 @@
   },
   {
    "team": "Al Taawoun",
-   "o": 13,
-   "av": -16,
-   "p": 5
+   "o": 14,
+   "av": -15,
+   "p": 8
   },
   {
    "team": "Abha",
-   "o": 12,
-   "av": -13,
+   "o": 13,
+   "av": -14,
    "p": 3
   }
  ]
