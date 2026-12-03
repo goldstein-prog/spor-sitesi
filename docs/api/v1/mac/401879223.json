@@ -1,1 +1,1 @@
-{"id":"401879223","league":"premier-lig","date":"2026-12-02T20:15Z","completed":false,"home":"bournemouth","away":"brighton","score":null,"venue":"Vitality Stadium","prob":{"home":0.328,"draw":0.263,"away":0.409},"xg":[1.21,1.38],"teams":{}}
+{"id":"401879223","league":"premier-lig","date":"2026-12-02T20:15Z","completed":true,"home":"bournemouth","away":"brighton","score":["0","0"],"venue":"Vitality Stadium","prob":{"home":0.334,"draw":0.264,"away":0.402},"xg":[1.22,1.37]}

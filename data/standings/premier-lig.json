@@ -1,48 +1,66 @@
 {
- "updated": "2026-12-02",
- "week": 12,
+ "updated": "2026-12-03",
+ "week": 13,
  "rows": [
   {
    "team": "Arsenal",
-   "o": 12,
+   "o": 13,
    "av": 10,
-   "p": 29
+   "p": 30
   },
   {
    "team": "Manchester City",
-   "o": 12,
-   "av": 8,
-   "p": 23
-  },
-  {
-   "team": "Brighton",
-   "o": 12,
-   "av": 16,
-   "p": 22
+   "o": 13,
+   "av": 10,
+   "p": 26
   },
   {
    "team": "Liverpool",
-   "o": 12,
-   "av": 8,
-   "p": 22
+   "o": 13,
+   "av": 9,
+   "p": 25
+  },
+  {
+   "team": "Brighton",
+   "o": 13,
+   "av": 16,
+   "p": 23
   },
   {
    "team": "Bournemouth",
-   "o": 12,
+   "o": 13,
    "av": 5,
-   "p": 21
+   "p": 22
   },
   {
    "team": "Brentford",
-   "o": 12,
+   "o": 13,
    "av": 13,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Leeds United",
-   "o": 12,
-   "av": 8,
+   "o": 13,
+   "av": 6,
    "p": 20
+  },
+  {
+   "team": "Chelsea",
+   "o": 13,
+   "av": 0,
+   "p": 19
+  },
+  {
+   "team": "Newcastle United",
+   "o": 13,
+   "av": -1,
+   "p": 19
+  },
+  {
+   "team": "Hull City",
+   "o": 13,
+   "av": 3,
+   "p": 18
   },
   {
    "team": "Tottenham Hotspur",
@@ -51,34 +69,16 @@
    "p": 18
   },
   {
-   "team": "Hull City",
-   "o": 12,
-   "av": 3,
-   "p": 17
+   "team": "Aston Villa",
+   "o": 13,
+   "av": -2,
+   "p": 18
   },
   {
    "team": "Everton",
-   "o": 12,
-   "av": -2,
-   "p": 17
-  },
-  {
-   "team": "Chelsea",
-   "o": 12,
-   "av": -1,
-   "p": 16
-  },
-  {
-   "team": "Newcastle United",
-   "o": 12,
-   "av": -2,
-   "p": 16
-  },
-  {
-   "team": "Aston Villa",
-   "o": 12,
+   "o": 13,
    "av": -3,
-   "p": 15
+   "p": 17
   },
   {
    "team": "Coventry City",
@@ -88,9 +88,9 @@
   },
   {
    "team": "Nottingham Forest",
-   "o": 12,
+   "o": 13,
    "av": -5,
-   "p": 12
+   "p": 13
   },
   {
    "team": "Ipswich Town",
@@ -106,20 +106,20 @@
   },
   {
    "team": "Sunderland",
-   "o": 12,
-   "av": -11,
+   "o": 13,
+   "av": -12,
    "p": 9
   },
   {
    "team": "Manchester United",
-   "o": 12,
-   "av": -13,
+   "o": 13,
+   "av": -14,
    "p": 8
   },
   {
    "team": "Crystal Palace",
-   "o": 12,
-   "av": -16,
+   "o": 13,
+   "av": -17,
    "p": 7
   }
  ]

@@ -1,1 +1,1 @@
-{"id":"401878751","league":"premier-lig","date":"2026-12-02T20:15Z","completed":false,"home":"aston-villa","away":"everton","score":null,"venue":"Villa Park","prob":{"home":0.452,"draw":0.259,"away":0.289},"xg":[1.48,1.13],"teams":{}}
+{"id":"401878751","league":"premier-lig","date":"2026-12-02T20:15Z","completed":true,"home":"aston-villa","away":"everton","score":["2","1"],"venue":"Villa Park","prob":{"home":0.467,"draw":0.257,"away":0.277},"xg":[1.51,1.1]}

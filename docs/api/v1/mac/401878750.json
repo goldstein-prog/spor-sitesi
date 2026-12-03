@@ -1,1 +1,1 @@
-{"id":"401878750","league":"premier-lig","date":"2026-12-02T20:15Z","completed":false,"home":"brentford","away":"arsenal","score":null,"venue":"Gtech Community Stadium","prob":{"home":0.39,"draw":0.265,"away":0.346},"xg":[1.34,1.25],"teams":{}}
+{"id":"401878750","league":"premier-lig","date":"2026-12-02T20:15Z","completed":true,"home":"brentford","away":"arsenal","score":["1","1"],"venue":"Gtech Community Stadium","prob":{"home":0.388,"draw":0.265,"away":0.348},"xg":[1.33,1.25]}

@@ -1,126 +1,126 @@
 {
- "updated": "2026-12-02",
- "week": 37,
+ "updated": "2026-12-03",
+ "week": 38,
  "rows": [
   {
    "team": "Flamengo",
-   "o": 37,
+   "o": 38,
    "av": 43,
-   "p": 81
+   "p": 82
   },
   {
    "team": "Palmeiras",
-   "o": 37,
+   "o": 38,
    "av": 35,
-   "p": 74
+   "p": 75
   },
   {
    "team": "Cruzeiro",
-   "o": 37,
-   "av": 10,
-   "p": 69
+   "o": 38,
+   "av": 11,
+   "p": 72
   },
   {
    "team": "Fluminense",
-   "o": 37,
-   "av": 14,
+   "o": 38,
+   "av": 13,
    "p": 63
   },
   {
-   "team": "Athletico-PR",
-   "o": 37,
+   "team": "Bahia",
+   "o": 38,
    "av": 6,
-   "p": 57
+   "p": 60
   },
   {
-   "team": "Bahia",
-   "o": 37,
-   "av": 5,
-   "p": 57
+   "team": "Athletico-PR",
+   "o": 38,
+   "av": 6,
+   "p": 58
   },
   {
    "team": "Santos",
-   "o": 37,
-   "av": 1,
+   "o": 38,
+   "av": 5,
+   "p": 56
+  },
+  {
+   "team": "Red Bull Bragantino",
+   "o": 38,
+   "av": 5,
+   "p": 53
+  },
+  {
+   "team": "Vasco da Gama",
+   "o": 38,
+   "av": 0,
    "p": 53
   },
   {
    "team": "Atlético-MG",
-   "o": 37,
-   "av": 2,
+   "o": 38,
+   "av": 1,
    "p": 52
   },
   {
-   "team": "Red Bull Bragantino",
-   "o": 37,
-   "av": 4,
-   "p": 50
-  },
-  {
-   "team": "Vasco da Gama",
-   "o": 37,
-   "av": -3,
-   "p": 50
-  },
-  {
    "team": "São Paulo",
-   "o": 37,
+   "o": 38,
    "av": 1,
-   "p": 48
-  },
-  {
-   "team": "Coritiba",
-   "o": 37,
-   "av": -11,
-   "p": 46
-  },
-  {
-   "team": "Vitória",
-   "o": 37,
-   "av": -13,
-   "p": 44
+   "p": 49
   },
   {
    "team": "Corinthians",
-   "o": 37,
-   "av": 0,
+   "o": 38,
+   "av": 3,
+   "p": 47
+  },
+  {
+   "team": "Coritiba",
+   "o": 38,
+   "av": -11,
+   "p": 47
+  },
+  {
+   "team": "Vitória",
+   "o": 38,
+   "av": -16,
    "p": 44
   },
   {
    "team": "Mirassol",
-   "o": 37,
-   "av": -7,
+   "o": 38,
+   "av": -8,
+   "p": 44
+  },
+  {
+   "team": "Grêmio",
+   "o": 38,
+   "av": -8,
    "p": 44
   },
   {
    "team": "Botafogo",
-   "o": 37,
-   "av": -12,
+   "o": 38,
+   "av": -16,
    "p": 43
   },
   {
    "team": "Internacional",
-   "o": 37,
-   "av": -7,
-   "p": 41
-  },
-  {
-   "team": "Grêmio",
-   "o": 37,
-   "av": -9,
+   "o": 38,
+   "av": -8,
    "p": 41
   },
   {
    "team": "Remo",
-   "o": 37,
-   "av": -22,
+   "o": 38,
+   "av": -25,
    "p": 32
   },
   {
    "team": "Chapecoense",
-   "o": 37,
+   "o": 38,
    "av": -37,
-   "p": 24
+   "p": 25
   }
  ]
 }
