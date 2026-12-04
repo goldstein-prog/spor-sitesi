@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Paris Saint-Germain",
-   "o": 12,
-   "av": 15,
-   "p": 29
+   "o": 13,
+   "av": 17,
+   "p": 32
   },
   {
    "team": "Paris FC",
@@ -58,8 +58,8 @@
   },
   {
    "team": "Toulouse",
-   "o": 12,
-   "av": 2,
+   "o": 13,
+   "av": 0,
    "p": 17
   },
   {

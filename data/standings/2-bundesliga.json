@@ -33,16 +33,16 @@
    "p": 22
   },
   {
+   "team": "Arminia Bielefeld",
+   "o": 14,
+   "av": 1,
+   "p": 19
+  },
+  {
    "team": "1. FC Heidenheim 1846",
    "o": 13,
    "av": -1,
    "p": 19
-  },
-  {
-   "team": "Arminia Bielefeld",
-   "o": 13,
-   "av": 1,
-   "p": 18
   },
   {
    "team": "Hannover 96",
@@ -57,6 +57,12 @@
    "p": 17
   },
   {
+   "team": "Dynamo Dresden",
+   "o": 14,
+   "av": -4,
+   "p": 16
+  },
+  {
    "team": "TSV Eintracht Braunschweig",
    "o": 13,
    "av": -1,
@@ -69,10 +75,10 @@
    "p": 15
   },
   {
-   "team": "Dynamo Dresden",
-   "o": 13,
-   "av": -4,
-   "p": 15
+   "team": "Energie Cottbus",
+   "o": 14,
+   "av": -6,
+   "p": 14
   },
   {
    "team": "SpVgg Greuther Fürth",
@@ -82,8 +88,8 @@
   },
   {
    "team": "VfL Osnabruck",
-   "o": 13,
-   "av": -5,
+   "o": 14,
+   "av": -6,
    "p": 12
   },
   {
@@ -102,12 +108,6 @@
    "team": "Holstein Kiel",
    "o": 13,
    "av": -3,
-   "p": 11
-  },
-  {
-   "team": "Energie Cottbus",
-   "o": 13,
-   "av": -7,
    "p": 11
   }
  ]

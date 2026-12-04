@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+00:00",
+ "updated": "2026-12-04T21:59+00:00",
  "matches": [
   {
    "id": "401882791",
@@ -149,17 +149,84 @@
    "id": "401882786",
    "league": "la-liga",
    "date": "2026-12-04T20:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "alaves",
    "away": "espanyol",
-   "hs": null,
-   "as": null,
+   "hs": "1",
+   "as": "2",
    "venue": "Mendizorrotza",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Antonio Sivera",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ángel Pérez",
+      "jersey": "7",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Abde Rebbach",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Jonny",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Ville Koski",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Nahuel Tenaglia",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pablo Ibáñez",
+      "jersey": "19",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Denis Suárez",
+      "jersey": "4",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Lucas Boyé",
+      "jersey": "15",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Toni Martínez",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Antonio Blanco",
+      "jersey": "8",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -172,8 +239,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Ángel Fortuño",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Alejandro Santiago",
+      "jersey": "36",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Tyrhys Dolan",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Omar El Hilali",
+      "jersey": "23",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Vanja Drkusic",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Clemens Riedel",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Javi Hernandez",
+      "jersey": "28",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Edu Expósito",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Roberto Fernández",
+      "jersey": "9",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Pere Milla",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Gabriel Moscardo",
+      "jersey": "20",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -2636,6 +2770,180 @@
     "form": [
      "G",
      "G",
+     "G",
+     "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401882775",
+   "league": "la-liga",
+   "date": "2026-12-12T20:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "real-betis",
+   "away": "racing-santander",
+   "hs": null,
+   "as": null,
+   "venue": "Estadio La Cartuja",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Álvaro Valles",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Héctor Bellerín",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Junior Firpo",
+      "jersey": "23",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Marc Roca",
+      "jersey": "21",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Marc Bartra",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Natan",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Antony",
+      "jersey": "7",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Pablo Fornals",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Cucho Hernández",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Isco",
+      "jersey": "22",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Abde Ezzalzouli",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "G",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Julen Agirrezabala",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Pablo Ramon",
+      "jersey": "5",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Jorge Salinas",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Matteo Prati",
+      "jersey": "18",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Pedro Felipe ",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jeanuël Belocian",
+      "jersey": "24",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Iker Luque",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Sergio Canales",
+      "jersey": "20",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Yassir Zabiri",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Iván Martín",
+      "jersey": "23",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Iñigo Vicente",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
      "G",
      "G",
      "G"

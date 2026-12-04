@@ -40,8 +40,8 @@
   },
   {
    "team": "Chippa United",
-   "o": 10,
-   "av": 0,
+   "o": 11,
+   "av": -1,
    "p": 14
   },
   {
@@ -75,6 +75,12 @@
    "p": 8
   },
   {
+   "team": "Marumo Gallants",
+   "o": 11,
+   "av": -8,
+   "p": 8
+  },
+  {
    "team": "TS Galaxy FC",
    "o": 10,
    "av": -6,
@@ -91,12 +97,6 @@
    "o": 10,
    "av": -11,
    "p": 6
-  },
-  {
-   "team": "Marumo Gallants",
-   "o": 10,
-   "av": -9,
-   "p": 5
   }
  ]
 }

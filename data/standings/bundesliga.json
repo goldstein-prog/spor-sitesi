@@ -3,16 +3,16 @@
  "week": 11,
  "rows": [
   {
+   "team": "Bayern Münih",
+   "o": 12,
+   "av": 21,
+   "p": 26
+  },
+  {
    "team": "Borussia Dortmund",
    "o": 11,
    "av": 9,
    "p": 24
-  },
-  {
-   "team": "Bayern Münih",
-   "o": 11,
-   "av": 20,
-   "p": 23
   },
   {
    "team": "SC Freiburg",
@@ -64,8 +64,8 @@
   },
   {
    "team": "SC Paderborn",
-   "o": 11,
-   "av": 0,
+   "o": 12,
+   "av": -1,
    "p": 13
   },
   {

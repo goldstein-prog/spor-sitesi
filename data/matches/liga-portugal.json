@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+00:00",
+ "updated": "2026-12-04T21:59+00:00",
  "matches": [
   {
    "id": "401885389",
@@ -113,17 +113,84 @@
    "id": "401885376",
    "league": "liga-portugal",
    "date": "2026-12-04T20:15Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "sporting-cp",
    "away": "maritimo",
-   "hs": null,
-   "as": null,
+   "hs": "3",
+   "as": "2",
    "venue": "Estádio José Alvalade",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Kaique",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Iván Fresneda",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Maxi Araújo",
+      "jersey": "20",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Sergi Altimira",
+      "jersey": "5",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Eduardo Quaresma",
+      "jersey": "72",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gonçalo Inácio",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "João Simões",
+      "jersey": "8",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Silas Andersen",
+      "jersey": "4",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Luis Suárez",
+      "jersey": "97",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Luis Guilherme",
+      "jersey": "31",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Flávio Gonçalves",
+      "jersey": "58",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -136,8 +203,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "5-4-1",
+    "xi": [
+     {
+      "name": "Fran Vieites",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tomas Tavares",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Nilton",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Paulo Henrique",
+      "jersey": "23",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Gábor Szalai",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Igor Julião",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Samuel Bamba",
+      "jersey": "27",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Rodrigo Andrade",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Adrián Butzke",
+      "jersey": "17",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Vladan Danilovic",
+      "jersey": "18",
+      "place": 10,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Martín Tejón",
+      "jersey": "10",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
     "out": [],
     "banned": [
      "Romain Correia"
@@ -2070,6 +2204,180 @@
      "M",
      "M",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401885372",
+   "league": "liga-portugal",
+   "date": "2026-12-12T20:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "gil-vicente",
+   "away": "sporting-cp",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio Cidade de Barcelos",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Lucão",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ricardo Esgaio",
+      "jersey": "47",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "David Moreira",
+      "jersey": "45",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Andreas Lausen",
+      "jersey": "12",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Antonio Espigares",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Buatu",
+      "jersey": "39",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Murilo",
+      "jersey": "77",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Diogo Prioste",
+      "jersey": "86",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Walace França",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Santi García",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Gil Martins",
+      "jersey": "20",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "B",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Kaique",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Iván Fresneda",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Maxi Araújo",
+      "jersey": "20",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Sergi Altimira",
+      "jersey": "5",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Ibrahima Ba",
+      "jersey": "55",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gonçalo Inácio",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Geny Catamo",
+      "jersey": "10",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Silas Andersen",
+      "jersey": "4",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Luis Suárez",
+      "jersey": "97",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Issa Doumbia",
+      "jersey": "77",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Rodrigo Zalazar",
+      "jersey": "17",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "M"
     ]
    }
   }

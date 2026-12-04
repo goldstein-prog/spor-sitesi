@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+00:00",
+ "updated": "2026-12-04T21:58+00:00",
  "matches": [
   {
    "id": "401888241",
@@ -2174,8 +2174,8 @@
       "pos": "LB"
      },
      {
-      "name": "Mario Lemina",
-      "jersey": "99",
+      "name": "Gabriel Sara",
+      "jersey": "8",
       "place": 4,
       "pos": "LM"
      },
@@ -2204,8 +2204,8 @@
       "pos": "RM"
      },
      {
-      "name": "Baris Alper Yilmaz",
-      "jersey": "53",
+      "name": "Deniz Gül",
+      "jersey": "21",
       "place": 9,
       "pos": "F"
      },
@@ -2216,8 +2216,8 @@
       "pos": "AM"
      },
      {
-      "name": "Eren Elmali",
-      "jersey": "17",
+      "name": "Baris Alper Yilmaz",
+      "jersey": "53",
       "place": 11,
       "pos": "AM-L"
      }
@@ -2228,8 +2228,8 @@
      "G",
      "G",
      "G",
-     "G",
-     "B"
+     "B",
+     "G"
     ]
    }
   }

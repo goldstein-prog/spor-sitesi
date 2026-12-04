@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+00:00",
+ "updated": "2026-12-04T21:59+00:00",
  "matches": [
   {
    "id": "401884720",
@@ -113,177 +113,13 @@
    "id": "401884718",
    "league": "bundesliga",
    "date": "2026-12-04T19:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "bayern-munich",
    "away": "sc-paderborn",
-   "hs": null,
-   "as": null,
-   "venue": "Allianz Arena",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Sven Ulreich",
-      "jersey": "26",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Sacha Boey",
-      "jersey": "23",
-      "place": 2,
-      "pos": "SUB"
-     },
-     {
-      "name": "Josip Stanisic",
-      "jersey": "44",
-      "place": 3,
-      "pos": "SUB"
-     },
-     {
-      "name": "Tom Bischof",
-      "jersey": "8",
-      "place": 4,
-      "pos": "SUB"
-     },
-     {
-      "name": "Jonathan Tah",
-      "jersey": "4",
-      "place": 5,
-      "pos": "SUB"
-     },
-     {
-      "name": "Kim Min-Jae",
-      "jersey": "3",
-      "place": 6,
-      "pos": "SUB"
-     },
-     {
-      "name": "Michael Olise",
-      "jersey": "17",
-      "place": 7,
-      "pos": "SUB"
-     },
-     {
-      "name": "Aleksandar Pavlovic",
-      "jersey": "45",
-      "place": 8,
-      "pos": "SUB"
-     },
-     {
-      "name": "Noah Codjo-Evora",
-      "jersey": "36",
-      "place": 9,
-      "pos": "SUB"
-     },
-     {
-      "name": "Lennart Karl",
-      "jersey": "42",
-      "place": 10,
-      "pos": "SUB"
-     },
-     {
-      "name": "Nathaniel Brown",
-      "jersey": "11",
-      "place": 11,
-      "pos": "SUB"
-     }
-    ],
-    "out": [],
-    "banned": [
-     "Joshua Kimmich"
-    ],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "B",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Nahuel Nicolas Noll",
-      "jersey": "15",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Laurin Curda",
-      "jersey": "17",
-      "place": 2,
-      "pos": "M"
-     },
-     {
-      "name": "Clemens Lippmann",
-      "jersey": "29",
-      "place": 3,
-      "pos": "M"
-     },
-     {
-      "name": "Mattes Hansen",
-      "jersey": "22",
-      "place": 4,
-      "pos": "D"
-     },
-     {
-      "name": "Felix Götze",
-      "jersey": "20",
-      "place": 5,
-      "pos": "D"
-     },
-     {
-      "name": "Tjark Scheller",
-      "jersey": "25",
-      "place": 6,
-      "pos": "D"
-     },
-     {
-      "name": "Santiago Castaneda",
-      "jersey": "5",
-      "place": 7,
-      "pos": "M"
-     },
-     {
-      "name": "Tom Baack",
-      "jersey": "6",
-      "place": 8,
-      "pos": "M"
-     },
-     {
-      "name": "Deniz Zeitler",
-      "jersey": "38",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Ruben Müller",
-      "jersey": "2",
-      "place": 10,
-      "pos": "M"
-     },
-     {
-      "name": "Stefano Marino",
-      "jersey": "30",
-      "place": 11,
-      "pos": "M"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "B",
-     "M",
-     "G"
-    ]
-   }
+   "hs": "1",
+   "as": "0",
+   "venue": "Allianz Arena"
   },
   {
    "id": "401884716",
@@ -2243,8 +2079,8 @@
       "pos": "RM"
      },
      {
-      "name": "Raphael Obermair",
-      "jersey": "23",
+      "name": "Clemens Lippmann",
+      "jersey": "29",
       "place": 3,
       "pos": "LM"
      },
@@ -2261,8 +2097,8 @@
       "pos": "CD"
      },
      {
-      "name": "Jano Horst",
-      "jersey": "21",
+      "name": "Felix Götze",
+      "jersey": "20",
       "place": 6,
       "pos": "CD-R"
      },
@@ -2279,8 +2115,8 @@
       "pos": "CM-L"
      },
      {
-      "name": "Steffen Tigges",
-      "jersey": "27",
+      "name": "Stefano Marino",
+      "jersey": "30",
       "place": 9,
       "pos": "F"
      },
@@ -2291,20 +2127,23 @@
       "pos": "CF-R"
      },
      {
-      "name": "Stefano Marino",
-      "jersey": "30",
+      "name": "Deniz Zeitler",
+      "jersey": "38",
       "place": 11,
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Jano Horst",
+     "Raphael Obermair"
+    ],
     "banned": [],
     "form": [
-     "G",
      "B",
      "B",
      "M",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {

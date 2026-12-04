@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+00:00",
+ "updated": "2026-12-04T21:59+00:00",
  "matches": [
   {
    "id": "401875004",
@@ -125,108 +125,13 @@
    "id": "401874984",
    "league": "serie-a",
    "date": "2026-12-04T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "bologna",
    "away": "roma",
-   "hs": null,
-   "as": null,
-   "venue": "Renato Dall'Ara",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-4-3",
-    "xi": [
-     {
-      "name": "Lukasz Skorupski",
-      "jersey": "1",
-      "place": 0,
-      "pos": "G"
-     },
-     {
-      "name": "Arthur Theate",
-      "jersey": "3",
-      "place": 0,
-      "pos": "D"
-     },
-     {
-      "name": "Nicoló Casale",
-      "jersey": "16",
-      "place": 0,
-      "pos": "D"
-     },
-     {
-      "name": "Rahim Alhassane",
-      "jersey": "23",
-      "place": 0,
-      "pos": "D"
-     },
-     {
-      "name": "Lewis Ferguson",
-      "jersey": "19",
-      "place": 0,
-      "pos": "M"
-     },
-     {
-      "name": "Nadir Zortea",
-      "jersey": "20",
-      "place": 0,
-      "pos": "M"
-     },
-     {
-      "name": "Matteo Darmian",
-      "jersey": "36",
-      "place": 0,
-      "pos": "M"
-     },
-     {
-      "name": "Tommaso Pobega",
-      "jersey": "4",
-      "place": 0,
-      "pos": "M"
-     },
-     {
-      "name": "Riccardo Orsolini",
-      "jersey": "7",
-      "place": 0,
-      "pos": "F"
-     },
-     {
-      "name": "Jens Odgaard",
-      "jersey": "21",
-      "place": 0,
-      "pos": "F"
-     },
-     {
-      "name": "Nicolò Cambiaghi",
-      "jersey": "28",
-      "place": 0,
-      "pos": "F"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "B",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "G",
-     "G"
-    ]
-   }
+   "hs": "1",
+   "as": "0",
+   "venue": "Renato Dall'Ara"
   },
   {
    "id": "401874975",
@@ -2336,6 +2241,180 @@
      "M",
      "M",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401874821",
+   "league": "serie-a",
+   "date": "2026-12-12T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "como",
+   "away": "bologna",
+   "hs": null,
+   "as": null,
+   "venue": "Giuseppe Sinigaglia",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Jean Butez",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Yan Couto",
+      "jersey": "27",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Álex Valle",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Máximo Perrone",
+      "jersey": "5",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Jacobo Ramón",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Trevoh Chalobah",
+      "jersey": "99",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Lucas Da Cunha",
+      "jersey": "7",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Luis Milla",
+      "jersey": "6",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Tasos Douvikas",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Nico Paz",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Martin Baturina",
+      "jersey": "20",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Lukasz Skorupski",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Nadir Zortea",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Rahim Alhassane",
+      "jersey": "23",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Arthur Theate",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nicoló Casale",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Matteo Darmian",
+      "jersey": "36",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Lewis Ferguson",
+      "jersey": "19",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Tommaso Pobega",
+      "jersey": "4",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jens Odgaard",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Riccardo Orsolini",
+      "jersey": "7",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Nicolò Cambiaghi",
+      "jersey": "28",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "B",
+     "B",
+     "G"
     ]
    }
   }
