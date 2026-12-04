@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:30+00:00",
+ "updated": "2026-12-04T11:00+00:00",
  "matches": [
   {
    "id": "401888241",
@@ -1866,6 +1866,182 @@
      "M",
      "M",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401888221",
+   "league": "super-lig",
+   "date": "2026-12-12T10:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "erzurumspor-fk",
+   "away": "kasimpasa",
+   "hs": null,
+   "as": null,
+   "venue": "Erzurum Kazim Karabekir",
+   "home_team": {
+    "source": "son maç",
+    "formation": "5-4-1",
+    "xi": [
+     {
+      "name": "Ertugrul Taskiran",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Orhan Ovacikli",
+      "jersey": "53",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Guram Giorbelidze",
+      "jersey": "15",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Nihad Mujakic",
+      "jersey": "18",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Mustafa Yumlu",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Amar Gerxhaliu",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Brandon Baiye",
+      "jersey": "6",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Elisha Owusu",
+      "jersey": "42",
+      "place": 8,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Ibrahim Diabate",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Martín Rodríguez",
+      "jersey": "65",
+      "place": 10,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Miguel Cardoso",
+      "jersey": "20",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "M",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Andreas Gianniotis",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Cláudio Winck",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Jakob Jessen",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Elson Mendes Da Silva",
+      "jersey": "51",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Adem Arous",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Matei Ilie",
+      "jersey": "27",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jesurun Rak-Sakyi",
+      "jersey": "17",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Kerem Demirbay",
+      "jersey": "26",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Adrian Benedyczak",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Haris Hajradinovic",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Ali Yavuz Kol",
+      "jersey": "7",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Ayberk Karapo"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "G",
+     "G",
+     "M"
     ]
    }
   }

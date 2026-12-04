@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:30+00:00",
+ "updated": "2026-12-04T11:00+00:00",
  "matches": [
   {
    "id": "401879225",
@@ -233,175 +233,13 @@
    "id": "401878749",
    "league": "premier-lig",
    "date": "2026-12-03T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "tottenham-hotspur",
    "away": "fulham",
    "hs": "1",
    "as": "1",
-   "venue": "Tottenham Hotspur Stadium",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Antonín Kinsky",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Archie Gray",
-      "jersey": "14",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Destiny Udogie",
-      "jersey": "13",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Mateus Fernandes",
-      "jersey": "18",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Jan Paul van Hecke",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Micky van de Ven",
-      "jersey": "37",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sandro Tonali",
-      "jersey": "16",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Conor Gallagher",
-      "jersey": "8",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Omar Marmoush",
-      "jersey": "22",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Pedro Porro",
-      "jersey": "23",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Luca Williams-Barnett",
-      "jersey": "68",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Bernd Leno",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Kenny Tete",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Antonee Robinson",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Shea Charles",
-      "jersey": "19",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "David Affengruber",
-      "jersey": "22",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Calvin Bassey",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ryan Sessegnon",
-      "jersey": "30",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Sander Berge",
-      "jersey": "16",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Rodrigo Muniz",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Josh King",
-      "jersey": "24",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Alex Iwobi",
-      "jersey": "17",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "B",
-     "B",
-     "M"
-    ]
-   }
+   "venue": "Tottenham Hotspur Stadium"
   },
   {
    "id": "401879213",
@@ -1742,8 +1580,8 @@
       "pos": "RB"
      },
      {
-      "name": "Ryan Sessegnon",
-      "jersey": "30",
+      "name": "Antonee Robinson",
+      "jersey": "33",
       "place": 3,
       "pos": "LB"
      },
@@ -1766,8 +1604,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Gonzalo García",
-      "jersey": "7",
+      "name": "Ryan Sessegnon",
+      "jersey": "30",
       "place": 7,
       "pos": "AM-R"
      },
@@ -1796,16 +1634,14 @@
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Oscar Bobb"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "B",
      "B",
      "B",
-     "M"
+     "M",
+     "B"
     ]
    }
   },
@@ -1999,7 +1835,7 @@
    "venue": "Tottenham Hotspur Stadium",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Antonín Kinsky",
@@ -2014,16 +1850,16 @@
       "pos": "RB"
      },
      {
-      "name": "Andy Robertson",
-      "jersey": "3",
+      "name": "Destiny Udogie",
+      "jersey": "13",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Rodrigo Bentancur",
-      "jersey": "30",
+      "name": "Mateus Fernandes",
+      "jersey": "18",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
       "name": "Jan Paul van Hecke",
@@ -2038,44 +1874,46 @@
       "pos": "CD-L"
      },
      {
-      "name": "Mohammed Kudus",
-      "jersey": "20",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
       "name": "Sandro Tonali",
       "jersey": "16",
-      "place": 8,
+      "place": 7,
       "pos": "RM"
      },
      {
-      "name": "Dominic Solanke",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "James Maddison",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
+      "name": "Conor Gallagher",
+      "jersey": "8",
+      "place": 8,
+      "pos": "LM"
      },
      {
       "name": "Omar Marmoush",
       "jersey": "22",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Pedro Porro",
+      "jersey": "23",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Luca Williams-Barnett",
+      "jersey": "68",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
-    "out": [],
+    "out": [
+     "James Maddison"
+    ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
      "G",
-     "G"
+     "G",
+     "B"
     ]
    },
    "away_team": {
