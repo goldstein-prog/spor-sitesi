@@ -6995,6 +6995,12 @@
 "v": 2.3,
 "club": "basaksehir",
 "r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
+},
+{
+"d": "2026-12-04",
+"v": 1.9,
+"club": "basaksehir",
+"r": "Sakatlık: çapraz bağ, ameliyat, 6-9 ay yok (seviye 6 → 5,5)"
 }
 ],
 "berkan-kutlu": [

@@ -152529,18 +152529,18 @@
 "r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
 },
 "emin-bayram": {
-"v": 2.3,
+"v": 1.9,
 "parts": {
 "Lig tabanı": 1.19,
 "Yaş": 1.086,
 "Mevki": 0.88,
 "Oynama süresi": 1.2,
 "Performans": 1.00625,
-"Seviye": 1.43,
+"Seviye": 1.1958260743101399,
 "Kulüp gücü": 1.175
 },
-"d": "2026-12-02",
-"r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
+"d": "2026-12-04",
+"r": "Sakatlık: çapraz bağ, ameliyat, 6-9 ay yok (seviye 6 → 5,5)"
 },
 "micha-karbownik": {
 "v": 1.8,

@@ -45,6 +45,22 @@
    "event": "İlk seviye",
    "reason": "Ligue 1 ile siteye eklendi; ilk seviye belirlenirken 22.11.2026'da açıklanan ön çapraz bağ kopması dikkate alındı (8,5 yerine 8)",
    "sources": []
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "emin-bayram",
+   "player": "Emin Bayram",
+   "club": "Başakşehir",
+   "class": [
+    6,
+    5.5
+   ],
+   "event": "Sakatlık",
+   "reason": "Sağ dizde çapraz bağ sakatlığı (23.11.2026, Arca Çorum FK maçı), ameliyat; teknik direktör Nuri Şahin 6-8 ay, beIN Sports 9 ay sahalardan uzak kalacağını bildirdi",
+   "sources": [
+    "https://www.sozcu.com.tr/basaksehir-de-kotu-haberi-nuri-sahin-acikladi-6-8-ay-oynayamayacak-p383845",
+    "https://beinsports.com.tr/haber/fenerbahce-maci-oncesi-istanbul-basaksehirde-stoper-krizi"
+   ]
   }
  ]
 }
