@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-03-mls-play-off-ilk-tur-miami-nashville-elendi",
+ "source_id": "50676187",
+ "date": "2026-12-03T17:29:00Z",
+ "league": "mls",
+ "title": "MLS play-off'larında ilk tur sürprizlerle bitti: Inter Miami ve Nashville elendi",
+ "lead": "MLS play-off'larının ilk turunda son şampiyon Inter Miami ile normal sezonun lideri Nashville SC, rakiplerine gol bile atamadan veda etti.",
+ "body": [
+  "Üç maç üzerinden oynanan ilk turda en büyük sürpriz Columbus Crew'dan geldi. Columbus, unvanını koruma peşindeki Inter Miami'yi ilk maçta 3-0, evindeki ikinci maçta ise 1-0 yenerek iki maçta turu geçti. İkinci maçın tek golünü 92. dakikada Santiago Rodríguez attı. Laurent Courtois'nın takımı iki maç boyunca kalesini gole kapatırken Lionel Messi de etkili olamadı.",
+  "Supporters' Shield'ı tek sezonda puan rekoruyla kazanan Nashville SC ise FC Cincinnati karşısında iki kez 1-0 kaybetti. Normal sezonda 71 gol atan Nashville, Hany Mukhtar'lı hücum hattına rağmen seride hiç gol bulamadı. İlk maçta Patrick Yazbek'in kendi kalesine attığı gol belirleyici oldu. İki maçta toplam 11 kurtarış yapan Cincinnati kalecisi Roman Celentano turun en değerli oyuncusu seçildi.",
+  "Çarşamba gecesi oynanan üç belirleyici maçı San Jose Earthquakes, St. Louis City SC ve New England Revolution kazandı. New England'da 34 yaşındaki Carles Gil, Philadelphia Union'a karşı oynanan üçüncü maçta önce Jack Harrison'ın 22. dakikadaki golünü hazırladı, ardından 1-1'lik skorda 89. dakikada serbest vuruştan attığı golle takımını tura taşıdı.",
+  "İlk üç sıradaki takımlardan turu geçebilen tek ekip Vancouver Whitecaps oldu. Hamstring sakatlığından dönen Thomas Müller'in ilk 11'de başladığı ikinci maçı 1-0 kazanan Vancouver, Real Salt Lake'i iki maçta saf dışı bıraktı; uzatma dakikalarında Mathías Laborda'nın çizgiden çıkardığı top galibiyeti korudu. Sekiz takımın kaldığı play-off'larda konferans yarı finalleri hafta sonu oynanacak."
+ ],
+ "players": ["santiago-rodriguez", "lionel-messi", "hany-mukhtar", "roman-celentano", "carles-gil", "jack-harrison", "thomas-muller", "mathias-laborda"],
+ "clubs": ["columbus-crew", "inter-miami-cf", "nashville-sc", "fc-cincinnati", "new-england-revolution", "philadelphia-union", "vancouver-whitecaps", "real-salt-lake", "san-jose-earthquakes", "st-louis-city-sc"],
+ "source": {"name": "ESPN", "url": "https://www.espn.com/soccer/story/_/id/50676187/mls-round-1-nashville-inter-miami"}
+}
