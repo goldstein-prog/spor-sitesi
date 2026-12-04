@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Galatasaray",
-   "o": 13,
-   "av": 13,
-   "p": 32
+   "o": 14,
+   "av": 14,
+   "p": 35
   },
   {
    "team": "Trabzonspor",
@@ -52,8 +52,8 @@
   },
   {
    "team": "Çaykur Rizespor",
-   "o": 13,
-   "av": 0,
+   "o": 14,
+   "av": -1,
    "p": 20
   },
   {

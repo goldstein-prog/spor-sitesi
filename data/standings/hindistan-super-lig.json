@@ -9,16 +9,22 @@
    "p": 18
   },
   {
+   "team": "Bengaluru FC",
+   "o": 6,
+   "av": 7,
+   "p": 16
+  },
+  {
    "team": "NorthEast United FC",
    "o": 8,
    "av": 8,
    "p": 15
   },
   {
-   "team": "Bengaluru FC",
-   "o": 5,
-   "av": 6,
-   "p": 13
+   "team": "Punjab FC",
+   "o": 7,
+   "av": -1,
+   "p": 11
   },
   {
    "team": "Sporting Club Delhi",
@@ -45,15 +51,9 @@
    "p": 8
   },
   {
-   "team": "Punjab FC",
-   "o": 6,
-   "av": -2,
-   "p": 8
-  },
-  {
    "team": "East Bengal FC",
-   "o": 5,
-   "av": 5,
+   "o": 6,
+   "av": 4,
    "p": 7
   },
   {
@@ -64,8 +64,8 @@
   },
   {
    "team": "Odisha FC",
-   "o": 4,
-   "av": -2,
+   "o": 5,
+   "av": -3,
    "p": 2
   },
   {

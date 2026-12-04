@@ -22,20 +22,20 @@
   },
   {
    "team": "Al Ahli",
-   "o": 13,
-   "av": 13,
-   "p": 27
+   "o": 14,
+   "av": 14,
+   "p": 30
   },
   {
    "team": "Al Ittihad",
-   "o": 12,
+   "o": 13,
    "av": 11,
-   "p": 27
+   "p": 28
   },
   {
    "team": "Neom SC",
-   "o": 13,
-   "av": 7,
+   "o": 14,
+   "av": 5,
    "p": 22
   },
   {
@@ -51,22 +51,22 @@
    "p": 19
   },
   {
-   "team": "Al Diriyah",
+   "team": "Al Kholood",
+   "o": 13,
+   "av": -6,
+   "p": 18
+  },
+  {
+   "team": "Al Khaleej",
    "o": 14,
    "av": -6,
    "p": 16
   },
   {
-   "team": "Al Khaleej",
-   "o": 13,
+   "team": "Al Diriyah",
+   "o": 14,
    "av": -6,
-   "p": 15
-  },
-  {
-   "team": "Al Kholood",
-   "o": 12,
-   "av": -8,
-   "p": 15
+   "p": 16
   },
   {
    "team": "Al Riyadh",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Al Faisaly",
-   "o": 13,
-   "av": -11,
+   "o": 14,
+   "av": -12,
    "p": 11
   },
   {
