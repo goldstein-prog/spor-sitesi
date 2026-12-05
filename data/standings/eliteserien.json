@@ -3,14 +3,14 @@
  "week": 28,
  "rows": [
   {
-   "team": "Viking FK",
+   "team": "Bodo/Glimt",
    "o": 29,
-   "av": 48,
-   "p": 68
+   "av": 51,
+   "p": 71
   },
   {
-   "team": "Bodo/Glimt",
-   "o": 28,
+   "team": "Viking FK",
+   "o": 29,
    "av": 48,
    "p": 68
   },
@@ -88,8 +88,8 @@
   },
   {
    "team": "Aalesund",
-   "o": 28,
-   "av": -16,
+   "o": 29,
+   "av": -19,
    "p": 25
   },
   {

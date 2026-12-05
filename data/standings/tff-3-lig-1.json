@@ -9,21 +9,21 @@
    "p": 28
   },
   {
+   "team": "Amasyaspor",
+   "o": 15,
+   "av": 4,
+   "p": 26
+  },
+  {
    "team": "Karabük İdmanyurdu",
-   "o": 14,
+   "o": 15,
    "av": 2,
-   "p": 24
+   "p": 25
   },
   {
    "team": "Küçükçekmece Sinopspor",
    "o": 14,
    "av": 5,
-   "p": 23
-  },
-  {
-   "team": "Amasyaspor",
-   "o": 14,
-   "av": 2,
    "p": 23
   },
   {
@@ -33,15 +33,21 @@
    "p": 22
   },
   {
-   "team": "Düzcespor",
+   "team": "Silivrispor",
    "o": 14,
    "av": 4,
    "p": 21
   },
   {
-   "team": "Silivrispor",
-   "o": 14,
-   "av": 4,
+   "team": "Düzcespor",
+   "o": 15,
+   "av": 2,
+   "p": 21
+  },
+  {
+   "team": "İnkılap FK",
+   "o": 15,
+   "av": -3,
    "p": 21
   },
   {
@@ -51,9 +57,9 @@
    "p": 20
   },
   {
-   "team": "İnkılap FK",
-   "o": 14,
-   "av": -5,
+   "team": "Galataspor",
+   "o": 15,
+   "av": -1,
    "p": 18
   },
   {
@@ -64,14 +70,8 @@
   },
   {
    "team": "Beykoz Anadoluspor",
-   "o": 14,
-   "av": -1,
-   "p": 17
-  },
-  {
-   "team": "Galataspor",
-   "o": 14,
-   "av": -1,
+   "o": 15,
+   "av": -3,
    "p": 17
   },
   {

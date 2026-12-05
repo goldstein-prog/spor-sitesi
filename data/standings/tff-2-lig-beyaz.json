@@ -3,16 +3,16 @@
  "week": 14,
  "rows": [
   {
+   "team": "Elazığspor",
+   "o": 15,
+   "av": 32,
+   "p": 36
+  },
+  {
    "team": "Muşspor",
    "o": 14,
    "av": 27,
    "p": 35
-  },
-  {
-   "team": "Elazığspor",
-   "o": 14,
-   "av": 28,
-   "p": 33
   },
   {
    "team": "Aliağa FK",
@@ -21,27 +21,27 @@
    "p": 32
   },
   {
+   "team": "Şanlıurfaspor",
+   "o": 15,
+   "av": 17,
+   "p": 31
+  },
+  {
    "team": "Gebzespor",
    "o": 14,
    "av": 12,
    "p": 30
   },
   {
-   "team": "Şanlıurfaspor",
-   "o": 14,
-   "av": 15,
-   "p": 28
-  },
-  {
    "team": "İnegöl Kafkasspor",
-   "o": 14,
-   "av": 11,
+   "o": 15,
+   "av": 7,
    "p": 27
   },
   {
    "team": "Çorluspor 1947",
-   "o": 14,
-   "av": 5,
+   "o": 15,
+   "av": 3,
    "p": 24
   },
   {
@@ -58,8 +58,8 @@
   },
   {
    "team": "68 Aksaray Belediyespor",
-   "o": 14,
-   "av": 1,
+   "o": 15,
+   "av": -1,
    "p": 18
   },
   {
@@ -106,9 +106,9 @@
   },
   {
    "team": "Adana Demirspor",
-   "o": 14,
-   "av": -24,
-   "p": -55
+   "o": 15,
+   "av": -22,
+   "p": -52
   }
  ]
 }

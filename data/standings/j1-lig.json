@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "week": 17,
+ "week": 18,
  "rows": [
   {
    "team": "FC Tokyo",
@@ -46,8 +46,8 @@
   },
   {
    "team": "Kashima Antlers",
-   "o": 16,
-   "av": 5,
+   "o": 17,
+   "av": 4,
    "p": 25
   },
   {
@@ -58,63 +58,63 @@
   },
   {
    "team": "Urawa Red Diamonds",
-   "o": 17,
+   "o": 18,
    "av": -8,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Kyoto Sanga",
-   "o": 16,
-   "av": 0,
+   "o": 17,
+   "av": -1,
    "p": 22
   },
   {
    "team": "Nagoya Grampus",
-   "o": 17,
+   "o": 18,
    "av": -6,
-   "p": 21
-  },
-  {
-   "team": "Mito Hollyhock",
-   "o": 17,
-   "av": -11,
-   "p": 18
-  },
-  {
-   "team": "Shimizu S-Pulse",
-   "o": 17,
-   "av": -14,
-   "p": 18
-  },
-  {
-   "team": "Cerezo Osaka",
-   "o": 17,
-   "av": -15,
-   "p": 18
+   "p": 22
   },
   {
    "team": "JEF United Ichihara-Chiba",
-   "o": 17,
-   "av": -10,
-   "p": 16
+   "o": 18,
+   "av": -9,
+   "p": 19
+  },
+  {
+   "team": "Mito Hollyhock",
+   "o": 18,
+   "av": -11,
+   "p": 19
+  },
+  {
+   "team": "Shimizu S-Pulse",
+   "o": 18,
+   "av": -14,
+   "p": 19
+  },
+  {
+   "team": "Cerezo Osaka",
+   "o": 18,
+   "av": -15,
+   "p": 19
+  },
+  {
+   "team": "Tokyo Verdy 1969",
+   "o": 18,
+   "av": -13,
+   "p": 18
+  },
+  {
+   "team": "V-Varen Nagasaki",
+   "o": 18,
+   "av": -7,
+   "p": 15
   },
   {
    "team": "Gamba Osaka",
    "o": 16,
    "av": -8,
    "p": 15
-  },
-  {
-   "team": "Tokyo Verdy 1969",
-   "o": 17,
-   "av": -14,
-   "p": 15
-  },
-  {
-   "team": "V-Varen Nagasaki",
-   "o": 17,
-   "av": -7,
-   "p": 14
   },
   {
    "team": "Avispa Fukuoka",

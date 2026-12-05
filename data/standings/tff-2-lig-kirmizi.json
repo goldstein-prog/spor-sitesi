@@ -9,6 +9,12 @@
    "p": 30
   },
   {
+   "team": "Beyoğlu Yeni Çarşı",
+   "o": 14,
+   "av": 16,
+   "p": 27
+  },
+  {
    "team": "Erzincanspor",
    "o": 13,
    "av": 10,
@@ -19,12 +25,6 @@
    "o": 13,
    "av": 11,
    "p": 26
-  },
-  {
-   "team": "Beyoğlu Yeni Çarşı",
-   "o": 13,
-   "av": 15,
-   "p": 24
   },
   {
    "team": "Ankara Demirspor",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Fethiyespor",
-   "o": 13,
-   "av": -9,
+   "o": 14,
+   "av": -10,
    "p": 14
   },
   {

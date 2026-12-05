@@ -21,15 +21,15 @@
    "p": 30
   },
   {
+   "team": "Eibar",
+   "o": 16,
+   "av": 9,
+   "p": 28
+  },
+  {
    "team": "Girona",
    "o": 16,
    "av": 11,
-   "p": 27
-  },
-  {
-   "team": "Eibar",
-   "o": 15,
-   "av": 9,
    "p": 27
   },
   {
@@ -76,9 +76,9 @@
   },
   {
    "team": "CD Sabadell",
-   "o": 16,
+   "o": 17,
    "av": -1,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Eldense",
@@ -94,14 +94,20 @@
   },
   {
    "team": "Leganés",
-   "o": 16,
-   "av": -8,
+   "o": 17,
+   "av": -10,
    "p": 19
   },
   {
    "team": "Albacete",
    "o": 16,
    "av": -7,
+   "p": 16
+  },
+  {
+   "team": "Real Sociedad II",
+   "o": 17,
+   "av": -10,
    "p": 16
   },
   {
@@ -115,12 +121,6 @@
    "o": 16,
    "av": -1,
    "p": 14
-  },
-  {
-   "team": "Real Sociedad II",
-   "o": 16,
-   "av": -12,
-   "p": 13
   },
   {
    "team": "FC Andorra",

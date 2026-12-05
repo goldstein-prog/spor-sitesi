@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:36+00:00",
+ "updated": "2026-12-05T18:45+00:00",
  "matches": [
   {
    "id": "401884720",
@@ -125,895 +125,75 @@
    "id": "401884716",
    "league": "bundesliga",
    "date": "2026-12-05T14:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "bayer-leverkusen",
    "away": "borussia-monchengladbach",
-   "hs": null,
-   "as": null,
-   "venue": "BayArena",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Mark Flekken",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jarell Quansah",
-      "jersey": "4",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Miguel Gutiérrez",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Ezequiel Fernández",
-      "jersey": "6",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Edmond Tapsoba",
-      "jersey": "12",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Facundo Medina",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Nathan Tella",
-      "jersey": "23",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Aleix García",
-      "jersey": "24",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Patrik Schick",
-      "jersey": "14",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Ibrahim Maza",
-      "jersey": "30",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Afonso Moreira",
-      "jersey": "9",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Daniel Batz",
-      "jersey": "33",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Joe Scally",
-      "jersey": "29",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Jens Castrop",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Fabio Chiarodia",
-      "jersey": "2",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Philipp Sander",
-      "jersey": "16",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Kevin Diks",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Zento Uno",
-      "jersey": "47",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Florian Neuhaus",
-      "jersey": "10",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Shuto Machino",
-      "jersey": "18",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Franck Honorat",
-      "jersey": "9",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Wael Mohya",
-      "jersey": "36",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Robin Hack"
-    ],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "M",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "3",
+   "as": "1",
+   "venue": "BayArena"
   },
   {
    "id": "401884713",
    "league": "bundesliga",
    "date": "2026-12-05T14:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "fc-augsburg",
    "away": "fc-koln",
-   "hs": null,
-   "as": null,
-   "venue": "WWK Arena",
-   "home_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Finn Dahmen",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Marius Wolf",
-      "jersey": "27",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Hennes Behrens",
-      "jersey": "16",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Calvin Brackelmann",
-      "jersey": "2",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Yannik Keitel",
-      "jersey": "14",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Juma Bah",
-      "jersey": "35",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Robin Fellhauer",
-      "jersey": "19",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Fabian Rieder",
-      "jersey": "32",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Michael Gregoritsch",
-      "jersey": "11",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Anton Kade",
-      "jersey": "30",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Alexis Claude-Maurice",
-      "jersey": "20",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "M",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-1-4-2",
-    "xi": [
-     {
-      "name": "Marvin Schwäbe",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Sebastian Sebulonsen",
-      "jersey": "28",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Borna Sosa",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Jahmai Simpson-Pusey",
-      "jersey": "22",
-      "place": 4,
-      "pos": "CD"
-     },
-     {
-      "name": "Joel Schmied",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Tom Krauss",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Linton Maina",
-      "jersey": "37",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Paul Okon-Engstler",
-      "jersey": "23",
-      "place": 8,
-      "pos": "SW"
-     },
-     {
-      "name": "Marius Bulter",
-      "jersey": "30",
-      "place": 9,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Said El Mala",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Mikey Moore",
-      "jersey": "47",
-      "place": 11,
-      "pos": "CM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "B",
-     "M",
-     "B",
-     "G"
-    ]
-   }
+   "hs": "2",
+   "as": "0",
+   "venue": "WWK Arena"
   },
   {
    "id": "401884712",
    "league": "bundesliga",
    "date": "2026-12-05T14:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "union-berlin",
    "away": "hamburger-sv",
-   "hs": null,
-   "as": null,
-   "venue": "Stadion An der Alten Försterei",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Frederik Ronnow",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Janik Haberer",
-      "jersey": "19",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Derrick Köhn",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Michel Aebischer",
-      "jersey": "20",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Leopold Querfeld",
-      "jersey": "14",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Marvin Friedrich",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Kastriot Imeri",
-      "jersey": "30",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "András Schäfer",
-      "jersey": "13",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Andrej Ilic",
-      "jersey": "23",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Oliver Burke",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Jeong Woo-Yeong",
-      "jersey": "11",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [
-     "Zeno Van Den Bosch",
-     "Rani Khedira"
-    ],
-    "banned": [],
-    "form": [
-     "B",
-     "B",
-     "M",
-     "M",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "5-3-2",
-    "xi": [
-     {
-      "name": "Daniel Heuer Fernandes",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Zakaria El Ouahdi",
-      "jersey": "7",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "David Møller Wolfe",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Warmed Omari",
-      "jersey": "17",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Mario Vuskovic",
-      "jersey": "44",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Sebastiaan Bornauw",
-      "jersey": "33",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Alexander Røssing-Lelesiit",
-      "jersey": "38",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Martin Adeline",
-      "jersey": "5",
-      "place": 8,
-      "pos": "CM"
-     },
-     {
-      "name": "Albert Grønbaek",
-      "jersey": "11",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Patson Daka",
-      "jersey": "27",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Louis Lemke",
-      "jersey": "37",
-      "place": 11,
-      "pos": "CM-L"
-     }
-    ],
-    "out": [
-     "Miro Muheim"
-    ],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "1",
+   "as": "2",
+   "venue": "Stadion An der Alten Försterei"
   },
   {
    "id": "401884717",
    "league": "bundesliga",
    "date": "2026-12-05T14:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "rb-leipzig",
    "away": "mainz",
-   "hs": null,
-   "as": null,
-   "venue": "Red Bull Arena",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Maarten Vandevoordt",
-      "jersey": "26",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Benjamin Henrichs",
-      "jersey": "39",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "David Raum",
-      "jersey": "22",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Ezechiel Banzuzi",
-      "jersey": "6",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Willi Orbán",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Maxime Estève",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Brajan Gruda",
-      "jersey": "10",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Neil El Aynaoui",
-      "jersey": "21",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Rômulo",
-      "jersey": "40",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Christopher Nkunku",
-      "jersey": "28",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Antonio Nusa",
-      "jersey": "7",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Castello Lukeba"
-    ],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Robin Zentner",
-      "jersey": "27",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Anthony Caci",
-      "jersey": "19",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Silvan Widmer",
-      "jersey": "30",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Kacper Potulski",
-      "jersey": "48",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Fabio Gruber",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Stefan Posch",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Kaishu Sano",
-      "jersey": "6",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Nadiem Amiri",
-      "jersey": "10",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Ransford-Yeboah Königsdörffer",
-      "jersey": "11",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Sheraldo Becker",
-      "jersey": "23",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Eric Martel",
-      "jersey": "5",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "G"
-    ]
-   }
+   "hs": "1",
+   "as": "3",
+   "venue": "Red Bull Arena"
   },
   {
    "id": "401884715",
    "league": "bundesliga",
    "date": "2026-12-05T14:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "sc-freiburg",
    "away": "tsg-hoffenheim",
-   "hs": null,
-   "as": null,
-   "venue": "Europa-Park Stadion",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Mio Backhaus",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Lukas Kübler",
-      "jersey": "17",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Philipp Treu",
-      "jersey": "29",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Yannick Engelhardt",
-      "jersey": "16",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Matthias Ginter",
-      "jersey": "28",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Philipp Lienhart",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Niklas Beste",
-      "jersey": "19",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Maximilian Eggestein",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Igor Matanovic",
-      "jersey": "31",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Yuito Suzuki",
-      "jersey": "14",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Derry Scherhant",
-      "jersey": "7",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Jordy Makengo"
-    ],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Oliver Baumann",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Adam Daghim",
-      "jersey": "14",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Patrick Wimmer",
-      "jersey": "8",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Koki Machida",
-      "jersey": "28",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Vladimír Coufal",
-      "jersey": "34",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Leon Avdullahu",
-      "jersey": "7",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Alexander Prass",
-      "jersey": "22",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Tim Lemperle",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Andrej Kramaric",
-      "jersey": "27",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Bambasé Conté",
-      "jersey": "20",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Ozan Kabak",
-     "Wouter Burger"
-    ],
-    "banned": [
-     "Mats Rots"
-    ],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "1",
+   "venue": "Europa-Park Stadion"
   },
   {
    "id": "401884714",
    "league": "bundesliga",
    "date": "2026-12-05T17:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "eintracht-frankfurt",
    "away": "werder-bremen",
-   "hs": null,
-   "as": null,
+   "hs": "1",
+   "as": "1",
    "venue": "Deutsche Bank Park",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-4-2",
     "xi": [
      {
@@ -1053,8 +233,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Ritsu Doan",
-      "jersey": "20",
+      "name": "Farès Chaïbi",
+      "jersey": "8",
       "place": 7,
       "pos": "RM"
      },
@@ -1077,8 +257,8 @@
       "pos": "CF-R"
      },
      {
-      "name": "Farès Chaïbi",
-      "jersey": "8",
+      "name": "Can Uzun",
+      "jersey": "42",
       "place": 11,
       "pos": "LM"
      }
@@ -1094,7 +274,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -1104,8 +284,8 @@
       "pos": "G"
      },
      {
-      "name": "Arthur",
-      "jersey": "13",
+      "name": "Mick Schmetgens",
+      "jersey": "33",
       "place": 2,
       "pos": "RB"
      },
@@ -1158,8 +338,8 @@
       "pos": "AM"
      },
      {
-      "name": "Paul Bright Max Erevbenagie",
-      "jersey": "38",
+      "name": "Mitchell Weiser",
+      "jersey": "8",
       "place": 11,
       "pos": "AM-L"
      }
@@ -1538,7 +718,7 @@
    "venue": "Volksparkstadion",
    "home_team": {
     "source": "son maç",
-    "formation": "5-3-2",
+    "formation": "3-4-2-1",
     "xi": [
      {
       "name": "Daniel Heuer Fernandes",
@@ -1550,13 +730,13 @@
       "name": "Zakaria El Ouahdi",
       "jersey": "7",
       "place": 2,
-      "pos": "RB"
+      "pos": "RM"
      },
      {
       "name": "David Møller Wolfe",
       "jersey": "3",
       "place": 3,
-      "pos": "LB"
+      "pos": "LM"
      },
      {
       "name": "Warmed Omari",
@@ -1577,46 +757,44 @@
       "pos": "CD-R"
      },
      {
-      "name": "Alexander Røssing-Lelesiit",
-      "jersey": "38",
+      "name": "Martin Adeline",
+      "jersey": "5",
       "place": 7,
       "pos": "CM-R"
      },
      {
-      "name": "Martin Adeline",
-      "jersey": "5",
-      "place": 8,
-      "pos": "CM"
-     },
-     {
       "name": "Albert Grønbaek",
       "jersey": "11",
-      "place": 9,
-      "pos": "CF-L"
+      "place": 8,
+      "pos": "CM-L"
      },
      {
       "name": "Patson Daka",
       "jersey": "27",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Alexander Røssing-Lelesiit",
+      "jersey": "38",
       "place": 10,
       "pos": "CF-R"
      },
      {
-      "name": "Louis Lemke",
-      "jersey": "37",
+      "name": "Fabio Vieira",
+      "jersey": "20",
       "place": 11,
-      "pos": "CM-L"
+      "pos": "CF-L"
      }
     ],
-    "out": [
-     "Miro Muheim"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
-     "M",
      "G",
      "M",
-     "B"
+     "B",
+     "G"
     ]
    },
    "away_team": {
@@ -1846,8 +1024,8 @@
       "pos": "CM-L"
      },
      {
-      "name": "Michael Gregoritsch",
-      "jersey": "11",
+      "name": "Rodrigo Ribeiro",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
@@ -1867,9 +1045,9 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "M",
      "M",
+     "G",
      "G",
      "G"
     ]
@@ -1888,7 +1066,7 @@
    "venue": "RheinEnergieStadion",
    "home_team": {
     "source": "son maç",
-    "formation": "3-1-4-2",
+    "formation": "4-4-2",
     "xi": [
      {
       "name": "Marvin Schwäbe",
@@ -1900,71 +1078,73 @@
       "name": "Sebastian Sebulonsen",
       "jersey": "28",
       "place": 2,
-      "pos": "RM"
+      "pos": "RB"
      },
      {
       "name": "Borna Sosa",
       "jersey": "3",
       "place": 3,
-      "pos": "LM"
+      "pos": "LB"
+     },
+     {
+      "name": "Ísak Jóhannesson",
+      "jersey": "8",
+      "place": 4,
+      "pos": "CM-R"
      },
      {
       "name": "Jahmai Simpson-Pusey",
       "jersey": "22",
-      "place": 4,
-      "pos": "CD"
-     },
-     {
-      "name": "Joel Schmied",
-      "jersey": "2",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Tom Krauss",
-      "jersey": "5",
+      "name": "Luka Lochoshvili",
+      "jersey": "24",
       "place": 6,
       "pos": "CD-L"
      },
      {
-      "name": "Linton Maina",
-      "jersey": "37",
+      "name": "Jan Thielmann",
+      "jersey": "29",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
       "name": "Paul Okon-Engstler",
       "jersey": "23",
       "place": 8,
-      "pos": "SW"
-     },
-     {
-      "name": "Marius Bulter",
-      "jersey": "30",
-      "place": 9,
-      "pos": "CF-R"
+      "pos": "CM-L"
      },
      {
       "name": "Said El Mala",
       "jersey": "10",
-      "place": 10,
+      "place": 9,
       "pos": "CF-L"
+     },
+     {
+      "name": "Marius Bulter",
+      "jersey": "30",
+      "place": 10,
+      "pos": "CF-R"
      },
      {
       "name": "Mikey Moore",
       "jersey": "47",
       "place": 11,
-      "pos": "CM-L"
+      "pos": "LM"
      }
     ],
-    "out": [],
+    "out": [
+     "Joel Schmied"
+    ],
     "banned": [],
     "form": [
      "B",
-     "B",
      "M",
      "B",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {
@@ -1972,8 +1152,8 @@
     "formation": "4-2-3-1",
     "xi": [
      {
-      "name": "Maarten Vandevoordt",
-      "jersey": "26",
+      "name": "Ørjan Nyland",
+      "jersey": "1",
       "place": 1,
       "pos": "G"
      },
@@ -1984,14 +1164,14 @@
       "pos": "RB"
      },
      {
-      "name": "David Raum",
-      "jersey": "22",
+      "name": "Max Finkgrafe",
+      "jersey": "35",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Ezechiel Banzuzi",
-      "jersey": "6",
+      "name": "Nicolas Seiwald",
+      "jersey": "13",
       "place": 4,
       "pos": "LM"
      },
@@ -2008,14 +1188,14 @@
       "pos": "CD-L"
      },
      {
-      "name": "Brajan Gruda",
-      "jersey": "10",
+      "name": "Andrija Maksimovic",
+      "jersey": "30",
       "place": 7,
       "pos": "AM-R"
      },
      {
-      "name": "Neil El Aynaoui",
-      "jersey": "21",
+      "name": "Rocco Reitz",
+      "jersey": "20",
       "place": 8,
       "pos": "RM"
      },
@@ -2032,22 +1212,20 @@
       "pos": "AM"
      },
      {
-      "name": "Antonio Nusa",
-      "jersey": "7",
+      "name": "Tidiam Gomis",
+      "jersey": "27",
       "place": 11,
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Castello Lukeba"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",
      "G",
      "G",
-     "G",
-     "B"
+     "B",
+     "M"
     ]
    }
   },
@@ -2324,7 +1502,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-4-2",
+    "formation": "3-4-2-1",
     "xi": [
      {
       "name": "Frederik Ronnow",
@@ -2336,37 +1514,37 @@
       "name": "Janik Haberer",
       "jersey": "19",
       "place": 2,
-      "pos": "RB"
+      "pos": "RM"
      },
      {
       "name": "Derrick Köhn",
       "jersey": "17",
       "place": 3,
-      "pos": "LB"
+      "pos": "LM"
      },
      {
-      "name": "Michel Aebischer",
-      "jersey": "20",
+      "name": "Tom Rothe",
+      "jersey": "15",
       "place": 4,
-      "pos": "CM-R"
+      "pos": "CD-L"
      },
      {
       "name": "Leopold Querfeld",
       "jersey": "14",
       "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Zeno Van Den Bosch",
+      "jersey": "4",
+      "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Marvin Friedrich",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Kastriot Imeri",
-      "jersey": "30",
+      "name": "Michel Aebischer",
+      "jersey": "20",
       "place": 7,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "András Schäfer",
@@ -2375,32 +1553,31 @@
       "pos": "CM-L"
      },
      {
-      "name": "Andrej Ilic",
-      "jersey": "23",
+      "name": "Emmanuel Latte Lath",
+      "jersey": "29",
       "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Oliver Burke",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
+      "pos": "F"
      },
      {
       "name": "Jeong Woo-Yeong",
       "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Andrej Ilić",
+      "jersey": "23",
       "place": 11,
-      "pos": "LM"
+      "pos": "CF-L"
      }
     ],
     "out": [
-     "Zeno Van Den Bosch",
-     "Rani Khedira"
+     "Andrej Ilic"
     ],
     "banned": [],
     "form": [
      "B",
-     "B",
+     "M",
      "M",
      "M",
      "M"
@@ -2489,16 +1666,14 @@
       "pos": "CF-L"
      }
     ],
-    "out": [
-     "Robin Hack"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "B",
      "M",
      "M",
-     "B"
+     "B",
+     "M"
     ]
    },
    "away_team": {
@@ -2580,6 +1755,536 @@
      "B",
      "G",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401884706",
+   "league": "bundesliga",
+   "date": "2026-12-13T14:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "mainz",
+   "away": "sc-freiburg",
+   "hs": null,
+   "as": null,
+   "venue": "MEWA ARENA",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-1-4-2",
+    "xi": [
+     {
+      "name": "Robin Zentner",
+      "jersey": "27",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Silvan Widmer",
+      "jersey": "30",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Anthony Caci",
+      "jersey": "19",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Fabio Gruber",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD"
+     },
+     {
+      "name": "Danny da Costa",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Stefan Posch",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Eric Martel",
+      "jersey": "5",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Kaishu Sano",
+      "jersey": "6",
+      "place": 8,
+      "pos": "SW"
+     },
+     {
+      "name": "Ransford-Yeboah Königsdörffer",
+      "jersey": "11",
+      "place": 9,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Phillip Tietz",
+      "jersey": "9",
+      "place": 10,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Nadiem Amiri",
+      "jersey": "10",
+      "place": 11,
+      "pos": "CM-L"
+     }
+    ],
+    "out": [
+     "Kacper Potulski"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Mio Backhaus",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Philipp Treu",
+      "jersey": "29",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Jordy Makengo",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Yannick Engelhardt",
+      "jersey": "16",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Matthias Ginter",
+      "jersey": "28",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Philipp Lienhart",
+      "jersey": "3",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Cyriaque Irié",
+      "jersey": "22",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Maximilian Eggestein",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Igor Matanovic",
+      "jersey": "31",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Yuito Suzuki",
+      "jersey": "14",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Vincenzo Grifo",
+      "jersey": "32",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Derry Scherhant",
+     "Niklas Beste"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "B",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "401884707",
+   "league": "bundesliga",
+   "date": "2026-12-13T16:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "tsg-hoffenheim",
+   "away": "bayern-munich",
+   "hs": null,
+   "as": null,
+   "venue": "PreZero Arena",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Oliver Baumann",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Adam Daghim",
+      "jersey": "14",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Patrick Wimmer",
+      "jersey": "8",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Bernardo",
+      "jersey": "13",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Koki Machida",
+      "jersey": "28",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Vladimír Coufal",
+      "jersey": "34",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Leon Avdullahu",
+      "jersey": "7",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Alexander Prass",
+      "jersey": "22",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Adam Hlozek",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Andrej Kramaric",
+      "jersey": "27",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Fisnik Asllani",
+      "jersey": "11",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "M",
+     "M",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Sven Ulreich",
+      "jersey": "26",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Sacha Boey",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Josip Stanisic",
+      "jersey": "44",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Aleksandar Pavlovic",
+      "jersey": "45",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Kim Min-Jae",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jonathan Tah",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Michael Olise",
+      "jersey": "17",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Tom Bischof",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Noah Codjo-Evora",
+      "jersey": "36",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Lennart Karl",
+      "jersey": "42",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Nathaniel Brown",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Jonas Urbig",
+     "Joshua Kimmich"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "B",
+     "B",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401884702",
+   "league": "bundesliga",
+   "date": "2026-12-13T18:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "werder-bremen",
+   "away": "bayer-leverkusen",
+   "hs": null,
+   "as": null,
+   "venue": "Weserstadion",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Karl Hein",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Arthur",
+      "jersey": "13",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Olivier Deman",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Youri Regeer",
+      "jersey": "44",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Amos Pieper",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Marco Friedl",
+      "jersey": "32",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Eren Dinkci",
+      "jersey": "18",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Ludovit Reis",
+      "jersey": "15",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Niclas Füllkrug",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Chuki",
+      "jersey": "20",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Paul Bright Max Erevbenagie",
+      "jersey": "38",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "G",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Mark Flekken",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jarell Quansah",
+      "jersey": "4",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Miguel Gutiérrez",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Malik Tillman",
+      "jersey": "10",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Loïc Badé",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Edmond Tapsoba",
+      "jersey": "12",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Moussa Diaby",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Aleix García",
+      "jersey": "24",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Christian Kofane",
+      "jersey": "35",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Ibrahim Maza",
+      "jersey": "30",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Afonso Moreira",
+      "jersey": "9",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "G",
+     "G",
+     "G"
     ]
    }
   }

@@ -16,8 +16,8 @@
   },
   {
    "team": "Liverpool",
-   "o": 13,
-   "av": 9,
+   "o": 14,
+   "av": 6,
    "p": 25
   },
   {
@@ -27,9 +27,21 @@
    "p": 23
   },
   {
+   "team": "Leeds United",
+   "o": 14,
+   "av": 7,
+   "p": 23
+  },
+  {
+   "team": "Chelsea",
+   "o": 14,
+   "av": 3,
+   "p": 22
+  },
+  {
    "team": "Bournemouth",
-   "o": 13,
-   "av": 5,
+   "o": 14,
+   "av": 3,
    "p": 22
   },
   {
@@ -39,21 +51,15 @@
    "p": 21
   },
   {
-   "team": "Leeds United",
-   "o": 13,
-   "av": 6,
-   "p": 20
+   "team": "Hull City",
+   "o": 14,
+   "av": 5,
+   "p": 21
   },
   {
    "team": "Tottenham Hotspur",
    "o": 13,
    "av": 3,
-   "p": 19
-  },
-  {
-   "team": "Chelsea",
-   "o": 13,
-   "av": 0,
    "p": 19
   },
   {
@@ -63,16 +69,10 @@
    "p": 19
   },
   {
-   "team": "Hull City",
-   "o": 13,
-   "av": 3,
-   "p": 18
-  },
-  {
    "team": "Aston Villa",
-   "o": 13,
+   "o": 14,
    "av": -2,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Everton",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Coventry City",
-   "o": 13,
-   "av": -9,
+   "o": 14,
+   "av": -11,
    "p": 15
   },
   {
@@ -100,9 +100,15 @@
   },
   {
    "team": "Ipswich Town",
-   "o": 13,
-   "av": -9,
+   "o": 14,
+   "av": -10,
    "p": 12
+  },
+  {
+   "team": "Manchester United",
+   "o": 14,
+   "av": -12,
+   "p": 11
   },
   {
    "team": "Sunderland",
@@ -111,16 +117,10 @@
    "p": 9
   },
   {
-   "team": "Manchester United",
-   "o": 13,
-   "av": -14,
-   "p": 8
-  },
-  {
    "team": "Crystal Palace",
-   "o": 13,
+   "o": 14,
    "av": -17,
-   "p": 7
+   "p": 8
   }
  ]
 }

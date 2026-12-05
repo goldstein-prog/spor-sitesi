@@ -76,21 +76,21 @@
   },
   {
    "team": "Ümraniyespor",
-   "o": 15,
-   "av": 4,
+   "o": 16,
+   "av": 3,
    "p": 19
   },
   {
    "team": "Manisa FK",
-   "o": 16,
+   "o": 17,
    "av": -1,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Bandırmaspor",
-   "o": 16,
+   "o": 17,
    "av": -2,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Vanspor",
@@ -112,9 +112,9 @@
   },
   {
    "team": "İstanbulspor",
-   "o": 16,
-   "av": -23,
-   "p": 8
+   "o": 17,
+   "av": -22,
+   "p": 11
   },
   {
    "team": "Boluspor",

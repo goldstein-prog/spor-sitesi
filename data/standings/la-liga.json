@@ -46,8 +46,8 @@
   },
   {
    "team": "Racing Santander",
-   "o": 14,
-   "av": -10,
+   "o": 15,
+   "av": -11,
    "p": 20
   },
   {
@@ -63,6 +63,18 @@
    "p": 18
   },
   {
+   "team": "Deportivo La Coruña",
+   "o": 15,
+   "av": -4,
+   "p": 18
+  },
+  {
+   "team": "Rayo Vallecano",
+   "o": 14,
+   "av": -5,
+   "p": 18
+  },
+  {
    "team": "Espanyol",
    "o": 15,
    "av": 0,
@@ -73,18 +85,6 @@
    "o": 14,
    "av": -10,
    "p": 16
-  },
-  {
-   "team": "Deportivo La Coruña",
-   "o": 14,
-   "av": -5,
-   "p": 15
-  },
-  {
-   "team": "Rayo Vallecano",
-   "o": 13,
-   "av": -6,
-   "p": 15
   },
   {
    "team": "Celta Vigo",
@@ -106,8 +106,8 @@
   },
   {
    "team": "Levante",
-   "o": 14,
-   "av": -7,
+   "o": 15,
+   "av": -8,
    "p": 12
   },
   {

@@ -40,9 +40,9 @@
   },
   {
    "team": "AGF",
-   "o": 16,
+   "o": 17,
    "av": 2,
-   "p": 21
+   "p": 22
   },
   {
    "team": "AC Horsens",
@@ -51,15 +51,15 @@
    "p": 19
   },
   {
+   "team": "Randers FC",
+   "o": 17,
+   "av": -12,
+   "p": 16
+  },
+  {
    "team": "Silkeborg IF",
    "o": 16,
    "av": -11,
-   "p": 15
-  },
-  {
-   "team": "Randers FC",
-   "o": 16,
-   "av": -12,
    "p": 15
   },
   {

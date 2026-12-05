@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-05",
- "week": 16,
+ "week": 17,
  "rows": [
   {
    "team": "Zenit St Petersburg",
-   "o": 16,
+   "o": 17,
    "av": 18,
-   "p": 34
+   "p": 35
   },
   {
    "team": "Dinamo Moscow",
@@ -28,21 +28,21 @@
   },
   {
    "team": "CSKA Moscow",
-   "o": 16,
-   "av": 3,
+   "o": 17,
+   "av": -1,
    "p": 26
+  },
+  {
+   "team": "FC Baltika Kaliningrad",
+   "o": 17,
+   "av": 5,
+   "p": 24
   },
   {
    "team": "Rubin Kazan",
    "o": 16,
    "av": 1,
    "p": 24
-  },
-  {
-   "team": "FC Baltika Kaliningrad",
-   "o": 16,
-   "av": 5,
-   "p": 23
   },
   {
    "team": "Rostov",
@@ -57,40 +57,40 @@
    "p": 22
   },
   {
+   "team": "Lokomotiv Moscow",
+   "o": 17,
+   "av": -3,
+   "p": 18
+  },
+  {
+   "team": "Gazovik Orenburg",
+   "o": 17,
+   "av": -3,
+   "p": 18
+  },
+  {
+   "team": "Akhmat Grozny",
+   "o": 17,
+   "av": -3,
+   "p": 18
+  },
+  {
+   "team": "Rodina Moscow",
+   "o": 17,
+   "av": -10,
+   "p": 18
+  },
+  {
    "team": "Dynamo Makhachkala",
    "o": 17,
    "av": -11,
    "p": 17
   },
   {
-   "team": "Lokomotiv Moscow",
-   "o": 16,
-   "av": -3,
-   "p": 17
-  },
-  {
-   "team": "Akhmat Grozny",
-   "o": 16,
-   "av": -3,
-   "p": 17
-  },
-  {
-   "team": "Gazovik Orenburg",
-   "o": 16,
-   "av": -3,
-   "p": 17
-  },
-  {
-   "team": "Rodina Moscow",
-   "o": 16,
-   "av": -14,
-   "p": 15
-  },
-  {
    "team": "Akron Tolyatti",
-   "o": 16,
+   "o": 17,
    "av": -13,
-   "p": 12
+   "p": 13
   },
   {
    "team": "Fakel Voronezh",

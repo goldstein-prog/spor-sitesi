@@ -15,28 +15,28 @@
    "p": 31
   },
   {
+   "team": "Amed Sportif Faaliyetler",
+   "o": 14,
+   "av": 12,
+   "p": 27
+  },
+  {
    "team": "Beşiktaş",
    "o": 13,
    "av": 13,
    "p": 26
   },
   {
-   "team": "Amed Sportif Faaliyetler",
-   "o": 13,
-   "av": 12,
-   "p": 26
-  },
-  {
    "team": "Fenerbahçe",
-   "o": 13,
+   "o": 14,
    "av": 22,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Başakşehir",
-   "o": 13,
+   "o": 14,
    "av": 8,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Kasımpaşa",
@@ -69,6 +69,12 @@
    "p": 16
   },
   {
+   "team": "Konyaspor",
+   "o": 14,
+   "av": -7,
+   "p": 14
+  },
+  {
    "team": "Gençlerbirliği",
    "o": 13,
    "av": -10,
@@ -82,15 +88,9 @@
   },
   {
    "team": "Alanyaspor",
-   "o": 13,
+   "o": 14,
    "av": -11,
-   "p": 12
-  },
-  {
-   "team": "Konyaspor",
-   "o": 13,
-   "av": -9,
-   "p": 11
+   "p": 13
   },
   {
    "team": "Samsunspor",
@@ -100,8 +100,8 @@
   },
   {
    "team": "Gaziantep FK",
-   "o": 13,
-   "av": -12,
+   "o": 14,
+   "av": -14,
    "p": 8
   },
   {

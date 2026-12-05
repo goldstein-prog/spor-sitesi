@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-05",
- "week": 10,
+ "week": 11,
  "rows": [
   {
    "team": "Mamelodi Sundowns",
-   "o": 11,
-   "av": 22,
-   "p": 29
+   "o": 12,
+   "av": 25,
+   "p": 32
   },
   {
    "team": "Orlando Pirates",
@@ -16,27 +16,27 @@
   },
   {
    "team": "AmaZulu",
-   "o": 9,
+   "o": 10,
    "av": 5,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Milford FC",
-   "o": 10,
-   "av": 4,
+   "o": 11,
+   "av": 3,
    "p": 18
   },
   {
-   "team": "Sekhukhune United FC",
-   "o": 10,
-   "av": 0,
-   "p": 15
+   "team": "Kaizer Chiefs",
+   "o": 11,
+   "av": 4,
+   "p": 17
   },
   {
-   "team": "Kaizer Chiefs",
-   "o": 10,
-   "av": 3,
-   "p": 14
+   "team": "Sekhukhune United FC",
+   "o": 11,
+   "av": 0,
+   "p": 16
   },
   {
    "team": "Chippa United",
@@ -51,6 +51,12 @@
    "p": 13
   },
   {
+   "team": "Golden Arrows",
+   "o": 11,
+   "av": -1,
+   "p": 11
+  },
+  {
    "team": "Durban City",
    "o": 10,
    "av": -3,
@@ -58,24 +64,18 @@
   },
   {
    "team": "Kruger United",
-   "o": 10,
-   "av": -10,
+   "o": 11,
+   "av": -13,
    "p": 10
   },
   {
-   "team": "Golden Arrows",
-   "o": 10,
-   "av": -4,
+   "team": "Marumo Gallants",
+   "o": 11,
+   "av": -8,
    "p": 8
   },
   {
    "team": "Polokwane City FC",
-   "o": 10,
-   "av": -5,
-   "p": 8
-  },
-  {
-   "team": "Marumo Gallants",
    "o": 11,
    "av": -8,
    "p": 8

@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-05",
- "week": 6,
+ "week": 7,
  "rows": [
   {
    "team": "Mohun Bagan Super Giant",
-   "o": 7,
+   "o": 8,
    "av": 5,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Bengaluru FC",
@@ -19,6 +19,12 @@
    "o": 8,
    "av": 8,
    "p": 15
+  },
+  {
+   "team": "FC GOA",
+   "o": 7,
+   "av": 2,
+   "p": 11
   },
   {
    "team": "Punjab FC",
@@ -37,12 +43,6 @@
    "o": 7,
    "av": 1,
    "p": 9
-  },
-  {
-   "team": "FC GOA",
-   "o": 6,
-   "av": 0,
-   "p": 8
   },
   {
    "team": "Kerala Blasters FC",
@@ -70,15 +70,15 @@
   },
   {
    "team": "Mumbai City FC",
-   "o": 6,
-   "av": -6,
+   "o": 7,
+   "av": -8,
    "p": 2
   },
   {
    "team": "Inter Kashi",
-   "o": 6,
+   "o": 7,
    "av": -11,
-   "p": 1
+   "p": 2
   }
  ]
 }
