@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-05T18:45+00:00",
+ "updated": "2026-12-05T21:52+00:00",
  "matches": [
-  {
-   "id": "401884720",
-   "league": "bundesliga",
-   "date": "2026-11-27T19:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "werder-bremen",
-   "away": "borussia-monchengladbach",
-   "hs": "3",
-   "as": "3",
-   "venue": "Weserstadion"
-  },
   {
    "id": "401884722",
    "league": "bundesliga",
@@ -185,175 +173,13 @@
    "id": "401884714",
    "league": "bundesliga",
    "date": "2026-12-05T17:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "eintracht-frankfurt",
    "away": "werder-bremen",
-   "hs": "1",
+   "hs": "2",
    "as": "1",
-   "venue": "Deutsche Bank Park",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Noah Atubolu",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Ansgar Knauff",
-      "jersey": "7",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Elias Baum",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Mario Götze",
-      "jersey": "27",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Robin Koch",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Lilian Brassier",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Farès Chaïbi",
-      "jersey": "8",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Raphael Onyedika",
-      "jersey": "25",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Jonathan Burkardt",
-      "jersey": "9",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Younes Ebnoutalib",
-      "jersey": "11",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Can Uzun",
-      "jersey": "42",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "B",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Karl Hein",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Mick Schmetgens",
-      "jersey": "33",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Olivier Deman",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Youri Regeer",
-      "jersey": "44",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Amos Pieper",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Marco Friedl",
-      "jersey": "32",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Eren Dinkci",
-      "jersey": "18",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Ludovit Reis",
-      "jersey": "15",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Niclas Füllkrug",
-      "jersey": "10",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Chuki",
-      "jersey": "20",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Mitchell Weiser",
-      "jersey": "8",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "B"
-    ]
-   }
+   "venue": "Deutsche Bank Park"
   },
   {
    "id": "401884711",
@@ -1717,8 +1543,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Ritsu Doan",
-      "jersey": "20",
+      "name": "Farès Chaïbi",
+      "jersey": "8",
       "place": 7,
       "pos": "RM"
      },
@@ -1741,20 +1567,22 @@
       "pos": "CF-R"
      },
      {
-      "name": "Farès Chaïbi",
-      "jersey": "8",
+      "name": "Can Uzun",
+      "jersey": "42",
       "place": 11,
       "pos": "LM"
      }
     ],
-    "out": [],
+    "out": [
+     "Ritsu Doan"
+    ],
     "banned": [],
     "form": [
-     "M",
      "G",
      "B",
      "G",
-     "B"
+     "B",
+     "G"
     ]
    }
   },
@@ -2136,8 +1964,8 @@
       "pos": "G"
      },
      {
-      "name": "Arthur",
-      "jersey": "13",
+      "name": "Mick Schmetgens",
+      "jersey": "33",
       "place": 2,
       "pos": "RB"
      },
@@ -2190,20 +2018,22 @@
       "pos": "AM"
      },
      {
-      "name": "Paul Bright Max Erevbenagie",
-      "jersey": "38",
+      "name": "Mitchell Weiser",
+      "jersey": "8",
       "place": 11,
       "pos": "AM-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Arthur"
+    ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
      "G",
-     "B"
+     "B",
+     "M"
     ]
    },
    "away_team": {

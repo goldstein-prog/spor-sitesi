@@ -1,1 +1,1 @@
-{"id":"401876381","league":"ligue-1","date":"2026-12-05T19:45Z","completed":false,"home":"paris-fc","away":"le-mans","score":null,"venue":"Stade Jean Bouin","prob":{"home":0.631,"draw":0.212,"away":0.157},"xg":[1.95,0.85],"teams":{}}
+{"id":"401876381","league":"ligue-1","date":"2026-12-05T19:45Z","completed":true,"home":"paris-fc","away":"le-mans","score":["0","0"],"venue":"Stade Jean Bouin","prob":{"home":0.623,"draw":0.215,"away":0.162},"xg":[1.93,0.87]}

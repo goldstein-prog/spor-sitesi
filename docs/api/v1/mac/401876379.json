@@ -1,1 +1,1 @@
-{"id":"401876379","league":"ligue-1","date":"2026-12-05T19:45Z","completed":false,"home":"strasbourg","away":"lorient","score":null,"venue":"Stade de la Meinau","prob":{"home":0.528,"draw":0.244,"away":0.228},"xg":[1.66,1.0],"teams":{}}
+{"id":"401876379","league":"ligue-1","date":"2026-12-05T19:45Z","completed":true,"home":"strasbourg","away":"lorient","score":["0","2"],"venue":"Stade de la Meinau","prob":{"home":0.501,"draw":0.25,"away":0.249},"xg":[1.59,1.05]}

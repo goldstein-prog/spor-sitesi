@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "PSV Eindhoven",
-   "o": 14,
-   "av": 32,
-   "p": 32
+   "o": 15,
+   "av": 33,
+   "p": 35
   },
   {
    "team": "FC Twente",
@@ -21,14 +21,14 @@
    "p": 29
   },
   {
-   "team": "AZ Alkmaar",
+   "team": "Heerenveen",
    "o": 14,
-   "av": 12,
+   "av": 11,
    "p": 27
   },
   {
-   "team": "Heerenveen",
-   "o": 14,
+   "team": "AZ Alkmaar",
+   "o": 15,
    "av": 11,
    "p": 27
   },
@@ -69,6 +69,12 @@
    "p": 17
   },
   {
+   "team": "NEC Nijmegen",
+   "o": 15,
+   "av": -2,
+   "p": 17
+  },
+  {
    "team": "PEC Zwolle",
    "o": 14,
    "av": -9,
@@ -81,15 +87,9 @@
    "p": 15
   },
   {
-   "team": "NEC Nijmegen",
-   "o": 14,
-   "av": -5,
-   "p": 14
-  },
-  {
    "team": "Sparta Rotterdam",
-   "o": 14,
-   "av": -12,
+   "o": 15,
+   "av": -15,
    "p": 13
   },
   {

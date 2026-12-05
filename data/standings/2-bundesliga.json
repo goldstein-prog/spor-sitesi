@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Hertha Berlin",
-   "o": 13,
+   "o": 14,
    "av": 24,
-   "p": 37
+   "p": 38
   },
   {
    "team": "1. FC Magdeburg",
@@ -52,9 +52,9 @@
   },
   {
    "team": "Hannover 96",
-   "o": 13,
+   "o": 14,
    "av": -4,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Dynamo Dresden",

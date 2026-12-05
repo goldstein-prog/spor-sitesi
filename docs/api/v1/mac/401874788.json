@@ -1,1 +1,1 @@
-{"id":"401874788","league":"serie-a","date":"2026-12-05T19:45Z","completed":false,"home":"napoli","away":"lecce","score":null,"venue":"Stadio Diego Armando Maradona","prob":{"home":0.666,"draw":0.198,"away":0.136},"xg":[2.07,0.81],"teams":{}}
+{"id":"401874788","league":"serie-a","date":"2026-12-05T19:45Z","completed":true,"home":"napoli","away":"lecce","score":["0","1"],"venue":"Stadio Diego Armando Maradona","prob":{"home":0.645,"draw":0.207,"away":0.149},"xg":[1.99,0.84]}

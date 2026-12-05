@@ -34,8 +34,14 @@
   },
   {
    "team": "Werder Bremen",
-   "o": 11,
-   "av": 6,
+   "o": 12,
+   "av": 5,
+   "p": 19
+  },
+  {
+   "team": "Eintracht Frankfurt",
+   "o": 12,
+   "av": -3,
    "p": 19
   },
   {
@@ -48,12 +54,6 @@
    "team": "Mainz 05",
    "o": 12,
    "av": 0,
-   "p": 16
-  },
-  {
-   "team": "Eintracht Frankfurt",
-   "o": 11,
-   "av": -4,
    "p": 16
   },
   {

@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "FC Porto",
-   "o": 12,
+   "o": 13,
    "av": 24,
-   "p": 36
+   "p": 37
   },
   {
    "team": "Benfica",
@@ -22,9 +22,9 @@
   },
   {
    "team": "Santa Clara",
-   "o": 12,
+   "o": 13,
    "av": 10,
-   "p": 24
+   "p": 25
   },
   {
    "team": "Gil Vicente",

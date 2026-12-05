@@ -15,16 +15,16 @@
    "p": 68
   },
   {
+   "team": "Rosenborg",
+   "o": 29,
+   "av": 22,
+   "p": 51
+  },
+  {
    "team": "Lillestrom",
    "o": 28,
    "av": 8,
    "p": 51
-  },
-  {
-   "team": "Rosenborg",
-   "o": 28,
-   "av": 22,
-   "p": 50
   },
   {
    "team": "Molde",
@@ -52,9 +52,9 @@
   },
   {
    "team": "Vålerenga",
-   "o": 28,
+   "o": 29,
    "av": -10,
-   "p": 32
+   "p": 33
   },
   {
    "team": "Sarpsborg FK",

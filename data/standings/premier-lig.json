@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "week": 13,
+ "week": 14,
  "rows": [
   {
    "team": "Arsenal",
@@ -22,9 +22,9 @@
   },
   {
    "team": "Brighton",
-   "o": 13,
+   "o": 14,
    "av": 16,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Leeds United",
@@ -88,9 +88,9 @@
   },
   {
    "team": "Nottingham Forest",
-   "o": 13,
+   "o": 14,
    "av": -5,
-   "p": 13
+   "p": 14
   },
   {
    "team": "Fulham",

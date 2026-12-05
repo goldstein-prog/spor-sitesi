@@ -1,1 +1,1 @@
-{"id":"401876385","league":"ligue-1","date":"2026-12-05T19:45Z","completed":false,"home":"lens","away":"le-havre","score":null,"venue":"Stade Bollaert-Delelis","prob":{"home":0.681,"draw":0.192,"away":0.127},"xg":[2.12,0.79],"teams":{}}
+{"id":"401876385","league":"ligue-1","date":"2026-12-05T19:45Z","completed":true,"home":"lens","away":"le-havre","score":["0","1"],"venue":"Stade Bollaert-Delelis","prob":{"home":0.656,"draw":0.202,"away":0.142},"xg":[2.03,0.82]}

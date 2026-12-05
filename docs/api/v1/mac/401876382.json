@@ -1,1 +1,1 @@
-{"id":"401876382","league":"ligue-1","date":"2026-12-05T19:45Z","completed":false,"home":"monaco","away":"angers","score":null,"venue":"Stade Louis II","prob":{"home":0.768,"draw":0.151,"away":0.081},"xg":[2.47,0.67],"teams":{}}
+{"id":"401876382","league":"ligue-1","date":"2026-12-05T19:45Z","completed":true,"home":"monaco","away":"angers","score":["2","1"],"venue":"Stade Louis II","prob":{"home":0.77,"draw":0.15,"away":0.08},"xg":[2.48,0.67]}

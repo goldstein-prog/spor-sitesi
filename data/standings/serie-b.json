@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "week": 14,
+ "week": 15,
  "rows": [
   {
    "team": "Palermo",
@@ -52,8 +52,8 @@
   },
   {
    "team": "Benevento",
-   "o": 14,
-   "av": 4,
+   "o": 15,
+   "av": 3,
    "p": 19
   },
   {
@@ -93,6 +93,12 @@
    "p": 15
   },
   {
+   "team": "Juve Stabia",
+   "o": 15,
+   "av": -4,
+   "p": 15
+  },
+  {
    "team": "Arezzo",
    "o": 15,
    "av": -16,
@@ -103,12 +109,6 @@
    "o": 14,
    "av": -5,
    "p": 13
-  },
-  {
-   "team": "Juve Stabia",
-   "o": 14,
-   "av": -5,
-   "p": 12
   },
   {
    "team": "Vicenza",

@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-05T18:45+00:00",
+ "updated": "2026-12-05T21:51+00:00",
  "matches": [
-  {
-   "id": "401882791",
-   "league": "la-liga",
-   "date": "2026-11-27T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "levante",
-   "away": "racing-santander",
-   "hs": "1",
-   "as": "3",
-   "venue": "Estadi Ciutat de València"
-  },
   {
    "id": "401882796",
    "league": "la-liga",
@@ -185,191 +173,96 @@
    "id": "401882777",
    "league": "la-liga",
    "date": "2026-12-05T17:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "villarreal",
    "away": "real-sociedad",
-   "hs": "1",
-   "as": "0",
-   "venue": "Estadio de la Cerámica",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Péter Gulácsi",
-      "jersey": "25",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Alex Freeman",
-      "jersey": "3",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Carlos Romero",
-      "jersey": "20",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Carlos Macià",
-      "jersey": "16",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Santiago Mouriño",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Logan Costa",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Tajon Buchanan",
-      "jersey": "17",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Pape Gueye",
-      "jersey": "18",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Alberto Moleiro",
-      "jersey": "10",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Georges Mikautadze",
-      "jersey": "9",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Tani Oluwaseyi",
-      "jersey": "21",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "M",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-1-4-1",
-    "xi": [
-     {
-      "name": "Álex Remiro",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jon Aramburu",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Sergio Gómez",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Jon Gorrotxategi",
-      "jersey": "4",
-      "place": 4,
-      "pos": "DM"
-     },
-     {
-      "name": "Jon Martín",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Igor Zubeldia",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Pablo Marín",
-      "jersey": "15",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Luka Sucic",
-      "jersey": "24",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Mikel Oyarzabal",
-      "jersey": "10",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Beñat Turrientes",
-      "jersey": "8",
-      "place": 10,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Gonçalo Guedes",
-      "jersey": "11",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "3",
+   "as": "1",
+   "venue": "Estadio de la Cerámica"
   },
   {
    "id": "401882783",
    "league": "la-liga",
    "date": "2026-12-05T20:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "barcelona",
    "away": "celta-vigo",
-   "hs": null,
-   "as": null,
+   "hs": "4",
+   "as": "0",
    "venue": "Spotify Camp Nou",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Joan García",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jules Koundé",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "João Cancelo",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Rodri",
+      "jersey": "16",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Pau Cubarsí",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Eric García",
+      "jersey": "24",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Fermín López",
+      "jersey": "7",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Gavi",
+      "jersey": "6",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Gabriel Jesus",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Karim Adeyemi",
+      "jersey": "14",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Anthony Gordon",
+      "jersey": "17",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -382,8 +275,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Andrei Radu",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Álvaro Núñez",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Sergio Carreira",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Marcos Alonso",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Sebastián Cáceres",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Javi Rodríguez",
+      "jersey": "20",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Andrés Antañón",
+      "jersey": "28",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Ilaix Moriba",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Pablo Durán",
+      "jersey": "11",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Javi Rueda",
+      "jersey": "17",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Couhaib Driouech",
+      "jersey": "24",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -1814,7 +1774,7 @@
    "venue": "Estadio de la Cerámica",
    "home_team": {
     "source": "son maç",
-    "formation": "4-3-3",
+    "formation": "4-4-2",
     "xi": [
      {
       "name": "Péter Gulácsi",
@@ -1838,23 +1798,23 @@
       "name": "Carlos Macià",
       "jersey": "16",
       "place": 4,
-      "pos": "CM"
+      "pos": "CM-R"
      },
      {
-      "name": "Logan Costa",
-      "jersey": "2",
+      "name": "Santiago Mouriño",
+      "jersey": "15",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Renato Veiga",
-      "jersey": "12",
+      "name": "Logan Costa",
+      "jersey": "2",
       "place": 6,
       "pos": "CD-L"
      },
      {
-      "name": "Santi Comesaña",
-      "jersey": "14",
+      "name": "Tajon Buchanan",
+      "jersey": "17",
       "place": 7,
       "pos": "RM"
      },
@@ -1862,34 +1822,36 @@
       "name": "Pape Gueye",
       "jersey": "18",
       "place": 8,
-      "pos": "LM"
+      "pos": "CM-L"
+     },
+     {
+      "name": "Alberto Moleiro",
+      "jersey": "10",
+      "place": 9,
+      "pos": "CF-L"
      },
      {
       "name": "Georges Mikautadze",
       "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Tajon Buchanan",
-      "jersey": "17",
       "place": 10,
-      "pos": "RF"
+      "pos": "CF-R"
      },
      {
       "name": "Tani Oluwaseyi",
       "jersey": "21",
       "place": 11,
-      "pos": "LF"
+      "pos": "LM"
      }
     ],
-    "out": [],
+    "out": [
+     "Renato Veiga"
+    ],
     "banned": [],
     "form": [
-     "G",
      "M",
      "G",
      "M",
+     "G",
      "G"
     ]
    },
@@ -2690,7 +2652,7 @@
    "venue": "Reale Arena",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "xi": [
      {
       "name": "Álex Remiro",
@@ -2699,22 +2661,22 @@
       "pos": "G"
      },
      {
-      "name": "Héctor Fort",
-      "jersey": "22",
+      "name": "Jon Aramburu",
+      "jersey": "2",
       "place": 2,
       "pos": "RB"
      },
      {
-      "name": "Aihen Muñoz",
-      "jersey": "3",
+      "name": "Sergio Gómez",
+      "jersey": "17",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Carlos Soler",
-      "jersey": "18",
+      "name": "Jon Gorrotxategi",
+      "jersey": "4",
       "place": 4,
-      "pos": "LM"
+      "pos": "DM"
      },
      {
       "name": "Jon Martín",
@@ -2723,22 +2685,22 @@
       "pos": "CD-R"
      },
      {
-      "name": "Mamadou Sarr",
-      "jersey": "19",
+      "name": "Igor Zubeldia",
+      "jersey": "5",
       "place": 6,
       "pos": "CD-L"
      },
      {
-      "name": "Job Ochieng",
-      "jersey": "12",
+      "name": "Pablo Marín",
+      "jersey": "15",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Beñat Turrientes",
-      "jersey": "8",
+      "name": "Luka Sucic",
+      "jersey": "24",
       "place": 8,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "Mikel Oyarzabal",
@@ -2747,25 +2709,23 @@
       "pos": "F"
      },
      {
-      "name": "Luka Sucic",
-      "jersey": "24",
+      "name": "Beñat Turrientes",
+      "jersey": "8",
       "place": 10,
-      "pos": "AM"
+      "pos": "CM-L"
      },
      {
-      "name": "Pablo Marín",
-      "jersey": "15",
+      "name": "Gonçalo Guedes",
+      "jersey": "11",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LM"
      }
     ],
-    "out": [
-     "Orri Óskarsson"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
+     "M",
      "M",
      "M",
      "M"
@@ -2851,6 +2811,185 @@
      "G",
      "M",
      "M",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "401882769",
+   "league": "la-liga",
+   "date": "2026-12-13T20:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "real-madrid",
+   "away": "osasuna",
+   "hs": null,
+   "as": null,
+   "venue": "Santiago Bernabéu",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Thibaut Courtois",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Federico Valverde",
+      "jersey": "8",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Marc Cucurella",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Eduardo Camavinga",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Antonio Rüdiger",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Dean Huijsen",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Yan Diomande",
+      "jersey": "25",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Aurélien Tchouaméni",
+      "jersey": "14",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Kylian Mbappé",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Arda Güler",
+      "jersey": "15",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Vinícius Júnior",
+      "jersey": "7",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Ibrahima Konaté",
+     "Jude Bellingham"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Sergio Herrera",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Valentin Rosier",
+      "jersey": "19",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Diego Rico",
+      "jersey": "15",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Moi Gómez",
+      "jersey": "16",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Enzo Boyomo",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jorge Herrando",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jonathan Dubasin",
+      "jersey": "21",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Jon Moncayola",
+      "jersey": "7",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Ante Budimir",
+      "jersey": "17",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Aimar Oroz",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Raúl Moro",
+      "jersey": "18",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Alejandro Catena"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "B",
+     "G",
      "B"
     ]
    }

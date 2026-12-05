@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-05T18:45+00:00",
+ "updated": "2026-12-05T21:52+00:00",
  "matches": [
-  {
-   "id": "401876392",
-   "league": "ligue-1",
-   "date": "2026-11-27T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "brest",
-   "away": "paris-fc",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stade Francis-Le Blé"
-  },
   {
    "id": "401876394",
    "league": "ligue-1",
@@ -137,163 +125,49 @@
    "id": "401876382",
    "league": "ligue-1",
    "date": "2026-12-05T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "monaco",
    "away": "angers",
-   "hs": null,
-   "as": null,
-   "venue": "Stade Louis II",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "B",
-     "B",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "M",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "2",
+   "as": "1",
+   "venue": "Stade Louis II"
   },
   {
    "id": "401876385",
    "league": "ligue-1",
    "date": "2026-12-05T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "lens",
    "away": "le-havre",
-   "hs": null,
-   "as": null,
-   "venue": "Stade Bollaert-Delelis",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "M",
-     "B",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [
-     "Mbwana Samatta"
-    ],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "0",
+   "as": "1",
+   "venue": "Stade Bollaert-Delelis"
   },
   {
    "id": "401876381",
    "league": "ligue-1",
    "date": "2026-12-05T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "paris-fc",
    "away": "le-mans",
-   "hs": null,
-   "as": null,
-   "venue": "Stade Jean Bouin",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "B",
-     "G",
-     "G"
-    ]
-   }
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Jean Bouin"
   },
   {
    "id": "401876379",
    "league": "ligue-1",
    "date": "2026-12-05T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "strasbourg",
    "away": "lorient",
-   "hs": null,
-   "as": null,
-   "venue": "Stade de la Meinau",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "M",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "G",
-     "B",
-     "M"
-    ]
-   }
+   "hs": "0",
+   "as": "2",
+   "venue": "Stade de la Meinau"
   },
   {
    "id": "401876377",
@@ -1129,8 +1003,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Luca Koleosho",
-      "jersey": "15",
+      "name": "Ilan Kebbal",
+      "jersey": "10",
       "place": 7,
       "pos": "AM-R"
      },
@@ -1153,8 +1027,8 @@
       "pos": "AM"
      },
      {
-      "name": "Moses Simon",
-      "jersey": "27",
+      "name": "Luca Koleosho",
+      "jersey": "15",
       "place": 11,
       "pos": "AM-L"
      }
@@ -1162,11 +1036,11 @@
     "out": [],
     "banned": [],
     "form": [
+     "G",
+     "G",
      "M",
-     "G",
-     "G",
-     "G",
-     "M"
+     "B",
+     "B"
     ]
    }
   },
@@ -1204,8 +1078,8 @@
       "pos": "LB"
      },
      {
-      "name": "Jordan Lefort",
-      "jersey": "21",
+      "name": "Maël Gernigon",
+      "jersey": "34",
       "place": 4,
       "pos": "CD-L"
      },
@@ -1222,8 +1096,8 @@
       "pos": "CD-R"
      },
      {
-      "name": "Branco van den Boomen",
-      "jersey": "8",
+      "name": "Yassin Belkhdim",
+      "jersey": "14",
       "place": 7,
       "pos": "CM-R"
      },
@@ -1234,8 +1108,8 @@
       "pos": "CM"
      },
      {
-      "name": "Prosper Peter",
-      "jersey": "9",
+      "name": "Amine Sbaï",
+      "jersey": "10",
       "place": 9,
       "pos": "CF-L"
      },
@@ -1246,8 +1120,8 @@
       "pos": "CF-R"
      },
      {
-      "name": "Yassin Belkhdim",
-      "jersey": "14",
+      "name": "Branco van den Boomen",
+      "jersey": "8",
       "place": 11,
       "pos": "CM-L"
      }
@@ -1255,7 +1129,7 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
+     "M",
      "M",
      "M",
      "M",
@@ -1273,8 +1147,8 @@
       "pos": "G"
      },
      {
-      "name": "Lucas Høgsberg",
-      "jersey": "24",
+      "name": "Pape Diop",
+      "jersey": "21",
       "place": 2,
       "pos": "RB"
      },
@@ -1285,14 +1159,14 @@
       "pos": "LB"
      },
      {
-      "name": "Pape Diop",
-      "jersey": "21",
+      "name": "Tyrese Noubissie",
+      "jersey": "28",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Ismael Doukoure",
-      "jersey": "6",
+      "name": "Lucas Høgsberg",
+      "jersey": "24",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1334,15 +1208,15 @@
      }
     ],
     "out": [
-     "Dário Essugo"
+     "Ismael Doukoure"
     ],
     "banned": [],
     "form": [
-     "M",
      "G",
      "M",
      "M",
-     "G"
+     "G",
+     "M"
     ]
    }
   },
@@ -1533,7 +1407,7 @@
    "venue": "Stade Océane",
    "home_team": {
     "source": "son maç",
-    "formation": "4-4-2",
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Arnaud Bodart",
@@ -1554,14 +1428,14 @@
       "pos": "LB"
      },
      {
-      "name": "Amir Richardson",
-      "jersey": "7",
+      "name": "Rassoul Ndiaye",
+      "jersey": "14",
       "place": 4,
-      "pos": "CM-R"
+      "pos": "LM"
      },
      {
-      "name": "Ayumu Seko",
-      "jersey": "15",
+      "name": "Vincent Sasso",
+      "jersey": "23",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1573,42 +1447,45 @@
      },
      {
       "name": "Hakim Dongopandji",
-      "jersey": "33",
+      "jersey": "11",
       "place": 7,
-      "pos": "RM"
+      "pos": "AM-R"
      },
      {
-      "name": "Junior Mwanga",
-      "jersey": "6",
+      "name": "Ayumu Seko",
+      "jersey": "15",
       "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Kaito Mizuta",
-      "jersey": "17",
-      "place": 9,
-      "pos": "CF-L"
+      "pos": "RM"
      },
      {
       "name": "Josh Maja",
       "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Kaito Mizuta",
+      "jersey": "17",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "AM"
+     },
+     {
+      "name": "Sota Nakamura",
+      "jersey": "30",
+      "place": 11,
+      "pos": "AM-L"
      }
     ],
     "out": [
-     "Enzo Koffi",
-     "Simon Ebonog"
+     "Junior Mwanga"
     ],
-    "banned": [
-     "Mbwana Samatta"
-    ],
+    "banned": [],
     "form": [
      "M",
      "M",
      "M",
      "M",
-     "M"
+     "G"
     ]
    },
    "away_team": {
@@ -1646,8 +1523,8 @@
       "pos": "CD-R"
      },
      {
-      "name": "Harold Voyer",
-      "jersey": "5",
+      "name": "Raúl Torrente",
+      "jersey": "16",
       "place": 6,
       "pos": "CD-L"
      },
@@ -1664,14 +1541,14 @@
       "pos": "SW"
      },
      {
-      "name": "Dame Guèye",
-      "jersey": "25",
+      "name": "Louis Mafouta",
+      "jersey": "14",
       "place": 9,
       "pos": "CF-R"
      },
      {
-      "name": "Louis Mafouta",
-      "jersey": "14",
+      "name": "Dame Guèye",
+      "jersey": "25",
       "place": 10,
       "pos": "CF-L"
      },
@@ -1685,11 +1562,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "M",
      "B",
      "G",
-     "G"
+     "G",
+     "B"
     ]
    }
   },
@@ -1814,20 +1691,20 @@
       "pos": "CD-L"
      },
      {
-      "name": "Samson Baidoo",
-      "jersey": "6",
+      "name": "Jean-Clair Todibo",
+      "jersey": "20",
       "place": 5,
       "pos": "CD"
      },
      {
-      "name": "Jean-Clair Todibo",
-      "jersey": "20",
+      "name": "Pierre Ganiou",
+      "jersey": "25",
       "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Michaël Cuisance",
-      "jersey": "27",
+      "name": "Yassine Titraoui",
+      "jersey": "8",
       "place": 7,
       "pos": "CM-R"
      },
@@ -1856,14 +1733,16 @@
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Samson Baidoo"
+    ],
     "banned": [],
     "form": [
-     "G",
      "M",
      "M",
      "B",
-     "G"
+     "G",
+     "M"
     ]
    }
   },
@@ -2139,7 +2018,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "3-4-2-1",
+    "formation": "4-4-2",
     "xi": [
      {
       "name": "Lukas Hradecky",
@@ -2148,40 +2027,40 @@
       "pos": "G"
      },
      {
-      "name": "Vanderson",
-      "jersey": "2",
+      "name": "Jordan Teze",
+      "jersey": "4",
       "place": 2,
-      "pos": "RM"
+      "pos": "RB"
      },
      {
       "name": "Christian Mawissa",
       "jersey": "13",
       "place": 3,
-      "pos": "LM"
+      "pos": "LB"
      },
      {
-      "name": "Eric Dier",
-      "jersey": "15",
+      "name": "Denis Zakaria",
+      "jersey": "6",
       "place": 4,
-      "pos": "CD-L"
+      "pos": "CM-R"
      },
      {
       "name": "Sadibou Sané",
       "jersey": "72",
       "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Jordan Teze",
-      "jersey": "4",
-      "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Denis Zakaria",
-      "jersey": "6",
+      "name": "Eric Dier",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Vanderson",
+      "jersey": "2",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
       "name": "Lamine Camara",
@@ -2190,31 +2069,205 @@
       "pos": "CM-L"
      },
      {
-      "name": "Folarin Balogun",
-      "jersey": "9",
+      "name": "Matthis Abline",
+      "jersey": "11",
       "place": 9,
-      "pos": "F"
+      "pos": "CF-L"
      },
      {
-      "name": "Takumi Minamino",
-      "jersey": "18",
+      "name": "Folarin Balogun",
+      "jersey": "9",
       "place": 10,
       "pos": "CF-R"
      },
      {
-      "name": "Matthis Abline",
-      "jersey": "11",
+      "name": "Takumi Minamino",
+      "jersey": "18",
       "place": 11,
-      "pos": "CF-L"
+      "pos": "LM"
      }
     ],
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "M",
      "B",
      "B",
+     "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401876368",
+   "league": "ligue-1",
+   "date": "2026-12-13T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "lyon",
+   "away": "marseille",
+   "hs": null,
+   "as": null,
+   "venue": "Groupama Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Dominik Greif",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Zachary Athekame",
+      "jersey": "13",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Ruben Kluivert",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Corentin Tolisso",
+      "jersey": "8",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Felix Bacher",
+      "jersey": "20",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Moussa Niakhaté",
+      "jersey": "19",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Tanner Tessmann",
+      "jersey": "6",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Abner",
+      "jersey": "16",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Khalis Merah",
+      "jersey": "18",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Ernest Nuamah",
+      "jersey": "7",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Keito Nakamura",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "M",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Jeffrey de Lange",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Timothy Weah",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Ulisses Garcia",
+      "jersey": "25",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Tochukwu Nnadi",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "CJ Egan-Riley",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Nayef Aguerd",
+      "jersey": "21",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Amine Harit",
+      "jersey": "77",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Pierre-Emile Højbjerg",
+      "jersey": "23",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Amine Gouiri",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Himad Abdelli",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Igor Paixão",
+      "jersey": "14",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "M",
      "G"
     ]
    }

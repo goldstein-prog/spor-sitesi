@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "week": 14,
+ "week": 15,
  "rows": [
   {
    "team": "Barcelona",
@@ -34,9 +34,15 @@
   },
   {
    "team": "Real Sociedad",
-   "o": 15,
-   "av": -6,
+   "o": 16,
+   "av": -8,
    "p": 22
+  },
+  {
+   "team": "Villarreal",
+   "o": 15,
+   "av": 4,
+   "p": 21
   },
   {
    "team": "Alavés",
@@ -55,12 +61,6 @@
    "o": 13,
    "av": 4,
    "p": 19
-  },
-  {
-   "team": "Villarreal",
-   "o": 14,
-   "av": 2,
-   "p": 18
   },
   {
    "team": "Deportivo La Coruña",
