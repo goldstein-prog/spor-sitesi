@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:59+00:00",
+ "updated": "2026-12-05T03:36+00:00",
  "matches": [
   {
    "id": "401882791",
@@ -149,175 +149,13 @@
    "id": "401882786",
    "league": "la-liga",
    "date": "2026-12-04T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "alaves",
    "away": "espanyol",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
-   "venue": "Mendizorrotza",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Antonio Sivera",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Ángel Pérez",
-      "jersey": "7",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Abde Rebbach",
-      "jersey": "21",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Jonny",
-      "jersey": "17",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ville Koski",
-      "jersey": "16",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Nahuel Tenaglia",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Pablo Ibáñez",
-      "jersey": "19",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Denis Suárez",
-      "jersey": "4",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Lucas Boyé",
-      "jersey": "15",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Toni Martínez",
-      "jersey": "11",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Antonio Blanco",
-      "jersey": "8",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "B",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Ángel Fortuño",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Alejandro Santiago",
-      "jersey": "36",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Tyrhys Dolan",
-      "jersey": "24",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Omar El Hilali",
-      "jersey": "23",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Vanja Drkusic",
-      "jersey": "16",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Clemens Riedel",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Javi Hernandez",
-      "jersey": "28",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Edu Expósito",
-      "jersey": "8",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Roberto Fernández",
-      "jersey": "9",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Pere Milla",
-      "jersey": "11",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Gabriel Moscardo",
-      "jersey": "20",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "B",
-     "G",
-     "B"
-    ]
-   }
+   "venue": "Mendizorrotza"
   },
   {
    "id": "401882780",
@@ -2344,7 +2182,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "5-3-2",
+    "formation": "3-5-2",
     "xi": [
      {
       "name": "Antonio Sivera",
@@ -2356,13 +2194,13 @@
       "name": "Ángel Pérez",
       "jersey": "7",
       "place": 2,
-      "pos": "RB"
+      "pos": "RM"
      },
      {
       "name": "Abde Rebbach",
       "jersey": "21",
       "place": 3,
-      "pos": "LB"
+      "pos": "LM"
      },
      {
       "name": "Jonny",
@@ -2389,14 +2227,14 @@
       "pos": "CM-R"
      },
      {
-      "name": "Antonio Blanco",
-      "jersey": "8",
+      "name": "Denis Suárez",
+      "jersey": "4",
       "place": 8,
-      "pos": "CM"
+      "pos": "CM-L"
      },
      {
-      "name": "Mariano Díaz",
-      "jersey": "9",
+      "name": "Lucas Boyé",
+      "jersey": "15",
       "place": 9,
       "pos": "CF-L"
      },
@@ -2407,20 +2245,20 @@
       "pos": "CF-R"
      },
      {
-      "name": "Denis Suárez",
-      "jersey": "4",
+      "name": "Antonio Blanco",
+      "jersey": "8",
       "place": 11,
-      "pos": "CM-L"
+      "pos": "AM"
      }
     ],
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "M",
      "B",
      "G",
-     "G"
+     "G",
+     "B"
     ]
    }
   },

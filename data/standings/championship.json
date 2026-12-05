@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "week": 18,
  "rows": [
   {
@@ -51,22 +51,22 @@
    "p": 29
   },
   {
+   "team": "West Ham United",
+   "o": 19,
+   "av": 14,
+   "p": 28
+  },
+  {
+   "team": "Sheffield United",
+   "o": 19,
+   "av": 6,
+   "p": 28
+  },
+  {
    "team": "Blackburn Rovers",
    "o": 18,
    "av": 1,
    "p": 28
-  },
-  {
-   "team": "West Ham United",
-   "o": 18,
-   "av": 14,
-   "p": 27
-  },
-  {
-   "team": "Sheffield United",
-   "o": 18,
-   "av": 6,
-   "p": 27
   },
   {
    "team": "Norwich City",
