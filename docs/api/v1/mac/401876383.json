@@ -1,1 +1,1 @@
-{"id":"401876383","league":"ligue-1","date":"2026-12-06T19:45Z","completed":false,"home":"marseille","away":"nice","score":null,"venue":"Stade Vélodrome","prob":{"home":0.508,"draw":0.249,"away":0.243},"xg":[1.61,1.03],"teams":{}}
+{"id":"401876383","league":"ligue-1","date":"2026-12-06T19:45Z","completed":true,"home":"marseille","away":"nice","score":["1","0"],"venue":"Stade Vélodrome","prob":{"home":0.52,"draw":0.246,"away":0.234},"xg":[1.64,1.02]}

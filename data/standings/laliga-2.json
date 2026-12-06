@@ -16,9 +16,9 @@
   },
   {
    "team": "Granada",
-   "o": 15,
+   "o": 16,
    "av": 9,
-   "p": 30
+   "p": 31
   },
   {
    "team": "Eibar",
@@ -58,9 +58,9 @@
   },
   {
    "team": "Sporting Gijón",
-   "o": 16,
+   "o": 17,
    "av": -4,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Real Valladolid",
@@ -100,9 +100,9 @@
   },
   {
    "team": "Albacete",
-   "o": 16,
+   "o": 17,
    "av": -7,
-   "p": 16
+   "p": 17
   },
   {
    "team": "Real Sociedad II",
@@ -130,9 +130,9 @@
   },
   {
    "team": "Ceuta",
-   "o": 16,
+   "o": 17,
    "av": -25,
-   "p": 5
+   "p": 6
   }
  ]
 }

@@ -3,20 +3,29 @@
  "week": 13,
  "rows": [
   {
-   "team": "Sporting CP B",
-   "o": 12,
-   "w": 8,
-   "d": 2,
-   "l": 2,
-   "av": 9,
+   "team": "Lusitânia Lourosa",
+   "o": 13,
+   "w": 7,
+   "d": 5,
+   "l": 1,
+   "av": 8,
    "p": 26
   },
   {
-   "team": "Lusitânia Lourosa",
-   "o": 12,
+   "team": "Sporting CP B",
+   "o": 13,
+   "w": 8,
+   "d": 2,
+   "l": 3,
+   "av": 8,
+   "p": 26
+  },
+  {
+   "team": "Benfica B",
+   "o": 13,
    "w": 7,
    "d": 4,
-   "l": 1,
+   "l": 2,
    "av": 8,
    "p": 25
   },
@@ -27,15 +36,6 @@
    "d": 3,
    "l": 3,
    "av": 11,
-   "p": 24
-  },
-  {
-   "team": "Benfica B",
-   "o": 12,
-   "w": 7,
-   "d": 3,
-   "l": 2,
-   "av": 8,
    "p": 24
   },
   {
@@ -112,12 +112,12 @@
   },
   {
    "team": "Torreense",
-   "o": 11,
-   "w": 2,
+   "o": 12,
+   "w": 3,
    "d": 5,
    "l": 4,
-   "av": -3,
-   "p": 11
+   "av": -2,
+   "p": 14
   },
   {
    "team": "Felgueiras",
