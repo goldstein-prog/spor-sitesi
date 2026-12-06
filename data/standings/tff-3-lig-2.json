@@ -3,34 +3,34 @@
  "week": 15,
  "rows": [
   {
+   "team": "Eskişehirspor",
+   "o": 15,
+   "av": 30,
+   "p": 34
+  },
+  {
+   "team": "Etimesgutspor",
+   "o": 15,
+   "av": 23,
+   "p": 33
+  },
+  {
    "team": "Balıkesirspor",
    "o": 15,
    "av": 21,
    "p": 33
   },
   {
-   "team": "Etimesgutspor",
-   "o": 14,
-   "av": 23,
-   "p": 32
-  },
-  {
-   "team": "Eskişehirspor",
-   "o": 14,
+   "team": "Gemlik Sümerbey",
+   "o": 15,
    "av": 29,
    "p": 31
   },
   {
    "team": "Karşıyaka",
-   "o": 14,
-   "av": 16,
+   "o": 15,
+   "av": 15,
    "p": 30
-  },
-  {
-   "team": "Gemlik Sümerbey",
-   "o": 14,
-   "av": 23,
-   "p": 28
   },
   {
    "team": "Bursa Yıldırımspor",
@@ -46,15 +46,15 @@
   },
   {
    "team": "Eskişehir Anadoluspor",
-   "o": 14,
-   "av": 5,
-   "p": 22
+   "o": 15,
+   "av": 6,
+   "p": 25
   },
   {
    "team": "Ayvalıkgücü Belediyespor",
-   "o": 14,
+   "o": 15,
    "av": 0,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Gaziemir GOG",
@@ -76,8 +76,8 @@
   },
   {
    "team": "Uşakspor",
-   "o": 14,
-   "av": -5,
+   "o": 15,
+   "av": -11,
    "p": 13
   },
   {
@@ -94,8 +94,8 @@
   },
   {
    "team": "Altay",
-   "o": 14,
-   "av": -15,
+   "o": 15,
+   "av": -16,
    "p": 10
   },
   {

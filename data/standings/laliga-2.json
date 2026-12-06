@@ -4,15 +4,15 @@
  "rows": [
   {
    "team": "Almería",
-   "o": 16,
-   "av": 17,
+   "o": 17,
+   "av": 15,
    "p": 38
   },
   {
    "team": "Castellón",
-   "o": 15,
-   "av": 21,
-   "p": 34
+   "o": 16,
+   "av": 23,
+   "p": 37
   },
   {
    "team": "Granada",
@@ -22,6 +22,12 @@
   },
   {
    "team": "Eibar",
+   "o": 16,
+   "av": 9,
+   "p": 28
+  },
+  {
+   "team": "Mallorca",
    "o": 16,
    "av": 9,
    "p": 28
@@ -49,12 +55,6 @@
    "o": 16,
    "av": 2,
    "p": 26
-  },
-  {
-   "team": "Mallorca",
-   "o": 15,
-   "av": 8,
-   "p": 25
   },
   {
    "team": "Sporting Gijón",
@@ -112,8 +112,8 @@
   },
   {
    "team": "RC Celta Fortuna",
-   "o": 16,
-   "av": -7,
+   "o": 17,
+   "av": -8,
    "p": 15
   },
   {

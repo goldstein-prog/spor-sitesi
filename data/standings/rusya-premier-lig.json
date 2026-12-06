@@ -3,28 +3,28 @@
  "week": 17,
  "rows": [
   {
+   "team": "Dinamo Moscow",
+   "o": 17,
+   "av": 12,
+   "p": 36
+  },
+  {
    "team": "Zenit St Petersburg",
    "o": 17,
    "av": 18,
    "p": 35
   },
   {
-   "team": "Dinamo Moscow",
-   "o": 16,
-   "av": 10,
-   "p": 33
-  },
-  {
-   "team": "Spartak Moscow",
-   "o": 16,
-   "av": 16,
+   "team": "Krasnodar",
+   "o": 17,
+   "av": 8,
    "p": 31
   },
   {
-   "team": "Krasnodar",
-   "o": 16,
-   "av": 7,
-   "p": 28
+   "team": "Spartak Moscow",
+   "o": 17,
+   "av": 14,
+   "p": 31
   },
   {
    "team": "CSKA Moscow",
@@ -33,22 +33,22 @@
    "p": 26
   },
   {
+   "team": "Rubin Kazan",
+   "o": 17,
+   "av": 0,
+   "p": 24
+  },
+  {
    "team": "FC Baltika Kaliningrad",
    "o": 17,
    "av": 5,
    "p": 24
   },
   {
-   "team": "Rubin Kazan",
-   "o": 16,
-   "av": 1,
-   "p": 24
-  },
-  {
    "team": "Rostov",
-   "o": 16,
+   "o": 17,
    "av": 2,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Krylia Sovetov",
@@ -94,9 +94,9 @@
   },
   {
    "team": "Fakel Voronezh",
-   "o": 16,
+   "o": 17,
    "av": -12,
-   "p": 10
+   "p": 11
   }
  ]
 }

@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Palermo",
-   "o": 14,
+   "o": 15,
    "av": 16,
-   "p": 33
+   "p": 34
   },
   {
    "team": "Modena",
@@ -27,16 +27,16 @@
    "p": 25
   },
   {
+   "team": "US Avellino",
+   "o": 15,
+   "av": 8,
+   "p": 23
+  },
+  {
    "team": "Pisa",
    "o": 15,
    "av": 5,
    "p": 23
-  },
-  {
-   "team": "US Avellino",
-   "o": 14,
-   "av": 8,
-   "p": 22
   },
   {
    "team": "Cesena",
@@ -58,21 +58,21 @@
   },
   {
    "team": "Cremonese",
-   "o": 14,
+   "o": 15,
    "av": 1,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Sudtirol",
-   "o": 14,
+   "o": 15,
    "av": -3,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Hellas Verona",
-   "o": 14,
+   "o": 15,
    "av": 3,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Padova",
@@ -88,9 +88,9 @@
   },
   {
    "team": "Catanzaro",
-   "o": 14,
+   "o": 15,
    "av": -7,
-   "p": 15
+   "p": 16
   },
   {
    "team": "Juve Stabia",

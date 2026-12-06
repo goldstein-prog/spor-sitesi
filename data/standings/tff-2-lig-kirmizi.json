@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-06",
- "week": 13,
+ "week": 14,
  "rows": [
   {
    "team": "52 Orduspor FK",
-   "o": 13,
+   "o": 14,
    "av": 15,
-   "p": 30
+   "p": 31
   },
   {
    "team": "Beyoğlu Yeni Çarşı",
@@ -16,51 +16,51 @@
   },
   {
    "team": "Erzincanspor",
-   "o": 13,
-   "av": 10,
+   "o": 14,
+   "av": 9,
    "p": 27
   },
   {
-   "team": "Sakaryaspor",
-   "o": 13,
-   "av": 11,
+   "team": "Ankara Demirspor",
+   "o": 14,
+   "av": 16,
    "p": 26
   },
   {
-   "team": "Ankara Demirspor",
-   "o": 13,
-   "av": 15,
-   "p": 23
-  },
-  {
-   "team": "Kahramanmaraş İstiklalspor",
-   "o": 13,
-   "av": 7,
-   "p": 23
+   "team": "Sakaryaspor",
+   "o": 14,
+   "av": 9,
+   "p": 26
   },
   {
    "team": "Kütahyaspor",
-   "o": 14,
-   "av": -2,
-   "p": 22
-  },
-  {
-   "team": "Adana 01 FK",
-   "o": 13,
-   "av": 6,
-   "p": 21
+   "o": 15,
+   "av": -1,
+   "p": 25
   },
   {
    "team": "1461 Trabzon FK",
-   "o": 13,
-   "av": 3,
-   "p": 21
+   "o": 14,
+   "av": 6,
+   "p": 24
+  },
+  {
+   "team": "Kahramanmaraş İstiklalspor",
+   "o": 14,
+   "av": 6,
+   "p": 23
+  },
+  {
+   "team": "Adana 01 FK",
+   "o": 14,
+   "av": 6,
+   "p": 22
   },
   {
    "team": "Karacabey Belediyespor",
-   "o": 13,
+   "o": 14,
    "av": -6,
-   "p": 19
+   "p": 20
   },
   {
    "team": "12 Bingölspor",
@@ -69,39 +69,39 @@
    "p": 16
   },
   {
+   "team": "MKE Ankaragücü",
+   "o": 14,
+   "av": 2,
+   "p": 14
+  },
+  {
+   "team": "Kırklarelispor",
+   "o": 14,
+   "av": -4,
+   "p": 14
+  },
+  {
    "team": "Fethiyespor",
    "o": 14,
    "av": -10,
    "p": 14
   },
   {
-   "team": "Kırklarelispor",
-   "o": 13,
-   "av": -4,
-   "p": 13
-  },
-  {
-   "team": "MKE Ankaragücü",
-   "o": 13,
-   "av": 1,
-   "p": 11
+   "team": "İnegölspor",
+   "o": 14,
+   "av": -10,
+   "p": 8
   },
   {
    "team": "Serikspor",
-   "o": 14,
-   "av": -13,
+   "o": 15,
+   "av": -14,
    "p": 7
   },
   {
-   "team": "İnegölspor",
-   "o": 13,
-   "av": -12,
-   "p": 5
-  },
-  {
    "team": "İskenderunspor",
-   "o": 13,
-   "av": -31,
+   "o": 14,
+   "av": -34,
    "p": -1
   }
  ]

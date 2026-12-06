@@ -16,9 +16,21 @@
   },
   {
    "team": "NorthEast United FC",
-   "o": 8,
-   "av": 8,
+   "o": 9,
+   "av": 6,
    "p": 15
+  },
+  {
+   "team": "Chennaiyin FC",
+   "o": 8,
+   "av": 3,
+   "p": 12
+  },
+  {
+   "team": "Kerala Blasters FC",
+   "o": 6,
+   "av": 3,
+   "p": 11
   },
   {
    "team": "FC GOA",
@@ -39,18 +51,6 @@
    "p": 9
   },
   {
-   "team": "Chennaiyin FC",
-   "o": 7,
-   "av": 1,
-   "p": 9
-  },
-  {
-   "team": "Kerala Blasters FC",
-   "o": 5,
-   "av": 0,
-   "p": 8
-  },
-  {
    "team": "East Bengal FC",
    "o": 6,
    "av": 4,
@@ -58,8 +58,8 @@
   },
   {
    "team": "Churchill Brothers",
-   "o": 6,
-   "av": -6,
+   "o": 7,
+   "av": -9,
    "p": 6
   },
   {

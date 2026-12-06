@@ -1,23 +1,29 @@
 {
  "updated": "2026-12-06",
- "week": 16,
+ "week": 17,
  "rows": [
   {
    "team": "Bursaspor",
-   "o": 16,
-   "av": 20,
-   "p": 36
+   "o": 17,
+   "av": 23,
+   "p": 39
   },
   {
    "team": "Kayserispor",
-   "o": 16,
-   "av": 24,
+   "o": 17,
+   "av": 22,
    "p": 34
   },
   {
    "team": "Batman Petrolspor",
-   "o": 16,
-   "av": 8,
+   "o": 17,
+   "av": 10,
+   "p": 33
+  },
+  {
+   "team": "Bodrum FK",
+   "o": 17,
+   "av": 12,
    "p": 30
   },
   {
@@ -27,15 +33,9 @@
    "p": 29
   },
   {
-   "team": "Bodrum FK",
-   "o": 16,
-   "av": 10,
-   "p": 27
-  },
-  {
    "team": "Keçiörengücü",
-   "o": 16,
-   "av": 9,
+   "o": 17,
+   "av": 7,
    "p": 27
   },
   {
@@ -52,15 +52,15 @@
   },
   {
    "team": "Antalyaspor",
-   "o": 16,
+   "o": 17,
    "av": 1,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Muğlaspor",
-   "o": 16,
+   "o": 17,
    "av": -6,
-   "p": 21
+   "p": 22
   },
   {
    "team": "Fatih Karagümrük",
@@ -118,8 +118,8 @@
   },
   {
    "team": "Boluspor",
-   "o": 15,
-   "av": -24,
+   "o": 16,
+   "av": -27,
    "p": 5
   }
  ]

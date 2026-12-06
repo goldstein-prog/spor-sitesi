@@ -10,9 +10,9 @@
   },
   {
    "team": "Real Madrid",
-   "o": 15,
+   "o": 16,
    "av": 25,
-   "p": 36
+   "p": 37
   },
   {
    "team": "Atlético Madrid",
@@ -45,6 +45,12 @@
    "p": 21
   },
   {
+   "team": "Athletic Club",
+   "o": 14,
+   "av": 4,
+   "p": 20
+  },
+  {
    "team": "Alavés",
    "o": 15,
    "av": 1,
@@ -57,9 +63,9 @@
    "p": 20
   },
   {
-   "team": "Athletic Club",
-   "o": 13,
-   "av": 4,
+   "team": "Osasuna",
+   "o": 15,
+   "av": -8,
    "p": 19
   },
   {
@@ -79,12 +85,6 @@
    "o": 15,
    "av": 0,
    "p": 17
-  },
-  {
-   "team": "Osasuna",
-   "o": 14,
-   "av": -10,
-   "p": 16
   },
   {
    "team": "Celta Vigo",
@@ -112,8 +112,8 @@
   },
   {
    "team": "Elche",
-   "o": 14,
-   "av": -7,
+   "o": 15,
+   "av": -9,
    "p": 11
   },
   {

@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Arsenal",
-   "o": 13,
+   "o": 14,
    "av": 10,
-   "p": 30
+   "p": 31
   },
   {
    "team": "Manchester City",
@@ -58,15 +58,9 @@
   },
   {
    "team": "Tottenham Hotspur",
-   "o": 13,
+   "o": 14,
    "av": 3,
-   "p": 19
-  },
-  {
-   "team": "Newcastle United",
-   "o": 13,
-   "av": -1,
-   "p": 19
+   "p": 20
   },
   {
    "team": "Aston Villa",
@@ -75,10 +69,16 @@
    "p": 19
   },
   {
+   "team": "Newcastle United",
+   "o": 14,
+   "av": -2,
+   "p": 19
+  },
+  {
    "team": "Everton",
-   "o": 13,
+   "o": 14,
    "av": -3,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Coventry City",
@@ -94,9 +94,9 @@
   },
   {
    "team": "Fulham",
-   "o": 13,
+   "o": 14,
    "av": -3,
-   "p": 12
+   "p": 13
   },
   {
    "team": "Ipswich Town",
@@ -105,16 +105,16 @@
    "p": 12
   },
   {
+   "team": "Sunderland",
+   "o": 14,
+   "av": -11,
+   "p": 12
+  },
+  {
    "team": "Manchester United",
    "o": 14,
    "av": -12,
    "p": 11
-  },
-  {
-   "team": "Sunderland",
-   "o": 13,
-   "av": -12,
-   "p": 9
   },
   {
    "team": "Crystal Palace",

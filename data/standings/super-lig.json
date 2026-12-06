@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-06",
- "week": 13,
+ "week": 14,
  "rows": [
   {
    "team": "Galatasaray",
@@ -10,21 +10,21 @@
   },
   {
    "team": "Trabzonspor",
-   "o": 13,
-   "av": 20,
-   "p": 31
+   "o": 14,
+   "av": 23,
+   "p": 34
+  },
+  {
+   "team": "Beşiktaş",
+   "o": 14,
+   "av": 17,
+   "p": 29
   },
   {
    "team": "Amed Sportif Faaliyetler",
    "o": 14,
    "av": 12,
    "p": 27
-  },
-  {
-   "team": "Beşiktaş",
-   "o": 13,
-   "av": 13,
-   "p": 26
   },
   {
    "team": "Fenerbahçe",
@@ -39,15 +39,15 @@
    "p": 24
   },
   {
+   "team": "Kocaelispor",
+   "o": 14,
+   "av": 5,
+   "p": 24
+  },
+  {
    "team": "Kasımpaşa",
    "o": 13,
    "av": 6,
-   "p": 23
-  },
-  {
-   "team": "Kocaelispor",
-   "o": 13,
-   "av": 5,
    "p": 23
   },
   {
@@ -64,26 +64,26 @@
   },
   {
    "team": "Çorum FK",
-   "o": 13,
-   "av": -3,
+   "o": 14,
+   "av": -6,
    "p": 16
+  },
+  {
+   "team": "Gençlerbirliği",
+   "o": 14,
+   "av": -10,
+   "p": 15
+  },
+  {
+   "team": "Erzurumspor FK",
+   "o": 14,
+   "av": -11,
+   "p": 15
   },
   {
    "team": "Konyaspor",
    "o": 14,
    "av": -7,
-   "p": 14
-  },
-  {
-   "team": "Gençlerbirliği",
-   "o": 13,
-   "av": -10,
-   "p": 14
-  },
-  {
-   "team": "Erzurumspor FK",
-   "o": 13,
-   "av": -11,
    "p": 14
   },
   {
@@ -94,8 +94,8 @@
   },
   {
    "team": "Samsunspor",
-   "o": 13,
-   "av": -14,
+   "o": 14,
+   "av": -18,
    "p": 10
   },
   {
@@ -106,9 +106,9 @@
   },
   {
    "team": "Eyüpspor",
-   "o": 13,
+   "o": 14,
    "av": -32,
-   "p": 3
+   "p": 4
   }
  ]
 }

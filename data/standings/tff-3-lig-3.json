@@ -1,12 +1,24 @@
 {
  "updated": "2026-12-06",
- "week": 14,
+ "week": 15,
  "rows": [
   {
    "team": "Malatya Yeşilyurtspor",
-   "o": 14,
-   "av": 40,
+   "o": 15,
+   "av": 39,
    "p": 36
+  },
+  {
+   "team": "Mazıdağı Fosfatspor",
+   "o": 15,
+   "av": 20,
+   "p": 34
+  },
+  {
+   "team": "Bitlis 1916 FSK",
+   "o": 15,
+   "av": 24,
+   "p": 32
   },
   {
    "team": "Erciyes 38 FSK",
@@ -15,33 +27,27 @@
    "p": 32
   },
   {
-   "team": "Mazıdağı Fosfatspor",
-   "o": 14,
-   "av": 19,
-   "p": 31
-  },
-  {
-   "team": "Bitlis 1916 FSK",
-   "o": 14,
-   "av": 22,
-   "p": 29
-  },
-  {
    "team": "Niğde Belediyespor",
-   "o": 14,
-   "av": 12,
-   "p": 29
+   "o": 15,
+   "av": 15,
+   "p": 32
   },
   {
    "team": "Yeni Mersin İdmanyurdu",
-   "o": 14,
+   "o": 15,
    "av": 9,
-   "p": 28
+   "p": 29
+  },
+  {
+   "team": "Kırşehir FSK",
+   "o": 15,
+   "av": 15,
+   "p": 27
   },
   {
    "team": "Kırıkkale FK",
-   "o": 14,
-   "av": 11,
+   "o": 15,
+   "av": 10,
    "p": 27
   },
   {
@@ -51,63 +57,57 @@
    "p": 26
   },
   {
-   "team": "Kırşehir FSK",
-   "o": 14,
-   "av": 14,
-   "p": 24
-  },
-  {
    "team": "Osmaniyespor FK",
-   "o": 14,
+   "o": 15,
    "av": -1,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Diyarbekirspor",
-   "o": 14,
-   "av": -1,
+   "o": 15,
+   "av": -4,
    "p": 16
   },
   {
    "team": "Yozgat Bozokspor",
-   "o": 14,
-   "av": -16,
+   "o": 15,
+   "av": -18,
    "p": 15
   },
   {
-   "team": "Adana Adaletgücü",
-   "o": 14,
-   "av": -11,
-   "p": 13
+   "team": "Ağrı 1970 Spor",
+   "o": 15,
+   "av": -7,
+   "p": 14
   },
   {
-   "team": "Ağrı 1970 Spor",
-   "o": 14,
-   "av": -10,
-   "p": 11
+   "team": "Adana Adaletgücü",
+   "o": 15,
+   "av": -11,
+   "p": 14
   },
   {
    "team": "1964 Silifkespor",
-   "o": 14,
-   "av": -14,
-   "p": 9
+   "o": 15,
+   "av": -11,
+   "p": 12
   },
   {
-   "team": "Adanaspor",
-   "o": 14,
+   "team": "Karaman FK",
+   "o": 15,
    "av": -31,
    "p": 7
   },
   {
-   "team": "Karaman FK",
-   "o": 14,
-   "av": -31,
-   "p": 6
+   "team": "Adanaspor",
+   "o": 15,
+   "av": -34,
+   "p": 7
   },
   {
    "team": "Yeni Malatyaspor",
-   "o": 14,
-   "av": -42,
+   "o": 15,
+   "av": -45,
    "p": -3
   }
  ]

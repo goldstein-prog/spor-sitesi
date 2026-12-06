@@ -9,22 +9,22 @@
    "p": 35
   },
   {
+   "team": "Ajax Amsterdam",
+   "o": 15,
+   "av": 24,
+   "p": 32
+  },
+  {
    "team": "FC Twente",
-   "o": 14,
-   "av": 20,
+   "o": 15,
+   "av": 19,
    "p": 30
   },
   {
-   "team": "Ajax Amsterdam",
-   "o": 14,
-   "av": 20,
-   "p": 29
-  },
-  {
    "team": "Heerenveen",
-   "o": 14,
-   "av": 11,
-   "p": 27
+   "o": 15,
+   "av": 12,
+   "p": 30
   },
   {
    "team": "AZ Alkmaar",
@@ -45,16 +45,16 @@
    "p": 24
   },
   {
-   "team": "SC Cambuur",
-   "o": 14,
-   "av": -1,
-   "p": 19
+   "team": "Go Ahead Eagles",
+   "o": 15,
+   "av": -7,
+   "p": 20
   },
   {
-   "team": "Go Ahead Eagles",
-   "o": 14,
-   "av": -8,
-   "p": 17
+   "team": "SC Cambuur",
+   "o": 15,
+   "av": -2,
+   "p": 19
   },
   {
    "team": "Excelsior",
@@ -82,8 +82,8 @@
   },
   {
    "team": "FC Utrecht",
-   "o": 14,
-   "av": -13,
+   "o": 15,
+   "av": -17,
    "p": 15
   },
   {

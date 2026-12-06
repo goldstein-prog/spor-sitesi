@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-06",
- "week": 29,
+ "week": 30,
  "rows": [
   {
    "team": "Colo Colo",
@@ -16,9 +16,9 @@
   },
   {
    "team": "Universidad Católica",
-   "o": 29,
-   "av": 17,
-   "p": 52
+   "o": 30,
+   "av": 20,
+   "p": 55
   },
   {
    "team": "Everton CD",
@@ -94,8 +94,8 @@
   },
   {
    "team": "Universidad de Concepción",
-   "o": 29,
-   "av": -29,
+   "o": 30,
+   "av": -32,
    "p": 26
   }
  ]

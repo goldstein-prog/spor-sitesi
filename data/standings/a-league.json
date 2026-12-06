@@ -3,6 +3,12 @@
  "week": 6,
  "rows": [
   {
+   "team": "Wellington Phoenix",
+   "o": 6,
+   "av": 6,
+   "p": 13
+  },
+  {
    "team": "Western Sydney Wanderers FC",
    "o": 6,
    "av": 5,
@@ -15,22 +21,16 @@
    "p": 11
   },
   {
-   "team": "Wellington Phoenix",
-   "o": 5,
-   "av": 5,
-   "p": 10
+   "team": "Sydney FC",
+   "o": 6,
+   "av": 3,
+   "p": 9
   },
   {
    "team": "Auckland FC",
    "o": 6,
    "av": 0,
    "p": 9
-  },
-  {
-   "team": "Sydney FC",
-   "o": 5,
-   "av": 3,
-   "p": 8
   },
   {
    "team": "Brisbane Roar FC",
@@ -52,9 +52,9 @@
   },
   {
    "team": "Melbourne Victory",
-   "o": 5,
+   "o": 6,
    "av": -1,
-   "p": 4
+   "p": 5
   },
   {
    "team": "Central Coast Mariners FC",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Adelaide United FC",
-   "o": 4,
-   "av": -7,
+   "o": 5,
+   "av": -8,
    "p": 1
   }
  ]

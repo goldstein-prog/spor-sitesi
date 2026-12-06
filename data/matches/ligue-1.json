@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-06T03:11+00:00",
+ "updated": "2026-12-06T18:42+00:00",
  "matches": [
-  {
-   "id": "401876394",
-   "league": "ligue-1",
-   "date": "2026-11-28T16:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "angers",
-   "away": "lens",
-   "hs": "2",
-   "as": "5",
-   "venue": "Stade Raymond Kopa"
-  },
   {
    "id": "401876391",
    "league": "ligue-1",
@@ -173,353 +161,25 @@
    "id": "401876377",
    "league": "ligue-1",
    "date": "2026-12-06T14:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "troyes",
    "away": "lyon",
-   "hs": null,
-   "as": null,
-   "venue": "Stade de l'Aube",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-1-4-1",
-    "xi": [
-     {
-      "name": "Hillel Konaté",
-      "jersey": "40",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Lucas Maronnier",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Anis Ouzenadji",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Dermane Karim",
-      "jersey": "29",
-      "place": 4,
-      "pos": "DM"
-     },
-     {
-      "name": "Adrien Monfray",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Ismael Boura",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Merwan Ifnaoui",
-      "jersey": "10",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Antoine Mille",
-      "jersey": "17",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Jeremy Le Douaron",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Mouhamed Diop",
-      "jersey": "8",
-      "place": 10,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Kandet Diawara",
-      "jersey": "7",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "M",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Dominik Greif",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Zachary Athekame",
-      "jersey": "13",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Ruben Kluivert",
-      "jersey": "21",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Corentin Tolisso",
-      "jersey": "8",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Felix Bacher",
-      "jersey": "20",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Moussa Niakhaté",
-      "jersey": "19",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Tanner Tessmann",
-      "jersey": "6",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Abner",
-      "jersey": "16",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Khalis Merah",
-      "jersey": "18",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Ernest Nuamah",
-      "jersey": "7",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Keito Nakamura",
-      "jersey": "11",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "G",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "2",
+   "venue": "Stade de l'Aube"
   },
   {
    "id": "401876380",
    "league": "ligue-1",
    "date": "2026-12-06T16:15Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "rennes",
    "away": "brest",
-   "hs": null,
-   "as": null,
-   "venue": "Roazhon Park",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Kilian Belazzoug",
-      "jersey": "60",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Mahamadou Nagida",
-      "jersey": "18",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Quentin Merlin",
-      "jersey": "26",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Henrick Do Marcolino",
-      "jersey": "65",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Abdelhamid Aït Boudlal",
-      "jersey": "48",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Anthony Rouault",
-      "jersey": "24",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Boulaye Dia",
-      "jersey": "22",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Valentin Rongier",
-      "jersey": "21",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Esteban Lepaul",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Sebastian Szymanski",
-      "jersey": "17",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Mousa Al-Tamari",
-      "jersey": "11",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Brice Samba",
-     "Charlie Cresswell",
-     "Mahdi Camara"
-    ],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "M",
-     "B",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Egil Selvik",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Luc Zogbe",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Bradley Locko",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Hugo Magnetti",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Lucas Tousart",
-      "jersey": "29",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Gautier Lloris",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Noah Edjouma",
-      "jersey": "11",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Joris Chotard",
-      "jersey": "13",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Ludovic Ajorque",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Kamory Doumbia",
-      "jersey": "23",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Pathé Mboup",
-      "jersey": "9",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "G",
-     "G"
-    ]
-   }
+   "hs": "4",
+   "as": "3",
+   "venue": "Roazhon Park"
   },
   {
    "id": "401876383",
@@ -533,76 +193,9 @@
    "as": null,
    "venue": "Stade Vélodrome",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Jeffrey de Lange",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Timothy Weah",
-      "jersey": "22",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Ulisses Garcia",
-      "jersey": "25",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Tochukwu Nnadi",
-      "jersey": "6",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "CJ Egan-Riley",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Nayef Aguerd",
-      "jersey": "21",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Amine Harit",
-      "jersey": "77",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Pierre-Emile Højbjerg",
-      "jersey": "23",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Amine Gouiri",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Himad Abdelli",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Igor Paixão",
-      "jersey": "14",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -614,76 +207,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Yehvann Diouf",
-      "jersey": "23",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jonathan Clauss",
-      "jersey": "92",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Niels Nkounkou",
-      "jersey": "27",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Mohamed Abdelmoneim",
-      "jersey": "5",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Youssouf Ndayishimiye",
-      "jersey": "55",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Alidu Seidu",
-      "jersey": "36",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Hicham Boudaoui",
-      "jersey": "6",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Axel Witsel",
-      "jersey": "28",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Elye Wahi",
-      "jersey": "11",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Sofiane Diop",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Mohamed Amoura",
-      "jersey": "9",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -1272,8 +798,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Noah Edjouma",
-      "jersey": "11",
+      "name": "Giovani Versini",
+      "jersey": "10",
       "place": 7,
       "pos": "AM-R"
      },
@@ -1305,11 +831,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {
@@ -1329,8 +855,8 @@
       "pos": "RB"
      },
      {
-      "name": "Anis Ouzenadji",
-      "jersey": "3",
+      "name": "Ismael Boura",
+      "jersey": "14",
       "place": 3,
       "pos": "LB"
      },
@@ -1347,8 +873,8 @@
       "pos": "CD-R"
      },
      {
-      "name": "Ismael Boura",
-      "jersey": "14",
+      "name": "Michel Diaz",
+      "jersey": "4",
       "place": 6,
       "pos": "CD-L"
      },
@@ -1365,8 +891,8 @@
       "pos": "CM-R"
      },
      {
-      "name": "Jeremy Le Douaron",
-      "jersey": "9",
+      "name": "Timothé Nkada",
+      "jersey": "23",
       "place": 9,
       "pos": "F"
      },
@@ -1383,13 +909,15 @@
       "pos": "LM"
      }
     ],
-    "out": [],
+    "out": [
+     "Jeremy Le Douaron"
+    ],
     "banned": [],
     "form": [
-     "B",
      "G",
      "M",
      "G",
+     "M",
      "M"
     ]
    }
@@ -1933,7 +1461,7 @@
    "venue": "Roazhon Park",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Kilian Belazzoug",
@@ -1942,26 +1470,26 @@
       "pos": "G"
      },
      {
-      "name": "Mahamadou Nagida",
-      "jersey": "18",
+      "name": "Przemyslaw Frankowski",
+      "jersey": "95",
       "place": 2,
       "pos": "RB"
      },
      {
-      "name": "Quentin Merlin",
-      "jersey": "26",
+      "name": "Mahamadou Nagida",
+      "jersey": "18",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Henrick Do Marcolino",
-      "jersey": "65",
+      "name": "Valentin Rongier",
+      "jersey": "21",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
-      "name": "Abdelhamid Aït Boudlal",
-      "jersey": "48",
+      "name": "Charlie Cresswell",
+      "jersey": "4",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1972,16 +1500,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "Boulaye Dia",
-      "jersey": "22",
+      "name": "Sebastian Szymanski",
+      "jersey": "17",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Valentin Rongier",
-      "jersey": "21",
+      "name": "Adrien Thomasson",
+      "jersey": "28",
       "place": 8,
-      "pos": "RM"
+      "pos": "LM"
      },
      {
       "name": "Esteban Lepaul",
@@ -1990,30 +1518,26 @@
       "pos": "F"
      },
      {
-      "name": "Sebastian Szymanski",
-      "jersey": "17",
+      "name": "Eliezer Mayenda",
+      "jersey": "12",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
-      "name": "Mousa Al-Tamari",
-      "jersey": "11",
+      "name": "Boulaye Dia",
+      "jersey": "22",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
-    "out": [
-     "Brice Samba",
-     "Charlie Cresswell",
-     "Mahdi Camara"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "M",
      "B",
-     "M"
+     "M",
+     "G"
     ]
    },
    "away_team": {
@@ -2126,14 +1650,14 @@
       "pos": "RB"
      },
      {
-      "name": "Ruben Kluivert",
-      "jersey": "21",
+      "name": "Abner",
+      "jersey": "16",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Corentin Tolisso",
-      "jersey": "8",
+      "name": "Tanner Tessmann",
+      "jersey": "6",
       "place": 4,
       "pos": "CM"
      },
@@ -2150,20 +1674,20 @@
       "pos": "CD-L"
      },
      {
-      "name": "Tanner Tessmann",
-      "jersey": "6",
+      "name": "Khalis Merah",
+      "jersey": "18",
       "place": 7,
       "pos": "RM"
      },
      {
-      "name": "Abner",
-      "jersey": "16",
+      "name": "Corentin Tolisso",
+      "jersey": "8",
       "place": 8,
       "pos": "LM"
      },
      {
-      "name": "Khalis Merah",
-      "jersey": "18",
+      "name": "Alejandro Rodríguez",
+      "jersey": "32",
       "place": 9,
       "pos": "F"
      },
@@ -2183,11 +1707,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
      "M",
      "G",
-     "M"
+     "M",
+     "G"
     ]
    },
    "away_team": {

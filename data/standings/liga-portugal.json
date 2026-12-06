@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-06",
- "week": 12,
+ "week": 13,
  "rows": [
   {
    "team": "FC Porto",
@@ -28,8 +28,8 @@
   },
   {
    "team": "Gil Vicente",
-   "o": 12,
-   "av": 5,
+   "o": 13,
+   "av": 4,
    "p": 21
   },
   {
@@ -63,6 +63,12 @@
    "p": 14
   },
   {
+   "team": "Estrela Amadora",
+   "o": 13,
+   "av": -4,
+   "p": 14
+  },
+  {
    "team": "Famalicão",
    "o": 12,
    "av": -3,
@@ -75,12 +81,6 @@
    "p": 13
   },
   {
-   "team": "Estrela Amadora",
-   "o": 12,
-   "av": -5,
-   "p": 11
-  },
-  {
    "team": "Vitória de Guimarães",
    "o": 12,
    "av": -1,
@@ -88,20 +88,20 @@
   },
   {
    "team": "Casa Pia",
-   "o": 12,
+   "o": 13,
    "av": -14,
+   "p": 10
+  },
+  {
+   "team": "Rio Ave",
+   "o": 13,
+   "av": -15,
    "p": 9
   },
   {
    "team": "Marítimo",
    "o": 12,
    "av": -14,
-   "p": 8
-  },
-  {
-   "team": "Rio Ave",
-   "o": 12,
-   "av": -15,
    "p": 8
   },
   {

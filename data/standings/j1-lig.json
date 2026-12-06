@@ -10,39 +10,39 @@
   },
   {
    "team": "Kashiwa Reysol",
-   "o": 16,
-   "av": 12,
-   "p": 34
+   "o": 17,
+   "av": 13,
+   "p": 37
   },
   {
    "team": "Machida Zelvia",
-   "o": 16,
+   "o": 17,
    "av": 23,
+   "p": 34
+  },
+  {
+   "team": "Vissel Kobe",
+   "o": 17,
+   "av": 11,
    "p": 33
   },
   {
    "team": "Sanfrecce Hiroshima",
-   "o": 17,
-   "av": 20,
+   "o": 18,
+   "av": 19,
    "p": 32
   },
   {
-   "team": "Vissel Kobe",
-   "o": 16,
-   "av": 10,
-   "p": 30
+   "team": "Yokohama F. Marinos",
+   "o": 18,
+   "av": 7,
+   "p": 28
   },
   {
    "team": "Kawasaki Frontale",
    "o": 18,
    "av": 4,
    "p": 28
-  },
-  {
-   "team": "Yokohama F. Marinos",
-   "o": 17,
-   "av": 7,
-   "p": 27
   },
   {
    "team": "Kashima Antlers",
@@ -52,9 +52,9 @@
   },
   {
    "team": "Fagiano Okayama",
-   "o": 17,
+   "o": 18,
    "av": -3,
-   "p": 24
+   "p": 25
   },
   {
    "team": "Urawa Red Diamonds",
@@ -105,21 +105,21 @@
    "p": 18
   },
   {
+   "team": "Gamba Osaka",
+   "o": 17,
+   "av": -8,
+   "p": 16
+  },
+  {
    "team": "V-Varen Nagasaki",
    "o": 18,
    "av": -7,
    "p": 15
   },
   {
-   "team": "Gamba Osaka",
-   "o": 16,
-   "av": -8,
-   "p": 15
-  },
-  {
    "team": "Avispa Fukuoka",
-   "o": 17,
-   "av": -14,
+   "o": 18,
+   "av": -15,
    "p": 8
   }
  ]

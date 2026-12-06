@@ -21,22 +21,22 @@
    "p": 32
   },
   {
+   "team": "SV Josko Ried",
+   "o": 15,
+   "av": 2,
+   "p": 23
+  },
+  {
+   "team": "SK Sturm Graz",
+   "o": 15,
+   "av": 4,
+   "p": 22
+  },
+  {
    "team": "TSV Hartberg",
    "o": 15,
    "av": 2,
    "p": 21
-  },
-  {
-   "team": "SV Josko Ried",
-   "o": 14,
-   "av": 0,
-   "p": 20
-  },
-  {
-   "team": "SK Sturm Graz",
-   "o": 14,
-   "av": 3,
-   "p": 19
   },
   {
    "team": "SC Rheindorf Altach",
@@ -46,20 +46,20 @@
   },
   {
    "team": "WSG Swarovski Tirol",
-   "o": 14,
-   "av": -3,
+   "o": 15,
+   "av": -5,
    "p": 16
   },
   {
    "team": "Austria Vienna",
-   "o": 14,
-   "av": -8,
+   "o": 15,
+   "av": -9,
    "p": 14
   },
   {
    "team": "Austria Lustenau",
-   "o": 14,
-   "av": -15,
+   "o": 15,
+   "av": -19,
    "p": 14
   },
   {
@@ -70,9 +70,9 @@
   },
   {
    "team": "Wolfsberger",
-   "o": 14,
-   "av": -22,
-   "p": 6
+   "o": 15,
+   "av": -18,
+   "p": 9
   }
  ]
 }

@@ -69,6 +69,12 @@
    "p": 10
   },
   {
+   "team": "TS Galaxy FC",
+   "o": 11,
+   "av": -6,
+   "p": 8
+  },
+  {
    "team": "Marumo Gallants",
    "o": 11,
    "av": -8,
@@ -81,12 +87,6 @@
    "p": 8
   },
   {
-   "team": "TS Galaxy FC",
-   "o": 10,
-   "av": -6,
-   "p": 7
-  },
-  {
    "team": "Siwelele",
    "o": 10,
    "av": -7,
@@ -94,9 +94,9 @@
   },
   {
    "team": "Richards Bay FC",
-   "o": 10,
+   "o": 11,
    "av": -11,
-   "p": 6
+   "p": 7
   }
  ]
 }
