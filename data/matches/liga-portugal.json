@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:52+00:00",
+ "updated": "2026-12-06T03:11+00:00",
  "matches": [
   {
    "id": "401885392",
@@ -137,177 +137,13 @@
    "id": "401885382",
    "league": "liga-portugal",
    "date": "2026-12-05T20:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "braga",
    "away": "arouca",
-   "hs": "2",
-   "as": "1",
-   "venue": "Estádio Municipal de Braga",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-4-1-2",
-    "xi": [
-     {
-      "name": "Bernardo",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Mario Dorgeles",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Gabri Martínez",
-      "jersey": "77",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Bright Arrey-Mbi",
-      "jersey": "26",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Gustaf Lagerbielke",
-      "jersey": "14",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Adrian Leon Barisic",
-      "jersey": "37",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "João Moutinho",
-      "jersey": "8",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gorby",
-      "jersey": "29",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Ricardo Horta",
-      "jersey": "21",
-      "place": 9,
-      "pos": "AM"
-     },
-     {
-      "name": "Pau Víctor",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Fran Navarro",
-      "jersey": "9",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [
-     "Diogo Travassos"
-    ],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Ignacio De Arruabarrena",
-      "jersey": "12",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Tiago Esgaio",
-      "jersey": "28",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Orest Lebedenko",
-      "jersey": "18",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Taichi Fukui",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Javi Sánchez",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "José Fontán",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alfonso Trezza",
-      "jersey": "19",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Espen Van Ee",
-      "jersey": "6",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Barbero",
-      "jersey": "17",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Mateo Flores",
-      "jersey": "21",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Näis Djouahra",
-      "jersey": "7",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "3",
+   "as": "2",
+   "venue": "Estádio Municipal de Braga"
   },
   {
    "id": "401885378",
@@ -1338,8 +1174,8 @@
       "pos": "F"
      },
      {
-      "name": "Pablo Gozálbez",
-      "jersey": "10",
+      "name": "Mateo Flores",
+      "jersey": "21",
       "place": 10,
       "pos": "AM"
      },
@@ -1355,9 +1191,9 @@
     "form": [
      "G",
      "G",
-     "G",
      "M",
-     "B"
+     "B",
+     "M"
     ]
    }
   },

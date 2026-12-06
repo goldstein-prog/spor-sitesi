@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:52+00:00",
+ "updated": "2026-12-06T03:11+00:00",
  "matches": [
   {
    "id": "401875081",
@@ -2465,8 +2465,8 @@
       "pos": "G"
      },
      {
-      "name": "Leonardo Spinazzola",
-      "jersey": "37",
+      "name": "Giovanni Di Lorenzo",
+      "jersey": "22",
       "place": 2,
       "pos": "RB"
      },
@@ -2513,8 +2513,8 @@
       "pos": "F"
      },
      {
-      "name": "Matteo Politano",
-      "jersey": "21",
+      "name": "Costantino Favasuli",
+      "jersey": "2",
       "place": 10,
       "pos": "RF"
      },
@@ -2525,16 +2525,14 @@
       "pos": "LF"
      }
     ],
-    "out": [
-     "Antonio Vergara"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "B",
      "G",
-     "B"
+     "B",
+     "M"
     ]
    },
    "away_team": {

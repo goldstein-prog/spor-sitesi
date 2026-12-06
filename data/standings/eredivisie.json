@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "week": 14,
+ "updated": "2026-12-06",
+ "week": 15,
  "rows": [
   {
    "team": "PSV Eindhoven",
@@ -40,9 +40,9 @@
   },
   {
    "team": "Fortuna Sittard",
-   "o": 14,
+   "o": 15,
    "av": 0,
-   "p": 23
+   "p": 24
   },
   {
    "team": "SC Cambuur",
@@ -76,9 +76,9 @@
   },
   {
    "team": "PEC Zwolle",
-   "o": 14,
+   "o": 15,
    "av": -9,
-   "p": 16
+   "p": 17
   },
   {
    "team": "FC Utrecht",

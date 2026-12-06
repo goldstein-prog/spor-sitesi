@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:52+00:00",
+ "updated": "2026-12-06T03:11+00:00",
  "matches": [
   {
    "id": "401876394",
@@ -1038,8 +1038,8 @@
     "form": [
      "G",
      "G",
+     "G",
      "M",
-     "B",
      "B"
     ]
    }
@@ -1774,14 +1774,14 @@
       "pos": "RM"
      },
      {
-      "name": "Arsène Kouassi",
-      "jersey": "43",
+      "name": "Théo Le Bris",
+      "jersey": "11",
       "place": 3,
       "pos": "LM"
      },
      {
-      "name": "Nosa Obaretin",
-      "jersey": "55",
+      "name": "Isaak Touré",
+      "jersey": "95",
       "place": 4,
       "pos": "CD-L"
      },
@@ -1792,20 +1792,20 @@
       "pos": "CD"
      },
      {
-      "name": "Nathaniel Adjei",
-      "jersey": "32",
+      "name": "Srdjan Kuzmic",
+      "jersey": "30",
       "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Noah Cadiou",
-      "jersey": "8",
+      "name": "Arthur Avom",
+      "jersey": "62",
       "place": 7,
       "pos": "CM-R"
      },
      {
-      "name": "Arthur Avom",
-      "jersey": "62",
+      "name": "Noah Cadiou",
+      "jersey": "8",
       "place": 8,
       "pos": "CM-L"
      },
@@ -1831,11 +1831,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "M",
      "G",
      "B",
-     "M"
+     "M",
+     "G"
     ]
    },
    "away_team": {

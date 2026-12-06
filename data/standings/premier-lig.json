@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "week": 14,
  "rows": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "team": "Manchester City",
-   "o": 13,
+   "o": 14,
    "av": 10,
-   "p": 26
+   "p": 27
   },
   {
    "team": "Liverpool",
@@ -33,6 +33,12 @@
    "p": 23
   },
   {
+   "team": "Brentford",
+   "o": 14,
+   "av": 13,
+   "p": 22
+  },
+  {
    "team": "Chelsea",
    "o": 14,
    "av": 3,
@@ -43,12 +49,6 @@
    "o": 14,
    "av": 3,
    "p": 22
-  },
-  {
-   "team": "Brentford",
-   "o": 13,
-   "av": 13,
-   "p": 21
   },
   {
    "team": "Hull City",

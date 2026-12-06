@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "week": 29,
  "rows": [
   {
@@ -21,58 +21,58 @@
    "p": 52
   },
   {
+   "team": "Everton CD",
+   "o": 30,
+   "av": 10,
+   "p": 44
+  },
+  {
    "team": "Coquimbo Unido",
    "o": 29,
    "av": 6,
    "p": 44
   },
   {
-   "team": "Everton CD",
-   "o": 29,
-   "av": 7,
-   "p": 41
+   "team": "Deportes Limache",
+   "o": 30,
+   "av": 6,
+   "p": 43
   },
   {
    "team": "La Serena",
-   "o": 29,
+   "o": 30,
    "av": -1,
-   "p": 41
+   "p": 42
   },
   {
    "team": "Ñublense",
-   "o": 29,
+   "o": 30,
    "av": -7,
-   "p": 41
-  },
-  {
-   "team": "Deportes Limache",
-   "o": 29,
-   "av": 5,
-   "p": 40
+   "p": 42
   },
   {
    "team": "Deportes Concepcion",
-   "o": 29,
-   "av": -4,
+   "o": 30,
+   "av": -5,
    "p": 39
   },
   {
    "team": "Palestino",
-   "o": 29,
-   "av": -1,
+   "o": 30,
+   "av": -4,
    "p": 38
   },
   {
    "team": "Huachipato",
-   "o": 29,
+   "o": 30,
    "av": -7,
-   "p": 37
+   "p": 38
   },
   {
    "team": "Audax Italiano",
-   "o": 29,
+   "o": 30,
    "av": -8,
-   "p": 33
+   "p": 34
   },
   {
    "team": "O'Higgins",

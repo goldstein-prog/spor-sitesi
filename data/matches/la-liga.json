@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:51+00:00",
+ "updated": "2026-12-06T03:11+00:00",
  "matches": [
   {
    "id": "401882796",
@@ -185,175 +185,13 @@
    "id": "401882783",
    "league": "la-liga",
    "date": "2026-12-05T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "barcelona",
    "away": "celta-vigo",
    "hs": "4",
-   "as": "0",
-   "venue": "Spotify Camp Nou",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Joan García",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jules Koundé",
-      "jersey": "23",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "João Cancelo",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Rodri",
-      "jersey": "16",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Pau Cubarsí",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Eric García",
-      "jersey": "24",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Fermín López",
-      "jersey": "7",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Gavi",
-      "jersey": "6",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Gabriel Jesus",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Karim Adeyemi",
-      "jersey": "14",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Anthony Gordon",
-      "jersey": "17",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-4-3",
-    "xi": [
-     {
-      "name": "Andrei Radu",
-      "jersey": "13",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Álvaro Núñez",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Sergio Carreira",
-      "jersey": "5",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Marcos Alonso",
-      "jersey": "3",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sebastián Cáceres",
-      "jersey": "21",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Javi Rodríguez",
-      "jersey": "20",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Andrés Antañón",
-      "jersey": "28",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Ilaix Moriba",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Pablo Durán",
-      "jersey": "11",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Javi Rueda",
-      "jersey": "17",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Couhaib Driouech",
-      "jersey": "24",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "B",
-     "M",
-     "M"
-    ]
-   }
+   "as": "1",
+   "venue": "Spotify Camp Nou"
   },
   {
    "id": "401882781",
@@ -2035,7 +1873,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Joan García",
@@ -2050,16 +1888,16 @@
       "pos": "RB"
      },
      {
-      "name": "Gerard Martín",
-      "jersey": "18",
+      "name": "João Cancelo",
+      "jersey": "2",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Pedri",
-      "jersey": "8",
+      "name": "Rodri",
+      "jersey": "16",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
       "name": "Pau Cubarsí",
@@ -2074,38 +1912,38 @@
       "pos": "CD-L"
      },
      {
-      "name": "Lamine Yamal",
-      "jersey": "10",
+      "name": "Fermín López",
+      "jersey": "7",
       "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Rodri",
-      "jersey": "16",
-      "place": 8,
       "pos": "RM"
      },
      {
-      "name": "Raphinha",
-      "jersey": "11",
+      "name": "Gavi",
+      "jersey": "6",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Gabriel Jesus",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
      {
-      "name": "Dani Olmo",
-      "jersey": "20",
+      "name": "Karim Adeyemi",
+      "jersey": "14",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
       "name": "Anthony Gordon",
       "jersey": "17",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
     "out": [
-     "Frenkie de Jong"
+     "Lamine Yamal"
     ],
     "banned": [],
     "form": [

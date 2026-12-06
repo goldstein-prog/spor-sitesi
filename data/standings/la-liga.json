@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "week": 15,
  "rows": [
   {
    "team": "Barcelona",
-   "o": 15,
-   "av": 41,
-   "p": 42
+   "o": 16,
+   "av": 44,
+   "p": 45
   },
   {
    "team": "Real Madrid",
@@ -88,8 +88,8 @@
   },
   {
    "team": "Celta Vigo",
-   "o": 14,
-   "av": -2,
+   "o": 15,
+   "av": -5,
    "p": 13
   },
   {

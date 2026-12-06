@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:51+00:00",
+ "updated": "2026-12-06T03:11+00:00",
  "matches": [
   {
    "id": "401879226",
@@ -305,175 +305,13 @@
    "id": "401879214",
    "league": "premier-lig",
    "date": "2026-12-05T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "brentford",
    "away": "manchester-city",
    "hs": "1",
    "as": "1",
-   "venue": "Gtech Community Stadium",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Caoimhín Kelleher",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Michael Kayode",
-      "jersey": "33",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Keane Lewis-Potter",
-      "jersey": "23",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Vitaly Janelt",
-      "jersey": "27",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Kristoffer Ajer",
-      "jersey": "20",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Sepp van den Berg",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Jaidon Anthony",
-      "jersey": "19",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Mamadou Sangare",
-      "jersey": "18",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Igor Thiago",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Mikkel Damsgaard",
-      "jersey": "24",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Dango Ouattara",
-      "jersey": "11",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Gianluigi Donnarumma",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Matheus Nunes",
-      "jersey": "27",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Nico O'Reilly",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Mateo Kovacic",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Rúben Dias",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Marc Guéhi",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Iliman Ndiaye",
-      "jersey": "7",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Elliot Anderson",
-      "jersey": "5",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Erling Haaland",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Enzo Fernández",
-      "jersey": "17",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Antoine Semenyo",
-      "jersey": "42",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "B",
-     "B",
-     "G"
-    ]
-   }
+   "venue": "Gtech Community Stadium"
   },
   {
    "id": "401879212",
@@ -1096,7 +934,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-4-2",
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Caoimhín Kelleher",
@@ -1117,10 +955,10 @@
       "pos": "LB"
      },
      {
-      "name": "Mamadou Sangare",
-      "jersey": "18",
+      "name": "Vitaly Janelt",
+      "jersey": "27",
       "place": 4,
-      "pos": "CM-R"
+      "pos": "LM"
      },
      {
       "name": "Kristoffer Ajer",
@@ -1138,42 +976,40 @@
       "name": "Jaidon Anthony",
       "jersey": "19",
       "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Mamadou Sangare",
+      "jersey": "18",
+      "place": 8,
       "pos": "RM"
      },
      {
-      "name": "Vitaly Janelt",
-      "jersey": "27",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Kevin Schade",
-      "jersey": "7",
+      "name": "Igor Thiago",
+      "jersey": "9",
       "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Dango Ouattara",
-      "jersey": "11",
-      "place": 10,
-      "pos": "CF-R"
+      "pos": "F"
      },
      {
       "name": "Mikkel Damsgaard",
       "jersey": "24",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Dango Ouattara",
+      "jersey": "11",
       "place": 11,
-      "pos": "LM"
+      "pos": "AM-L"
      }
     ],
-    "out": [
-     "Callum Wilson"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "G",
      "G",
+     "B",
      "B"
     ]
    }
@@ -1552,26 +1388,26 @@
       "pos": "RB"
      },
      {
-      "name": "Josko Gvardiol",
-      "jersey": "24",
+      "name": "Nico O'Reilly",
+      "jersey": "33",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Ayyoub Bouaddi",
-      "jersey": "32",
+      "name": "Mateo Kovacic",
+      "jersey": "8",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Marc Guéhi",
-      "jersey": "6",
+      "name": "Rúben Dias",
+      "jersey": "3",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Abdukodir Khusanov",
-      "jersey": "45",
+      "name": "Marc Guéhi",
+      "jersey": "6",
       "place": 6,
       "pos": "CD-L"
      },
@@ -1600,8 +1436,8 @@
       "pos": "AM"
      },
      {
-      "name": "Jérémy Doku",
-      "jersey": "11",
+      "name": "Antoine Semenyo",
+      "jersey": "42",
       "place": 11,
       "pos": "AM-L"
      }
@@ -1610,10 +1446,10 @@
     "banned": [],
     "form": [
      "M",
-     "M",
      "B",
      "B",
-     "G"
+     "G",
+     "B"
     ]
    },
    "away_team": {
