@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:49+00:00",
+ "updated": "2026-12-07T03:24+00:00",
  "matches": [
   {
    "id": "401876393",
@@ -1104,13 +1104,15 @@
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Sofiane Diop"
+    ],
     "banned": [],
     "form": [
      "G",
-     "M",
      "G",
      "M",
+     "G",
      "M"
     ]
    },
@@ -1661,8 +1663,8 @@
       "pos": "LB"
      },
      {
-      "name": "Tochukwu Nnadi",
-      "jersey": "6",
+      "name": "Pierre-Emile Højbjerg",
+      "jersey": "23",
       "place": 4,
       "pos": "LM"
      },
@@ -1685,8 +1687,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Pierre-Emile Højbjerg",
-      "jersey": "23",
+      "name": "Tochukwu Nnadi",
+      "jersey": "6",
       "place": 8,
       "pos": "RM"
      },
@@ -1714,8 +1716,8 @@
     "form": [
      "G",
      "G",
-     "G",
      "M",
+     "G",
      "G"
     ]
    }

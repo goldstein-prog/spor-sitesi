@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "week": 15,
  "rows": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "team": "Atlético Madrid",
-   "o": 15,
-   "av": 16,
+   "o": 16,
+   "av": 15,
    "p": 34
   },
   {
    "team": "Real Betis",
-   "o": 14,
-   "av": 4,
-   "p": 27
+   "o": 15,
+   "av": 5,
+   "p": 30
   },
   {
    "team": "Sevilla",

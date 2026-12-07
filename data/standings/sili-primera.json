@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "week": 30,
  "rows": [
   {
    "team": "Colo Colo",
-   "o": 29,
-   "av": 32,
+   "o": 30,
+   "av": 31,
    "p": 65
   },
   {
    "team": "Universidad de Chile",
-   "o": 29,
-   "av": 30,
+   "o": 30,
+   "av": 29,
    "p": 57
   },
   {
@@ -28,8 +28,8 @@
   },
   {
    "team": "Coquimbo Unido",
-   "o": 29,
-   "av": 6,
+   "o": 30,
+   "av": 5,
    "p": 44
   },
   {
@@ -69,28 +69,28 @@
    "p": 38
   },
   {
+   "team": "O'Higgins",
+   "o": 30,
+   "av": -10,
+   "p": 35
+  },
+  {
    "team": "Audax Italiano",
    "o": 30,
    "av": -8,
    "p": 34
   },
   {
-   "team": "O'Higgins",
-   "o": 29,
-   "av": -11,
-   "p": 32
-  },
-  {
    "team": "Cobresal",
-   "o": 29,
-   "av": -12,
-   "p": 30
+   "o": 30,
+   "av": -11,
+   "p": 33
   },
   {
    "team": "Unión La Calera",
-   "o": 29,
-   "av": -17,
-   "p": 30
+   "o": 30,
+   "av": -16,
+   "p": 33
   },
   {
    "team": "Universidad de Concepción",

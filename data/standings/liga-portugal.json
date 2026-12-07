@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "week": 13,
  "rows": [
   {
@@ -46,9 +46,15 @@
   },
   {
    "team": "Académico de Viseu",
-   "o": 12,
-   "av": 1,
+   "o": 13,
+   "av": -1,
    "p": 20
+  },
+  {
+   "team": "Famalicão",
+   "o": 13,
+   "av": -1,
+   "p": 16
   },
   {
    "team": "Alverca",
@@ -67,12 +73,6 @@
    "o": 13,
    "av": -4,
    "p": 14
-  },
-  {
-   "team": "Famalicão",
-   "o": 12,
-   "av": -3,
-   "p": 13
   },
   {
    "team": "Nacional",

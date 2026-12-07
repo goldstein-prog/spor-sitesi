@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:49+00:00",
+ "updated": "2026-12-07T03:24+00:00",
  "matches": [
   {
    "id": "401882787",
@@ -185,175 +185,13 @@
    "id": "401882784",
    "league": "la-liga",
    "date": "2026-12-06T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "atletico-madrid",
    "away": "real-betis",
-   "hs": "4",
-   "as": "4",
-   "venue": "Riyadh Air Metropolitano",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Jan Oblak",
-      "jersey": "13",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Marcos Llorente",
-      "jersey": "14",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Daniel Martinez",
-      "jersey": "30",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Pablo Barrios",
-      "jersey": "8",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Marc Pubill",
-      "jersey": "18",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Dávid Hancko",
-      "jersey": "17",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Giuliano Simeone",
-      "jersey": "20",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Johnny Cardoso",
-      "jersey": "5",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Lee Kang-In",
-      "jersey": "7",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Jonathan David",
-      "jersey": "15",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Álex Baena",
-      "jersey": "10",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Álvaro Valles",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Héctor Bellerín",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Fran García",
-      "jersey": "11",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Marc Roca",
-      "jersey": "21",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Marc Bartra",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Natan",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Pablo Fornals",
-      "jersey": "8",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Nelson Deossa",
-      "jersey": "18",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Cucho Hernández",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Isco",
-      "jersey": "22",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Abde Ezzalzouli",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "G",
-     "B",
-     "M"
-    ]
-   }
+   "hs": "5",
+   "as": "6",
+   "venue": "Riyadh Air Metropolitano"
   },
   {
    "id": "401882778",
@@ -1442,8 +1280,8 @@
       "pos": "RB"
      },
      {
-      "name": "Junior Firpo",
-      "jersey": "23",
+      "name": "Fran García",
+      "jersey": "11",
       "place": 3,
       "pos": "LB"
      },
@@ -1466,14 +1304,14 @@
       "pos": "CD-L"
      },
      {
-      "name": "Antony",
-      "jersey": "7",
+      "name": "Pablo Fornals",
+      "jersey": "8",
       "place": 7,
       "pos": "AM-R"
      },
      {
-      "name": "Pablo Fornals",
-      "jersey": "8",
+      "name": "Nelson Deossa",
+      "jersey": "18",
       "place": 8,
       "pos": "RM"
      },
@@ -1499,11 +1337,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "G",
      "G",
      "B",
-     "M"
+     "M",
+     "G"
     ]
    },
    "away_team": {
@@ -1616,8 +1454,8 @@
       "pos": "RB"
      },
      {
-      "name": "Alejandro Grimaldo",
-      "jersey": "22",
+      "name": "Daniel Martinez",
+      "jersey": "30",
       "place": 3,
       "pos": "LB"
      },
@@ -1628,8 +1466,8 @@
       "pos": "CM-R"
      },
      {
-      "name": "Robin Le Normand",
-      "jersey": "24",
+      "name": "Marc Pubill",
+      "jersey": "18",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1646,20 +1484,20 @@
       "pos": "RM"
      },
      {
-      "name": "Koke",
-      "jersey": "6",
+      "name": "Johnny Cardoso",
+      "jersey": "5",
       "place": 8,
       "pos": "CM-L"
      },
      {
-      "name": "Julián Álvarez",
-      "jersey": "19",
+      "name": "Lee Kang-In",
+      "jersey": "7",
       "place": 9,
       "pos": "CF-L"
      },
      {
-      "name": "Lee Kang-In",
-      "jersey": "7",
+      "name": "Jonathan David",
+      "jersey": "15",
       "place": 10,
       "pos": "CF-R"
      },
@@ -1673,10 +1511,10 @@
     "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "G",
      "G",
+     "M",
      "M"
     ]
    },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:49+00:00",
+ "updated": "2026-12-07T03:24+00:00",
  "matches": [
   {
    "id": "401885390",
@@ -137,175 +137,13 @@
    "id": "401885380",
    "league": "liga-portugal",
    "date": "2026-12-06T20:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "famalicao",
    "away": "academico-de-viseu",
-   "hs": "1",
-   "as": "0",
-   "venue": "Estádio Municipal 22 de Junho",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Lazar Carevic",
-      "jersey": "25",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Rodrigo Pinheiro",
-      "jersey": "17",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Pedro Bondo",
-      "jersey": "28",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Paulo Moreira",
-      "jersey": "19",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Víctor Rofino",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Finn van Breemen",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Gil Dias",
-      "jersey": "23",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Tom van de Looi",
-      "jersey": "6",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Georgios Koutsias",
-      "jersey": "70",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Pedro Santos",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Óscar Aranda",
-      "jersey": "11",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Ewerton",
-      "jersey": "98",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Robinho",
-      "jersey": "75",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Gu Costa",
-      "jersey": "57",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Luís Silva",
-      "jersey": "7",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Hugo Gambor",
-      "jersey": "82",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Niklaos Michelis",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Nils Mortimer",
-      "jersey": "22",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Soufiane Messeguem",
-      "jersey": "14",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "André Clóvis",
-      "jersey": "33",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Cihan Kahraman",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "João Guilherme",
-      "jersey": "31",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "3",
+   "as": "1",
+   "venue": "Estádio Municipal 22 de Junho"
   },
   {
    "id": "401885384",
@@ -515,14 +353,14 @@
       "pos": "LB"
      },
      {
-      "name": "Soufiane Messeguem",
-      "jersey": "14",
+      "name": "Luís Silva",
+      "jersey": "7",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Anthony Correia",
-      "jersey": "41",
+      "name": "Hugo Gambor",
+      "jersey": "82",
       "place": 5,
       "pos": "CD-R"
      },
@@ -539,8 +377,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Luís Silva",
-      "jersey": "7",
+      "name": "Soufiane Messeguem",
+      "jersey": "14",
       "place": 8,
       "pos": "RM"
      },
@@ -564,13 +402,13 @@
      }
     ],
     "out": [
-     "Miguel Ángel Brau"
+     "Anthony Correia"
     ],
     "banned": [],
     "form": [
      "G",
      "G",
-     "G",
+     "M",
      "M",
      "M"
     ]
@@ -1466,8 +1304,8 @@
       "pos": "LB"
      },
      {
-      "name": "Mathias De Amorim",
-      "jersey": "14",
+      "name": "Paulo Moreira",
+      "jersey": "19",
       "place": 4,
       "pos": "LM"
      },
@@ -1484,8 +1322,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Roméo Beney",
-      "jersey": "18",
+      "name": "Gil Dias",
+      "jersey": "23",
       "place": 7,
       "pos": "AM-R"
      },
@@ -1508,20 +1346,22 @@
       "pos": "AM"
      },
      {
-      "name": "Sorriso",
-      "jersey": "7",
+      "name": "Óscar Aranda",
+      "jersey": "11",
       "place": 11,
       "pos": "AM-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Mathias De Amorim"
+    ],
     "banned": [],
     "form": [
-     "M",
      "G",
      "M",
      "G",
-     "M"
+     "M",
+     "G"
     ]
    }
   },
