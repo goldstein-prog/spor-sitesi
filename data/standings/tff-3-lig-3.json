@@ -9,6 +9,12 @@
    "p": 36
   },
   {
+   "team": "Erciyes 38 FSK",
+   "o": 15,
+   "av": 21,
+   "p": 35
+  },
+  {
    "team": "Mazıdağı Fosfatspor",
    "o": 15,
    "av": 20,
@@ -18,12 +24,6 @@
    "team": "Bitlis 1916 FSK",
    "o": 15,
    "av": 24,
-   "p": 32
-  },
-  {
-   "team": "Erciyes 38 FSK",
-   "o": 14,
-   "av": 18,
    "p": 32
   },
   {
@@ -52,8 +52,8 @@
   },
   {
    "team": "Karaköprü Belediyespor",
-   "o": 14,
-   "av": 12,
+   "o": 15,
+   "av": 9,
    "p": 26
   },
   {

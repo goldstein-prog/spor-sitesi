@@ -21,16 +21,16 @@
    "p": 25
   },
   {
+   "team": "Stade de Reims",
+   "o": 14,
+   "av": 9,
+   "p": 24
+  },
+  {
    "team": "Metz",
    "o": 14,
    "av": 5,
    "p": 23
-  },
-  {
-   "team": "Stade de Reims",
-   "o": 13,
-   "av": 8,
-   "p": 21
   },
   {
    "team": "Dunkerque",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Rodez Aveyron",
-   "o": 13,
-   "av": -4,
+   "o": 14,
+   "av": -5,
    "p": 16
   },
   {

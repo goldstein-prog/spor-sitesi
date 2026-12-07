@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-07T03:24+00:00",
+ "updated": "2026-12-07T23:47+00:00",
  "matches": [
-  {
-   "id": "401875031",
-   "league": "serie-a",
-   "date": "2026-11-29T11:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "udinese",
-   "away": "fiorentina",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stadio Friuli"
-  },
-  {
-   "id": "401874992",
-   "league": "serie-a",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sassuolo",
-   "away": "napoli",
-   "hs": "0",
-   "as": "0",
-   "venue": "Mapei Stadium"
-  },
-  {
-   "id": "401874769",
-   "league": "serie-a",
-   "date": "2026-11-29T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "roma",
-   "away": "monza",
-   "hs": "4",
-   "as": "0",
-   "venue": "Olimpico"
-  },
-  {
-   "id": "401874994",
-   "league": "serie-a",
-   "date": "2026-11-29T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "como",
-   "away": "juventus",
-   "hs": "3",
-   "as": "0",
-   "venue": "Giuseppe Sinigaglia"
-  },
   {
    "id": "401875095",
    "league": "serie-a",
@@ -173,351 +125,25 @@
    "id": "401875011",
    "league": "serie-a",
    "date": "2026-12-07T17:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "venezia",
    "away": "sassuolo",
-   "hs": null,
-   "as": null,
-   "venue": "Stadio Pier Luigi Penzo",
-   "home_team": {
-    "source": "son maç",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Filip Stankovic",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Antoine Hainaut",
-      "jersey": "18",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Ridgeciano Haps",
-      "jersey": "5",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Juan Jesus",
-      "jersey": "15",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Matías Moreno",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Redouane Halhal",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Enrique Perez",
-      "jersey": "71",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gianluca Busio",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Akor Adams",
-      "jersey": "45",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "John Yeboah",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Simon Sohm",
-      "jersey": "19",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "M",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Arijanet Muric",
-      "jersey": "49",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Sebastian Walukiewicz",
-      "jersey": "6",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Josh Doig",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Nemanja Matic",
-      "jersey": "18",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Jay Idzes",
-      "jersey": "21",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Duje Caleta-Car",
-      "jersey": "15",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sulemana",
-      "jersey": "55",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Kristian Thorstvedt",
-      "jersey": "42",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Kieron Bowie",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Domenico Berardi",
-      "jersey": "10",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Armand Laurienté",
-      "jersey": "45",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "2",
+   "as": "1",
+   "venue": "Stadio Pier Luigi Penzo"
   },
   {
    "id": "401875107",
    "league": "serie-a",
    "date": "2026-12-07T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "fiorentina",
    "away": "cagliari",
-   "hs": null,
-   "as": null,
-   "venue": "Stadio Artemio Franchi",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "David de Gea",
-      "jersey": "43",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Álex Jiménez",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Joao Victor",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Nicolò Fagioli",
-      "jersey": "44",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Radu Dragusin",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Luca Ranieri",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Cher Ndour",
-      "jersey": "27",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Marco Brescianini",
-      "jersey": "4",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Mateo Pellegrino",
-      "jersey": "32",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Franco Mastantuono",
-      "jersey": "30",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Alieu Njie",
-      "jersey": "25",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [
-     "Viery"
-    ],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "B",
-     "M",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Elia Caprile",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Zé Pedro",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Adam Obert",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Harry Winks",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Raphael Kofler",
-      "jersey": "22",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Juan Rodríguez",
-      "jersey": "15",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alessandro Romano",
-      "jersey": "4",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Michel Adopo",
-      "jersey": "8",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Daniel Maldini",
-      "jersey": "70",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Alieu Fadera",
-      "jersey": "39",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Paul Mendy",
-      "jersey": "31",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "3",
+   "as": "1",
+   "venue": "Stadio Artemio Franchi"
   },
   {
    "id": "401874775",
@@ -708,7 +334,7 @@
    "venue": "Unipol Domus",
    "home_team": {
     "source": "son maç",
-    "formation": "4-3-3",
+    "formation": "4-3-2-1",
     "xi": [
      {
       "name": "Elia Caprile",
@@ -735,8 +361,8 @@
       "pos": "CM"
      },
      {
-      "name": "Raphael Kofler",
-      "jersey": "22",
+      "name": "Alessandro Deiola",
+      "jersey": "14",
       "place": 5,
       "pos": "CD-R"
      },
@@ -750,39 +376,37 @@
       "name": "Alessandro Romano",
       "jersey": "4",
       "place": 7,
-      "pos": "RM"
+      "pos": "CM-L"
      },
      {
       "name": "Michel Adopo",
       "jersey": "8",
       "place": 8,
-      "pos": "LM"
+      "pos": "CM-R"
+     },
+     {
+      "name": "Jacopo Fazzini",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
      },
      {
       "name": "Daniel Maldini",
       "jersey": "70",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Alieu Fadera",
-      "jersey": "39",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Paul Mendy",
-      "jersey": "31",
       "place": 11,
-      "pos": "LF"
+      "pos": "CF-L"
      }
     ],
-    "out": [],
-    "banned": [],
+    "out": [
+     "Raphael Kofler"
+    ],
+    "banned": [
+     "Paul Mendy"
+    ],
     "form": [
      "M",
-     "M",
      "G",
+     "M",
      "M",
      "M"
     ]
@@ -862,10 +486,10 @@
     "banned": [],
     "form": [
      "M",
-     "M",
      "G",
      "M",
-     "B"
+     "B",
+     "G"
     ]
    }
   },
@@ -1004,8 +628,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Sulemana",
-      "jersey": "55",
+      "name": "Darryl Bakola",
+      "jersey": "50",
       "place": 7,
       "pos": "RM"
      },
@@ -1014,12 +638,6 @@
       "jersey": "42",
       "place": 8,
       "pos": "LM"
-     },
-     {
-      "name": "Kieron Bowie",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
      },
      {
       "name": "Domenico Berardi",
@@ -1035,13 +653,15 @@
      }
     ],
     "out": [],
-    "banned": [],
+    "banned": [
+     "Kieron Bowie"
+    ],
     "form": [
      "M",
      "M",
      "M",
-     "M",
-     "B"
+     "B",
+     "M"
     ]
    }
   },
@@ -1678,14 +1298,14 @@
       "pos": "RB"
      },
      {
-      "name": "Joao Victor",
-      "jersey": "17",
+      "name": "Víctor Valdepeñas",
+      "jersey": "21",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Nicolò Fagioli",
-      "jersey": "44",
+      "name": "Christ Inao Oulaï",
+      "jersey": "42",
       "place": 4,
       "pos": "CM"
      },
@@ -1726,22 +1346,22 @@
       "pos": "RF"
      },
      {
-      "name": "Alieu Njie",
-      "jersey": "25",
+      "name": "Pedro Gonçalves",
+      "jersey": "28",
       "place": 11,
       "pos": "LF"
      }
     ],
     "out": [
-     "Viery"
+     "Joao Victor"
     ],
     "banned": [],
     "form": [
-     "B",
      "G",
      "B",
      "M",
-     "M"
+     "M",
+     "G"
     ]
    }
   },

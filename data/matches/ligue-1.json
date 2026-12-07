@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-07T03:24+00:00",
+ "updated": "2026-12-07T23:47+00:00",
  "matches": [
-  {
-   "id": "401876393",
-   "league": "ligue-1",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "auxerre",
-   "away": "marseille",
-   "hs": "0",
-   "as": "2",
-   "venue": "Stade de l'Abbé-Deschamps"
-  },
-  {
-   "id": "401876386",
-   "league": "ligue-1",
-   "date": "2026-11-29T16:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "toulouse",
-   "away": "rennes",
-   "hs": "3",
-   "as": "2",
-   "venue": "Stadium Municipal de Toulouse"
-  },
-  {
-   "id": "401876389",
-   "league": "ligue-1",
-   "date": "2026-11-29T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "lyon",
-   "away": "monaco",
-   "hs": "1",
-   "as": "3",
-   "venue": "Groupama Stadium"
-  },
   {
    "id": "401876378",
    "league": "ligue-1",

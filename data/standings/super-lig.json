@@ -39,16 +39,16 @@
    "p": 24
   },
   {
+   "team": "Kasımpaşa",
+   "o": 14,
+   "av": 6,
+   "p": 24
+  },
+  {
    "team": "Kocaelispor",
    "o": 14,
    "av": 5,
    "p": 24
-  },
-  {
-   "team": "Kasımpaşa",
-   "o": 13,
-   "av": 6,
-   "p": 23
   },
   {
    "team": "Çaykur Rizespor",
@@ -58,9 +58,9 @@
   },
   {
    "team": "Göztepe",
-   "o": 13,
+   "o": 14,
    "av": 3,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Çorum FK",

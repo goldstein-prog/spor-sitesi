@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-07T03:24+00:00",
+ "updated": "2026-12-07T23:47+00:00",
  "matches": [
-  {
-   "id": "401885390",
-   "league": "liga-portugal",
-   "date": "2026-11-29T18:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "gil-vicente",
-   "away": "estoril",
-   "hs": "4",
-   "as": "1",
-   "venue": "Estádio Cidade de Barcelos"
-  },
-  {
-   "id": "401885387",
-   "league": "liga-portugal",
-   "date": "2026-11-29T20:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "porto",
-   "away": "sporting-cp",
-   "hs": "2",
-   "as": "0",
-   "venue": "Estádio do Dragão"
-  },
   {
    "id": "401885386",
    "league": "liga-portugal",
@@ -149,175 +125,13 @@
    "id": "401885384",
    "league": "liga-portugal",
    "date": "2026-12-07T20:15Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "alverca",
    "away": "moreirense",
-   "hs": null,
-   "as": null,
-   "venue": "Complexo Desportivo FC Alverca",
-   "home_team": {
-    "source": "son maç",
-    "formation": "3-4-3",
-    "xi": [
-     {
-      "name": "Matheus Mendes",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Diogo Spencer",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Isaac James",
-      "jersey": "12",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Steven Baseya",
-      "jersey": "14",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sergi Gómez",
-      "jersey": "21",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Yahya Bojang",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Ian Luccas",
-      "jersey": "25",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Davy Gui",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Dawda Camara",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Lucas Figueiredo",
-      "jersey": "22",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Chiquinho",
-      "jersey": "10",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "M",
-     "B",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "André Ferreira",
-      "jersey": "13",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Dinis Pinto",
-      "jersey": "76",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Álvaro Martínez",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Guilherme Liberato",
-      "jersey": "65",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Gilberto Batista",
-      "jersey": "66",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Kevyn",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Landerson",
-      "jersey": "11",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Nile John",
-      "jersey": "23",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Leonardo Vonic",
-      "jersey": "79",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Manuel Mendonça",
-      "jersey": "7",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Tiago Andrade",
-      "jersey": "19",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "4",
+   "as": "2",
+   "venue": "Complexo Desportivo FC Alverca"
   },
   {
    "id": "401885375",
@@ -1229,14 +1043,14 @@
       "pos": "LM"
      },
      {
-      "name": "Gilberto Batista",
-      "jersey": "66",
+      "name": "Kevyn",
+      "jersey": "4",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Kevyn",
-      "jersey": "4",
+      "name": "Jóbson Maracás",
+      "jersey": "26",
       "place": 6,
       "pos": "CD-L"
      },
@@ -1271,12 +1085,14 @@
       "pos": "AM-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Gilberto Batista"
+    ],
     "banned": [],
     "form": [
+     "G",
+     "G",
      "M",
-     "G",
-     "G",
      "M",
      "M"
     ]
@@ -1483,8 +1299,8 @@
       "pos": "LM"
      },
      {
-      "name": "Steven Baseya",
-      "jersey": "14",
+      "name": "Julián Martinez",
+      "jersey": "3",
       "place": 4,
       "pos": "CD-L"
      },
@@ -1495,8 +1311,8 @@
       "pos": "CD"
      },
      {
-      "name": "Yahya Bojang",
-      "jersey": "4",
+      "name": "Steven Baseya",
+      "jersey": "14",
       "place": 6,
       "pos": "CD-R"
      },
@@ -1525,19 +1341,22 @@
       "pos": "CF-R"
      },
      {
-      "name": "Chiquinho",
-      "jersey": "10",
+      "name": "André Vidigal",
+      "jersey": "7",
       "place": 11,
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Yahya Bojang",
+     "Chiquinho"
+    ],
     "banned": [],
     "form": [
-     "G",
      "M",
      "M",
      "B",
+     "G",
      "G"
     ]
    }

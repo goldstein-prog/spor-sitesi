@@ -51,16 +51,16 @@
    "p": 16
   },
   {
+   "team": "Panetolikos",
+   "o": 13,
+   "av": -13,
+   "p": 15
+  },
+  {
    "team": "Iraklis",
    "o": 13,
    "av": -6,
    "p": 13
-  },
-  {
-   "team": "Panetolikos",
-   "o": 12,
-   "av": -14,
-   "p": 12
   },
   {
    "team": "Asteras Tripoli",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Atromitos",
-   "o": 11,
-   "av": -7,
+   "o": 12,
+   "av": -8,
    "p": 7
   },
   {

@@ -21,21 +21,27 @@
    "p": 33
   },
   {
+   "team": "Iğdır FK",
+   "o": 17,
+   "av": 6,
+   "p": 32
+  },
+  {
    "team": "Bodrum FK",
    "o": 17,
    "av": 12,
    "p": 30
   },
   {
-   "team": "Iğdır FK",
-   "o": 16,
-   "av": 5,
-   "p": 29
-  },
-  {
    "team": "Keçiörengücü",
    "o": 17,
    "av": 7,
+   "p": 27
+  },
+  {
+   "team": "Esenler Erokspor",
+   "o": 17,
+   "av": 6,
    "p": 27
   },
   {
@@ -45,28 +51,22 @@
    "p": 25
   },
   {
-   "team": "Esenler Erokspor",
-   "o": 16,
-   "av": 5,
-   "p": 24
-  },
-  {
    "team": "Antalyaspor",
    "o": 17,
    "av": 1,
    "p": 24
   },
   {
+   "team": "Fatih Karagümrük",
+   "o": 17,
+   "av": 3,
+   "p": 23
+  },
+  {
    "team": "Muğlaspor",
    "o": 17,
    "av": -6,
    "p": 22
-  },
-  {
-   "team": "Fatih Karagümrük",
-   "o": 16,
-   "av": 1,
-   "p": 20
   },
   {
    "team": "Sarıyer",
@@ -94,20 +94,20 @@
   },
   {
    "team": "Vanspor",
-   "o": 16,
-   "av": -7,
-   "p": 17
-  },
-  {
-   "team": "Pendikspor",
-   "o": 16,
+   "o": 17,
    "av": -9,
    "p": 17
   },
   {
+   "team": "Pendikspor",
+   "o": 17,
+   "av": -10,
+   "p": 17
+  },
+  {
    "team": "Sivasspor",
-   "o": 16,
-   "av": -12,
+   "o": 17,
+   "av": -13,
    "p": 13
   },
   {

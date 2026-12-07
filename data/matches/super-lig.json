@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-07T03:23+00:00",
+ "updated": "2026-12-07T23:47+00:00",
  "matches": [
-  {
-   "id": "401888367",
-   "league": "super-lig",
-   "date": "2026-11-29T10:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "corum-fk",
-   "away": "kocaelispor",
-   "hs": "0",
-   "as": "1",
-   "venue": "Çorum Sehir Stadyumu"
-  },
-  {
-   "id": "401888242",
-   "league": "super-lig",
-   "date": "2026-11-29T13:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "eyupspor",
-   "away": "basaksehir",
-   "hs": "1",
-   "as": "5",
-   "venue": "Esenyurt Necmi Kadioglu Stadi"
-  },
-  {
-   "id": "401888238",
-   "league": "super-lig",
-   "date": "2026-11-29T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "fenerbahce",
-   "away": "erzurumspor-fk",
-   "hs": "3",
-   "as": "0",
-   "venue": "Şükrü Saracoğlu Stadium"
-  },
   {
    "id": "401888239",
    "league": "super-lig",
@@ -161,177 +125,13 @@
    "id": "401888235",
    "league": "super-lig",
    "date": "2026-12-07T17:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "kasimpasa",
    "away": "goztepe",
-   "hs": null,
-   "as": null,
-   "venue": "Recep Tayyip Erdogan Stadium",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Andreas Gianniotis",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Cláudio Winck",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Jakob Jessen",
-      "jersey": "5",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Elson Mendes Da Silva",
-      "jersey": "51",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Adem Arous",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Matei Ilie",
-      "jersey": "27",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Jesurun Rak-Sakyi",
-      "jersey": "17",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Kerem Demirbay",
-      "jersey": "26",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Adrian Benedyczak",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Haris Hajradinovic",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Ali Yavuz Kol",
-      "jersey": "7",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Ayberk Karapo"
-    ],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-4-1-2",
-    "xi": [
-     {
-      "name": "Arda Ozcimen",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Arda Okan Kurtulan",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Richard Akonnor",
-      "jersey": "12",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Malcom Bokele",
-      "jersey": "26",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Noah Sonko Sundberg",
-      "jersey": "19",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Taha Altikardes",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Rhaldney",
-      "jersey": "5",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Novatus Miroshi",
-      "jersey": "20",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Faustino Anjorin",
-      "jersey": "18",
-      "place": 9,
-      "pos": "AM"
-     },
-     {
-      "name": "Janderson",
-      "jersey": "39",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Juan",
-      "jersey": "9",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "1",
+   "venue": "Recep Tayyip Erdogan Stadium"
   },
   {
    "id": "401888364",
@@ -605,7 +405,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "xi": [
      {
       "name": "Andreas Gianniotis",
@@ -620,8 +420,8 @@
       "pos": "RB"
      },
      {
-      "name": "Jakob Jessen",
-      "jersey": "5",
+      "name": "Ayberk Karapo",
+      "jersey": "45",
       "place": 3,
       "pos": "LB"
      },
@@ -629,7 +429,7 @@
       "name": "Elson Mendes Da Silva",
       "jersey": "51",
       "place": 4,
-      "pos": "LM"
+      "pos": "DM"
      },
      {
       "name": "Adem Arous",
@@ -647,13 +447,13 @@
       "name": "Jesurun Rak-Sakyi",
       "jersey": "17",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Kerem Demirbay",
-      "jersey": "26",
+      "name": "Andri Fannar Baldursson",
+      "jersey": "16",
       "place": 8,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "Adrian Benedyczak",
@@ -665,25 +465,26 @@
       "name": "Haris Hajradinovic",
       "jersey": "10",
       "place": 10,
-      "pos": "AM"
+      "pos": "CM-L"
      },
      {
-      "name": "Ali Yavuz Kol",
-      "jersey": "7",
+      "name": "Thiemoko Diarra",
+      "jersey": "11",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LM"
      }
     ],
     "out": [
-     "Ayberk Karapo"
+     "Kerem Demirbay",
+     "Ali Yavuz Kol"
     ],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "G",
-     "M"
+     "M",
+     "B"
     ]
    }
   },
@@ -1446,14 +1247,14 @@
       "pos": "CM-R"
      },
      {
-      "name": "Novatus Miroshi",
-      "jersey": "20",
+      "name": "Faustino Anjorin",
+      "jersey": "18",
       "place": 8,
       "pos": "CM-L"
      },
      {
-      "name": "Faustino Anjorin",
-      "jersey": "18",
+      "name": "Alexis Antunes",
+      "jersey": "8",
       "place": 9,
       "pos": "AM"
      },
@@ -1470,14 +1271,16 @@
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Novatus Miroshi"
+    ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
      "G",
-     "M"
+     "M",
+     "B"
     ]
    },
    "away_team": {
