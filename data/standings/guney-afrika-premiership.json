@@ -57,9 +57,15 @@
    "p": 11
   },
   {
+   "team": "Siwelele",
+   "o": 11,
+   "av": -5,
+   "p": 10
+  },
+  {
    "team": "Durban City",
-   "o": 10,
-   "av": -3,
+   "o": 11,
+   "av": -5,
    "p": 10
   },
   {
@@ -85,12 +91,6 @@
    "o": 11,
    "av": -8,
    "p": 8
-  },
-  {
-   "team": "Siwelele",
-   "o": 10,
-   "av": -7,
-   "p": 7
   },
   {
    "team": "Richards Bay FC",

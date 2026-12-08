@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-08T07:38+00:00",
+ "updated": "2026-12-08T21:55+00:00",
  "matches": [
-  {
-   "id": "401882792",
-   "league": "la-liga",
-   "date": "2026-11-30T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "espanyol",
-   "away": "getafe",
-   "hs": "0",
-   "as": "0",
-   "venue": "RCDE Stadium"
-  },
   {
    "id": "401882698",
    "league": "la-liga",
