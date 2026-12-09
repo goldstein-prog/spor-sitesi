@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "week": 20,
  "rows": [
   {
@@ -27,16 +27,16 @@
    "p": 38
   },
   {
+   "team": "Birmingham City",
+   "o": 20,
+   "av": 12,
+   "p": 33
+  },
+  {
    "team": "Swansea City",
    "o": 20,
    "av": 7,
    "p": 33
-  },
-  {
-   "team": "Birmingham City",
-   "o": 19,
-   "av": 12,
-   "p": 32
   },
   {
    "team": "Southampton",
@@ -118,9 +118,9 @@
   },
   {
    "team": "Watford",
-   "o": 19,
+   "o": 20,
    "av": -16,
-   "p": 16
+   "p": 17
   },
   {
    "team": "Lincoln City",
