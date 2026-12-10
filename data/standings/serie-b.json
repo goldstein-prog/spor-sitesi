@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09",
- "week": 15,
+ "updated": "2026-12-10",
+ "week": 16,
  "rows": [
   {
    "team": "Palermo",
-   "o": 15,
+   "o": 16,
    "av": 16,
-   "p": 34
+   "p": 35
   },
   {
    "team": "Modena",
@@ -34,8 +34,8 @@
   },
   {
    "team": "US Avellino",
-   "o": 15,
-   "av": 8,
+   "o": 16,
+   "av": 7,
    "p": 23
   },
   {
@@ -45,16 +45,34 @@
    "p": 23
   },
   {
-   "team": "Cesena",
-   "o": 15,
-   "av": 2,
-   "p": 22
-  },
-  {
    "team": "Benevento",
    "o": 16,
    "av": 5,
    "p": 22
+  },
+  {
+   "team": "Cesena",
+   "o": 16,
+   "av": 1,
+   "p": 22
+  },
+  {
+   "team": "Sudtirol",
+   "o": 16,
+   "av": -1,
+   "p": 22
+  },
+  {
+   "team": "Hellas Verona",
+   "o": 16,
+   "av": 4,
+   "p": 21
+  },
+  {
+   "team": "Cremonese",
+   "o": 16,
+   "av": 1,
+   "p": 20
   },
   {
    "team": "Sampdoria",
@@ -63,21 +81,15 @@
    "p": 20
   },
   {
-   "team": "Cremonese",
-   "o": 15,
-   "av": 1,
+   "team": "Catanzaro",
+   "o": 16,
+   "av": -5,
    "p": 19
   },
   {
-   "team": "Sudtirol",
-   "o": 15,
-   "av": -3,
-   "p": 19
-  },
-  {
-   "team": "Hellas Verona",
-   "o": 15,
-   "av": 3,
+   "team": "Arezzo",
+   "o": 16,
+   "av": -15,
    "p": 18
   },
   {
@@ -87,27 +99,15 @@
    "p": 17
   },
   {
-   "team": "Catanzaro",
-   "o": 15,
-   "av": -7,
-   "p": 16
-  },
-  {
    "team": "Juve Stabia",
    "o": 16,
    "av": -4,
    "p": 16
   },
   {
-   "team": "Arezzo",
-   "o": 15,
-   "av": -16,
-   "p": 15
-  },
-  {
    "team": "Virtus Entella",
-   "o": 15,
-   "av": -5,
+   "o": 16,
+   "av": -7,
    "p": 14
   },
   {
@@ -118,8 +118,8 @@
   },
   {
    "team": "Empoli",
-   "o": 15,
-   "av": -13,
+   "o": 16,
+   "av": -15,
    "p": 11
   }
  ]

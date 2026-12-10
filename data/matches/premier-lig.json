@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-09T06:41+00:00",
+ "updated": "2026-12-10T00:51+00:00",
  "matches": [
-  {
-   "id": "401879221",
-   "league": "premier-lig",
-   "date": "2026-12-01T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "coventry-city",
-   "away": "ipswich-town",
-   "hs": "2",
-   "as": "0",
-   "venue": "Coventry Building Society Arena"
-  },
   {
    "id": "401879222",
    "league": "premier-lig",

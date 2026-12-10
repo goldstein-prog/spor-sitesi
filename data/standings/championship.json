@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "week": 20,
  "rows": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "team": "Stoke City",
-   "o": 19,
-   "av": 8,
+   "o": 20,
+   "av": 6,
    "p": 38
   },
   {
@@ -40,9 +40,9 @@
   },
   {
    "team": "Southampton",
-   "o": 19,
+   "o": 20,
    "av": 15,
-   "p": 31
+   "p": 32
   },
   {
    "team": "Sheffield United",
@@ -60,6 +60,12 @@
    "team": "Wrexham",
    "o": 20,
    "av": 2,
+   "p": 29
+  },
+  {
+   "team": "Portsmouth",
+   "o": 20,
+   "av": 1,
    "p": 29
   },
   {
@@ -87,12 +93,6 @@
    "p": 27
   },
   {
-   "team": "Portsmouth",
-   "o": 19,
-   "av": 0,
-   "p": 26
-  },
-  {
    "team": "Charlton Athletic",
    "o": 20,
    "av": -9,
@@ -111,9 +111,15 @@
    "p": 22
   },
   {
+   "team": "Lincoln City",
+   "o": 20,
+   "av": -15,
+   "p": 19
+  },
+  {
    "team": "Bristol City",
-   "o": 19,
-   "av": -13,
+   "o": 20,
+   "av": -16,
    "p": 19
   },
   {
@@ -123,28 +129,22 @@
    "p": 17
   },
   {
-   "team": "Lincoln City",
-   "o": 19,
-   "av": -17,
+   "team": "Burnley",
+   "o": 20,
+   "av": -10,
    "p": 16
   },
   {
-   "team": "Burnley",
-   "o": 19,
-   "av": -10,
+   "team": "Derby County",
+   "o": 20,
+   "av": -18,
    "p": 15
   },
   {
    "team": "Preston North End",
-   "o": 19,
-   "av": -13,
+   "o": 20,
+   "av": -14,
    "p": 14
-  },
-  {
-   "team": "Derby County",
-   "o": 19,
-   "av": -21,
-   "p": 12
   }
  ]
 }

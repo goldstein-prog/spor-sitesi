@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "week": 17,
  "rows": [
+  {
+   "team": "Castellón",
+   "o": 17,
+   "av": 25,
+   "p": 40
+  },
   {
    "team": "Almería",
    "o": 17,
@@ -9,15 +15,9 @@
    "p": 38
   },
   {
-   "team": "Castellón",
-   "o": 16,
-   "av": 23,
-   "p": 37
-  },
-  {
    "team": "Granada",
-   "o": 16,
-   "av": 9,
+   "o": 17,
+   "av": 7,
    "p": 31
   },
   {
@@ -39,15 +39,15 @@
    "p": 29
   },
   {
-   "team": "Eibar",
-   "o": 16,
-   "av": 9,
+   "team": "Mallorca",
+   "o": 17,
+   "av": 8,
    "p": 28
   },
   {
-   "team": "Mallorca",
-   "o": 16,
-   "av": 9,
+   "team": "Eibar",
+   "o": 17,
+   "av": 7,
    "p": 28
   },
   {
@@ -61,6 +61,12 @@
    "o": 17,
    "av": -4,
    "p": 24
+  },
+  {
+   "team": "Tenerife",
+   "o": 17,
+   "av": -2,
+   "p": 23
   },
   {
    "team": "Real Valladolid",
@@ -87,12 +93,6 @@
    "p": 21
   },
   {
-   "team": "Tenerife",
-   "o": 16,
-   "av": -4,
-   "p": 20
-  },
-  {
    "team": "Leganés",
    "o": 17,
    "av": -10,
@@ -102,6 +102,12 @@
    "team": "Albacete",
    "o": 17,
    "av": -7,
+   "p": 17
+  },
+  {
+   "team": "FC Andorra",
+   "o": 17,
+   "av": -9,
    "p": 17
   },
   {
@@ -120,12 +126,6 @@
    "team": "Cádiz",
    "o": 17,
    "av": -2,
-   "p": 14
-  },
-  {
-   "team": "FC Andorra",
-   "o": 16,
-   "av": -10,
    "p": 14
   },
   {
