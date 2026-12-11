@@ -3,6 +3,12 @@
  "week": 6,
  "rows": [
   {
+   "team": "Macarthur FC",
+   "o": 7,
+   "av": 4,
+   "p": 14
+  },
+  {
    "team": "Wellington Phoenix",
    "o": 6,
    "av": 6,
@@ -12,12 +18,6 @@
    "team": "Western Sydney Wanderers FC",
    "o": 6,
    "av": 5,
-   "p": 11
-  },
-  {
-   "team": "Macarthur FC",
-   "o": 6,
-   "av": 3,
    "p": 11
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "team": "Adelaide United FC",
-   "o": 5,
-   "av": -8,
+   "o": 6,
+   "av": -9,
    "p": 1
   }
  ]
