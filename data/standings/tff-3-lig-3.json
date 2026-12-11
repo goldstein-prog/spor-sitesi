@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "week": 15,
  "rows": [
   {
@@ -35,8 +35,8 @@
   {
    "team": "Yeni Mersin İdmanyurdu",
    "o": 15,
-   "av": 9,
-   "p": 29
+   "av": 12,
+   "p": 31
   },
   {
    "team": "Kırşehir FSK",
@@ -83,8 +83,8 @@
   {
    "team": "Adana Adaletgücü",
    "o": 15,
-   "av": -11,
-   "p": 14
+   "av": -14,
+   "p": 13
   },
   {
    "team": "1964 Silifkespor",

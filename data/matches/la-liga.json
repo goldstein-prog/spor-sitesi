@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-10T10:21+00:00",
+ "updated": "2026-12-11T03:21+00:00",
  "matches": [
-  {
-   "id": "401882698",
-   "league": "la-liga",
-   "date": "2026-12-02T18:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "real-sociedad",
-   "away": "real-madrid",
-   "hs": "0",
-   "as": "4",
-   "venue": "Reale Arena"
-  },
-  {
-   "id": "401882700",
-   "league": "la-liga",
-   "date": "2026-12-02T20:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "barcelona",
-   "away": "atletico-madrid",
-   "hs": "2",
-   "as": "1",
-   "venue": "Spotify Camp Nou"
-  },
   {
    "id": "401882786",
    "league": "la-liga",

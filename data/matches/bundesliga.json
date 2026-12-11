@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:21+00:00",
+ "updated": "2026-12-11T03:21+00:00",
  "matches": [
   {
    "id": "401884718",
@@ -1701,6 +1701,185 @@
      "G",
      "G",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401884700",
+   "league": "bundesliga",
+   "date": "2026-12-18T19:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "bayern-munich",
+   "away": "werder-bremen",
+   "hs": null,
+   "as": null,
+   "venue": "Allianz Arena",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Sven Ulreich",
+      "jersey": "26",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Sacha Boey",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Josip Stanisic",
+      "jersey": "44",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Aleksandar Pavlovic",
+      "jersey": "45",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Kim Min-Jae",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jonathan Tah",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Michael Olise",
+      "jersey": "17",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Tom Bischof",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Noah Codjo-Evora",
+      "jersey": "36",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Lennart Karl",
+      "jersey": "42",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Nathaniel Brown",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Jonas Urbig",
+     "Joshua Kimmich"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "B",
+     "B",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Karl Hein",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Mick Schmetgens",
+      "jersey": "33",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Olivier Deman",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Youri Regeer",
+      "jersey": "44",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Amos Pieper",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Marco Friedl",
+      "jersey": "32",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Eren Dinkci",
+      "jersey": "18",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Ludovit Reis",
+      "jersey": "15",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Niclas Füllkrug",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Chuki",
+      "jersey": "20",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Mitchell Weiser",
+      "jersey": "8",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Arthur"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "B",
+     "M"
     ]
    }
   }

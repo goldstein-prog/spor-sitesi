@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "week": 14,
  "rows": [
   {
@@ -57,21 +57,27 @@
    "p": 19
   },
   {
-   "team": "Al Khaleej",
-   "o": 14,
+   "team": "Al Diriyah",
+   "o": 15,
    "av": -6,
-   "p": 16
+   "p": 17
   },
   {
-   "team": "Al Diriyah",
-   "o": 14,
-   "av": -6,
+   "team": "Al Khaleej",
+   "o": 15,
+   "av": -8,
    "p": 16
   },
   {
    "team": "Al Fayha",
-   "o": 14,
+   "o": 15,
    "av": -4,
+   "p": 15
+  },
+  {
+   "team": "Al Faisaly",
+   "o": 15,
+   "av": -10,
    "p": 14
   },
   {
@@ -82,15 +88,9 @@
   },
   {
    "team": "Al Riyadh",
-   "o": 13,
-   "av": -19,
-   "p": 12
-  },
-  {
-   "team": "Al Faisaly",
    "o": 14,
-   "av": -12,
-   "p": 11
+   "av": -19,
+   "p": 13
   },
   {
    "team": "Al Fateh",
@@ -106,9 +106,9 @@
   },
   {
    "team": "Abha",
-   "o": 14,
+   "o": 15,
    "av": -14,
-   "p": 4
+   "p": 5
   }
  ]
 }
