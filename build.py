@@ -86,10 +86,10 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
+            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
+    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -104,7 +104,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
+        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | {SN}</title><meta property="og:site_name" content="{SN}"><meta name="description" content="{e(desc)}">
@@ -589,6 +589,55 @@ def build():
     write(["transferler"], f"Transferler {C['season']}", "2026-27 sezonu gelen ve giden transferler.",
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
+
+    # ---- milli takımlar: her ülkenin sitedeki liglerde oynayan en değerli 3 kalecisi + 23 oyuncusu ----
+    from lp_fetch import ISO as _ISO
+    from resmi_ligler import EXTRA_ISO as _XISO
+    _code = {v: k for k, v in {**_ISO, **_XISO}.items()}
+    _code.update({"İngiltere": "GB-ENG", "İskoçya": "GB-SCT", "Galler": "GB-WLS"})
+    def nflag(country):
+        c = _code.get(country, "")
+        if c.startswith("GB-"):
+            tag = {"GB-ENG": "eng", "GB-SCT": "sct", "GB-WLS": "wls"}.get(c)
+            return ("\U0001F3F4" + "".join(chr(0xE0000 + ord(ch)) for ch in "gb" + tag) + "\U000E007F") if tag else ""
+        return "".join(chr(0x1F1E6 + ord(ch) - 65) for ch in c) if len(c) == 2 and c.isalpha() else ""
+    by_nat = {}
+    for p in players:
+        if p["nat"] not in ("", "-"):
+            by_nat.setdefault(p["nat"], []).append(p)
+    nations = []
+    for nat, ps in by_nat.items():
+        if len(ps) < 11:
+            continue
+        gk = [p for p in ps if p["pos"] == "KL"][:3]
+        out = [p for p in ps if p["pos"] != "KL"][:23]
+        sq = sorted(gk + out, key=lambda p: -p["value"])
+        nations.append({"name": nat, "slug": slug(nat), "flag": nflag(nat), "squad": sq, "all": ps, "total": round(sum(p["value"] for p in sq), 1)})
+    nations.sort(key=lambda n: -n["total"])
+    NOTE_NT = ("<p class='muted'>Resmî milli takım kadrosu değildir: ülkenin Kramponomi'deki 45 ligde oynayan oyuncularından, değeri en yüksek "
+               "3 kaleci ve 23 oyuncuyla kurulan 26 kişilik kadrodur. Bu liglerin dışında oynayan oyuncular dahil değildir; uyruk, kaynaktaki "
+               "birinci uyruktur.</p>")
+    for i, n in enumerate(nations):
+        byp = ""
+        for pos in ["KL", "DF", "OS", "FV"]:
+            ps = [p for p in n["squad"] if p["pos"] == pos]
+            if ps:
+                byp += f"<h2>{POS_NAME[pos]}</h2>{player_table(ps, rank=False)}"
+        rest = [p for p in n["all"] if p not in n["squad"]][:30]
+        write(["milli-takim", n["slug"]], f"{n['name']} Milli Takım Kadro Değeri {C['season']}",
+              f"{n['name']} oyuncularının piyasa değerleri: en değerli 26 kişilik kadro {fmt(n['total'])}. En değerli oyuncu {n['squad'][0]['name']} ({fmt(n['squad'][0]['value'])}).",
+              f"<section class='profile'><div class='pinfo'><h1>{n['flag']} {e(n['name'])} Kadro Değeri</h1><p>{len(n['all'])} oyuncu sitedeki liglerde oynuyor</p></div>"
+              f"<div class='bigval'><small>En değerli 26 oyuncu</small><b>{fmt(n['total'])}</b><small>Ülkeler arasında {i+1}. sırada</small></div></section>"
+              f"{NOTE_NT}{byp}" + (f"<h2>Diğer oyuncular</h2>{player_table(rest, rank=False)}" if rest else ""),
+              [("Milli Takımlar", link("milli-takimlar")), (n["name"], None)])
+    nrows = "".join(f"<tr><td>{i+1}</td><td class='l'><b><a href='{link('milli-takim', n['slug'])}'>{n['flag']} {e(n['name'])}</a></b></td>"
+                    f"<td class='hide-s'>{len(n['all'])}</td><td class='l hide-s'>{plink(n['squad'][0])}</td><td class='r val'>{fmt(n['total'])}</td></tr>"
+                    for i, n in enumerate(nations))
+    write(["milli-takimlar"], f"Milli Takımların Kadro Değerleri {C['season']}",
+          "Ülkelere göre en değerli 26 kişilik kadrolar: Türkiye ve dünya milli takımlarının oyuncu piyasa değerleri.",
+          f"<h1>Milli Takımların Kadro Değerleri</h1>{NOTE_NT}<div class='tbl'><table><thead><tr><th>#</th><th class='l'>Ülke</th>"
+          f"<th class='hide-s'>Oyuncu</th><th class='l hide-s'>En değerli</th><th class='r'>26 kişilik kadro</th></tr></thead><tbody>{nrows}</tbody></table></div>",
+          [("Milli Takımlar", None)])
 
     far = "".join(f"<tr><td class='l'><b>{e(f['name'])}</b></td><td><span class='pos {f['pos']}'>{f['pos']}</span></td><td>{f['age']}</td>"
                   f"<td class='l hide-s'>{e(f['nat']) if f['nat'] not in ('', '-') else ''}</td>"
