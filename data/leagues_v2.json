@@ -505,6 +505,22 @@
   "base_v1": 2.6
  },
  {
+  "id": "romanya-superliga",
+  "name": "Romanya Superliga",
+  "short": "Romanya",
+  "country": "Romanya",
+  "flag": "🇷🇴",
+  "base": 2.4,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 2,
+   "rel": 2
+  },
+  "base_src": "tahmin",
+  "base_v1": 2.4
+ },
+ {
   "id": "mls",
   "name": "MLS",
   "short": "MLS",

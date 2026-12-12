@@ -1686,5 +1686,65 @@
  "obolon-kyiv": {
   "capacity": 5100,
   "source": "en:FC Obolon Kyiv"
+ },
+ "universitatea-craiova": {
+  "capacity": 30983,
+  "source": "en:CS Universitatea Craiova"
+ },
+ "fc-universitatea-cluj": {
+  "capacity": 30201,
+  "source": "en:FC Universitatea Cluj"
+ },
+ "corvinul-hunedoara": {
+  "capacity": 16500,
+  "source": "en:FC Corvinul Hunedoara"
+ },
+ "fc-petrolul": {
+  "capacity": 15073,
+  "source": "en:FC Petrolul Ploiești"
+ },
+ "fcsb": {
+  "capacity": 55634,
+  "source": "en:FCSB"
+ },
+ "fc-farul-constanta": {
+  "capacity": 4554,
+  "source": "en:FCV Farul Constanța"
+ },
+ "fc-cfr-cluj": {
+  "capacity": 22198,
+  "source": "en:CFR Cluj"
+ },
+ "uta-arad": {
+  "capacity": 11500,
+  "source": "en:FC UTA Arad"
+ },
+ "sepsi-osk": {
+  "capacity": 8400,
+  "source": "en:Sepsi OSK Sfântu Gheorghe"
+ },
+ "fc-arges": {
+  "capacity": 5948,
+  "source": "en:FC Argeș Pitești"
+ },
+ "fc-botosani": {
+  "capacity": 7782,
+  "source": "en:FC Botoșani"
+ },
+ "sc-otelul-galati": {
+  "capacity": 13500,
+  "source": "en:ASC Oțelul Galați"
+ },
+ "fc-voluntari": {
+  "capacity": 4600,
+  "source": "en:FC Voluntari"
+ },
+ "fk-csikszereda-miercurea-ciuc": {
+  "capacity": 2480,
+  "source": "en:FK Csíkszereda Miercurea Ciuc"
+ },
+ "dinamo-bucuresti": {
+  "capacity": 8207,
+  "source": "en:FC Dinamo București"
  }
 }
