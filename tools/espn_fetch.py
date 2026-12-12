@@ -27,7 +27,7 @@ DEFAULTS = {"championship": (4.5, 4.0), "2-bundesliga": (4.5, 4.0), "laliga-2": 
             "eredivisie": (4.5, 4.0), "belcika-pro-lig": (4.5, 4.0), "iskocya-premiership": (4.0, 3.5),
             "avusturya-bundesliga": (4.0, 3.5), "yunanistan-super-lig": (4.0, 3.5), "danimarka-superliga": (4.0, 3.5),
             "eliteserien": (4.0, 3.5), "allsvenskan": (4.0, 3.5), "rusya-premier-lig": (4.0, 3.5),
-            "polonya-ekstraklasa": (4.0, 3.5), "cekya-chance-liga": (4.0, 3.5), "isvicre-super-lig": (4.0, 3.5),  # tools/resmi_ligler.py
+            "polonya-ekstraklasa": (4.0, 3.5), "cekya-chance-liga": (4.0, 3.5), "isvicre-super-lig": (4.0, 3.5), "ukrayna-premier-lig": (4.0, 3.5),  # tools/resmi_ligler.py
             "mls": (4.0, 3.5), "brezilya-serie-a": (4.5, 4.0), "arjantin-lpf": (4.0, 3.5), "meksika-liga-mx": (4.0, 3.5), "kolombiya-primera-a": (3.5, 3.0), "sili-primera": (3.5, 3.0), "suudi-pro-lig": (4.5, 4.0), "j1-lig": (4.0, 3.5), "cin-super-lig": (3.5, 3.0), "a-league": (3.0, 2.5), "hindistan-super-lig": (2.5, 2.0), "guney-afrika-premiership": (3.0, 2.5)}
 API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 STAND = "https://site.api.espn.com/apis/v2/sports/soccer"
