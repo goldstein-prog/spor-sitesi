@@ -1,0 +1,25 @@
+{
+ "_not": "Serbest oyuncular: sitedeki liglerin kulüplerinden resmî açıklamayla (sözleşme feshi, sözleşme bitişi, kulübün duyurduğu ayrılık) ayrılan ve henüz yeni kulübe imza atmayan oyuncular. record: oyuncunun son kulübündeki kaydı (kulüp JSON'undan aynen). value/valued: build.py ilk derlemede formülle (son kulüp ve ligiyle) hesaplayıp dondurur. Oyuncu sitedeki bir kulübün kadrosunda yeniden görünürse build.py onu bu listeden kendiliğinden çıkarır.",
+ "items": [
+  {
+   "name": "Aleksandar Jovanović",
+   "last_club": "kocaelispor",
+   "date": "2026-12-01",
+   "reason": "Sözleşme feshi",
+   "record": {
+    "name": "Aleksandar Jovanović",
+    "pos": "KL",
+    "age": 33,
+    "nat": "Sırbistan",
+    "apps": null,
+    "sub": null,
+    "goals": null,
+    "assists": null,
+    "minutes": null,
+    "class": 5
+   },
+   "value": 0.3,
+   "valued": "2026-12-12"
+  }
+ ]
+}
