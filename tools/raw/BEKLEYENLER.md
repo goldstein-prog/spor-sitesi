@@ -2,6 +2,15 @@
 
 Ham kadro dosyaları ESPN API'den `tools/espn_fetch.py fetch` ile alınır (Ad|No|Mevki|Yaş|Uyruk|Maç|Yedek|Gol|Asist). Süper Lig'in eski elle alınmış dosyaları kökte, güncel olanlar `super-lig/` klasöründe.
 
+## DEĞER GÜNCELLEMESİ GÖREVİ İÇİN GÜNCEL KURALLAR (12 Aralık 2026, kullanıcı kararı — görev talimatıyla çelişirse bunlar geçerli)
+- **API-Football kullanılmaz.** Görev talimatındaki API-Football adımını atla.
+- Sitede **45 lig** var. Polonya, Çekya, İsviçre, Ukrayna ve Romanya ESPN'de değil; resmî lig sitelerinden gelir. Kadro tazelemede ESPN liglerine ek olarak:
+  `python3 tools/resmi_ligler.py fetch all --yeniden` ve ardından `python3 tools/resmi_ligler.py apply all` (sonra `tools/europe_tiers.py`). Bir site hata verirse o ligi eski hâliyle bırak, rapora yaz.
+- Yeni sezonda tools/resmi_ligler.py'deki sezon kimlikleri (Cekya.SEASON, Ukrayna.SEASON/TOUR, Isvicre.COMP) sitelerden doğrulanıp güncellenmeli.
+- Romanya'da resmî kaynakta mevkisi ya da yaşı belirtilmeyen oyuncular bilinçli olarak gizlidir (kulüp sayfasında not var). Romanya'da uyruk ve asist yok; Ukrayna ve Romanya'da asist yok (no_assists).
+- Yıldız seviyesi kuralında (talimat adım 2) asisti olmayan liglerde yalnız gol kullanılır.
+- Bu beş ligin tabanları tahminidir (base_src "tahmin"); yeterli ödenmiş bedel birikirse kanıtla güncellenip yöntem sayfasındaki not düzeltilir.
+
 - **Aralık değerlemesi notu**: Sevilla'daki Pepe Carmona (José Ángel Carmona) kaydı yanlıştı (31 yaş, forvet). 28 Kasım'da düzeltildi (24 yaş, defans), değeri Aralık sonu toplu değerlemede düzelecek.
 
 - **Ligue 1**: 27 Kasım 2026'da yayınlandı (18/18 kulüp, PSG dahil).
