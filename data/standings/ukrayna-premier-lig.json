@@ -1,0 +1,150 @@
+{
+ "updated": "2026-12-12",
+ "week": 16,
+ "rows": [
+  {
+   "team": "Polissya Zhytomyr",
+   "o": 15,
+   "w": 11,
+   "d": 3,
+   "l": 1,
+   "av": 24,
+   "p": 36
+  },
+  {
+   "team": "Shakhtar Donetsk",
+   "o": 15,
+   "w": 9,
+   "d": 5,
+   "l": 1,
+   "av": 17,
+   "p": 32
+  },
+  {
+   "team": "Dynamo Kyiv",
+   "o": 15,
+   "w": 9,
+   "d": 3,
+   "l": 3,
+   "av": 9,
+   "p": 30
+  },
+  {
+   "team": "Karpaty Lviv",
+   "o": 15,
+   "w": 8,
+   "d": 5,
+   "l": 2,
+   "av": 17,
+   "p": 29
+  },
+  {
+   "team": "LNZ Cherkasy",
+   "o": 15,
+   "w": 7,
+   "d": 5,
+   "l": 3,
+   "av": 8,
+   "p": 26
+  },
+  {
+   "team": "Kharkiv Kharkiv",
+   "o": 14,
+   "w": 8,
+   "d": 1,
+   "l": 5,
+   "av": 9,
+   "p": 25
+  },
+  {
+   "team": "Zorya Luhansk",
+   "o": 15,
+   "w": 6,
+   "d": 4,
+   "l": 5,
+   "av": 1,
+   "p": 22
+  },
+  {
+   "team": "Bukovyna Chernivtsi",
+   "o": 16,
+   "w": 4,
+   "d": 9,
+   "l": 3,
+   "av": 1,
+   "p": 21
+  },
+  {
+   "team": "Kolos Kovalivka",
+   "o": 14,
+   "w": 4,
+   "d": 3,
+   "l": 7,
+   "av": -6,
+   "p": 15
+  },
+  {
+   "team": "Livyi Bereh Kyiv",
+   "o": 15,
+   "w": 2,
+   "d": 8,
+   "l": 5,
+   "av": -5,
+   "p": 14
+  },
+  {
+   "team": "Epicentr Kamianets-Podilskyi",
+   "o": 15,
+   "w": 3,
+   "d": 4,
+   "l": 8,
+   "av": -12,
+   "p": 13
+  },
+  {
+   "team": "Chornomorets Odesa",
+   "o": 14,
+   "w": 3,
+   "d": 3,
+   "l": 8,
+   "av": -5,
+   "p": 12
+  },
+  {
+   "team": "Obolon Kyiv",
+   "o": 15,
+   "w": 2,
+   "d": 6,
+   "l": 7,
+   "av": -14,
+   "p": 12
+  },
+  {
+   "team": "Veres Rivne",
+   "o": 15,
+   "w": 3,
+   "d": 3,
+   "l": 9,
+   "av": -14,
+   "p": 12
+  },
+  {
+   "team": "Kryvbas Kryvyi Rih",
+   "o": 14,
+   "w": 2,
+   "d": 5,
+   "l": 7,
+   "av": -10,
+   "p": 11
+  },
+  {
+   "team": "Kudrivka Kudrivka",
+   "o": 14,
+   "w": 2,
+   "d": 3,
+   "l": 9,
+   "av": -20,
+   "p": 9
+  }
+ ]
+}
