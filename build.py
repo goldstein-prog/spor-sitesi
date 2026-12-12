@@ -86,10 +86,10 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
+            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
+    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -104,7 +104,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-        ("Transferler", ["transferler"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
+        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | {SN}</title><meta property="og:site_name" content="{SN}"><meta name="description" content="{e(desc)}">
@@ -256,6 +256,28 @@ for p in all_players:
         else:
             h[-1]["v"] = p["value"]
 json.dump(snap, open(snap_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+# Serbest oyuncular (data/free_agents.json): son kulübündeki kaydıyla formülden bir kez değerlenir ve dondurulur.
+# Sitedeki bir kulübün kadrosunda yeniden görünen oyuncu (imza attı) listeden kendiliğinden çıkar.
+_fa_path = os.path.join(ROOT, "data", "free_agents.json")
+free_agents = []
+if os.path.exists(_fa_path):
+    _fa = json.load(open(_fa_path, encoding="utf-8"))
+    _signed = {_nkey(p["name"]) for p in all_players}
+    _keep = []
+    for it in _fa["items"]:
+        if _nkey(it["name"]) in _signed:
+            print(f"serbest listesinden çıktı (kadroda): {it['name']}")
+            continue
+        c = _cb.get(it["last_club"])
+        if "value" not in it and c:
+            rec = dict(it["record"])
+            rec["value"], rec["parts"], _ = value(rec, c, c["league"]["base"])
+            it["value"], it["valued"] = rec["value"], TODAY
+        _keep.append(it)
+        free_agents.append({**it["record"], **it, "club": c})
+    _fa["items"] = _keep
+    json.dump(_fa, open(_fa_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+free_agents.sort(key=lambda x: -(x.get("value") or 0))
 if os.path.exists(_rq_path):  # işlenen talepleri temizle, bulunamayanları bırak
     json.dump([{"slug": k, "reason": v} for k, v in _requests.items() if k not in _done_requests],
               open(_rq_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -556,6 +578,22 @@ def build():
     write(["transferler"], f"Transferler {C['season']}", "2026-27 sezonu gelen ve giden transferler.",
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
+
+    far = "".join(f"<tr><td class='l'><b>{e(f['name'])}</b></td><td><span class='pos {f['pos']}'>{f['pos']}</span></td><td>{f['age']}</td>"
+                  f"<td class='l hide-s'>{e(f['nat']) if f['nat'] not in ('', '-') else ''}</td>"
+                  f"<td class='l'>{clink(f['club']) if f['club'] else e(f['last_club'])}</td><td>{fmt_d(f['date'])}</td>"
+                  f"<td class='l hide-s'>{e(f['reason'])}</td><td class='r val'>{fmt(f['value']) if f.get('value') is not None else '-'}</td></tr>"
+                  for f in free_agents)
+    write(["serbest-oyuncular"], f"Serbest Oyuncular {C['season']}",
+          "Kulübünden resmî olarak ayrılan ve henüz yeni kulübe imza atmayan serbest oyuncular: mevki, yaş, son kulüp ve son piyasa değeri.",
+          f"<h1>Serbest Oyuncular</h1><p>Sitedeki liglerin kulüplerinden resmî açıklamayla ayrılan (sözleşme feshi, sözleşme bitişi) ve henüz yeni "
+          f"kulübe imza atmayan oyuncular. Yeni kulübüyle anlaşan oyuncu listeden çıkar ve transferlere geçer.</p>"
+          + (f"<div class='tbl'><table><thead><tr><th class='l'>Oyuncu</th><th>Mevki</th><th>Yaş</th><th class='l hide-s'>Uyruk</th>"
+             f"<th class='l'>Son kulüp</th><th>Ayrılış</th><th class='l hide-s'>Neden</th><th class='r'>Son değer</th></tr></thead><tbody>{far}</tbody></table></div>"
+             if free_agents else "<p class='muted'>Şu an listede oyuncu yok.</p>")
+          + "<p class='muted'>Son değer: oyuncunun ayrıldığı kulüpteki son kaydıyla formülümüzden hesaplanan değerdir ve listeye eklendiği gün dondurulur; "
+          "kulübü olmayan oyuncu için lig, kulüp gücü ve oynama süresi bilinmediği için güncellenmez. Yalnızca iki kaynakla doğrulanmış ayrılıklar eklenir.</p>",
+          [("Serbest Oyuncular", None)])
 
     if FB:
         _opts = "".join(f"<a class='fbopt' href='{e(fb_link(k))}' target='_blank' rel='noopener'><b>{k}</b><small>{d}</small></a>" for k, d in [

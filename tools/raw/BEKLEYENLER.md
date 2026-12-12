@@ -9,6 +9,7 @@ Ham kadro dosyaları ESPN API'den `tools/espn_fetch.py fetch` ile alınır (Ad|N
 - Yeni sezonda tools/resmi_ligler.py'deki sezon kimlikleri (Cekya.SEASON, Ukrayna.SEASON/TOUR, Isvicre.COMP) sitelerden doğrulanıp güncellenmeli.
 - Romanya'da resmî kaynakta mevkisi ya da yaşı belirtilmeyen oyuncular bilinçli olarak gizlidir (kulüp sayfasında not var). Romanya'da uyruk ve asist yok; Ukrayna ve Romanya'da asist yok (no_assists).
 - Yıldız seviyesi kuralında (talimat adım 2) asisti olmayan liglerde yalnız gol kullanılır.
+- **Serbest oyuncular** (haber görevi için): sözleşme feshi/bitişinde oyuncuyu kulüpten çıkarırken `data/free_agents.json`'a ekle (README "Olay bazlı değerleme" bölümündeki şema). Serbest oyuncu imza atınca listeden çıkar (sitedeki kulübe gidiyorsa build.py kendisi çıkarır).
 - Bu beş ligin tabanları tahminidir (base_src "tahmin"); yeterli ödenmiş bedel birikirse kanıtla güncellenip yöntem sayfasındaki not düzeltilir.
 
 - **Aralık değerlemesi notu**: Sevilla'daki Pepe Carmona (José Ángel Carmona) kaydı yanlıştı (31 yaş, forvet). 28 Kasım'da düzeltildi (24 yaş, defans), değeri Aralık sonu toplu değerlemede düzelecek.
