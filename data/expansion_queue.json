@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-02",
- "careers": 246,
+ "updated": "2026-12-12",
+ "careers": 273,
  "queue": [
+  {
+   "club": "Jong Ajax",
+   "links": 8,
+   "players": [
+    "jorrel-hato",
+    "ryan-gravenberch",
+    "mohammed-kudus",
+    "sven-botman",
+    "francisco-conceicao",
+    "kenneth-taylor",
+    "jurrien-timber",
+    "justin-kluivert"
+   ]
+  },
   {
    "club": "FC Basel",
    "links": 6,
@@ -15,15 +29,14 @@
    ]
   },
   {
-   "club": "Jong Ajax",
-   "links": 6,
+   "club": "Leicester City",
+   "links": 5,
    "players": [
-    "jorrel-hato",
-    "ryan-gravenberch",
-    "mohammed-kudus",
-    "sven-botman",
-    "francisco-conceicao",
-    "kenneth-taylor"
+    "harry-kane",
+    "wilfred-ndidi",
+    "harvey-barnes",
+    "kiernan-dewsbury-hall",
+    "youri-tielemans"
    ]
   },
   {
@@ -35,16 +48,6 @@
     "cody-gakpo",
     "savio",
     "noni-madueke"
-   ]
-  },
-  {
-   "club": "Leicester City",
-   "links": 4,
-   "players": [
-    "harry-kane",
-    "wilfred-ndidi",
-    "harvey-barnes",
-    "kiernan-dewsbury-hall"
    ]
   },
   {
@@ -64,6 +67,15 @@
     "milot-rashica",
     "martin-degaard",
     "dominic-solanke"
+   ]
+  },
+  {
+   "club": "Bordeaux",
+   "links": 3,
+   "players": [
+    "aurelien-tchouameni",
+    "jules-kounde",
+    "amad-diallo"
    ]
   },
   {
@@ -97,14 +109,6 @@
    "players": [
     "elliot-anderson",
     "jarell-quansah"
-   ]
-  },
-  {
-   "club": "Bordeaux",
-   "links": 2,
-   "players": [
-    "aurelien-tchouameni",
-    "jules-kounde"
    ]
   },
   {
@@ -476,6 +480,20 @@
    "links": 1,
    "players": [
     "kiernan-dewsbury-hall"
+   ]
+  },
+  {
+   "club": "Fénix",
+   "links": 1,
+   "players": [
+    "manuel-ugarte"
+   ]
+  },
+  {
+   "club": "Perugia",
+   "links": 1,
+   "players": [
+    "younes-ebnoutalib"
    ]
   }
  ]
