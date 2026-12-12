@@ -86,10 +86,10 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
+            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "para-ve-puan", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
+    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "para-ve-puan", "deger-degisimleri", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -104,7 +104,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
+        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | {SN}</title><meta property="og:site_name" content="{SN}"><meta name="description" content="{e(desc)}">
@@ -282,6 +282,12 @@ if os.path.exists(_rq_path):  # işlenen talepleri temizle, bulunamayanları bı
     json.dump([{"slug": k, "reason": v} for k, v in _requests.items() if k not in _done_requests],
               open(_rq_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(hist, open(hist_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+# Değer değişimi: aynı formülle (v2, 2 Ara 2026'dan beri) hesaplanmış bir önceki değere göre. Formül değişikliği değişim sayılmaz.
+V2_START = "2026-12-02"
+for p in all_players:
+    prev = [h for h in hist.get(p["slug"], []) if V2_START <= h["d"] < p["valued"]]
+    p["prev"] = prev[-1] if prev else None
+    p["delta"] = round(p["value"] - prev[-1]["v"], 2) if prev else None
 VALUE_DATE = snap["date"]
 for c in clubs:
     c["total"] = round(sum(p["value"] for p in c["players"]), 1)
@@ -362,6 +368,22 @@ def clink(c):
     return f'<span title="{e(c["league"]["name"])}">{c["league"]["flag"]}</span> <a href="{link("kulup", c["slug"])}">{e(c["name"])}</a>'
 
 
+def dline(p):
+    d = p.get("delta")
+    if not d:
+        return ""
+    pct = d / p["prev"]["v"] * 100 if p["prev"]["v"] else 0
+    return (f"<small class='{'dup' if d > 0 else 'ddn'}'>{'▲' if d > 0 else '▼'} {fmt(abs(d))} ({pct:+.0f}%) · "
+            f"önceki değer {fmt(p['prev']['v'])} ({fmt_d(p['prev']['d'])})</small>")
+
+
+def darrow(p):
+    d = p.get("delta")
+    if not d:
+        return ""
+    return f" <small class='{'dup' if d > 0 else 'ddn'}' title='Önceki değer {fmt(p['prev']['v'])}'>{'▲' if d > 0 else '▼'}</small>"
+
+
 def posbadge(p):
     """Mevki rozeti; kaynakta mevkisi olmayan (tahmin edilen) oyuncuda yıldızla işaretlenir."""
     if p.get("pos_src") == "tahmin":
@@ -379,7 +401,7 @@ def player_table(ps, show_club=True, rank=True, compact=False, start=0):
         rows += ("<tr>" + (f"<td>{i+1}</td>" if rank else "") + f"<td class='l'><b>{kiticon(p)}{plink(p)}</b>" + (f"<small class='show-s'>{e(p['club']['name'])}</small>" if show_club else "") + "</td>" +
                  (f"<td class='l hide-s'>{clink(p['club'])}</td>" if show_club else "") +
                  f"<td>{posbadge(p)}</td><td>{p['age']}</td><td class='l hide-s'{hx}>{e(p['nat'])}</td>"
-                 f"<td class='hide-s'{hx}>{'-' if p['apps'] is None else p['apps']}</td><td class='hide-s'{hx}>{g}</td><td class='r val'>{fmt(p['value'])}</td></tr>")
+                 f"<td class='hide-s'{hx}>{'-' if p['apps'] is None else p['apps']}</td><td class='hide-s'{hx}>{g}</td><td class='r val'>{fmt(p['value'])}{darrow(p)}</td></tr>")
     return f"<div class='tbl'><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>"
 
 
@@ -504,7 +526,7 @@ def build():
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}{' (tahmini mevki)' if p.get('pos_src') == 'tahmin' else ''}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
 <p>{clink(c)} · {p['age']} yaş{' · ' + e(p['nat']) if p['nat'] not in ('', '-') else ''}</p></div>
-<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') and p['valued'] != VALUE_DATE else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
+<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{dline(p)}{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') and p['valued'] != VALUE_DATE else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
 <div class="two"><section class="card"><h2>Değer geçmişi</h2>{chart(hist.get(p['slug'], []))}</section>
@@ -589,6 +611,19 @@ def build():
     write(["transferler"], f"Transferler {C['season']}", "2026-27 sezonu gelen ve giden transferler.",
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
+
+    # ---- değer değişimleri ----
+    ch = [p for p in players if p.get("delta")]
+    ups = sorted((p for p in ch if p["delta"] > 0), key=lambda p: -p["delta"])[:25]
+    dns = sorted((p for p in ch if p["delta"] < 0), key=lambda p: p["delta"])[:25]
+    write(["deger-degisimleri"], f"Değer Değişimleri: En Çok Kazanan ve Kaybeden Oyuncular {C['season']}",
+          "Son değer güncellemesinde piyasa değeri en çok artan ve düşen futbolcular.",
+          "<h1>Değer Değişimleri</h1>" + (
+              f"<p>Son güncellemede ({fmt_d(VALUE_DATE)}) aynı formülle hesaplanan bir önceki değere göre en çok değişenler. {len(ch)} oyuncunun değeri değişti.</p>"
+              f"<div class='two'><section class='card'><h2>▲ En çok artanlar</h2>{player_table(ups, compact=True)}</section>"
+              f"<section class='card'><h2>▼ En çok düşenler</h2>{player_table(dns, compact=True)}</section></div>"
+              if ch else "<p class='muted'>Henüz karşılaştırılacak bir önceki değer yok. Değerler Aralık sonundaki toplu güncellemede yeniden hesaplandığında, en çok artan ve düşen oyuncular burada listelenecek.</p>"),
+          [("Değer Değişimleri", None)])
 
     # ---- para ve puan: kadro değeri sırası ile puan sırası karşılaştırması (lig lig) ----
     pp_secs, pp_nav, pp_best = "", "", []
