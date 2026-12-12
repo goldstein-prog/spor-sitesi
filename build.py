@@ -54,7 +54,8 @@ def link(*parts):
 
 FB = C.get("feedback")
 # stil/betik değişince tarayıcı ve çevrimdışı önbellek yenilensin diye dosya parmak izi
-AV = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets", f), "rb").read() for f in ("style.css", "search.js"))).hexdigest()[:8]
+# (satır sonları eşitlenir: Windows'ta CRLF ile derleyince parmak izi ve tüm sayfalar değişmesin)
+AV = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets", f), "rb").read().replace(b"\r\n", b"\n") for f in ("style.css", "search.js"))).hexdigest()[:8]
 
 
 def fb_link(konu=None, ilgili=None):
@@ -117,7 +118,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
 <main class="wrap">{bc}{body}</main>{tabbar(parts)}
 <footer><div class="wrap"><p><b>{SN}</b> · Futbolcu piyasa değerleri, kadrolar ve transferler: {", ".join(lg["name"] for lg in leagues)}.</p>
 <p>Değerler, açık formülümüz ve editör değerlendirmesiyle hesaplanan <b>tahminlerdir</b>; resmi transfer bedeli değildir. <a href="{link('nasil-hesapliyoruz')}">Nasıl hesaplıyoruz?</a>{f' · <a href="{link("bize-yazin")}">Bize yazın</a>' if FB else ''} · <a href="{link('gizlilik')}">Gizlilik</a></p>
-<p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]} · Veriler son güncelleme: {fmt_d(TODAY)}</p></div></footer>
+<p>Son değer güncellemesi: {fmt_d(VALUE_DATE)} · Sonraki: {C["next_revalue"]}<span id="ddate" hidden></span></p></div></footer>
 <script>window.BASE="{BASE}";window.LANG="{L}";if("serviceWorker"in navigator)navigator.serviceWorker.register("{BASE}/sw.js");</script><script src="{BASE}/assets/search.js?v={AV}" defer></script>
 </body></html>""")
     if not noindex:

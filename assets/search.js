@@ -19,6 +19,17 @@
   });
   document.addEventListener("click", function (ev) { if (!res.contains(ev.target) && ev.target !== q) res.innerHTML = ""; });
 })();
+// Alt bilgideki veri tarihi: sayfaya yazılmaz, meta.json'dan gelir (yoksa her gün bütün sayfalar değişir)
+(function () {
+  var el = document.getElementById("ddate");
+  if (!el) return;
+  fetch(window.BASE + "/api/v1/meta.json").then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (m) {
+    var d = new Date(m.data_date + "T00:00:00Z");
+    if (isNaN(d)) return;
+    el.textContent = " · Veriler son güncelleme: " + d.toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    el.hidden = false;
+  }).catch(function () {});
+})();
 // Maç saatleri: sayfa Türkiye saatiyle üretilir; ziyaretçi başka saat dilimindeyse kendi yerel saatine çevrilir.
 document.querySelectorAll("time.lt[datetime]").forEach(function (t) {
   var d = new Date(t.getAttribute("datetime"));
