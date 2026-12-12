@@ -34,6 +34,10 @@ CLUB_BONUS = {
     "a-league": {"melbourne-city-fc": 0.5, "sydney-fc": 0.5, "auckland-fc": 0.5},
     "hindistan-super-lig": {"mohun-bagan-super-giant": 0.5, "fc-goa": 0.5, "bengaluru-fc": 0.5, "mumbai-city-fc": 0.5},
     "guney-afrika-premiership": {"mamelodi-sundowns": 1.0, "orlando-pirates": 0.5, "kaizer-chiefs": 0.5},
+    "polonya-ekstraklasa": {"legia-warszawa": 1.0, "lech-poznan": 1.0, "rakow-czestochowa": 0.5, "jagiellonia-bialystok": 0.5,
+                            "pogon-szczecin": 0.5},
+    "cekya-chance-liga": {"sk-slavia-praha": 1.0, "ac-sparta-praha": 1.0, "fc-viktoria-plzen": 1.0, "fc-banik-ostrava": 0.5},
+    "isvicre-super-lig": {"fc-basel": 1.0, "bsc-young-boys": 1.0, "servette-fc": 0.5, "fc-lugano": 0.5},
     "rusya-premier-lig": {"zenit-st-petersburg": 1.0, "krasnodar": 1.0, "spartak-moscow": 0.5, "cska-moscow": 0.5,
                           "lokomotiv-moscow": 0.5, "dinamo-moscow": 0.5},
 }

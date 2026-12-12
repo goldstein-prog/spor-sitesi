@@ -1,0 +1,31 @@
+Lukáš Franc|54|G|18||0|0||
+Krisztián Hegyi|47|G|24|Macaristan|0|0||
+Jakub Surovčík|44|G|24|Slovakya|17|0||
+Elias Cobbaut|33|D|29|Belçika|0|0|0|0
+Tobias Guddal|6|D|24|Norveç|15|0|1|0
+Ki-Jana Hoever|25|D|24|Hollanda|9|0|0|3
+Pavel Kadeřábek|3|D|34|Çekya|7|0|0|0
+Jakub Martinec|4|D|28|Çekya|1|0|0|0
+Matěj Ryneš|11|D|25|Çekya|9|0|1|1
+Adam Ševínský|19|D|22|Çekya|5|0|0|0
+Loic Mbe Soh|22|D|25|Fransa|10|0|0|0
+Martin Suchomel|2|D|24|Çekya|11|0|0|1
+Emmanuel Uchenna Aririerisim|16|D|23|Nijerya|0|0|0|0
+Viktor Vitályos|15|D|19|Macaristan|5|0|0|1
+Jaroslav Zelený|30|D|34|Çekya|14|0|1|1
+Josimar Alcócer|7|M|22|Kosta Rika|15|0|4|1
+Magnus Kofod Andersen|8|M|27|Danimarka|0|0|0|0
+Santiago Eneme|5|M|26|Ekvator Ginesi|8|0|0|0
+Joao Grimaldo|21|M|23|Peru|0|0|0|0
+Andrew Irving|18|M|26|İskoçya|12|0|4|3
+Matěj Jurásek|31|M|23|Çekya|13|0|0|1
+Adam Karabec|10|M|23|Çekya|10|0|3|2
+Roman Macek|28|M|29|Çekya|13|0|0|1
+Sivert Mannsverk|20|M|24|Norveç|7|0|0|0
+John Mercado|17|M|24|Ekvador|15|0|6|4
+Ondřej Penxa|52|M|19|Çekya|0|0|0|0
+Ebrima Singhateh|27|M|23|Gambiya|12|0|1|0
+Hugo Sochůrek|38|M|18|Çekya|13|0|0|0
+Patrik Vydra|26|M|23|Çekya|10|0|0|2
+Jonatan Brunes|14|F|26|Norveç|16|0|10|2
+Matyáš Vojta|29|F|22|Çekya|12|0|0|0

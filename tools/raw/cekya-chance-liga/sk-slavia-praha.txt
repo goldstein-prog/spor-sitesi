@@ -1,0 +1,32 @@
+Nazar Domčak|29|G|19|Ukrayna|2|0||
+Ondřej Kolář|1|G|32|Çekya|0|0||
+Jakub Markovič|35|G|25|Çekya|15|0||
+Adam Rezek|40|G|21|Çekya|0|0||
+David Barčot|47|D|17|Çekya|1|0|0|0
+Štěpán Chaloupek|2|D|23|Çekya|11|0|2|1
+Tomáš Holeš|3|D|33|Çekya|14|0|1|1
+Samuel Isife|14|D|22|Nijerya|10|0|0|3
+David Jurásek|39|D|26|Çekya|8|0|3|1
+Mikuláš Konečný|42|D|20|Çekya|13|0|1|0
+Ange N'Guessan|6|D|23|Fransa|12|0|2|1
+Igoh Ogbu|5|D|26|Nijerya|0|0|0|0
+Eliáš Piták|43|D|20|Çekya|3|0|0|0
+Miguel Solarte|41|D|18|Kolombiya|0|0|0|0
+Tomáš Vlček|27|D|25|Çekya|12|0|0|0
+David Zima|4|D|26|Çekya|13|0|1|0
+Emmanuel Ayaosi|20|M|22|Nijerya|16|0|6|3
+Toumani Diakité|22|M|20|Fildişi Sahili|4|0|0|0
+Pavel Kačor|32|M|20|Çekya|11|0|1|0
+Oskar Kubiak|8|M|20|Polonya|9|0|0|1
+David Moses|16|M|22|Nijerya|10|0|0|1
+Wiktor Nowak|30|M|22|Polonya|15|0|5|1
+Lukáš Provod|17|M|30|Çekya|12|0|1|1
+Adam Rajnoha|9|M|18|Slovakya|0|0|0|0
+Michal Sadílek|23|M|27|Çekya|16|0|1|6
+Mubarak Emmanuel Suleiman|15|M|19|Nijerya|12|0|3|6
+Tomáš Chorý|25|F|31|Çekya|8|0|4|0
+Mojmír Chytil|13|F|27|Çekya|14|0|7|1
+Matěj Kotrba|53|F|19||0|0|0|0
+Adonija Ouanda|18|F|21|Kanada|3|0|1|1
+Ivan Schranz|26|F|33|Slovakya|10|0|0|1
+Danijel Šturm|10|F|27|Slovenya|13|0|2|3

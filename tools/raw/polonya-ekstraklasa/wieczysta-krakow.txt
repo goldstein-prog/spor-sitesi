@@ -1,0 +1,23 @@
+Antonio Milić|16|D|32|Hırvatistan|15|2|1|0
+Petar Pusić|70|M|27|İsviçre|14|10|0|1
+Tobiasz Mras|97|M|19|Polonya|5|3|0|0
+Miki Villar||M|30|İspanya|13|7|1|1
+Karol Fila|4|D|28|Polonya|16|2|0|1
+Kacper Zagrodzki|13|D|21|Polonya|0|0|0|0
+Kamil Pestka|33|D|28|Polonya|11|1|0|1
+Kamil Dankowski|17|D|30|Polonya|7|4|0|1
+José de la Rosa|19|F|22|İspanya|10|6|1|1
+Antoni Mikułko|1|G|21|Polonya|4|0||
+Nikola Kneżević|11|M|23|Sırbistan|3|3|0|0
+Tobias Christensen|10|M|26|Norveç|17|2|3|1
+Lisandro Semedo|7|M|30|Portekiz|17|4|4|1
+Mateusz Wieteska|24|D|29|Polonya|7|0|2|0
+Christopher Lungoyi|88|M|26|İsviçre|8|4|0|0
+Mikkel Maigaard|20|M|31|Danimarka|17|0|0|1
+Ben Lederman|8|M|26|Polonya|11|6|0|1
+Matus Vojtko|27|D|26|Slovakya|14|6|0|0
+Mateusz Kochalski|77|G|26|Polonya|11|0||
+Aleksandar Dermanović|15|D|24|Sırbistan|12|1|0|0
+Nikola Cavlina|26|G|24|Hırvatistan|2|0||
+Lucas Piazón|12|M|32|Brezilya|16|2|4|2
+Efthymios Koulouris|9|F|30|Yunanistan|13|1|2|2

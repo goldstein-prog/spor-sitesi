@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-12",
+ "week": 17,
+ "rows": [
+  {
+   "team": "SK Slavia Praha",
+   "o": 17,
+   "av": 32,
+   "p": 43
+  },
+  {
+   "team": "FC Slovan Liberec",
+   "o": 17,
+   "av": 12,
+   "p": 34
+  },
+  {
+   "team": "FK Mladá Boleslav",
+   "o": 17,
+   "av": 9,
+   "p": 32
+  },
+  {
+   "team": "AC Sparta Praha",
+   "o": 17,
+   "av": 13,
+   "p": 28
+  },
+  {
+   "team": "FC Viktoria Plzeň",
+   "o": 17,
+   "av": 9,
+   "p": 27
+  },
+  {
+   "team": "SK Sigma Olomouc",
+   "o": 17,
+   "av": 2,
+   "p": 27
+  },
+  {
+   "team": "FK Jablonec",
+   "o": 17,
+   "av": -2,
+   "p": 27
+  },
+  {
+   "team": "Bohemians Praha 1905",
+   "o": 17,
+   "av": 3,
+   "p": 26
+  },
+  {
+   "team": "FK Teplice",
+   "o": 17,
+   "av": 0,
+   "p": 25
+  },
+  {
+   "team": "FC Zbrojovka Brno",
+   "o": 17,
+   "av": -5,
+   "p": 23
+  },
+  {
+   "team": "FC Hradec Králové",
+   "o": 17,
+   "av": -3,
+   "p": 21
+  },
+  {
+   "team": "FK Pardubice",
+   "o": 17,
+   "av": -3,
+   "p": 18
+  },
+  {
+   "team": "SK Artis Brno",
+   "o": 17,
+   "av": -11,
+   "p": 16
+  },
+  {
+   "team": "FC Baník Ostrava",
+   "o": 17,
+   "av": -18,
+   "p": 14
+  },
+  {
+   "team": "1.FC Slovácko",
+   "o": 17,
+   "av": -15,
+   "p": 13
+  },
+  {
+   "team": "FC Zlín",
+   "o": 17,
+   "av": -23,
+   "p": 3
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Luka Charatišvili|99|G|23|Gürcistan|0|0||
+Aleš Mandous|30|G|34|Çekya|1|0||
+Vladimír Neuman|46|G|26|Çekya|15|0||
+Jáchym Šerák|1|G|25|Çekya|1|0||
+Jan Stejskal|13|G|29|Çekya|0|0||
+Simon Bammens|44|D|28|Belçika|4|0|0|0
+Tobias Boledovič|40|D|20|Çekya|15|0|2|1
+Emmanuel Godwin|15|D|21|Nijerya|16|0|0|1
+Denis Halinský|33|D|23|Çekya|10|0|0|0
+Marek Icha|6|D|24|Çekya|14|0|1|0
+Dávid Krčík|37|D|27|Slovakya|9|0|1|0
+Ryan Mahuta|25|D|24|Finlandiya|14|0|2|3
+Jason Noslin|43|D|26|Hollanda|9|0|0|0
+Mouhamed Traore|21|D|23|Fildişi Sahili|7|0|0|0
+Jan Trédl|12|D|22|Çekya|10|0|0|1
+Giannis-Fivos Botos|90|M|25|Yunanistan|13|0|0|1
+Michal Hlavatý|19|M|28|Çekya|17|0|0|1
+Tomáš Jelínek|16|M|20|Çekya|14|0|1|0
+Arouna Ouattara||M|19|Burkina Faso|6|0|2|0
+Martin Reil|27|M|26|Çekya|3|0|0|0
+Robi Saarma|77|M|25|Estonya|1|0|0|0
+Samuel Šimek|8|M|24|Çekya|9|0|0|0
+Dominique Simon|7|M|26|Fransa|1|0|0|0
+Tomáš Solil|24|M|26|Çekya|3|0|1|0
+Jiří Zima|11|M|18|Çekya|3|0|0|0
+Václav Drchal|17|F|27|Çekya|16|0|3|3
+Vojtěch Patrák|8|F|26|Çekya|4|0|1|0
+Elem Victor Samuel|35|F|20|Nijerya|16|0|2|1
+Daniel Smékal|9|F|25|Çekya|13|0|0|0
+Abdullahi Tanko|28|F|28|Nijerya|14|0|1|0
+Tomáš Urban|7|F|19|Çekya|1|0|0|0
+Kahuan Vinicius|99|F|22|Brezilya|11|0|0|0
