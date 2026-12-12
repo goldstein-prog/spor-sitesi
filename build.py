@@ -362,6 +362,13 @@ def clink(c):
     return f'<span title="{e(c["league"]["name"])}">{c["league"]["flag"]}</span> <a href="{link("kulup", c["slug"])}">{e(c["name"])}</a>'
 
 
+def posbadge(p):
+    """Mevki rozeti; kaynakta mevkisi olmayan (tahmin edilen) oyuncuda yıldızla işaretlenir."""
+    if p.get("pos_src") == "tahmin":
+        return f"<span class='pos {p['pos']}' title='Mevki kaynakta yok; tahminidir'>{p['pos']}*</span>"
+    return f"<span class='pos {p['pos']}'>{p['pos']}</span>"
+
+
 def player_table(ps, show_club=True, rank=True, compact=False, start=0):
     hx = " style='display:none'" if compact else ""
     head = ("<th>#</th>" if rank else "") + "<th class='l'>Oyuncu</th>" + ("<th class='l hide-s'>Kulüp</th>" if show_club else "") + \
@@ -371,7 +378,7 @@ def player_table(ps, show_club=True, rank=True, compact=False, start=0):
         g = "-" if p.get("goals") is None else p["goals"]
         rows += ("<tr>" + (f"<td>{i+1}</td>" if rank else "") + f"<td class='l'><b>{kiticon(p)}{plink(p)}</b>" + (f"<small class='show-s'>{e(p['club']['name'])}</small>" if show_club else "") + "</td>" +
                  (f"<td class='l hide-s'>{clink(p['club'])}</td>" if show_club else "") +
-                 f"<td><span class='pos {p['pos']}'>{p['pos']}</span></td><td>{p['age']}</td><td class='l hide-s'{hx}>{e(p['nat'])}</td>"
+                 f"<td>{posbadge(p)}</td><td>{p['age']}</td><td class='l hide-s'{hx}>{e(p['nat'])}</td>"
                  f"<td class='hide-s'{hx}>{'-' if p['apps'] is None else p['apps']}</td><td class='hide-s'{hx}>{g}</td><td class='r val'>{fmt(p['value'])}</td></tr>")
     return f"<div class='tbl'><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>"
 
@@ -493,7 +500,7 @@ def build():
         stats = "".join(f"<div><b>{'-' if v is None else v}</b><small>{k}</small></div>" for k, v in stats)
         near = sorted((x for x in players if x["pos"] == p["pos"] and x is not p), key=lambda x: abs(x["value"] - p["value"]))[:6]
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
-        body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
+        body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}{' (tahmini mevki)' if p.get('pos_src') == 'tahmin' else ''}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
 <p>{clink(c)} · {p['age']} yaş{' · ' + e(p['nat']) if p['nat'] not in ('', '-') else ''}</p></div>
 <div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
@@ -524,6 +531,8 @@ def build():
         cnote = []
         if len(c["players"]) < 16:
             cnote.append("Kaynakta bu kulübün kadrosu eksik görünüyor; toplam değer eksik olabilir.")
+        if any(p.get("pos_src") == "tahmin" for p in c["players"]):
+            cnote.append("* işaretli oyuncuların mevkisi resmî kaynakta yok; tahminidir.")
         if c.get("hidden_players"):
             cnote.append(f"Resmî kaynakta mevkisi ya da yaşı belirtilmeyen {c['hidden_players']} oyuncu gösterilmiyor; toplam kadro değeri bu oyuncular olmadan hesaplandı.")
         if c.get("stats_note"):
