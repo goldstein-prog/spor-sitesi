@@ -131,6 +131,20 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from update_squad import key as _nkey  # noqa: E402
 _INTL = load("intl.json") if os.path.exists(os.path.join(ROOT, "data", "intl.json")) else {}
 clubs = []
+def de_ek(w):
+    """Türkçe bulunma eki: Romanya'da, Süper Lig'de, Çekya'da, MLS'de (kısaltmalar harf okunuşuyla)."""
+    w = w.strip()
+    last = w.split()[-1] if w else ""
+    if last.isupper() and len(last) > 1:  # kısaltma: son harfin okunuşu (es, ef, ka ...)
+        vow = {"A": "a", "K": "a", "H": "e"}.get(last[-1], "e")
+        hard = last[-1] in "FHKPSŞTÇ"
+    else:
+        vs = [ch for ch in last.lower() if ch in "aeıioöuü"]
+        vow = "a" if vs and vs[-1] in "aıou" else "e"
+        hard = last[-1:].lower() in list("fstkçşhp")
+    return f"{w}'{'t' if hard else 'd'}{vow}"
+
+
 def foreign_count(c, lg):
     """Uyruğu bilinmeyen oyuncu sayılmaz; kaynakta hiç uyruk yoksa (Romanya) '—'."""
     known = [p for p in c["players"] if p["nat"] not in ("", "-")]
@@ -459,7 +473,7 @@ def build():
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
 <p>{clink(c)} · {p['age']} yaş{' · ' + e(p['nat']) if p['nat'] not in ('', '-') else ''}</p></div>
-<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
+<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
 <div class="two"><section class="card"><h2>Değer geçmişi</h2>{chart(hist.get(p['slug'], []))}</section>
@@ -494,7 +508,7 @@ def build():
             cnote.append("Kaynakta bu kulübün maç sayıları eksik; oynama süresi ve performans hesaba katılamadı.")
         cnote = "".join(f"<p class='muted'>⚠ {x}</p>" for x in cnote)
         body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><button class='cmpbtn' type='button' data-tur='kulup' data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}' data-kulup='{e('')}'>+ Karşılaştır</button><p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
-<div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(lg['short'])}'de {lg['clubs'].index(c)+1}. sırada</small></div></section>{cnote}
+<div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(de_ek(lg['short']))} {lg['clubs'].index(c)+1}. sırada</small></div></section>{cnote}
 <div class="cards"><div><b>{len(c['players'])}</b><small>Oyuncu</small></div><div><b>{c['avg_age']}</b><small>Yaş ortalaması</small></div>
 <div><b>{c['foreign']}</b><small>Yabancı</small></div><div><b>{e(top['name'])}</b><small>En değerli oyuncu</small></div></div>{byp}
 <p class="muted">Kaynak: {e(c['source'])}, {c['updated']}.</p>"""
