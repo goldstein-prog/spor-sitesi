@@ -320,18 +320,56 @@ def clink(c):
     return f'<span title="{e(c["league"]["name"])}">{c["league"]["flag"]}</span> <a href="{link("kulup", c["slug"])}">{e(c["name"])}</a>'
 
 
-def player_table(ps, show_club=True, rank=True, compact=False):
+def player_table(ps, show_club=True, rank=True, compact=False, start=0):
     hx = " style='display:none'" if compact else ""
     head = ("<th>#</th>" if rank else "") + "<th class='l'>Oyuncu</th>" + ("<th class='l hide-s'>Kulüp</th>" if show_club else "") + \
         f"<th>Mevki</th><th>Yaş</th><th class='l hide-s'{hx}>Uyruk</th><th class='hide-s'{hx}>Maç</th><th class='hide-s'{hx}>Gol</th><th class='r'><span class='hide-s'>Piyasa </span>Değeri</th>"
     rows = ""
-    for i, p in enumerate(ps):
+    for i, p in enumerate(ps, start):
         g = "-" if p.get("goals") is None else p["goals"]
         rows += ("<tr>" + (f"<td>{i+1}</td>" if rank else "") + f"<td class='l'><b>{kiticon(p)}{plink(p)}</b>" + (f"<small class='show-s'>{e(p['club']['name'])}</small>" if show_club else "") + "</td>" +
                  (f"<td class='l hide-s'>{clink(p['club'])}</td>" if show_club else "") +
                  f"<td><span class='pos {p['pos']}'>{p['pos']}</span></td><td>{p['age']}</td><td class='l hide-s'{hx}>{e(p['nat'])}</td>"
                  f"<td class='hide-s'{hx}>{'-' if p['apps'] is None else p['apps']}</td><td class='hide-s'{hx}>{g}</td><td class='r val'>{fmt(p['value'])}</td></tr>")
     return f"<div class='tbl'><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>"
+
+
+PER_PAGE = 250
+# Stil burada: style.css'e eklenirse ?v= parmak izi değişir ve sitenin bütün sayfaları yeniden yazılır.
+PAGER_CSS = ("<style>.pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:16px 0}"
+             ".pager a,.pager b{color:var(--text);min-width:38px;padding:8px 10px;text-align:center;border:1px solid var(--line);border-radius:9px;background:var(--panel);font-weight:700}"
+             ".pager a:hover{color:var(--text);border-color:var(--brand)}.pager b{background:var(--brand);color:#fff}</style>")
+
+
+def pager(base, n, total):
+    """Sayfa gezinmesi: önceki/sonraki, ilk, son ve yakın sayfalar."""
+    if total == 1:
+        return ""
+    url = lambda k: link(base) if k == 1 else link(base, str(k))
+    out, prev = [], 0
+    if n > 1:
+        out.append(f'<a rel="prev" href="{url(n-1)}">‹ Önceki</a>')
+    for k in sorted({1, total, *range(max(1, n - 2), min(total, n + 2) + 1)}):
+        if k - prev > 1:
+            out.append("<span>…</span>")
+        out.append(f'<b aria-current="page">{k}</b>' if k == n else f'<a href="{url(k)}" aria-label="Sayfa {k}">{k}</a>')
+        prev = k
+    if n < total:
+        out.append(f'<a rel="next" href="{url(n+1)}">Sonraki ›</a>')
+    return f'{PAGER_CSS}<nav class="pager" aria-label="Sayfalar">{"".join(out)}</nav>'
+
+
+def write_player_list(base, ps, title, desc, h1, info, crumb):
+    """Uzun oyuncu listesini PER_PAGE'lik sayfalara böler; ilk sayfa /base/, diğerleri /base/2/ ..."""
+    total = max(1, -(-len(ps) // PER_PAGE))
+    for n in range(1, total + 1):
+        start = (n - 1) * PER_PAGE
+        part = ps[start:start + PER_PAGE]
+        suf = f" – Sayfa {n}" if n > 1 else ""
+        rng = f" · {start + 1}–{start + len(part)}. sıra" if total > 1 else ""
+        write([base] if n == 1 else [base, str(n)], title + suf, desc + (f" Sayfa {n}/{total}." if n > 1 else ""),
+              f"<h1>{h1}{suf}</h1><p class='muted'>{info}{rng}</p>{player_table(part, start=start)}{pager(base, n, total)}",
+              [(crumb, None)] if n == 1 else [(crumb, link(base)), (f"Sayfa {n}", None)])
 
 
 def club_table(cs, compact=False):
@@ -478,13 +516,12 @@ def build():
         write(["lig", lg["id"]], f"{lg['name']} Oyuncu Piyasa Değerleri ve Kadro Değerleri {C['season']}",
               f"{lg['name']} en değerli oyuncular, kulüplerin kadro değerleri ve puan durumu.", body, [(lg["short"], None)])
 
-    write(["en-degerli-oyuncular"], f"En Değerli Futbolcular {C['season']}",
-          "En değerli futbolcular: güncel piyasa değeri sıralaması, yaş, mevki ve sezon istatistikleri.",
-          f"<h1>En Değerli Futbolcular</h1><p class='muted'>{len(players)} oyuncu · {len(clubs)} kulüp · {len(leagues)} lig</p>{player_table(players)}",
-          [("Oyuncular", None)])
-    write(["genc-yetenekler"], "En Değerli Genç Yetenekler (21 yaş altı)",
-          "21 yaş ve altındaki en değerli genç futbolcular.",
-          f"<h1>En Değerli Genç Yetenekler</h1><p class='muted'>21 yaş ve altı</p>{player_table(young)}", [("Genç Yetenekler", None)])
+    write_player_list("en-degerli-oyuncular", players, f"En Değerli Futbolcular {C['season']}",
+                      "En değerli futbolcular: güncel piyasa değeri sıralaması, yaş, mevki ve sezon istatistikleri.",
+                      "En Değerli Futbolcular", f"{len(players)} oyuncu · {len(clubs)} kulüp · {len(leagues)} lig", "Oyuncular")
+    write_player_list("genc-yetenekler", young, "En Değerli Genç Yetenekler (21 yaş altı)",
+                      "21 yaş ve altındaki en değerli genç futbolcular.",
+                      "En Değerli Genç Yetenekler", f"21 yaş ve altı · {len(young)} oyuncu", "Genç Yetenekler")
     write(["kulupler"], f"Kulüplerin Kadro Değerleri {C['season']}",
           "Kulüplerin toplam kadro değerleri, yaş ortalamaları ve yabancı oyuncu sayıları.",
           f"<h1>Kulüplerin Kadro Değerleri</h1>{club_table(clubs)}"
