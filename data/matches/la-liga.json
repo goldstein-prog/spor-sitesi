@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:02+00:00",
+ "updated": "2026-12-12T11:50+00:00",
  "matches": [
   {
    "id": "401882786",
@@ -157,80 +157,10 @@
    "as": null,
    "venue": "Estadi Ciutat de València",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Mathew Ryan",
-      "jersey": "13",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Nacho Pérez",
-      "jersey": "29",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Marc Santos Gavilán",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Dani Requena",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Aïssa Mandi",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Adrián de la Fuente",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Víctor García",
-      "jersey": "17",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Jon Ander Olasagasti",
-      "jersey": "8",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Iván Romero",
-      "jersey": "9",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Roger Brugué",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Thiago Fernández",
-      "jersey": "24",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [
-     "Orio Rey",
-     "Thiago Fernandez"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -241,76 +171,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Antonio Sivera",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Ángel Pérez",
-      "jersey": "7",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Abde Rebbach",
-      "jersey": "21",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Jonny",
-      "jersey": "17",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ville Koski",
-      "jersey": "16",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Nahuel Tenaglia",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Pablo Ibáñez",
-      "jersey": "19",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Denis Suárez",
-      "jersey": "4",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Lucas Boyé",
-      "jersey": "15",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Toni Martínez",
-      "jersey": "11",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Antonio Blanco",
-      "jersey": "8",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [

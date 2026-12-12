@@ -81,6 +81,12 @@
    "p": 22
   },
   {
+   "team": "Gamba Osaka",
+   "o": 18,
+   "av": -7,
+   "p": 19
+  },
+  {
    "team": "JEF United Ichihara-Chiba",
    "o": 18,
    "av": -9,
@@ -100,15 +106,9 @@
   },
   {
    "team": "Tokyo Verdy 1969",
-   "o": 18,
-   "av": -13,
+   "o": 19,
+   "av": -14,
    "p": 18
-  },
-  {
-   "team": "Gamba Osaka",
-   "o": 17,
-   "av": -8,
-   "p": 16
   },
   {
    "team": "V-Varen Nagasaki",

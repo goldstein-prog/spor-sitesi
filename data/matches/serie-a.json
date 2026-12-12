@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:02+00:00",
+ "updated": "2026-12-12T11:50+00:00",
  "matches": [
   {
    "id": "401874984",
@@ -145,73 +145,10 @@
    "as": null,
    "venue": "Unipol Domus",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-3-2-1",
-    "xi": [
-     {
-      "name": "Elia Caprile",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Zé Pedro",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Adam Obert",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Harry Winks",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Alessandro Deiola",
-      "jersey": "14",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Juan Rodríguez",
-      "jersey": "15",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alessandro Romano",
-      "jersey": "4",
-      "place": 7,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Michel Adopo",
-      "jersey": "8",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Jacopo Fazzini",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Daniel Maldini",
-      "jersey": "70",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Raphael Kofler"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [
      "Paul Mendy"
     ],
@@ -224,76 +161,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Filip Stankovic",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Antoine Hainaut",
-      "jersey": "18",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Ridgeciano Haps",
-      "jersey": "5",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Juan Jesus",
-      "jersey": "15",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Matías Moreno",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Redouane Halhal",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Enrique Perez",
-      "jersey": "71",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gianluca Busio",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Akor Adams",
-      "jersey": "45",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "John Yeboah",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Simon Sohm",
-      "jersey": "19",
-      "place": 11,
-      "pos": "AM"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -2571,6 +2441,182 @@
      "B",
      "G",
      "M",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401874836",
+   "league": "serie-a",
+   "date": "2026-12-20T11:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "fiorentina",
+   "away": "bologna",
+   "hs": null,
+   "as": null,
+   "venue": "Stadio Artemio Franchi",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "David de Gea",
+      "jersey": "43",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Álex Jiménez",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Víctor Valdepeñas",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Christ Inao Oulaï",
+      "jersey": "42",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Radu Dragusin",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Luca Ranieri",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Cher Ndour",
+      "jersey": "27",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Marco Brescianini",
+      "jersey": "4",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Mateo Pellegrino",
+      "jersey": "32",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Franco Mastantuono",
+      "jersey": "30",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Pedro Gonçalves",
+      "jersey": "28",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [
+     "Joao Victor"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "M",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Lukasz Skorupski",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Nadir Zortea",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Rahim Alhassane",
+      "jersey": "23",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Arthur Theate",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nicoló Casale",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Matteo Darmian",
+      "jersey": "36",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Lewis Ferguson",
+      "jersey": "19",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Tommaso Pobega",
+      "jersey": "4",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jens Odgaard",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Riccardo Orsolini",
+      "jersey": "7",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Nicolò Cambiaghi",
+      "jersey": "28",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "B",
+     "B",
      "G"
     ]
    }
