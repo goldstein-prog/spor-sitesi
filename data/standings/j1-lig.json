@@ -9,21 +9,21 @@
    "p": 41
   },
   {
+   "team": "Machida Zelvia",
+   "o": 18,
+   "av": 24,
+   "p": 37
+  },
+  {
    "team": "Kashiwa Reysol",
    "o": 17,
    "av": 13,
    "p": 37
   },
   {
-   "team": "Machida Zelvia",
-   "o": 17,
-   "av": 23,
-   "p": 34
-  },
-  {
    "team": "Vissel Kobe",
-   "o": 17,
-   "av": 11,
+   "o": 18,
+   "av": 10,
    "p": 33
   },
   {
@@ -75,6 +75,12 @@
    "p": 22
   },
   {
+   "team": "Shimizu S-Pulse",
+   "o": 19,
+   "av": -13,
+   "p": 22
+  },
+  {
    "team": "JEF United Ichihara-Chiba",
    "o": 18,
    "av": -9,
@@ -87,15 +93,9 @@
    "p": 19
   },
   {
-   "team": "Shimizu S-Pulse",
-   "o": 18,
-   "av": -14,
-   "p": 19
-  },
-  {
    "team": "Cerezo Osaka",
-   "o": 18,
-   "av": -15,
+   "o": 19,
+   "av": -16,
    "p": 19
   },
   {
