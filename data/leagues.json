@@ -458,6 +458,21 @@
   "base_src": "tahmin"
  },
  {
+  "id": "ukrayna-premier-lig",
+  "name": "Ukrayna Premier Ligi",
+  "short": "Ukrayna",
+  "country": "Ukrayna",
+  "flag": "🇺🇦",
+  "base": 2.6,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 2,
+   "rel": 2
+  },
+  "base_src": "tahmin"
+ },
+ {
   "id": "mls",
   "name": "MLS",
   "short": "MLS",

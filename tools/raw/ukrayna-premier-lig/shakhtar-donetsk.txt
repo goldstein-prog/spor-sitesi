@@ -1,0 +1,64 @@
+Irakli Azarov|16|D|24|Georgia|5|0|0|
+Pedro Henrique Azevedo Pereira|13|D|24|Brazil|13|0|1|
+Rostyslav Bahlai|34|G|18|Ukraine|0|0||
+Oleksandr Balakai||M|18|Ukraine|0|0|0|
+Denys Bida||F|17|Ukraine|0|0|0|
+Valerii Bondar|5|D|27|Ukraine|12|0|1|
+Bruno Braga Ramos|99|M|18|Brazil|3|0|0|
+Gabriel Carvalho Teixeira|25|M|19|Brazil|4|0|0|
+Oleksandr Chornenkyi||M|17|Ukraine|0|0|0|
+Vladyslav Chympoiesh||G|18|Ukraine|0|0||
+Danylo Davydenko||M|19|Ukraine|0|0|0|
+Ryan Robert De Oliveira Dantas|71|M|18|Brazil|1|0|0|
+Eguinaldo De Sousa Lemos|7|F|22|Brazil|0|0|0|
+Pedro Viktor Delmino Da Silva|10|M|28|Brazil|5|0|2|
+Artem Derykon||M|18|Ukraine|0|0|0|
+Lukas Dos Santos Ferreira|37|M|20|Brazil|6|0|0|
+Kauã Elias Nogueira|9|F|20|Brazil|8|0|3|
+Kiril Fesiun|23|G|24|Ukraine|0|0||
+Alaa Ghram|18|D|25|Tunisia|8|0|0|
+Marlon Gomes Klaudino|6|M|22|Brazil|10|0|0|
+Anton Harabazhii||D|19|Ukraine|0|0|0|
+Yevhenii Harmash||M|19|Ukraine|0|0|0|
+Nikita Kaliuzhnyi||D|18|Ukraine|0|0|0|
+Muhamadou Kanteh||F|19|Gambia|0|0|0|
+Oleksandr Karavaiev|20|D|34|Ukraine|11|0|0|
+Tymofii Kicha||G|18|Ukraine|0|0||
+Yehor Kostiuk||D|18|Ukraine|0|0|0|
+Dmytro Kryskiv|8|M|26|Ukraine|8|0|0|
+Oleksandr Lomaha||F|20|Ukraine|0|0|0|
+Newertton Martins Da Silva|11|M|21|Brazil|14|0|2|
+Alan Agustin Matturro Romero|28|D|22|Italy|3|0|0|
+Mykola Matviienko|22|D|30|Ukraine|13|0|1|
+Gleiker Teodoro Mendoza Barrios|77|M|25|Venezuela|10|0|0|
+Yaroslav Mylokost||D|18|Ukraine|0|0|0|
+Yehor Nazaryna|29|M|29|Ukraine|12|0|1|
+Spartak Nyzhnyk||D|18|Ukraine|0|0|0|
+Prosper Sopuruchi Obah|68|M|23|Nigeria|2|0|0|
+Oleh Ocheretko|27|M|23|Ukraine|13|0|2|
+Luka Oliveira Meirelles|49|F|19|Brazil|13|0|3|
+Yehor Onishchuk||D|17|Ukraine|0|0|0|
+Denys Petruk||F|19|Ukraine|0|0|0|
+Mikhail Reshetnikov||D|19|Ukraine|0|0|0|
+Dmytro Riznyk|31|G|27|Ukraine|15|0||
+Alisson Santana Lopes da Fonseca|30|M|21|Brazil|13|0|5|
+Marlon Santos Da Silva Barbosa|4|D|31|Brazil|0|0|0|
+Oleksandr Sereda||F|18|Ukraine|0|0|0|
+Isaque Severino Silva|14|M|19|Brazil|12|0|1|
+Mykyta Sheleketa||D|19|Ukraine|0|0|0|
+Stanislav Shukalovych||D|17|Ukraine|0|0|0|
+Denys Smetana|45|M|20|Ukraine|0|0|0|
+Oleksandr Stepanov||G|17|Ukraine|0|0||
+Dmytro Strilchuk||D|19|Ukraine|0|0|0|
+Vladyslav Tiutiunov||M|19|Ukraine|0|0|0|
+Vinisius Auhustu Tobias Da Silva|17|D|22|Spain/Brazil|10|0|1|
+Kyrylo Torkhov||G|16|Ukraine|0|0||
+Lassina Shamste Sudine Frank Traore|2|F|25|Burkina Faso|10|0|0|
+Viktor Tsukanov|24|M|20|Ukraine|2|0|0|
+Denys Tvardovskyi|48|G|23|Ukraine|0|0||
+Makar Tverdokhlib||F|18|Ukraine|0|0|0|
+Ivan Verhun||M|18|Ukraine|0|0|0|
+Yevhenii Voloshko||M|17|Ukraine|0|0|0|
+Yan Zheliba||F|19|Ukraine|0|0|0|
+Artem Zubrii||M|18|Ukraine|0|0|0|
+Artem Bondarenko|21|M|26|Ukraine|3|0|0|

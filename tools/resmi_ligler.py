@@ -318,7 +318,84 @@ class Isvicre:
                  "l": t["row"]["gamesLost"], "av": t["row"]["goalDifference"], "p": t["row"]["points"]} for t in self.teams()]
 
 
-LEAGUES = {c.id: c for c in (Polonya(), Cekya(), Isvicre())}
+# --- Ukrayna: upl.ua ------------------------------------------------------------------------------------------------
+class Ukrayna:
+    id = "ukrayna-premier-lig"
+    SITE = "https://www.upl.ua/en"
+    SEASON, TOUR = "36", "432"  # sitenin kimlikleri: 2026/27 sezonu, Ukrayna Premier Ligi (yeni sezonda güncellenmeli)
+    POS = {"Goalkeeper": "G", "Defender": "D", "Midfielder": "M", "Forward": "F"}
+    source = "Ukrayna Premier Ligi resmî sitesi (upl.ua)"
+    no_assists = True  # kaynakta asist yok
+    short = {}  # kulüp kimliği -> maç satırlarındaki kısa ad (ör. Polissya)
+
+    def teams(self):
+        page = curl(f"{self.SITE}/tournaments/championship/{self.TOUR}")
+        tb = re.findall(r"<table.*?</table>", page, re.S)
+        out = []
+        for r in re.findall(r"<tr.*?</tr>", tb[0] if tb else "", re.S)[1:]:
+            m = re.search(r"clubs/view/(\d+)", r)
+            c = cells(r)
+            if m and len(c) >= 10:
+                name = re.sub(r"[«»\"]", "", c[1]).strip()
+                self.short[m.group(1)] = re.search(r"«([^»]+)»", c[1]).group(1) if "«" in c[1] else name.split()[0]
+                out.append({"key": m.group(1), "id": m.group(1), "name": name, "cells": c})
+        return out
+
+    def stats(self, pid):
+        """(maç, dakika, gol, son maç satırı) — bu sezon Ukrayna Premier Ligi."""
+        page = curl(f"{self.SITE}/people/view/{pid}?season={self.SEASON}&tournament={self.TOUR}")
+        t = re.search(r'id="tournament".*?<option value="(\d+)" selected', page, re.S)
+        if not t or t.group(1) != self.TOUR:  # bu sezon Premier Lig'de kaydı yok
+            return 0, 0, 0, ""
+        m = re.search(r"Matches:\s*(\d+).*?Minutes:\s*(\d+).*?Scored:\s*(\d+)", page, re.S)
+        rows = re.findall(r"<tr data-key.*?</tr>", page, re.S)
+        last = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", rows[0]))) if rows else ""
+        return (*(int(x) for x in m.groups()), last) if m else (0, 0, 0, last)
+
+    def squad(self, key):
+        page = curl(f"{self.SITE}/clubs/view/{key}")
+        items = re.split(r'<div class="list-page-item item-list"', page)[1:]
+        pl = []
+        for it in items:
+            role = re.search(r'<div class="role">([^<]+)</div>', it)
+            pid = re.search(r'/en/people/view/(\d+)"><div>(.*?)</div></a>', it, re.S)
+            if not role or not pid:
+                continue
+            num = re.search(r'<div class="number">\s*(\d+)\s*</div>', it)
+            b = re.search(r'<div class="date">([^<]+)</div>', it)
+            ctry = re.search(r'<div class="country">([^<]+)</div>', it)
+            name = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pid.group(2)))).strip()
+            pl.append({"pid": pid.group(1), "name": name, "revoked": bool(re.search(r'No auth">\s*Revoked', it)), "num": int(num.group(1)) if num else None,
+                       "pos": self.POS.get(role.group(1).strip()), "age": age_of(b.group(1) if b else ""),
+                       "nat": html.unescape(ctry.group(1)).replace("`", "'").strip() if ctry else ""})
+        with concurrent.futures.ThreadPoolExecutor(6) as ex:
+            st = list(ex.map(lambda p: self.stats(p["pid"]), pl))
+        # "Revoked" kaydı sitede hem kulüpten ayrılanlarda hem de kaydı yenilenen oyuncularda görünüyor (ör. Krasnopir
+        # Polissya'da oynamaya devam ediyor). Kaydı düşmüş oyuncu, son lig maçı bu kulüpteyse kadroda sayılır.
+        if not self.short:
+            self.teams()
+        short = self.short.get(key) or ""
+        out, seen = [], set()
+        for p, (apps, mins, g, last) in zip(pl, st):
+            if not p["pos"] or not p["name"] or p["pid"] in seen:
+                continue
+            if p["revoked"] and not (apps and short and short.lower() in last.lower()):
+                continue
+            seen.add(p["pid"])
+            out.append({"name": p["name"], "num": p["num"], "pos": p["pos"], "age": p["age"], "nat": UA_NAT.get(p["nat"], p["nat"]),
+                        "apps": apps, "sub": 0, "goals": g, "assists": 0, "minutes": mins})
+        return out
+
+    def standings(self):
+        return [{"key": t["key"], "o": i0(t["cells"][2]), "w": i0(t["cells"][3]), "d": i0(t["cells"][4]), "l": i0(t["cells"][5]),
+                 "av": i0(t["cells"][6]) - i0(t["cells"][7]), "p": i0(t["cells"][9])} for t in self.teams()]
+
+
+# upl.ua İngilizce ülke adları -> tools_import.NAT'ın tanıdığı yazım (kalanlar update_squad'da Türkçeye çevrilir)
+UA_NAT = {"Cote d'Ivoire": "Ivory Coast", "Bosnia and Herzegovina": "Bosnia and Herzegovina", "Korea": "South Korea",
+          "Czechia": "Czech Republic", "USA": "United States", "DR Congo": "DR Congo"}
+
+LEAGUES = {c.id: c for c in (Polonya(), Cekya(), Isvicre(), Ukrayna())}
 
 
 # --- komutlar ------------------------------------------------------------------------------------------------------
@@ -374,7 +451,7 @@ def do_fetch(lg):
                 print(f"  yaşı yok, atlandı: {p['name']}")
                 continue
             g = "" if p["pos"] == "G" else str(p["goals"] or 0)
-            a = "" if p["pos"] == "G" else str(p["assists"] or 0)
+            a = "" if p["pos"] == "G" or getattr(src, "no_assists", False) else str(p["assists"] or 0)
             lines.append("|".join([p["name"], str(p["num"] or ""), p["pos"], str(p["age"]), p["nat"], str(p["apps"]),
                                    str(p["sub"] or 0), g, a]))
             mins[p["name"]] = p["minutes"]
@@ -403,6 +480,8 @@ def do_apply(lg):
             for p in c["players"]:
                 p["minutes"] = None
         c["source"] = LEAGUES[lg].source
+        if getattr(LEAGUES[lg], "no_assists", False):
+            c["no_assists"] = True
         json.dump(c, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

@@ -1,0 +1,48 @@
+Ivan Bendera|17|M|23|Ukraine|6|0|0|
+Oleksandr Bilyi|53|D|19|Ukraine|0|0|0|
+Oleh Bilyk|31|G|28|Ukraine|3|0||
+Andrii Boiko|11|D|21|Ukraine|0|0|0|
+Danylo Boiko|44|D|18|Ukraine|0|0|0|
+Jon Ceberio Mutuberria|10|M|30|Spain|11|0|0|
+Dmytro Chernenko|56|M|17|Ukraine|0|0|0|
+Renat Chubov|52|M|20|Ukraine|0|0|0|
+Nil Coch Montaña|77|D|28|Spain|14|0|0|
+Nikita Fedotov|71|G|26|Ukraine|14|0||
+Andrii-Bohdan Heinyk|54|M|19|Ukraine|0|0|0|
+Vitalii Horin|25|D|19|Ukraine|7|0|0|
+Marko Hratsiian|48|D|17|Ukraine|0|0|0|
+Oleksandr Hrizdak|46|M|20|Ukraine|0|0|0|
+Stepan Hryhorashchuk|3|D|25|Ukraine|3|0|0|
+Zakhar Khameliuk|41|M|20|Ukraine|0|0|0|
+Dmytro Khmeliuk|40|D|19|Ukraine|0|0|0|
+Oleksandr Klymets|97|D|26|Ukraine|15|0|0|
+Volodymyr Korol|50|M|20|Ukraine|0|0|0|
+Kyrylo Kovalets|6|M|33|Ukraine|5|0|0|
+Artem Kozak|59|M|28|Ukraine|15|0|3|
+Nikita Kripak|42|G|19|Ukraine|0|0||
+Ihor Kyriukhantsev|70|D|30|Ukraine|12|0|1|
+Vladyslav Lanets|37|D|17|Ukraine|0|0|0|
+Andrii Lipovuz|28|M|28|Ukraine|8|0|0|
+Valerii Luchkevich|7|D|30|Ukraine|5|0|0|
+Mykhailo Melnyk|51|F|20|Ukraine|0|0|0|
+Vladyslav Moroz|4|D|25|Ukraine|5|0|0|
+Mykola Myroniuk|8|M|23|Ukraine|12|0|1|
+Andrii Nervutsa|38|D|19|Ukraine|0|0|0|
+Kostiantyn Omelianenko|39|G|20|Ukraine|0|0||
+Bohdan Oroshkevych|55|M|19|Ukraine|0|0|0|
+Arsen Pryimak|34|M|20|Ukraine|0|0|0|
+Serian Repaj|13|D|26|Albania|15|0|0|
+Carlos Humberto Rojas Mosquera|99|M|24|Spain|10|0|2|
+Arsenii Rostkivskyi|49|F|18|Ukraine|0|0|0|
+Daniel Rueda Bodega|21|M|24|Spain|12|0|0|
+Dmytro Rzhypianskyi|45|F|17|Ukraine|0|0|0|
+Nazarii Sushynskyi|43|M|17|Ukraine|0|0|0|
+Vadym Sydun|20|F|21|Ukraine|15|0|3|
+Raul Tavares Pulido|14|M|27|Spain|10|0|0|
+Illia Tepliuk|35|M|18|Ukraine|0|0|0|
+Maksym Ukrainets|47|M|19|Ukraine|0|0|0|
+Daniil Vashchenko|27|M|21|Ukraine|10|0|0|
+Arsenii Vavshko|22|G|21|Ukraine|0|0||
+Maksym Yevpak|15|F|24|Ukraine|10|0|0|
+Nazar Zaiets|36|D|18|Ukraine|0|0|0|
+Yevhen Zaporozhets|5|M|32|Ukraine|8|0|0|

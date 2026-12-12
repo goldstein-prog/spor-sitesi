@@ -1650,5 +1650,41 @@
  "fc-lausanne-sport": {
   "capacity": 12544,
   "source": "en:FC Lausanne-Sport"
+ },
+ "polissya-zhytomyr": {
+  "capacity": 5928,
+  "source": "en:FC Polissya Zhytomyr"
+ },
+ "dynamo-kyiv": {
+  "capacity": 70050,
+  "source": "en:FC Dynamo Kyiv"
+ },
+ "karpaty-lviv": {
+  "capacity": 28051,
+  "source": "en:FC Karpaty Lviv"
+ },
+ "lnz-cherkasy": {
+  "capacity": 10321,
+  "source": "en:FC LNZ Cherkasy"
+ },
+ "zorya-luhansk": {
+  "capacity": 12000,
+  "source": "en:FC Zorya Luhansk"
+ },
+ "bukovyna-chernivtsi": {
+  "capacity": 12076,
+  "source": "en:FSC Bukovyna Chernivtsi"
+ },
+ "kolos-kovalivka": {
+  "capacity": 5000,
+  "source": "en:FC Kolos Kovalivka"
+ },
+ "livyi-bereh-kyiv": {
+  "capacity": 4700,
+  "source": "en:FC Livyi Bereh Kyiv"
+ },
+ "obolon-kyiv": {
+  "capacity": 5100,
+  "source": "en:FC Obolon Kyiv"
  }
 }

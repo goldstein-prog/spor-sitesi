@@ -234,5 +234,87 @@
    "id": "96jxcq0onij7zd9rwwkal8q1l",
    "name": "FC Lausanne-Sport"
   }
+ },
+ "ukrayna-premier-lig": {
+  "polissya-zhytomyr": {
+   "key": "1814",
+   "id": "1814",
+   "name": "Polissya Zhytomyr"
+  },
+  "shakhtar-donetsk": {
+   "key": "28",
+   "id": "28",
+   "name": "Shakhtar Donetsk"
+  },
+  "dynamo-kyiv": {
+   "key": "7",
+   "id": "7",
+   "name": "Dynamo Kyiv"
+  },
+  "karpaty-lviv": {
+   "key": "1864",
+   "id": "1864",
+   "name": "Karpaty Lviv"
+  },
+  "kharkiv-kharkiv": {
+   "key": "1810",
+   "id": "1810",
+   "name": "Kharkiv Kharkiv"
+  },
+  "lnz-cherkasy": {
+   "key": "1813",
+   "id": "1813",
+   "name": "LNZ Cherkasy"
+  },
+  "zorya-luhansk": {
+   "key": "11",
+   "id": "11",
+   "name": "Zorya Luhansk"
+  },
+  "bukovyna-chernivtsi": {
+   "key": "1270",
+   "id": "1270",
+   "name": "Bukovyna Chernivtsi"
+  },
+  "kolos-kovalivka": {
+   "key": "1806",
+   "id": "1806",
+   "name": "Kolos Kovalivka"
+  },
+  "livyi-bereh-kyiv": {
+   "key": "1847",
+   "id": "1847",
+   "name": "Livyi Bereh Kyiv"
+  },
+  "epicentr-kamianets-podilskyi": {
+   "key": "1821",
+   "id": "1821",
+   "name": "Epicentr Kamianets-Podilskyi"
+  },
+  "chornomorets-odesa": {
+   "key": "27",
+   "id": "27",
+   "name": "Chornomorets Odesa"
+  },
+  "obolon-kyiv": {
+   "key": "1565",
+   "id": "1565",
+   "name": "Obolon Kyiv"
+  },
+  "veres-rivne": {
+   "key": "1811",
+   "id": "1811",
+   "name": "Veres Rivne"
+  },
+  "kryvbas-kryvyi-rih": {
+   "key": "1478",
+   "id": "1478",
+   "name": "Kryvbas Kryvyi Rih"
+  },
+  "kudrivka-kudrivka": {
+   "key": "1854",
+   "id": "1854",
+   "name": "Kudrivka Kudrivka"
+  }
  }
 }
