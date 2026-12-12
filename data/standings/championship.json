@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 20,
  "rows": [
   {
@@ -45,6 +45,12 @@
    "p": 32
   },
   {
+   "team": "Bolton Wanderers",
+   "o": 21,
+   "av": -5,
+   "p": 30
+  },
+  {
    "team": "Sheffield United",
    "o": 20,
    "av": 6,
@@ -58,8 +64,8 @@
   },
   {
    "team": "Wrexham",
-   "o": 20,
-   "av": 2,
+   "o": 21,
+   "av": 1,
    "p": 29
   },
   {
@@ -85,12 +91,6 @@
    "o": 20,
    "av": 9,
    "p": 28
-  },
-  {
-   "team": "Bolton Wanderers",
-   "o": 20,
-   "av": -6,
-   "p": 27
   },
   {
    "team": "Charlton Athletic",

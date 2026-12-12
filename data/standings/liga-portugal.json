@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 13,
  "rows": [
   {
@@ -27,9 +27,21 @@
    "p": 25
   },
   {
+   "team": "Arouca",
+   "o": 14,
+   "av": 4,
+   "p": 22
+  },
+  {
    "team": "Gil Vicente",
    "o": 13,
    "av": 4,
+   "p": 21
+  },
+  {
+   "team": "Académico de Viseu",
+   "o": 14,
+   "av": -1,
    "p": 21
   },
   {
@@ -37,18 +49,6 @@
    "o": 13,
    "av": 3,
    "p": 21
-  },
-  {
-   "team": "Arouca",
-   "o": 13,
-   "av": 4,
-   "p": 21
-  },
-  {
-   "team": "Académico de Viseu",
-   "o": 13,
-   "av": -1,
-   "p": 20
   },
   {
    "team": "Alverca",

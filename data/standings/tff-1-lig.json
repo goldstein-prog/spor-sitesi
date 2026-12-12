@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 17,
  "rows": [
   {
@@ -45,16 +45,16 @@
    "p": 27
   },
   {
+   "team": "Antalyaspor",
+   "o": 18,
+   "av": 2,
+   "p": 27
+  },
+  {
    "team": "Mardin 1969 Spor",
    "o": 16,
    "av": 2,
    "p": 25
-  },
-  {
-   "team": "Antalyaspor",
-   "o": 17,
-   "av": 1,
-   "p": 24
   },
   {
    "team": "Fatih Karagümrük",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Manisa FK",
-   "o": 17,
-   "av": -1,
+   "o": 18,
+   "av": -2,
    "p": 18
   },
   {

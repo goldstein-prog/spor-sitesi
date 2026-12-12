@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 15,
  "rows": [
   {
@@ -21,6 +21,12 @@
    "p": 32
   },
   {
+   "team": "TSV Hartberg",
+   "o": 16,
+   "av": 7,
+   "p": 24
+  },
+  {
    "team": "SV Josko Ried",
    "o": 15,
    "av": 2,
@@ -31,12 +37,6 @@
    "o": 15,
    "av": 4,
    "p": 22
-  },
-  {
-   "team": "TSV Hartberg",
-   "o": 15,
-   "av": 2,
-   "p": 21
   },
   {
    "team": "SC Rheindorf Altach",
@@ -58,8 +58,8 @@
   },
   {
    "team": "Austria Lustenau",
-   "o": 15,
-   "av": -19,
+   "o": 16,
+   "av": -24,
    "p": 14
   },
   {

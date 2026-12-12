@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 13,
  "rows": [
   {
@@ -30,7 +30,7 @@
    "team": "Anderlecht",
    "o": 13,
    "av": 4,
-   "p": 26
+   "p": 25
   },
   {
    "team": "Standard Liege",
@@ -40,14 +40,20 @@
   },
   {
    "team": "Racing Genk",
-   "o": 13,
-   "av": 6,
+   "o": 14,
+   "av": 4,
    "p": 19
   },
   {
    "team": "Lommel SK",
    "o": 13,
    "av": 0,
+   "p": 16
+  },
+  {
+   "team": "OH Leuven",
+   "o": 14,
+   "av": -4,
    "p": 16
   },
   {
@@ -78,12 +84,6 @@
    "team": "Sint-Truidense",
    "o": 13,
    "av": 0,
-   "p": 13
-  },
-  {
-   "team": "OH Leuven",
-   "o": 13,
-   "av": -6,
    "p": 13
   },
   {

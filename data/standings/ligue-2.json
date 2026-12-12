@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "week": 14,
+ "updated": "2026-12-12",
+ "week": 15,
  "rows": [
   {
    "team": "Saint-Étienne",
@@ -10,9 +10,9 @@
   },
   {
    "team": "AS Nancy Lorraine",
-   "o": 14,
+   "o": 15,
    "av": 9,
-   "p": 29
+   "p": 30
   },
   {
    "team": "Montpellier",
@@ -27,15 +27,27 @@
    "p": 24
   },
   {
+   "team": "Dunkerque",
+   "o": 15,
+   "av": 4,
+   "p": 24
+  },
+  {
    "team": "Metz",
    "o": 14,
    "av": 5,
    "p": 23
   },
   {
-   "team": "Dunkerque",
-   "o": 14,
+   "team": "Dijon FCO",
+   "o": 15,
    "av": 2,
+   "p": 22
+  },
+  {
+   "team": "Annecy",
+   "o": 15,
+   "av": -2,
    "p": 21
   },
   {
@@ -45,51 +57,39 @@
    "p": 20
   },
   {
-   "team": "Annecy",
-   "o": 14,
-   "av": -2,
-   "p": 20
-  },
-  {
    "team": "Red Star FC 93",
    "o": 14,
    "av": -3,
    "p": 20
   },
   {
-   "team": "Dijon FCO",
-   "o": 14,
-   "av": 1,
+   "team": "Boulogne",
+   "o": 15,
+   "av": 3,
    "p": 19
   },
   {
-   "team": "Guingamp",
-   "o": 14,
+   "team": "Nantes",
+   "o": 15,
    "av": -3,
    "p": 17
   },
   {
-   "team": "Boulogne",
-   "o": 14,
-   "av": 2,
-   "p": 16
-  },
-  {
-   "team": "Nantes",
-   "o": 14,
-   "av": -3,
-   "p": 16
+   "team": "Guingamp",
+   "o": 15,
+   "av": -4,
+   "p": 17
   },
   {
    "team": "Rodez Aveyron",
-   "o": 14,
-   "av": -5,
+   "o": 15,
+   "av": -6,
    "p": 16
   },
   {
    "team": "Stade Laval",
-   "o": 14,
-   "av": -8,
+   "o": 15,
+   "av": -10,
    "p": 13
   },
   {
@@ -100,9 +100,9 @@
   },
   {
    "team": "Clermont Foot",
-   "o": 14,
+   "o": 15,
    "av": -9,
-   "p": 11
+   "p": 12
   },
   {
    "team": "Grenoble",

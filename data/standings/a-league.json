@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 6,
  "rows": [
   {
@@ -21,6 +21,12 @@
    "p": 11
   },
   {
+   "team": "Melbourne City FC",
+   "o": 6,
+   "av": -1,
+   "p": 10
+  },
+  {
    "team": "Sydney FC",
    "o": 6,
    "av": 3,
@@ -40,14 +46,8 @@
   },
   {
    "team": "Perth Glory FC",
-   "o": 6,
-   "av": 2,
-   "p": 7
-  },
-  {
-   "team": "Melbourne City FC",
-   "o": 5,
-   "av": -2,
+   "o": 7,
+   "av": 1,
    "p": 7
   },
   {

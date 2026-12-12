@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week": 14,
  "rows": [
   {
@@ -10,21 +10,21 @@
   },
   {
    "team": "1. FC Magdeburg",
-   "o": 14,
+   "o": 15,
    "av": 16,
-   "p": 29
+   "p": 30
   },
   {
    "team": "Kaiserslautern",
-   "o": 14,
+   "o": 15,
    "av": 1,
-   "p": 25
+   "p": 26
   },
   {
    "team": "1. FC Nürnberg",
-   "o": 14,
+   "o": 15,
    "av": 8,
-   "p": 24
+   "p": 25
   },
   {
    "team": "VfL Wolfsburg",
@@ -33,16 +33,16 @@
    "p": 23
   },
   {
+   "team": "Arminia Bielefeld",
+   "o": 15,
+   "av": 1,
+   "p": 20
+  },
+  {
    "team": "VfL Bochum",
    "o": 14,
    "av": 0,
    "p": 20
-  },
-  {
-   "team": "Arminia Bielefeld",
-   "o": 14,
-   "av": 1,
-   "p": 19
   },
   {
    "team": "1. FC Heidenheim 1846",
