@@ -1,0 +1,150 @@
+{
+ "updated": "2026-12-12",
+ "week": 19,
+ "rows": [
+  {
+   "team": "Universitatea Craiova",
+   "o": 18,
+   "w": 13,
+   "d": 3,
+   "l": 2,
+   "av": 31,
+   "p": 42
+  },
+  {
+   "team": "Rapid București",
+   "o": 18,
+   "w": 12,
+   "d": 4,
+   "l": 2,
+   "av": 18,
+   "p": 40
+  },
+  {
+   "team": "Dinamo București",
+   "o": 18,
+   "w": 11,
+   "d": 3,
+   "l": 4,
+   "av": 21,
+   "p": 36
+  },
+  {
+   "team": "Universitatea Cluj",
+   "o": 19,
+   "w": 11,
+   "d": 2,
+   "l": 6,
+   "av": 11,
+   "p": 35
+  },
+  {
+   "team": "Corvinul Hunedoara",
+   "o": 18,
+   "w": 9,
+   "d": 4,
+   "l": 5,
+   "av": 8,
+   "p": 31
+  },
+  {
+   "team": "Petrolul Ploiești",
+   "o": 18,
+   "w": 9,
+   "d": 3,
+   "l": 6,
+   "av": 1,
+   "p": 30
+  },
+  {
+   "team": "FCSB",
+   "o": 18,
+   "w": 8,
+   "d": 4,
+   "l": 6,
+   "av": 3,
+   "p": 28
+  },
+  {
+   "team": "Farul Constanța",
+   "o": 18,
+   "w": 6,
+   "d": 6,
+   "l": 6,
+   "av": -2,
+   "p": 24
+  },
+  {
+   "team": "CFR Cluj",
+   "o": 19,
+   "w": 6,
+   "d": 5,
+   "l": 8,
+   "av": -3,
+   "p": 23
+  },
+  {
+   "team": "UTA Arad",
+   "o": 18,
+   "w": 6,
+   "d": 3,
+   "l": 9,
+   "av": -8,
+   "p": 21
+  },
+  {
+   "team": "Sepsi OSK",
+   "o": 18,
+   "w": 5,
+   "d": 6,
+   "l": 7,
+   "av": -12,
+   "p": 21
+  },
+  {
+   "team": "FC Argeș",
+   "o": 18,
+   "w": 5,
+   "d": 5,
+   "l": 8,
+   "av": -6,
+   "p": 20
+  },
+  {
+   "team": "FC Botoșani",
+   "o": 18,
+   "w": 3,
+   "d": 7,
+   "l": 8,
+   "av": -9,
+   "p": 16
+  },
+  {
+   "team": "Oțelul Galați",
+   "o": 18,
+   "w": 3,
+   "d": 7,
+   "l": 8,
+   "av": -9,
+   "p": 16
+  },
+  {
+   "team": "FC Voluntari",
+   "o": 18,
+   "w": 2,
+   "d": 4,
+   "l": 12,
+   "av": -19,
+   "p": 10
+  },
+  {
+   "team": "FK Csíkszereda",
+   "o": 18,
+   "w": 1,
+   "d": 4,
+   "l": 13,
+   "av": -25,
+   "p": 7
+  }
+ ]
+}

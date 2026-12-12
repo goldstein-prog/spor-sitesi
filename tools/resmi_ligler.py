@@ -3,6 +3,8 @@
 Kaynaklar (her biri ligin kendi resmî sitesi; sayfaların okuduğu veriyi okur):
   polonya-ekstraklasa  ekstraklasa.org     kulüp sayfası: kadro + maç/dakika/gol/asist; oyuncu sayfası: doğum tarihi, uyruk
   cekya-chance-liga    chanceliga.cz       kulüp kadro tablosu (mevki, uyruk, doğum) + kulüp istatistik tablosu (maç/dakika/gol/asist)
+  romanya-superliga    lpf.ro              kulüp kadro kartları (mevki) + oyuncu sayfası (yaş, hafta hafta gol/dakika); mevkisi
+                                           belirtilmeyen oyuncular gösterilmez (sayıları kulüp sayfasında yazılır), uyruk ve asist yok
   isvicre-super-lig    sfl.ch              lig veri servisi (kadro + maç/dakika/gol/asist, puan durumu); oyuncu sayfası: doğum tarihi
 
 Kullanım:
@@ -395,7 +397,76 @@ class Ukrayna:
 UA_NAT = {"Cote d'Ivoire": "Ivory Coast", "Bosnia and Herzegovina": "Bosnia and Herzegovina", "Korea": "South Korea",
           "Czechia": "Czech Republic", "USA": "United States", "DR Congo": "DR Congo"}
 
-LEAGUES = {c.id: c for c in (Polonya(), Cekya(), Isvicre(), Ukrayna())}
+class Romanya:
+    """lpf.ro: kadro kartlarında mevki, oyuncu sayfasında yaş + tur/rövanş haftalarına göre gol ve dakika (asist, uyruk yok).
+    Kaynakta mevkisi '-' olan oyuncular gösterilmez; sayıları kulüp dosyasına 'hidden_players' olarak yazılır."""
+    id = "romanya-superliga"
+    SITE = "https://lpf.ro"
+    POS = {"Portar": "G", "Fundaș": "D", "Mijlocaș": "M", "Atacant": "F"}
+    source = "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)"
+    no_assists = True
+    hidden = {}
+
+    def teams(self):
+        page = curl(f"{self.SITE}/cluburi/fc-arges/27/clasament")  # her kulübün sayfasında tam lig tablosu var
+        page = re.sub(r'title="<table.*?</table>"', "", page, flags=re.S)  # form ipuçlarındaki iç tablolar
+        tb = re.search(r'<table class="clasament_general.*?</table>', page, re.S)
+        out = []
+        for r in re.findall(r'<tr class="echipa_row.*?</tr>', tb.group(0) if tb else "", re.S):
+            m = re.search(r'href="cluburi/([^"]+/\d+)" title="([^"]+)"', r)
+            c = [x for x in cells(r)]
+            if m:
+                out.append({"key": m.group(1), "id": m.group(1), "name": html.unescape(m.group(2)).strip(), "cells": c})
+        return out
+
+    def player(self, href):
+        page = curl(f"{self.SITE}/{href}")
+        def box(label):
+            m = re.search(r'cs-heading">' + label + r'</td>\s*<td class="cs-white">([^<]*)</td>', page)
+            return m.group(1).strip() if m else ""
+        age = re.match(r"(\d+)", box("Vârsta"))
+        mins = goals = apps = 0
+        for row in re.findall(r'<tr><td class="text-left"[^>]*>(Goluri|Minute jucate)</td>(.*?)</tr>', page, re.S):
+            vals = [re.sub(r"<[^>]+>", "", v).strip() for v in re.findall(r"<td[^>]*>(.*?)</td>", row[1], re.S)]
+            if row[0] == "Goluri":
+                goals += sum(i0(v) for v in vals)
+            else:
+                mins += sum(i0(v) for v in vals)
+                apps += sum(1 for v in vals if i0(v) > 0)
+        return int(age.group(1)) if age else None, apps, mins, goals
+
+    def squad(self, key):
+        page = curl(f"{self.SITE}/cluburi/{key}")
+        cards = re.findall(r'href="(jucator/[^"]+/\d+)"><div class="player-card">\s*<div class="player-name"><span>(.*?)</span>(.*?)</div>'
+                           r'\s*<div class="player-role">([^<]*)</div>\s*<div class="player-number">([^<]*)</div>', page, re.S)
+        keep, hidden = [], 0
+        for href, sur, given, role, num in cards:
+            pos = self.POS.get(role.strip())
+            if not pos:
+                hidden += 1
+                continue
+            name = " ".join(w.capitalize() for w in (html.unescape(given).split() + html.unescape(sur).split()))
+            name = "-".join(x[:1].upper() + x[1:] for x in name.split("-"))
+            keep.append((href, name, pos, i0(num) or None))
+        with concurrent.futures.ThreadPoolExecutor(6) as ex:
+            st = list(ex.map(lambda k: self.player(k[0]), keep))
+        out = []
+        for (href, name, pos, num), (age, apps, mins, g) in zip(keep, st):
+            if age is None:
+                hidden += 1
+                continue
+            out.append({"name": name, "num": num, "pos": pos, "age": age, "nat": "", "apps": apps, "sub": 0, "goals": g,
+                        "assists": 0, "minutes": mins})
+        self.hidden[key] = hidden
+        return out
+
+    def standings(self):
+        # sütunlar: grafik, sıra, logo, takım, MJ, V, E, Î, GM, GP, Formă, G(averaj), P
+        return [{"key": t["key"], "o": i0(t["cells"][4]), "w": i0(t["cells"][5]), "d": i0(t["cells"][6]), "l": i0(t["cells"][7]),
+                 "av": i0(t["cells"][8]) - i0(t["cells"][9]), "p": i0(t["cells"][-1])} for t in self.teams()]
+
+
+LEAGUES = {c.id: c for c in (Polonya(), Cekya(), Isvicre(), Ukrayna(), Romanya())}
 
 
 # --- komutlar ------------------------------------------------------------------------------------------------------
@@ -457,6 +528,8 @@ def do_fetch(lg):
             mins[p["name"]] = p["minutes"]
         open(rp, "w", encoding="utf-8").write("\n".join(lines) + "\n")
         json.dump(mins, open(raw_path(lg, slug, "min.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        if hasattr(src, "hidden"):  # kaynakta bilgisi eksik olduğu için gösterilmeyen oyuncu sayısı
+            open(raw_path(lg, slug, "gizli"), "w").write(str(src.hidden.get(t["key"], 0)))
         print(f"{lg}/{slug}: {len(lines)} oyuncu", flush=True)
     if UNKNOWN:
         print("bilinmeyen ülke:", sorted(UNKNOWN))
@@ -480,6 +553,8 @@ def do_apply(lg):
             for p in c["players"]:
                 p["minutes"] = None
         c["source"] = LEAGUES[lg].source
+        if os.path.exists(raw_path(lg, slug, "gizli")):
+            c["hidden_players"] = int(open(raw_path(lg, slug, "gizli")).read() or 0)
         if getattr(LEAGUES[lg], "no_assists", False):
             c["no_assists"] = True
         json.dump(c, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

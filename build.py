@@ -131,6 +131,12 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from update_squad import key as _nkey  # noqa: E402
 _INTL = load("intl.json") if os.path.exists(os.path.join(ROOT, "data", "intl.json")) else {}
 clubs = []
+def foreign_count(c, lg):
+    """Uyruğu bilinmeyen oyuncu sayılmaz; kaynakta hiç uyruk yoksa (Romanya) '—'."""
+    known = [p for p in c["players"] if p["nat"] not in ("", "-")]
+    return sum(1 for p in known if p["nat"] != lg["country"]) if known else "—"
+
+
 for lg in leagues:
     d = os.path.join(ROOT, "data/clubs", lg["id"])
     lg["clubs"] = []
@@ -154,7 +160,7 @@ for lg in leagues:
             p["club"] = c
         c["total"] = round(sum(p["value"] for p in c["players"]), 1)
         c["avg_age"] = round(sum(p["age"] for p in c["players"]) / len(c["players"]), 1)
-        c["foreign"] = sum(1 for p in c["players"] if p["nat"] != lg["country"])
+        c["foreign"] = foreign_count(c, lg)
         clubs.append(c)
         lg["clubs"].append(c)
     lg["clubs"].sort(key=lambda c: -c["total"])
@@ -179,7 +185,7 @@ for _b, _a in PARENT.items():
         for c in (A, Bc):
             c["total"] = round(sum(p["value"] for p in c["players"]), 1)
             c["avg_age"] = round(sum(p["age"] for p in c["players"]) / len(c["players"]), 1) if c["players"] else 0
-            c["foreign"] = sum(1 for p in c["players"] if p["nat"] != c["league"]["country"])
+            c["foreign"] = foreign_count(c, c["league"])
 for lg in leagues:
     lg["clubs"].sort(key=lambda c: -c["total"])
 clubs.sort(key=lambda c: -c["total"])
@@ -452,7 +458,7 @@ def build():
         near = sorted((x for x in players if x["pos"] == p["pos"] and x is not p), key=lambda x: abs(x["value"] - p["value"]))[:6]
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
-<p>{clink(c)} · {p['age']} yaş · {e(p['nat'])}</p></div>
+<p>{clink(c)} · {p['age']} yaş{' · ' + e(p['nat']) if p['nat'] not in ('', '-') else ''}</p></div>
 <div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(lg['short'])}'de {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
@@ -463,6 +469,8 @@ def build():
 <p class="muted">Sezon istatistikleri ({'tüm turnuvalar' if c.get('apps_scope') == 'all' else 'lig maçları'}): {e(c['source'])}, {c['updated']}.</p>"""
         ld = {"@context": "https://schema.org", "@type": "Person", "name": p["name"], "nationality": p["nat"],
               "affiliation": {"@type": "SportsTeam", "name": c["name"]}}
+        if p["nat"] in ("", "-"):
+            del ld["nationality"]
         write(["oyuncu", p["slug"]], f"{p['name']} Piyasa Değeri ({fmt(p['value'])}) - {c['name']}",
               f"{p['name']} güncel piyasa değeri {fmt(p['value'])}. {c['name']} oyuncusu {p['name']}: yaş, mevki, maç, gol ve değer geçmişi.",
               body, [(lg["short"], link("lig", lg["id"])), (c["name"], link("kulup", c["slug"])), (p["name"], None)], ld)
@@ -480,6 +488,8 @@ def build():
         cnote = []
         if len(c["players"]) < 16:
             cnote.append("Kaynakta bu kulübün kadrosu eksik görünüyor; toplam değer eksik olabilir.")
+        if c.get("hidden_players"):
+            cnote.append(f"Resmî kaynakta mevkisi ya da yaşı belirtilmeyen {c['hidden_players']} oyuncu gösterilmiyor; toplam kadro değeri bu oyuncular olmadan hesaplandı.")
         if c.get("stats_note"):
             cnote.append("Kaynakta bu kulübün maç sayıları eksik; oynama süresi ve performans hesaba katılamadı.")
         cnote = "".join(f"<p class='muted'>⚠ {x}</p>" for x in cnote)
@@ -669,7 +679,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <div class="card formula">Değer = Lig tabanı × Seviye × Yaş × Mevki × Oynama süresi × Performans × Milli oyuncu × Kulüp gücü</div>
 <p>Formül <b>2 Aralık 2026</b>'da yenilendi (v2). Her çarpan, 2024 yazından bu yana fiilen ödenmiş bonservis bedelleriyle test edildi: bir değişiklik ancak bu bedelleri daha iyi açıklıyorsa formüle girdi. Başka sitelerin piyasa değerleri hiçbir aşamada kullanılmaz.</p>
 <h2>Çarpanlar</h2><ul>
-<li><b>Lig tabanı:</b> Ligin piyasa büyüklüğü; 2026 yazında ödenmiş 231 bedele göre ayarlanır (kaynak: kulüp açıklamaları ve Vikipedi transfer listeleri; yalnız Transfermarkt'a dayanan bedeller alınmaz). Premier Lig 20,97 · La Liga 13,26 · Bundesliga 12,39 · Ligue 1 11,74 · Serie A 10,51 · Liga Portugal 8,34 · Eredivisie 6,15 · Championship 4,62 · Süper Lig 1,19 (ortanca kulüp için). Az bedel olan liglerde düzeltme bedel sayısına göre küçültülür. Bedel bulunamayan liglerin tabanları <b>tahminidir</b>: ikinci ligler ana lige ve Championship kanıtına, TFF alt ligleri Süper Lig'e göre belirlenir. Polonya (2,4), Çekya (2,6), Ukrayna (2,6) ve İsviçre (2,8) tabanları Aralık 2026'da eklendi; bu liglerde bu yaz yeterli ödenmiş bedel olmadığı için benzer piyasa büyüklüğündeki Avusturya, Norveç, İsveç ve Danimarka'ya göre tahmin edildi. Suudi, MLS ve Brezilya kulüplerinin Avrupa'dan aldığı oyuncuların bedelleri Avrupa piyasasını yansıttığı için kullanılmaz.</li>
+<li><b>Lig tabanı:</b> Ligin piyasa büyüklüğü; 2026 yazında ödenmiş 231 bedele göre ayarlanır (kaynak: kulüp açıklamaları ve Vikipedi transfer listeleri; yalnız Transfermarkt'a dayanan bedeller alınmaz). Premier Lig 20,97 · La Liga 13,26 · Bundesliga 12,39 · Ligue 1 11,74 · Serie A 10,51 · Liga Portugal 8,34 · Eredivisie 6,15 · Championship 4,62 · Süper Lig 1,19 (ortanca kulüp için). Az bedel olan liglerde düzeltme bedel sayısına göre küçültülür. Bedel bulunamayan liglerin tabanları <b>tahminidir</b>: ikinci ligler ana lige ve Championship kanıtına, TFF alt ligleri Süper Lig'e göre belirlenir. Polonya (2,4), Romanya (2,4), Çekya (2,6), Ukrayna (2,6) ve İsviçre (2,8) tabanları Aralık 2026'da eklendi; bu liglerde bu yaz yeterli ödenmiş bedel olmadığı için benzer piyasa büyüklüğündeki Avusturya, Norveç, İsveç ve Danimarka'ya göre tahmin edildi. Suudi, MLS ve Brezilya kulüplerinin Avrupa'dan aldığı oyuncuların bedelleri Avrupa piyasasını yansıttığı için kullanılmaz.</li>
 <li><b>Seviye:</b> Oyuncunun kalitesi; 5 kendi liginin ortalama oyuncusudur ve her +1 puan değeri 1,43 katına çıkarır. Seviye önce editörce verilir, sonra <b>bedel kanıtıyla denetlenir</b>: oyuncu için son iki yılda ödenmiş bir bonservis varsa ve oyuncu hâlâ o kulüpteyse, bedelin ima ettiği seviye hesaplanır ve editör seviyesiyle harmanlanır (25 yaş ve üstünde %50, daha gençlerde %25; gençler hızla geliştiği için eski bedel onlarda daha az belirleyicidir).</li>
 <li><b>Yaş:</b> Değer 21-26 yaş arasında zirve yapar. 20 yaş ve altına gelişim primi verilir, 29 yaştan sonra her yıl belirgin düşüş uygulanır.</li>
 <li><b>Mevki:</b> Forvet 1,27 · Orta saha 1,25 · Defans 0,88 · Kaleci 0,76.</li>

@@ -1,0 +1,25 @@
+David Denis Mario Dinca|1|G|22||0|0||
+Charles Petro|3|M|25||14|0|0|
+Andrei George Miron|4|D|32||17|0|0|
+Bogdan Razvan Cret|5|D|20||9|0|0|
+Arpad Sebastian Mailat|7|M|29||15|0|5|
+Jovan Markovic|9|F|25||10|0|1|
+Stefan Bodisteanu|10|F|23||17|0|1|
+Zoran Mitrov|11|F|24||16|0|3|
+George Sorodoc|14|F|20||2|0|0|
+Denis Serban Stefan|15|F|20||0|0|0|
+Teodor Flavius Afilipoae|17|M|17||0|0|0|
+Miguel Munoz Fernandez|18|D|30||0|0|0|
+Lucas De Vega Limas|21|M|26||17|0|1|
+Mykola Kovtaliuk|22|F|31||13|0|1|
+Elhadji Pape Djibril Diaw|23|D|31||7|0|0|
+Hervin Ongenda|26|M|31||14|0|1|
+Ion Cristian Gurau|27|G|27||0|0||
+Alexandru Tiganasu|30|M|36||4|0|0|
+Mihai Catalin Bordeianu|37|M|35||6|0|0|
+Ioan Andrei Vasile Dumiter|41|F|27||18|0|8|
+Enriko Papa|67|M|33||16|0|0|
+Narcis Cosmin Ilas|73|D|19||15|0|0|
+David Mirel Ciurel|75|M|21||0|0|0|
+Iustin Filote|82|G|18||0|0||
+Ioannis Anestis|99|G|35||18|0||

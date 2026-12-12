@@ -316,5 +316,87 @@
    "id": "1854",
    "name": "Kudrivka Kudrivka"
   }
+ },
+ "romanya-superliga": {
+  "universitatea-craiova": {
+   "key": "universitatea-craiova/9",
+   "id": "universitatea-craiova/9",
+   "name": "UNIVERSITATEA CRAIOVA"
+  },
+  "fc-rapid": {
+   "key": "fc-rapid/30",
+   "id": "fc-rapid/30",
+   "name": "FC RAPID"
+  },
+  "dinamo-bucuresti": {
+   "key": "dinamo-bucuresti/14",
+   "id": "dinamo-bucuresti/14",
+   "name": "DINAMO BUCURESTI"
+  },
+  "fc-universitatea-cluj": {
+   "key": "fc-universitatea-cluj/33",
+   "id": "fc-universitatea-cluj/33",
+   "name": "FC UNIVERSITATEA CLUJ"
+  },
+  "corvinul-hunedoara": {
+   "key": "corvinul-hunedoara/39",
+   "id": "corvinul-hunedoara/39",
+   "name": "CORVINUL HUNEDOARA"
+  },
+  "fc-petrolul": {
+   "key": "fc-petrolul/32",
+   "id": "fc-petrolul/32",
+   "name": "FC PETROLUL"
+  },
+  "fcsb": {
+   "key": "fcsb/3",
+   "id": "fcsb/3",
+   "name": "FCSB"
+  },
+  "fc-farul-constanta": {
+   "key": "fc-farul-constanta/12",
+   "id": "fc-farul-constanta/12",
+   "name": "FC FARUL CONSTANTA"
+  },
+  "fc-cfr-cluj": {
+   "key": "fc-cfr-1907-cluj/5",
+   "id": "fc-cfr-1907-cluj/5",
+   "name": "FC CFR 1907 CLUJ"
+  },
+  "uta-arad": {
+   "key": "uta-arad/22",
+   "id": "uta-arad/22",
+   "name": "UTA ARAD"
+  },
+  "sepsi-osk": {
+   "key": "sepsi-osk/16",
+   "id": "sepsi-osk/16",
+   "name": "SEPSI OSK"
+  },
+  "fc-arges": {
+   "key": "fc-arges/27",
+   "id": "fc-arges/27",
+   "name": "FC Argeș"
+  },
+  "fc-botosani": {
+   "key": "fc-botosani/8",
+   "id": "fc-botosani/8",
+   "name": "FC BOTOSANI"
+  },
+  "sc-otelul-galati": {
+   "key": "sc-otelul-galati/34",
+   "id": "sc-otelul-galati/34",
+   "name": "SC OTELUL GALATI"
+  },
+  "fc-voluntari": {
+   "key": "fc-voluntari/6",
+   "id": "fc-voluntari/6",
+   "name": "FC VOLUNTARI"
+  },
+  "fk-csikszereda-miercurea-ciuc": {
+   "key": "fk-csikszereda-miercurea-ciuc/37",
+   "id": "fk-csikszereda-miercurea-ciuc/37",
+   "name": "FK CSIKSZEREDA MIERCUREA CIUC"
+  }
  }
 }
