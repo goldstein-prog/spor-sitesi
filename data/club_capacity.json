@@ -1478,5 +1478,177 @@
  "zenit-st-petersburg": {
   "capacity": 68134,
   "source": "api-football:596"
+ },
+ "gornik-zabrze": {
+  "capacity": 28499,
+  "source": "en:Górnik Zabrze"
+ },
+ "lech-poznan": {
+  "capacity": 42837,
+  "source": "en:Lech Poznań"
+ },
+ "legia-warszawa": {
+  "capacity": 31103,
+  "source": "en:Legia Warsaw"
+ },
+ "zaglebie-lubin": {
+  "capacity": 16100,
+  "source": "en:Zagłębie Lubin"
+ },
+ "piast-gliwice": {
+  "capacity": 9913,
+  "source": "en:Piast Gliwice"
+ },
+ "pogon-szczecin": {
+  "capacity": 21163,
+  "source": "en:Pogoń Szczecin"
+ },
+ "jagiellonia-bialystok": {
+  "capacity": 22432,
+  "source": "en:Jagiellonia Białystok"
+ },
+ "wisla-krakow": {
+  "capacity": 33326,
+  "source": "en:Wisła Kraków"
+ },
+ "gks-katowice": {
+  "capacity": 15048,
+  "source": "en:GKS Katowice"
+ },
+ "rakow-czestochowa": {
+  "capacity": 5500,
+  "source": "en:Raków Częstochowa"
+ },
+ "cracovia": {
+  "capacity": 15016,
+  "source": "en:KS Cracovia"
+ },
+ "motor-lublin": {
+  "capacity": 15247,
+  "source": "en:Motor Lublin"
+ },
+ "korona-kielce": {
+  "capacity": 15700,
+  "source": "en:Korona Kielce"
+ },
+ "wisla-plock": {
+  "capacity": 15004,
+  "source": "en:Wisła Płock"
+ },
+ "widzew-lodz": {
+  "capacity": 18018,
+  "source": "en:Widzew Łódź"
+ },
+ "radomiak-radom": {
+  "capacity": 14440,
+  "source": "en:Radomiak Radom"
+ },
+ "slask-wroclaw": {
+  "capacity": 45105,
+  "source": "en:Śląsk Wrocław"
+ },
+ "sk-slavia-praha": {
+  "capacity": 19370,
+  "source": "en:SK Slavia Prague"
+ },
+ "fc-slovan-liberec": {
+  "capacity": 9900,
+  "source": "en:FC Slovan Liberec"
+ },
+ "fk-mlada-boleslav": {
+  "capacity": 5000,
+  "source": "en:FK Mladá Boleslav"
+ },
+ "ac-sparta-praha": {
+  "capacity": 18349,
+  "source": "en:AC Sparta Prague"
+ },
+ "fc-viktoria-plzen": {
+  "capacity": 11700,
+  "source": "en:FC Viktoria Plzeň"
+ },
+ "sk-sigma-olomouc": {
+  "capacity": 12566,
+  "source": "en:SK Sigma Olomouc"
+ },
+ "fk-jablonec": {
+  "capacity": 5690,
+  "source": "en:FK Jablonec"
+ },
+ "bohemians-praha": {
+  "capacity": 5000,
+  "source": "en:Bohemians 1905"
+ },
+ "fk-teplice": {
+  "capacity": 17078,
+  "source": "en:FK Teplice"
+ },
+ "fc-zbrojovka-brno": {
+  "capacity": 10600,
+  "source": "en:FC Zbrojovka Brno"
+ },
+ "fc-hradec-kralove": {
+  "capacity": 9300,
+  "source": "en:FC Hradec Králové"
+ },
+ "fc-banik-ostrava": {
+  "capacity": 15123,
+  "source": "en:FC Baník Ostrava"
+ },
+ "fc-slovacko": {
+  "capacity": 8121,
+  "source": "en:1. FC Slovácko"
+ },
+ "fc-zlin": {
+  "capacity": 5898,
+  "source": "en:FC Zlín"
+ },
+ "fc-lugano": {
+  "capacity": 8093,
+  "source": "en:FC Lugano"
+ },
+ "bsc-young-boys": {
+  "capacity": 32000,
+  "source": "en:BSC Young Boys"
+ },
+ "fc-sion": {
+  "capacity": 14283,
+  "source": "en:FC Sion"
+ },
+ "fc-st-gallen": {
+  "capacity": 20660,
+  "source": "en:FC St. Gallen"
+ },
+ "fc-zurich": {
+  "capacity": 26105,
+  "source": "en:FC Zürich"
+ },
+ "servette-fc": {
+  "capacity": 30084,
+  "source": "en:Servette FC"
+ },
+ "fc-luzern": {
+  "capacity": 17000,
+  "source": "en:FC Luzern"
+ },
+ "fc-thun": {
+  "capacity": 10000,
+  "source": "en:FC Thun"
+ },
+ "fc-basel": {
+  "capacity": 38512,
+  "source": "en:FC Basel"
+ },
+ "grasshopper-club-zurich": {
+  "capacity": 26104,
+  "source": "en:Grasshopper Club Zurich"
+ },
+ "fc-vaduz": {
+  "capacity": 7584,
+  "source": "en:FC Vaduz"
+ },
+ "fc-lausanne-sport": {
+  "capacity": 12544,
+  "source": "en:FC Lausanne-Sport"
  }
 }

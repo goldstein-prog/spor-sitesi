@@ -1,0 +1,36 @@
+Patrik Berka|1|G|20|Çekya|0|0||
+Matúš Hruška|98|G|32|Slovakya|0|0||
+Jan Koutný|91|G|22|Çekya|17|0||
+Anthony Pavlešić|31|G|20|Hırvatistan|0|0||
+Leo Borges|4|D|25|Brezilya|9|0|0|1
+Adam Dohnálek|47|D|22|Çekya|0|0|0|0
+Anton Ekeroth|29|D|25|İsveç|10|0|1|2
+Matěj Hadaš|22|D|23|Çekya|12|0|2|1
+Tomáš Huk|5|D|31|Slovakya|4|0|0|0
+Jan Král|21|D|27|Çekya|3|0|0|0
+Louis Lurvink|3|D|24|İsviçre|16|0|2|0
+Matúš Malý|33|D|25|Slovakya|15|0|0|1
+Stephane Noumbissie|26|D|19|Kamerun|2|0|0|0
+Patrik Siegl|66|D|19|Çekya|0|0|0|0
+Filip Slavíček|16|D|24|Çekya|3|0|0|0
+Abdoulaye Sylla|2|D|26|Gine|16|0|0|2
+Daniel Barát|19|M|20|Çekya|1|0|0|0
+Péter Baráth|88|M|24|Macaristan|12|0|3|2
+Michal Beran|7|M|26|Çekya|15|0|0|1
+Igor Brzyski|28|M|19|Polonya|0|0|0|0
+Ahmad Ghali|70|M|26|Nijerya|17|0|4|2
+Dario Grgić|20|M|23|Sırbistan|0|0|0|0
+Nikola Jadrníček|37|M|18||0|0|0|0
+Dominik Janošek|39|M|28|Çekya|17|0|2|3
+Fabijan Krivak|23|M|21|Hırvatistan|9|0|1|2
+Jiří Pšenica|13|M|17||0|0|0|0
+Jáchym Šíp|6|M|23|Çekya|11|0|0|1
+Marko Soldo|14|M|23|Hırvatistan|17|0|2|0
+Jiří Spáčil|8|M|27|Çekya|2|0|0|0
+David Tkáč|24|M|24|Çekya|17|0|3|1
+Filip Uriča|27|M|23|Çekya|0|0|0|0
+John Paul Dembe|17|F|21|Uganda|4|0|0|0
+Jan Kliment|9|F|33|Çekya|6|0|0|0
+Marek Křiklava|12|F|18|Çekya|1|0|0|0
+Hilmir Rafn Mikaelsson|11|F|22|İzlanda|8|0|1|0
+Václav Sejk|10|F|24|Çekya|14|0|6|3

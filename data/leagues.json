@@ -413,6 +413,51 @@
   "base_src": "tahmin"
  },
  {
+  "id": "polonya-ekstraklasa",
+  "name": "Polonya Ekstraklasa",
+  "short": "Polonya",
+  "country": "Polonya",
+  "flag": "🇵🇱",
+  "base": 2.4,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 3
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "cekya-chance-liga",
+  "name": "Çekya Chance Liga",
+  "short": "Çekya",
+  "country": "Çekya",
+  "flag": "🇨🇿",
+  "base": 2.6,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 2,
+   "el": 2,
+   "rel": 1
+  },
+  "base_src": "tahmin"
+ },
+ {
+  "id": "isvicre-super-lig",
+  "name": "İsviçre Süper Ligi",
+  "short": "İsviçre",
+  "country": "İsviçre",
+  "flag": "🇨🇭",
+  "base": 2.8,
+  "group": "Diğer Avrupa ligleri",
+  "zones": {
+   "cl": 1,
+   "el": 3,
+   "rel": 1
+  },
+  "base_src": "tahmin"
+ },
+ {
   "id": "mls",
   "name": "MLS",
   "short": "MLS",

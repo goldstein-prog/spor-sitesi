@@ -1,0 +1,31 @@
+Colin Andrew|30|G|22|Çekya|0|0||
+Adam Hrdina|1|G|22|Slovakya|17|0||
+Ondřej Prodělal|78|G|21|Çekya|0|0||
+Dominik Sváček|24|G|29|Çekya|0|0||
+Tomáš Břečka|25|D|32|Çekya|1|0|0|0
+Amadou Dante|44|D|26|Mali|17|0|1|2
+Denis Granečný|18|D|28|Çekya|7|0|0|0
+Eric Hunal|4|D|21|Çekya|7|0|0|0
+Jan Juroška|32|D|33|Çekya|1|0|0|0
+Kauan Carneiro Da Silva Kaká|3|D|22|Brezilya|12|0|0|0
+Jakub Klíma|39|D|28|Çekya|17|0|0|0
+Jakub Pokorný|38|D|30|Çekya|7|0|0|0
+Filip Vedral|26|D|29|Çekya|16|0|1|1
+Patrik Čavoš|8|M|31|Çekya|14|0|1|0
+Martin Gjorgievski|31|M|21|Kuzey Makedonya|0|0|0|0
+Jakub Janetzký|68|M|29|Çekya|12|0|0|0
+Štěpán Langer|7|M|26|Çekya|14|0|1|1
+Lukáš Penxa|6|M|22|Çekya|16|0|2|0
+Martin Rymarenko|11|M|27|Slovakya|8|0|0|0
+Lukas Saal|20|M|20|Çekya|10|0|0|0
+Petr Ševčík|23|M|32|Çekya|6|0|0|0
+Afolabi Soliu|79|M|21|Nijerya|5|0|0|0
+Tadeáš Vachoušek|14|M|22|Çekya|16|0|2|3
+Antonín Vaníček|10|M|28|Çekya|17|0|3|2
+Patrik Žitný|29|M|27|Çekya|2|0|0|1
+Jaromír Zmrhal|17|M|33|Çekya|11|0|0|1
+Lucky Ezeh|77|F|22|Nijerya|11|0|1|0
+Bienvenue Kanakimana|19|F|26|Burundi|5|0|0|1
+Daniel Vašulín|15|F|28|Çekya|14|0|5|0
+Filip Večeřa|21|F|20|Çekya|1|0|0|0
+Oliver Velich|9|F|25|Çekya|9|0|0|0

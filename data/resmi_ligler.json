@@ -1,0 +1,238 @@
+{
+ "polonya-ekstraklasa": {
+  "gornik-zabrze": {
+   "key": "gornik-zabrze",
+   "id": null,
+   "name": "Górnik Zabrze"
+  },
+  "lech-poznan": {
+   "key": "lech-poznan",
+   "id": null,
+   "name": "Lech Poznań"
+  },
+  "legia-warszawa": {
+   "key": "legia-warszawa",
+   "id": null,
+   "name": "Legia Warszawa"
+  },
+  "zaglebie-lubin": {
+   "key": "zagebie-lubin",
+   "id": null,
+   "name": "Zagłębie Lubin"
+  },
+  "piast-gliwice": {
+   "key": "piast-gliwice",
+   "id": null,
+   "name": "Piast Gliwice"
+  },
+  "pogon-szczecin": {
+   "key": "pogon-szczecin",
+   "id": null,
+   "name": "Pogoń Szczecin"
+  },
+  "jagiellonia-bialystok": {
+   "key": "jagiellonia-bialystok",
+   "id": null,
+   "name": "Jagiellonia Białystok"
+  },
+  "wisla-krakow": {
+   "key": "wisla-krakow",
+   "id": null,
+   "name": "Wisła Kraków"
+  },
+  "gks-katowice": {
+   "key": "gks-katowice",
+   "id": null,
+   "name": "GKS Katowice"
+  },
+  "rakow-czestochowa": {
+   "key": "rakow-czestochowa",
+   "id": null,
+   "name": "Raków Częstochowa"
+  },
+  "cracovia": {
+   "key": "cracovia",
+   "id": null,
+   "name": "Cracovia"
+  },
+  "motor-lublin": {
+   "key": "motor-lublin",
+   "id": null,
+   "name": "Motor Lublin"
+  },
+  "korona-kielce": {
+   "key": "korona-kielce",
+   "id": null,
+   "name": "Korona Kielce"
+  },
+  "wisla-plock": {
+   "key": "wisla-plock",
+   "id": null,
+   "name": "Wisła Płock"
+  },
+  "widzew-lodz": {
+   "key": "widzew-lodz",
+   "id": null,
+   "name": "Widzew Łódź"
+  },
+  "radomiak-radom": {
+   "key": "radomiak-radom",
+   "id": null,
+   "name": "Radomiak Radom"
+  },
+  "slask-wroclaw": {
+   "key": "slask-wroclaw",
+   "id": null,
+   "name": "Śląsk Wrocław"
+  },
+  "wieczysta-krakow": {
+   "key": "wieczysta-krakow",
+   "id": null,
+   "name": "Wieczysta Kraków"
+  }
+ },
+ "cekya-chance-liga": {
+  "sk-slavia-praha": {
+   "key": "5-sk-slavia-praha",
+   "id": "5",
+   "name": "SK Slavia Praha"
+  },
+  "fc-slovan-liberec": {
+   "key": "7-fc-slovan-liberec",
+   "id": "7",
+   "name": "FC Slovan Liberec"
+  },
+  "fk-mlada-boleslav": {
+   "key": "8-fk-mlada-boleslav",
+   "id": "8",
+   "name": "FK Mladá Boleslav"
+  },
+  "ac-sparta-praha": {
+   "key": "2-ac-sparta-praha",
+   "id": "2",
+   "name": "AC Sparta Praha"
+  },
+  "fc-viktoria-plzen": {
+   "key": "6-fc-viktoria-plzen",
+   "id": "6",
+   "name": "FC Viktoria Plzeň"
+  },
+  "sk-sigma-olomouc": {
+   "key": "13-sk-sigma-olomouc",
+   "id": "13",
+   "name": "SK Sigma Olomouc"
+  },
+  "fk-jablonec": {
+   "key": "4-fk-jablonec",
+   "id": "4",
+   "name": "FK Jablonec"
+  },
+  "bohemians-praha": {
+   "key": "20-bohemians-praha-1905",
+   "id": "20",
+   "name": "Bohemians Praha 1905"
+  },
+  "fk-teplice": {
+   "key": "17-fk-teplice",
+   "id": "17",
+   "name": "FK Teplice"
+  },
+  "fc-zbrojovka-brno": {
+   "key": "9-fc-zbrojovka-brno",
+   "id": "9",
+   "name": "FC Zbrojovka Brno"
+  },
+  "fc-hradec-kralove": {
+   "key": "11-fc-hradec-kralove",
+   "id": "11",
+   "name": "FC Hradec Králové"
+  },
+  "fk-pardubice": {
+   "key": "39-fk-pardubice",
+   "id": "39",
+   "name": "FK Pardubice"
+  },
+  "sk-artis-brno": {
+   "key": "41-sk-artis-brno",
+   "id": "41",
+   "name": "SK Artis Brno"
+  },
+  "fc-banik-ostrava": {
+   "key": "14-fc-banik-ostrava",
+   "id": "14",
+   "name": "FC Baník Ostrava"
+  },
+  "fc-slovacko": {
+   "key": "16-1-fc-slovacko",
+   "id": "16",
+   "name": "1.FC Slovácko"
+  },
+  "fc-zlin": {
+   "key": "33-fc-zlin",
+   "id": "33",
+   "name": "FC Zlín"
+  }
+ },
+ "isvicre-super-lig": {
+  "fc-lugano": {
+   "key": "fc-lugano",
+   "id": "btqfm8txcvhi29sddmc9nr68",
+   "name": "FC Lugano"
+  },
+  "bsc-young-boys": {
+   "key": "bsc-young-boys",
+   "id": "5fd9f9bti2cdgb6r1lf8l2bc7",
+   "name": "BSC Young Boys"
+  },
+  "fc-sion": {
+   "key": "fc-sion",
+   "id": "b9fc1umgats16gk6wr769wh8a",
+   "name": "FC Sion"
+  },
+  "fc-st-gallen": {
+   "key": "fc-saint-gall-1879",
+   "id": "dty3ktxspuo8ayudnf0egkvx5",
+   "name": "FC St. Gallen"
+  },
+  "fc-zurich": {
+   "key": "fc-zurich",
+   "id": "3sb3j9l7dbjcalwpirp3u2f9g",
+   "name": "FC Zürich"
+  },
+  "servette-fc": {
+   "key": "servette-fc",
+   "id": "ccwv4ymbs3u0q8xaby4hqb0jz",
+   "name": "Servette FC"
+  },
+  "fc-luzern": {
+   "key": "fc-lucerne",
+   "id": "dk531bvjn5bmeonqs9hbbmfgr",
+   "name": "FC Luzern"
+  },
+  "fc-thun": {
+   "key": "fc-thoune",
+   "id": "6u0uaryouca843tojxzgwulr2",
+   "name": "FC Thun"
+  },
+  "fc-basel": {
+   "key": "fc-bale-1893",
+   "id": "5u18kvqiqhup2vd345dci1069",
+   "name": "FC Basel"
+  },
+  "grasshopper-club-zurich": {
+   "key": "grasshopper-club-zurich",
+   "id": "9dqlf92t42brv71kvaet67tm4",
+   "name": "Grasshopper Club Zürich"
+  },
+  "fc-vaduz": {
+   "key": "fc-vaduz",
+   "id": "9kxht4usspzkeyosl567vjrs2",
+   "name": "FC Vaduz"
+  },
+  "fc-lausanne-sport": {
+   "key": "fc-lausanne-sport",
+   "id": "96jxcq0onij7zd9rwwkal8q1l",
+   "name": "FC Lausanne-Sport"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+Matouš Babka|77|G|24|Çekya|0|0||
+Viktor Budinský|1|G|33|Slovakya|3|0||
+Martin Hrubý|24|G|22|Çekya|0|0||
+Martin Jedlička|23|G|28|Çekya|14|0||
+Matěj Chaluš|37|D|28|Çekya|8|0|1|0
+Maksym Djačuk|16|D|23|Ukrayna|5|0|0|0
+Jakub Elbel|94|D|26|Çekya|0|0|0|0
+Michal Frydrych|17|D|36|Çekya|11|0|1|2
+Matúš Kmeť|81|D|26|Slovakya|9|0|0|0
+Jiří Míček|42|D|19|Çekya|16|0|1|0
+Roan Nogha|83|D|22|Kamerun|16|0|0|1
+Vlasij Sinjavskij|99|D|30|Estonya|5|0|0|0
+Jevgenij Skyba|44|D|23|Ukrayna|9|0|0|0
+Rhodri Smith||D|20|İsviçre|9|0|0|0
+Abdullahi Bewene|34|M|22|Nijerya|17|0|0|0
+Jiří Boula|5|M|27|Çekya|13|0|0|3
+Dantaye Gilbert|7|M|22|Trinidad ve Tobago|16|0|0|0
+Daniel Holzer|95|M|31|Çekya|12|0|0|1
+Michal Kohút|21|M|26|Çekya|11|0|2|2
+Artur Musák|55|M|21|Macaristan|14|0|2|1
+David Planka|18|M|21|Çekya|12|0|1|0
+Filip Šancl|19|M|21|Çekya|4|0|1|0
+Aboubacar Traoré|8|M|22|Fildişi Sahili|14|0|0|0
+Abdallah Gning|12|F|28|Senegal|5|0|0|0
+Václav Jurečka|15|F|32|Çekya|15|0|1|0
+Filip Kubala|28|F|27|Çekya|14|0|3|1
+David Látal|11|F|23|Çekya|0|0|0|0
+Vít Škrkoň|22|F|18|Çekya|17|0|1|1

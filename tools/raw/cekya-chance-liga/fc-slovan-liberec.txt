@@ -1,0 +1,34 @@
+Tomáš Koubek|40|G|34|Çekya|17|0||
+Dominik Kúdelčík|31|G|22|Slovakya|0|0||
+Jindřich Musil|47|G|22|Çekya|0|0||
+Lukáš Pešl|33|G|24|Çekya|0|0||
+Aziz Abdu Kayondo|27|D|24|Uganda|17|0|1|0
+Haris Berbić|23|D|20|Bosna-Hersek|0|0|0|0
+Jan Bořil|26|D|35|Çekya|3|0|0|0
+Augustin Drakpe|14|D|25|Togo|11|0|0|0
+Šimon Gabriel|32|D|25|Çekya|1|0|0|0
+David Hamansenya|30|D|19|Zambiya|1|0|0|0
+Petr Hodouš|5|D|22|Çekya|13|0|0|2
+Lukáš Hůlka|29|D|31|Çekya|17|0|1|0
+Jan Knapík|22|D|26|Çekya|0|0|0|0
+Josef Koželuh|18|D|24|Çekya|9|0|0|0
+Jan Mikula|3|D|34|Çekya|12|0|0|1
+Vénuste Baboula|94|M|28|Orta Afrika Cumhuriyeti|8|0|1|1
+Aleko Basiladze|6|M|20|Gürcistan|2|0|0|0
+Alexandr Bužek|16|M|22|Çekya|12|0|0|1
+Adam Dobeš|4|M|19|Çekya|0|0|0|0
+Patrik Dulay|24|M|21|Slovakya|14|0|3|1
+Fallou Faye|60|M|21|Senegal|14|0|0|0
+Petr Juliš|17|M|23|Çekya|11|0|0|2
+Milan Lexa|15|M|22|Çekya|15|0|3|1
+Lukáš Masopust|8|M|33|Çekya|15|0|0|0
+Vojtěch Stránský|12|M|23|Çekya|15|0|1|0
+Vojtěch Sychra|28|M|25|Çekya|6|0|1|1
+Qëndrim Zyba|10|M|25|Kosova|1|0|0|0
+Joel Ashuku|34|F|19|Nijerya|1|0|0|0
+Raimonds Krollis|99|F|25|Letonya|5|0|0|0
+Vasil Kušej|19|F|26|Çekya|13|0|4|2
+Enej Marsetič|79|F|22|Slovenya|9|0|0|1
+Lukáš Mašek|9|F|22|Çekya|17|0|7|0
+Matěj Mikulenka|25|F|22|Çekya|5|0|0|0
+Daniel Rus|29|F|20|Çekya|1|0|0|0
