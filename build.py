@@ -547,7 +547,8 @@ def build():
           """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
           [("Karşılaştır", None)])
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 1 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<p class="muted">Son güncelleme: 12 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<section class="card"><h2>Geliştirici</h2><p>Kramponomi, <b>Turqaven Interactive</b> tarafından geliştirilir. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
 <section class="card"><h2>Kısaca</h2><p>Kramponomi'de hesap yoktur; adını, e-postanı veya konumunu istemeyiz ve toplamayız. Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
 <section class="card"><h2>Hangi veriler işlenir?</h2><ul>
 <li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
@@ -556,7 +557,7 @@ def build():
 </ul></section>
 <section class="card"><h2>Çocuklar</h2><p>Kramponomi çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p></section>
 <section class="card"><h2>Değişiklikler</h2><p>İleride reklam veya uygulama içi satın alma eklenirse, bu sayfa önceden güncellenir ve gerekli izinler (ör. kişiselleştirilmiş reklam onayı) uygulamada ayrıca sorulur.</p></section>
-<section class="card"><h2>İletişim ve haklar</h2><p>6698 sayılı KVKK ve ilgili mevzuat kapsamındaki soruların ve taleplerin için {f'<a href="{link("bize-yazin")}">Bize yazın</a> sayfasını' if FB else 'geri bildirim formunu'} kullanabilirsin.</p></section>""",
+<section class="card"><h2>İletişim ve haklar</h2><p>6698 sayılı KVKK ve ilgili mevzuat kapsamındaki soruların ve taleplerin için {f'<a href="{link("bize-yazin")}">Bize yazın</a> sayfasını' if FB else 'geri bildirim formunu'} kullanabilir ya da <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a> adresine yazabilirsin.</p></section>""",
           [("Gizlilik Politikası", None)])
     write(["nasil-hesapliyoruz"], "Piyasa Değerlerini Nasıl Hesaplıyoruz?", "Kramponomi oyuncu değer formülü: lig, yaş, mevki, oynama süresi, performans ve seviye.",
           METHOD, [("Nasıl Hesaplıyoruz?", None)])
