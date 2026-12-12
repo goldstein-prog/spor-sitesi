@@ -9,6 +9,8 @@ Ham kadro dosyaları ESPN API'den `tools/espn_fetch.py fetch` ile alınır (Ad|N
 - Yeni sezonda tools/resmi_ligler.py'deki sezon kimlikleri (Cekya.SEASON, Ukrayna.SEASON/TOUR, Isvicre.COMP) sitelerden doğrulanıp güncellenmeli.
 - Romanya'da resmî kaynakta mevkisi ya da yaşı belirtilmeyen oyuncular bilinçli olarak gizlidir (kulüp sayfasında not var). Romanya'da uyruk ve asist yok; Ukrayna ve Romanya'da asist yok (no_assists).
 - Yıldız seviyesi kuralında (talimat adım 2) asisti olmayan liglerde yalnız gol kullanılır.
+- **Haber seçimi önceliğe göre** (haber görevi için): sabit sayı yok; "en fazla 6" bir üst sınırdır, hedef değildir. Yalnızca önemli haberleri yaz: sitedeki ligleri, kulüpleri ve oyuncuları doğrudan ilgilendiren resmî gelişmeler (transfer, fesih, teknik direktör değişikliği, uzun sakatlık, rekor, büyük maç), öncelik Türk kulüpleri, Türk oyuncular ve Süper Lig. Yabancı transfer söylentileri ve önemsiz açıklamalar yazılmaz; önemli bir şey yoksa o çalışmada haber yazmamak doğrudur.
+- **Yeni lig eklenmez** (kullanıcı kararı, 12 Aralık 2026): mevcut 45 lig korunur, genişleme durduruldu.
 - **Serbest oyuncular** (haber görevi için): sözleşme feshi/bitişinde oyuncuyu kulüpten çıkarırken `data/free_agents.json`'a ekle (README "Olay bazlı değerleme" bölümündeki şema). Serbest oyuncu imza atınca listeden çıkar (sitedeki kulübe gidiyorsa build.py kendisi çıkarır).
 - Bu beş ligin tabanları tahminidir (base_src "tahmin"); yeterli ödenmiş bedel birikirse kanıtla güncellenip yöntem sayfasındaki not düzeltilir.
 
