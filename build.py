@@ -464,8 +464,9 @@ def build():
     # maç sayfaları (fikstür, önizleme, kazanma ihtimali); lig sayfalarından önce, çünkü lig sayfası yaklaşan maçları gösterir
     global HAS_MATCHES
     os.makedirs(os.path.join(OUT, "api", "v1", "mac"), exist_ok=True)
-    fixtures, HAS_MATCHES = match_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
-                                                "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
+    mctx = {"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
+                                                "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")}
+    fixtures, HAS_MATCHES = match_pages.render(mctx)
 
     club_news, _ = news_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "player_index": {p["slug"]: p for p in players},
                                       "write": write, "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
@@ -497,12 +498,13 @@ def build():
         lg = c["league"]
         parts = "".join(f"<tr><td class='l'>{k}</td><td class='r'>×{v:.2f}</td></tr>" for k, v in p["parts"].items())
         stats = [("Maç", p["apps"]), ("Gol", p.get("goals")), ("Asist", p.get("assists")), ("Dakika", p.get("minutes"))]
-        stats = "".join(f"<div><b>{'-' if v is None else v}</b><small>{k}</small></div>" for k, v in stats)
+        # kaynakta olmayan asist/dakika için boş kutu gösterilmez
+        stats = "".join(f"<div><b>{'-' if v is None else v}</b><small>{k}</small></div>" for k, v in stats if v is not None or k in ("Maç", "Gol"))
         near = sorted((x for x in players if x["pos"] == p["pos"] and x is not p), key=lambda x: abs(x["value"] - p["value"]))[:6]
         kit = kits.svg(kits.kit_for(c["slug"], p["pos"] == "KL"), uid="pk", number=p.get("num"))
         body = f"""<section class="profile"><div class="kitbig" title="Forma çizimi: kulüp renkleri">{kit}</div><div class="pinfo"><small class="muted">#{p['num'] or '-'} · {POS_NAME[p['pos']]}{' (tahmini mevki)' if p.get('pos_src') == 'tahmin' else ''}</small><h1>{e(p['name'])}</h1><button class='cmpbtn' type='button' data-tur='oyuncu' data-slug='{e(p['slug'])}' data-ad='{e(p['name'])}' data-kulup='{e(c['slug'])}'>+ Karşılaştır</button>
 <p>{clink(c)} · {p['age']} yaş{' · ' + e(p['nat']) if p['nat'] not in ('', '-') else ''}</p></div>
-<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
+<div class="bigval"><small>Piyasa Değeri</small><b>{fmt(p['value'])}</b><small>{e(de_ek(lg['short']))} {p['lrank']}. · Genelde {p['rank']}. sırada</small><small>Değer tarihi: {fmt_d(p['valued'])}</small>{f"<small>Neden: {e(p['vreason'])}</small>" if p.get('vreason') and p['valued'] != VALUE_DATE else ''}{f"<a class='objection' href='{e(fb_link('Değer itirazı', p['name'] + ' (' + c['name'] + ') ' + URL + '/' + L + '/oyuncu/' + p['slug'] + '/'))}' target='_blank' rel='noopener'>Bu değere itiraz et</a>" if FB else ''}</div></section>
 <div class="cards">{stats}</div>
 {career_rows(p, _club_index, _countries)}
 <div class="two"><section class="card"><h2>Değer geçmişi</h2>{chart(hist.get(p['slug'], []))}</section>
@@ -645,15 +647,30 @@ def build():
             lcards += f"</div><h2>{title}</h2><div class='tiles'>" + "".join(tile(lg) for lg in grp)
     write(["ligler"], "Ligler", "Kramponomi'deki tüm ligler: üst ligler, Avrupa ikinci ligleri ve Türkiye alt ligleri.",
           f"<h1>Ligler</h1><div class='tiles'>{lcards}</div>", [("Ligler", None)])
-    body = f"""<section class="hero"><h1>Kramponomi: futbolun ekonomisi</h1>
-<p>{format(len(players), ',').replace(',', '.')} oyuncunun piyasa değeri, kulüplerin kadro değerleri ve transferler. Açık formül, şeffaf hesap.</p>
-<p class="vdate">Son değer güncellemesi: <b>{fmt_d(VALUE_DATE)}</b> · Sonraki güncelleme: <b>{C["next_revalue"]}</b></p></section>
-<div class="tiles">{lcards}</div>
-<div class="two"><section class="card"><h2>En değerli 10 oyuncu</h2>{player_table(players[:10], compact=True)}<a class="more" href="{link('en-degerli-oyuncular')}">Tüm liste →</a></section>
-<section class="card"><h2>En değerli kulüpler</h2>{club_table(clubs[:10], compact=True)}<a class="more" href="{link('kulupler')}">Tüm kulüpler →</a></section></div>
-<div class="two"><section class="card"><h2>En değerli genç yetenekler</h2>{player_table(young[:8], compact=True)}<a class="more" href="{link('genc-yetenekler')}">Tümü →</a></section>
-<section class="card"><h2>Son transferler</h2><div class='tbl'><table><tbody>{''.join(trs.split('</tr>')[i] + '</tr>' for i in range(min(8, len(tr['items']))))}</tbody></table></div>
-<a class="more" href="{link('transferler')}">Tüm transferler →</a></section></div>"""
+    # Ana sayfa: telefonda ilk ekranda maç ve en değerliler; ligler kompakt çipler.
+    POPULAR = ["super-lig", "premier-lig", "la-liga", "serie-a", "bundesliga", "ligue-1", "liga-portugal", "tff-1-lig"]
+    chip = lambda lg: f"<a class='lchip' href='{link('lig', lg['id'])}'><span>{lg['flag']}</span>{e(lg['short'])}</a>"
+    _lgi = {lg["id"]: lg for lg in leagues}
+    chips = "".join(chip(_lgi[x]) for x in POPULAR if x in _lgi) + f"<a class='lchip more' href='{link('ligler')}'>Tüm ligler ({len(leagues)}) →</a>"
+    _news = news_pages.load()[:4]
+    _lgs = {lg["id"]: lg for lg in leagues}
+    news_html = "".join(f"<a class='ncard' href='{link('haber', n['id'])}'>"
+                        + (f"<small class='ntag'>{_lgs[n['league']]['flag']} {e(_lgs[n['league']]['short'])}</small>" if n.get("league") in _lgs else "")
+                        + f"<b>{e(n['title'])}</b></a>" for n in _news)
+    star, nxt = mctx.get("home_star", ""), mctx.get("home_next", "")
+    body = f"""<section class="hero hero-s"><h1>Kramponomi: futbolun ekonomisi</h1>
+<p>{format(len(players), ',').replace(',', '.')} oyuncunun piyasa değeri, açık formülle. Son güncelleme <b>{fmt_d(VALUE_DATE)}</b>.</p></section>
+<nav class="lchips" aria-label="Ligler">{chips}</nav>
+{star}
+<div class="two">{f'<section class="card"><h2>Sıradaki maçlar</h2>{nxt}<a class="more" href="{link("maclar")}">Tüm maçlar →</a></section>' if nxt else ''}
+<section class="card"><h2>En değerli 10 oyuncu</h2>{player_table(players[:10], compact=True)}<a class="more" href="{link('en-degerli-oyuncular')}">Tüm liste →</a></section></div>
+{f'<section class="card"><h2>Son haberler</h2><div class="nlist">{news_html}</div><a class="more" href="{link("haberler")}">Tüm haberler →</a></section>' if news_html else ''}
+<div class="two"><section class="card"><h2>En değerli kulüpler</h2>{club_table(clubs[:10], compact=True)}<a class="more" href="{link('kulupler')}">Tüm kulüpler →</a></section>
+<section class="card"><h2>En değerli genç yetenekler</h2>{player_table(young[:8], compact=True)}<a class="more" href="{link('genc-yetenekler')}">Tümü →</a></section></div>
+<div class="two"><section class="card"><h2>Son transferler</h2><div class='tbl'><table><tbody>{''.join(trs.split('</tr>')[i] + '</tr>' for i in range(min(6, len(tr['items']))))}</tbody></table></div>
+<a class="more" href="{link('transferler')}">Tüm transferler →</a></section>
+<section class="card"><h2>Değerler nasıl hesaplanıyor?</h2><p>Lig, yaş, mevki, oynama süresi, performans, seviye ve kulüp gücü: her oyuncunun değeri aynı açık formülle hesaplanır, başka sitelerin rakamları kullanılmaz. Sonraki toplu güncelleme: <b>{C["next_revalue"]}</b>.</p>
+<a class="more" href="{link('nasil-hesapliyoruz')}">Formülü incele →</a></section></div>"""
     write([], "Futbolcu Piyasa Değerleri, Kadro Değerleri ve Transferler", "Süper Lig ve Avrupa liglerinde futbolcuların güncel piyasa değerleri, kulüp kadro değerleri ve transferler.", body)
 
     # ---------- veri API'si (site ve uygulama tek kaynaktan: data/ -> docs/api/v1/) ----------
