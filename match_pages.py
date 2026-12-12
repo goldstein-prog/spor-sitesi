@@ -47,6 +47,9 @@ def slug_of(m):
     return f"{m['home']}-{m['away']}-{m['id']}"
 
 
+LEGEND = "<p class='plegend' title='Kazanma ihtimali, kendi modelimiz'><i></i>Ev sahibi <i class='d'></i>Beraberlik <i class='a'></i>Deplasman</p>"
+
+
 def render(ctx):
     """ctx: leagues, club_index, write, link, e, fmt, BASE, URL, out"""
     leagues, ci, write, link, e, fmt, BASE = (ctx[k] for k in ("leagues", "club_index", "write", "link", "e", "fmt", "BASE"))
@@ -87,7 +90,7 @@ def render(ctx):
             mid = f"<b class='sc'>{m['hs']} - {m['as']}</b>"
         else:
             mid = f"<time class='tm lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time>"
-        pr = "" if m["completed"] else (f"<span class='pr'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
+        pr = "" if m["completed"] else (f"<span class='pr' title='{e(m['hc']['name'])} %{m['prob']['home']*100:.0f} · Beraberlik %{m['prob']['draw']*100:.0f} · {e(m['ac']['name'])} %{m['prob']['away']*100:.0f}'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
                                         f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>")
         return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
                 f"<span class='t'>{e(m['ac']['name'])}</span>{pr}</a>")
@@ -217,6 +220,20 @@ def render(ctx):
         write(["maclar"], "Maçlar: Fikstür, Sonuçlar ve Maç Önizlemeleri",
               "Yaklaşan maçlar, son sonuçlar, muhtemel 11'ler ve kazanma ihtimalleri.",
               f"<div class='mtop'><h1>Maçlar</h1><div id='dnav' hidden><button type='button' data-s='-1' aria-label='Önceki gün'>‹</button>"
-              f"<b></b><button type='button' data-s='1' aria-label='Sonraki gün'>›</button></div></div>{star}{secs}", [("Maçlar", None)])
+              f"<b></b><button type='button' data-s='1' aria-label='Sonraki gün'>›</button></div></div>{star}" + LEGEND + secs, [("Maçlar", None)])
     json.dump(api_list, open(os.path.join(ctx["api"], "maclar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # ana sayfa için: haftanın maçı ve sıradaki maçlar (ilk iki maç günü, üst ligler önce, en fazla 8)
+    ctx["home_star"] = star
+    nxt = sorted(up, key=lambda m: m["date"])
+    first_days = sorted({m["dt"].date() for m in nxt})[:2]
+    nxt = [m for m in nxt if m["dt"].date() in first_days]
+    nxt.sort(key=lambda m: (m["dt"].date(), order[m["lg"]["id"]], m["date"]))
+    out, cur = "", None
+    for m in nxt[:8]:
+        d = m["dt"].date()
+        if d != cur:
+            out += f"<div class='mday'>{day_label(m['dt'])}</div>"
+            cur = d
+        out += row(m)
+    ctx["home_next"] = (LEGEND + out) if out else ""
     return {lid: (lambda ms=ms: fixture_list(ms)) for lid, ms in by_league.items()}, bool(secs)
