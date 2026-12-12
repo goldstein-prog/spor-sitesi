@@ -3244,5 +3244,360 @@
   "#00843d",
   "#ffffff",
   "duz"
+ ],
+ "lech-poznan": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "motor-lublin": [
+  "#f8cb50",
+  "#ffffff",
+  "duz"
+ ],
+ "gks-katowice": [
+  "#ffee00",
+  "#000000",
+  "duz"
+ ],
+ "zaglebie-lubin": [
+  "#ff6600",
+  "#ff4300",
+  "duz"
+ ],
+ "widzew-lodz": [
+  "#ff0000",
+  "#ff0000",
+  "duz"
+ ],
+ "wisla-krakow": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "wieczysta-krakow": [
+  "#ffef00",
+  "#ffef00",
+  "duz"
+ ],
+ "korona-kielce": [
+  "#ffee00",
+  "#ffff00",
+  "duz"
+ ],
+ "legia-warszawa": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "pogon-szczecin": [
+  "#000423",
+  "#88001b",
+  "duz"
+ ],
+ "rakow-czestochowa": [
+  "#ff0000",
+  "#0000ff",
+  "duz"
+ ],
+ "piast-gliwice": [
+  "#0000ff",
+  "#ff0000",
+  "duz"
+ ],
+ "slask-wroclaw": [
+  "#004a34",
+  "#003423",
+  "duz"
+ ],
+ "wisla-plock": [
+  "#0000ff",
+  "#0000ff",
+  "duz"
+ ],
+ "radomiak-radom": [
+  "#008000",
+  "#ffffff",
+  "duz"
+ ],
+ "gornik-zabrze": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "jagiellonia-bialystok": [
+  "#ffcc00",
+  "#ff0000",
+  "duz"
+ ],
+ "fk-jablonec": [
+  "#0b6121",
+  "#ffffff",
+  "duz"
+ ],
+ "fk-pardubice": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "sk-slavia-praha": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "ac-sparta-praha": [
+  "#800000",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-zbrojovka-brno": [
+  "#ff0000",
+  "#0044ff",
+  "duz"
+ ],
+ "fc-zlin": [
+  "#ffff00",
+  "#0000ff",
+  "duz"
+ ],
+ "fk-mlada-boleslav": [
+  "#0042ff",
+  "#0042ff",
+  "duz"
+ ],
+ "sk-sigma-olomouc": [
+  "#000066",
+  "#000066",
+  "duz"
+ ],
+ "bohemians-praha": [
+  "#009150",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-slovan-liberec": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-viktoria-plzen": [
+  "#0000ff",
+  "#000000",
+  "duz"
+ ],
+ "fc-banik-ostrava": [
+  "#0000ff",
+  "#ffa500",
+  "duz"
+ ],
+ "sk-artis-brno": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-slovacko": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-hradec-kralove": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "fk-teplice": [
+  "#ffdd00",
+  "#ffe800",
+  "duz"
+ ],
+ "fc-lausanne-sport": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "servette-fc": [
+  "#820013",
+  "#820013",
+  "duz"
+ ],
+ "fc-vaduz": [
+  "#ff0000",
+  "#ff0000",
+  "duz"
+ ],
+ "fc-thun": [
+  "#ff0000",
+  "#ff0000",
+  "duz"
+ ],
+ "grasshopper-club-zurich": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-lugano": [
+  "#000000",
+  "#000000",
+  "duz"
+ ],
+ "fc-luzern": [
+  "#000046",
+  "#000046",
+  "duz"
+ ],
+ "fc-st-gallen": [
+  "#087b57",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-basel": [
+  "#0000ff",
+  "#ff0000",
+  "duz"
+ ],
+ "fc-sion": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "bsc-young-boys": [
+  "#fff700",
+  "#000000",
+  "duz"
+ ],
+ "fc-zurich": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "kharkiv-kharkiv": [
+  "#811521",
+  "#811521",
+  "duz"
+ ],
+ "polissya-zhytomyr": [
+  "#008000",
+  "#ffff00",
+  "duz"
+ ],
+ "veres-rivne": [
+  "#ff0000",
+  "#ff0000",
+  "duz"
+ ],
+ "dynamo-kyiv": [
+  "#ffffff",
+  "#176fc1",
+  "duz"
+ ],
+ "lnz-cherkasy": [
+  "#ffffff",
+  "#660099",
+  "duz"
+ ],
+ "kudrivka-kudrivka": [
+  "#0000ff",
+  "#0000ff",
+  "duz"
+ ],
+ "epicentr-kamianets-podilskyi": [
+  "#ff69b4",
+  "#ff69b4",
+  "duz"
+ ],
+ "livyi-bereh-kyiv": [
+  "#ffff00",
+  "#ffff00",
+  "duz"
+ ],
+ "obolon-kyiv": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "shakhtar-donetsk": [
+  "#ffa500",
+  "#000000",
+  "duz"
+ ],
+ "kryvbas-kryvyi-rih": [
+  "#ff0000",
+  "#ff0000",
+  "duz"
+ ],
+ "fc-cfr-cluj": [
+  "#660033",
+  "#ffffff",
+  "duz"
+ ],
+ "universitatea-craiova": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-petrolul": [
+  "#ffff00",
+  "#0000ff",
+  "duz"
+ ],
+ "fcsb": [
+  "#0000ff",
+  "#ff0000",
+  "duz"
+ ],
+ "sepsi-osk": [
+  "#ef0000",
+  "#ef0000",
+  "duz"
+ ],
+ "uta-arad": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "corvinul-hunedoara": [
+  "#87ceeb",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-botosani": [
+  "#ffffff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-farul-constanta": [
+  "#0000ff",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-voluntari": [
+  "#77bbff",
+  "#ffffff",
+  "duz"
+ ],
+ "dinamo-bucuresti": [
+  "#ff0000",
+  "#ffffff",
+  "duz"
+ ],
+ "fc-universitatea-cluj": [
+  "#ffffff",
+  "#000000",
+  "duz"
+ ],
+ "sv-josko-ried": [
+  "#2f7854",
+  "#000000",
+  "duz"
+ ],
+ "tsv-hartberg": [
+  "#0000ff",
+  "#0000ff",
+  "duz"
+ ],
+ "sc-rheindorf-altach": [
+  "#ffff00",
+  "#000000",
+  "duz"
  ]
 }
