@@ -86,10 +86,10 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
+            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
-    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
+    on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "para-ve-puan", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
     sheet = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in more)
     return (f'<nav class="tabbar" aria-label="Alt menü">{links}<details class="tbmore"><summary{" class=on" if on_more else ""}>{svg("more")}<span>Daha</span></summary>'
             f'<div class="tbsheet">{sheet}</div></details></nav>')
@@ -104,7 +104,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
+        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | {SN}</title><meta property="og:site_name" content="{SN}"><meta name="description" content="{e(desc)}">
@@ -589,6 +589,45 @@ def build():
     write(["transferler"], f"Transferler {C['season']}", "2026-27 sezonu gelen ve giden transferler.",
           f"<h1>Transferler</h1><div class='tbl'><table><thead><tr><th>Tarih</th><th class='l'>Oyuncu</th><th class='l'>Eski kulüp</th>"
           f"<th class='l'>Yeni kulüp</th><th class='l hide-s'>Tür</th></tr></thead><tbody>{trs}</tbody></table></div>", [("Transferler", None)])
+
+    # ---- para ve puan: kadro değeri sırası ile puan sırası karşılaştırması (lig lig) ----
+    pp_secs, pp_nav, pp_best = "", "", []
+    for lg in leagues:
+        st = lg.get("standings")
+        if not st or not st.get("rows"):
+            continue
+        known = {c["name"]: c for c in lg["clubs"]}
+        rows = [r for r in st["rows"] if r["team"] in known]
+        if len(rows) < max(6, 0.9 * len(st["rows"])) or max(r["o"] for r in rows) < 5:
+            continue
+        vrank = {c["name"]: i + 1 for i, c in enumerate(sorted((known[r["team"]] for r in rows), key=lambda c: -c["total"]))}
+        trs, items = "", []
+        for i, r in enumerate(rows):
+            c = known[r["team"]]
+            d = vrank[r["team"]] - (i + 1)
+            items.append((d, c, i + 1, vrank[r["team"]]))
+            cls = "up" if d >= 3 else "dn" if d <= -3 else ""
+            trs += (f"<tr class='{cls}'><td>{i+1}</td><td class='l'><b>{clink(c)}</b></td><td>{vrank[r['team']]}</td>"
+                    f"<td><b class='ppd'>{'+' if d > 0 else ''}{d if d else '='}</b></td><td class='hide-s'>{r['p']}</td><td class='r val'>{fmt(c['total'])}</td></tr>")
+        best, worst = max(items, key=lambda x: x[0]), min(items, key=lambda x: x[0])
+        if best[0] > 0:
+            pp_best.append((best[0], best[1], lg, best[2], best[3]))
+        summ = (f"<p class='muted'>Parasının en üstünde: <b>{e(best[1]['name'])}</b> (değerde {best[3]}., puanda {best[2]}.) · "
+                f"En altında: <b>{e(worst[1]['name'])}</b> (değerde {worst[3]}., puanda {worst[2]}.)</p>") if best[0] > 0 and worst[0] < 0 else ""
+        pp_nav += f"<a class='lchip' href='#{lg['id']}'><span>{lg['flag']}</span>{e(lg['short'])}</a>"
+        pp_secs += (f"<section class='card' id='{lg['id']}'><h2>{lg['flag']} {e(lg['name'])} <small class='muted'>· {st['week']}. hafta</small></h2>{summ}"
+                    f"<div class='tbl'><table><thead><tr><th>Puan sırası</th><th class='l'>Takım</th><th>Değer sırası</th><th>Fark</th>"
+                    f"<th class='hide-s'>Puan</th><th class='r'>Kadro değeri</th></tr></thead><tbody>{trs}</tbody></table></div></section>")
+    pp_best.sort(key=lambda x: -x[0])
+    top = "".join(f"<li><b>{clink(c)}</b> ({lg['flag']} {e(lg['short'])}): kadro değerinde {v}., puanda {p}. <span class='muted'>(+{d})</span></li>" for d, c, lg, p, v in pp_best[:8])
+    write(["para-ve-puan"], f"Para ve Puan: Kadro Değeri ile Puan Sıralaması {C['season']}",
+          "Hangi takım kadro değerinin üstünde, hangisi altında oynuyor? Liglerde kadro değeri sırası ile puan sırası karşılaştırması.",
+          f"<h1>Para ve Puan</h1><p>Her ligde takımların <b>kadro değeri sırası</b> ile <b>puan sırası</b> karşılaştırılır. Fark artıysa takım parasının "
+          f"üstünde, eksiyse altında oynuyor demektir (ör. +5: kadro değerinde 8., puan durumunda 3.).</p>"
+          + (f"<section class='card'><h2>Parasının en üstünde oynayanlar</h2><ul>{top}</ul></section>" if top else "")
+          + f"<nav class='lchips'>{pp_nav}</nav>{pp_secs}"
+          "<style>tr.up .ppd{color:var(--accent)}tr.dn .ppd{color:#c0392b}</style>",
+          [("Para ve Puan", None)])
 
     # ---- milli takımlar: her ülkenin sitedeki liglerde oynayan en değerli 3 kalecisi + 23 oyuncusu ----
     from lp_fetch import ISO as _ISO
