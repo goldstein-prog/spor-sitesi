@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-13T07:49+00:00",
+ "matches": [
+  {
+   "id": "401937453",
+   "league": "arjantin-lpf",
+   "date": "2026-12-06T22:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "river-plate",
+   "away": "independiente",
+   "hs": "6",
+   "as": "1",
+   "venue": "Estadio Más Monumental",
+   "light": true
+  },
+  {
+   "id": "401937487",
+   "league": "arjantin-lpf",
+   "date": "2026-12-07T01:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "rosario-central",
+   "away": "boca-juniors",
+   "hs": "2",
+   "as": "0",
+   "venue": "Gigante de Arroyito",
+   "light": true
+  },
+  {
+   "id": "401938808",
+   "league": "arjantin-lpf",
+   "date": "2026-12-12T22:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "rosario-central",
+   "away": "river-plate",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Único Diego Armando Maradona",
+   "light": true
+  }
+ ]
+}

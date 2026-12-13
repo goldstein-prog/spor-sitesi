@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-13T07:48+00:00",
+ "matches": [
+  {
+   "id": "401879786",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-05T10:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "akron-tolyatti",
+   "away": "gazovik-orenburg",
+   "hs": "1",
+   "as": "1",
+   "venue": "Samara Arena",
+   "light": true
+  },
+  {
+   "id": "401879787",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-05T12:15Z",
+   "state": "post",
+   "completed": true,
+   "home": "rodina-moscow",
+   "away": "cska-moscow",
+   "hs": "7",
+   "as": "3",
+   "venue": "Arena Khimki",
+   "light": true
+  },
+  {
+   "id": "401879785",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-05T14:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "zenit-st-petersburg",
+   "away": "fc-baltika-kaliningrad",
+   "hs": "1",
+   "as": "1",
+   "venue": "Saint Petersburg Stadium",
+   "light": true
+  },
+  {
+   "id": "401879788",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-05T16:45Z",
+   "state": "post",
+   "completed": true,
+   "home": "akhmat-grozny",
+   "away": "lokomotiv-moscow",
+   "hs": "2",
+   "as": "2",
+   "venue": "Akhmat-Arena",
+   "light": true
+  },
+  {
+   "id": "401879784",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-06T11:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "fakel-voronezh",
+   "away": "rostov",
+   "hs": "2",
+   "as": "2",
+   "venue": "Stadion Fakel",
+   "light": true
+  },
+  {
+   "id": "401879791",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-06T14:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "spartak-moscow",
+   "away": "dinamo-moscow",
+   "hs": "1",
+   "as": "3",
+   "venue": "Lukoil Arena",
+   "light": true
+  },
+  {
+   "id": "401879789",
+   "league": "rusya-premier-lig",
+   "date": "2026-12-06T16:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "krasnodar",
+   "away": "rubin-kazan",
+   "hs": "1",
+   "as": "0",
+   "venue": "Krasnodar Stadium",
+   "light": true
+  }
+ ]
+}

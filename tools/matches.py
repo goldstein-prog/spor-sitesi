@@ -1,6 +1,9 @@
 """Maç verisi (ESPN): fikstür, son sonuçlar, muhtemel 11, kadro dışı uyarıları, form -> data/matches/<lig>.json
 
-Kullanım: python3 tools/matches.py [lig ...]   (varsayılan: MATCH_LEAGUES)
+Kullanım: python3 tools/matches.py [lig ...]   (varsayılan: ESPN'deki tüm ligler)
+
+MATCH_LEAGUES (7 üst lig): tam önizleme (muhtemel/resmî 11, kadro dışı, form).
+Diğer ESPN ligleri: hafif mod, sadece fikstür ve skor (lig başına günde bir /scoreboard isteği).
 
 Kaynak: site.api.espn.com
 - takım fikstürü: /teams/<id>/schedule (oynanmış) ve ?fixture=true (oynanacak)
@@ -104,6 +107,43 @@ def team_view(code, tid, evs, cache, official=None):
             "pos": p["pos"]} for p in xi], "out": out, "banned": banned}
 
 
+def run_light(league):
+    """Sadece fikstür/skor: /scoreboard?dates=YYYYMMDD (tarih aralığı sorgusu ESPN'de çalışmıyor, gün gün)."""
+    code = ESPN[league]
+    inv = {v["id"]: s for s, v in load_map().get(league, {}).items()}
+    now = datetime.datetime.now(datetime.timezone.utc)
+    days = [(now + datetime.timedelta(days=i)).strftime("%Y%m%d") for i in range(-DAYS_BACK, DAYS_AHEAD + 1)]
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        boards = list(ex.map(lambda d: safe_get(f"{API}/{code}/scoreboard?dates={d}"), days))
+    if not any(b.get("events") is not None for b in boards):
+        print(f"{league}: ESPN yanıt vermedi, eski dosya korunuyor")
+        return
+    events = {}
+    for b in boards:
+        for e in b.get("events", []):
+            c = e["competitions"][0]
+            teams = {x["homeAway"]: x for x in c["competitors"]}
+            if "home" not in teams or "away" not in teams:
+                continue
+            h, a = teams["home"]["team"]["id"], teams["away"]["team"]["id"]
+            if h not in inv or a not in inv:
+                continue
+            st = c.get("status", {}).get("type", {})
+            d = datetime.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+            if not (now - datetime.timedelta(days=DAYS_BACK) <= d <= now + datetime.timedelta(days=DAYS_AHEAD)):
+                continue
+            events[e["id"]] = {"id": e["id"], "league": league, "date": e["date"], "state": st.get("state"),
+                               "completed": st.get("completed", False), "home": inv[h], "away": inv[a],
+                               "hs": teams["home"].get("score"), "as": teams["away"].get("score"),
+                               "venue": (c.get("venue") or {}).get("fullName", ""), "light": True}
+    matches = sorted(events.values(), key=lambda m: m["date"])
+    os.makedirs(OUT, exist_ok=True)
+    json.dump({"updated": now.isoformat(timespec="minutes"), "matches": matches},
+              open(os.path.join(OUT, f"{league}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    up = sum(1 for m in matches if not m["completed"])
+    print(f"{league}: {len(matches)} maç ({up} oynanacak, hafif)")
+
+
 def run(league):
     code = ESPN[league]
     mp = load_map().get(league, {})
@@ -140,5 +180,5 @@ def run(league):
 
 
 if __name__ == "__main__":
-    for lg in sys.argv[1:] or MATCH_LEAGUES:
-        run(lg)
+    for lg in sys.argv[1:] or list(ESPN):
+        (run if lg in MATCH_LEAGUES else run_light)(lg)

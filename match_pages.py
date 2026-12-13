@@ -47,7 +47,10 @@ def slug_of(m):
     return f"{m['home']}-{m['away']}-{m['id']}"
 
 
-LEGEND = "<p class='plegend' title='Kazanma ihtimali, kendi modelimiz'><i></i>Ev sahibi <i class='d'></i>Beraberlik <i class='a'></i>Deplasman</p>"
+# Stil burada (style.css değişirse tüm sayfalar yeniden yazılır, bkz. build.py PAGER_CSS)
+PRN_CSS = ("<style>.mrow .prn{grid-column:1/-1;display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:-6px}"
+           ".mrow .prn b{font-weight:600}.mrow .prn .d{font-weight:400}</style>")
+LEGEND = PRN_CSS + "<p class='plegend' title='Kazanma ihtimali, kendi modelimiz'><i></i>Ev sahibi <i class='d'></i>Beraberlik <i class='a'></i>Deplasman</p>"
 
 
 def render(ctx):
@@ -91,7 +94,8 @@ def render(ctx):
         else:
             mid = f"<time class='tm lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time>"
         pr = "" if m["completed"] else (f"<span class='pr' title='{e(m['hc']['name'])} %{m['prob']['home']*100:.0f} · Beraberlik %{m['prob']['draw']*100:.0f} · {e(m['ac']['name'])} %{m['prob']['away']*100:.0f}'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
-                                        f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>")
+                                        f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>"
+                                        f"<span class='prn'><b>%{m['prob']['home']*100:.0f}</b><b class='d'>Beraberlik %{m['prob']['draw']*100:.0f}</b><b class='a'>%{m['prob']['away']*100:.0f}</b></span>")
         return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
                 f"<span class='t'>{e(m['ac']['name'])}</span>{pr}</a>")
 
@@ -105,7 +109,7 @@ def render(ctx):
                 out += f"<div class='mday'>{day_label(m['dt'])}</div>"
                 cur = d
             out += row(m)
-        return out or "<p class='muted'>Maç yok.</p>"
+        return (PRN_CSS + out) if out else "<p class='muted'>Maç yok.</p>"
 
     # ---- maç sayfaları ----
     api_list = []
@@ -141,8 +145,8 @@ def render(ctx):
             cmp_rows += (f"<div class='cmp'><span class='v'>{fmt(a)}</span><span class='bar'><i style='width:{a/s*100:.0f}%'></i><i class='a' style='width:{b/s*100:.0f}%'></i></span>"
                          f"<span class='v r'>{fmt(b)}</span><small>{lab}</small></div>")
         body += f"<section class='card'><h2>Kadro değeri karşılaştırması</h2>{cmp_rows}</section>"
-        # muhtemel 11
-        if not m["completed"]:
+        # muhtemel 11 (hafif moddaki liglerde kadro verisi çekilmez)
+        if not m["completed"] and not m.get("light"):
             cols, api_teams = "", {}
             for c, tv in ((hc, m.get("home_team")), (ac, m.get("away_team"))):
                 if not tv or not tv.get("xi"):

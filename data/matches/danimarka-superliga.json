@@ -1,0 +1,83 @@
+{
+ "updated": "2026-12-13T07:48+00:00",
+ "matches": [
+  {
+   "id": "401874722",
+   "league": "danimarka-superliga",
+   "date": "2026-12-05T16:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "agf",
+   "away": "randers-fc",
+   "hs": "2",
+   "as": "2",
+   "venue": "Vejlby Stadion",
+   "light": true
+  },
+  {
+   "id": "401874733",
+   "league": "danimarka-superliga",
+   "date": "2026-12-06T13:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "fc-midtjylland",
+   "away": "silkeborg-if",
+   "hs": "3",
+   "as": "1",
+   "venue": "MCH Arena",
+   "light": true
+  },
+  {
+   "id": "401874497",
+   "league": "danimarka-superliga",
+   "date": "2026-12-06T13:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "fc-nordsjaelland",
+   "away": "lyngby-boldklub",
+   "hs": "0",
+   "as": "0",
+   "venue": "Right to Dream Park",
+   "light": true
+  },
+  {
+   "id": "401874543",
+   "league": "danimarka-superliga",
+   "date": "2026-12-06T15:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "brondby-if",
+   "away": "odense-boldklub",
+   "hs": "2",
+   "as": "2",
+   "venue": "Brondby Stadion",
+   "light": true
+  },
+  {
+   "id": "401874560",
+   "league": "danimarka-superliga",
+   "date": "2026-12-06T17:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "ac-horsens",
+   "away": "fc-kobenhavn",
+   "hs": "2",
+   "as": "2",
+   "venue": "Nordstern Arena Horsens",
+   "light": true
+  },
+  {
+   "id": "401874729",
+   "league": "danimarka-superliga",
+   "date": "2026-12-07T18:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "viborg-ff",
+   "away": "sonderjyske-fodbold",
+   "hs": "2",
+   "as": "0",
+   "venue": "Viborg Stadion",
+   "light": true
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "updated": "2026-12-13T07:49+00:00",
+ "matches": [
+  {
+   "id": "401850709",
+   "league": "sili-primera",
+   "date": "2026-12-05T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "deportes-limache",
+   "away": "deportes-concepcion",
+   "hs": "1",
+   "as": "0",
+   "venue": "Estadio Lucio Fariña Fernández",
+   "light": true
+  },
+  {
+   "id": "401850710",
+   "league": "sili-primera",
+   "date": "2026-12-05T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "huachipato",
+   "away": "nublense",
+   "hs": "1",
+   "as": "1",
+   "venue": "Estadio Huachipato-CAP Acero",
+   "light": true
+  },
+  {
+   "id": "401850715",
+   "league": "sili-primera",
+   "date": "2026-12-05T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "la-serena",
+   "away": "audax-italiano",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio La Portada",
+   "light": true
+  },
+  {
+   "id": "401850713",
+   "league": "sili-primera",
+   "date": "2026-12-05T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "palestino",
+   "away": "everton-cd",
+   "hs": "0",
+   "as": "3",
+   "venue": "Estadio Municipal de La Cisterna",
+   "light": true
+  },
+  {
+   "id": "401850711",
+   "league": "sili-primera",
+   "date": "2026-12-06T15:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "universidad-de-concepcion",
+   "away": "universidad-catolica",
+   "hs": "0",
+   "as": "3",
+   "venue": "Estadio Municipal Alcaldesa Ester Roa Rebolledo",
+   "light": true
+  },
+  {
+   "id": "401850708",
+   "league": "sili-primera",
+   "date": "2026-12-06T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "cobresal",
+   "away": "colo-colo",
+   "hs": "1",
+   "as": "0",
+   "venue": "Estadio El Cobre",
+   "light": true
+  },
+  {
+   "id": "401850712",
+   "league": "sili-primera",
+   "date": "2026-12-06T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "ohiggins",
+   "away": "coquimbo-unido",
+   "hs": "2",
+   "as": "1",
+   "venue": "Estadio El Teniente",
+   "light": true
+  },
+  {
+   "id": "401850714",
+   "league": "sili-primera",
+   "date": "2026-12-06T21:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "universidad-de-chile",
+   "away": "union-la-calera",
+   "hs": "0",
+   "as": "1",
+   "venue": "Estadio Fiscal",
+   "light": true
+  }
+ ]
+}

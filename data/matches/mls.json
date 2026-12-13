@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-13T07:48+00:00",
+ "matches": [
+  {
+   "id": "401937601",
+   "league": "mls",
+   "date": "2026-12-06T00:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "new-england-revolution",
+   "away": "columbus-crew",
+   "hs": "2",
+   "as": "1",
+   "venue": "Gillette Stadium",
+   "light": true
+  },
+  {
+   "id": "401937455",
+   "league": "mls",
+   "date": "2026-12-06T17:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "charlotte-fc",
+   "away": "fc-cincinnati",
+   "hs": "3",
+   "as": "1",
+   "venue": "Bank of America Stadium",
+   "light": true
+  },
+  {
+   "id": "401937600",
+   "league": "mls",
+   "date": "2026-12-06T20:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "fc-dallas",
+   "away": "st-louis-city-sc",
+   "hs": "0",
+   "as": "2",
+   "venue": "Toyota Stadium",
+   "light": true
+  },
+  {
+   "id": "401937447",
+   "league": "mls",
+   "date": "2026-12-06T23:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "vancouver-whitecaps",
+   "away": "san-jose-earthquakes",
+   "hs": "4",
+   "as": "2",
+   "venue": "BC Place",
+   "light": true
+  },
+  {
+   "id": "401938766",
+   "league": "mls",
+   "date": "2026-12-12T23:30Z",
+   "state": "post",
+   "completed": true,
+   "home": "new-england-revolution",
+   "away": "charlotte-fc",
+   "hs": "2",
+   "as": "0",
+   "venue": "Gillette Stadium",
+   "light": true
+  },
+  {
+   "id": "401938810",
+   "league": "mls",
+   "date": "2026-12-13T02:00Z",
+   "state": "post",
+   "completed": true,
+   "home": "vancouver-whitecaps",
+   "away": "st-louis-city-sc",
+   "hs": "2",
+   "as": "0",
+   "venue": "BC Place",
+   "light": true
+  },
+  {
+   "id": "401938809",
+   "league": "mls",
+   "date": "2026-12-19T02:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "vancouver-whitecaps",
+   "away": "new-england-revolution",
+   "hs": "0",
+   "as": "0",
+   "venue": "BC Place",
+   "light": true
+  }
+ ]
+}
