@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:48+00:00",
+ "updated": "2026-12-13T09:38+00:00",
  "matches": [
   {
    "id": "401874975",
@@ -169,70 +169,9 @@
    "as": null,
    "venue": "Olimpico",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Christos Mandas",
-      "jersey": "35",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Romano Floriani",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Alfonso Pedraza",
-      "jersey": "23",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Reda Belahyane",
-      "jersey": "21",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Danilho Doekhi",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Oliver Provstgaard",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Davide Frattesi",
-      "jersey": "16",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Tijjani Noslin",
-      "jersey": "14",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Gustav Isaksen",
-      "jersey": "11",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Mattia Zaccagni",
-      "jersey": "10",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [
      "Fisayo Dele-Bashiru"
@@ -246,76 +185,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Mile Svilar",
-      "jersey": "99",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Nahuel Molina",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Wesley",
-      "jersey": "43",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Konstantinos Koulierakis",
-      "jersey": "3",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Gianluca Mancini",
-      "jersey": "23",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Leonardo Balerdi",
-      "jersey": "26",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Bryan Cristante",
-      "jersey": "4",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Marten de Roon",
-      "jersey": "15",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Santiago Castro",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Paulo Dybala",
-      "jersey": "21",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Rodrigo Mora",
-      "jersey": "86",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [

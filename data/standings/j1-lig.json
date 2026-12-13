@@ -1,12 +1,18 @@
 {
  "updated": "2026-12-13",
- "week": 18,
+ "week": 19,
  "rows": [
   {
    "team": "FC Tokyo",
+   "o": 19,
+   "av": 31,
+   "p": 44
+  },
+  {
+   "team": "Kashiwa Reysol",
    "o": 18,
-   "av": 29,
-   "p": 41
+   "av": 13,
+   "p": 38
   },
   {
    "team": "Machida Zelvia",
@@ -15,10 +21,10 @@
    "p": 37
   },
   {
-   "team": "Kashiwa Reysol",
-   "o": 17,
-   "av": 13,
-   "p": 37
+   "team": "Sanfrecce Hiroshima",
+   "o": 19,
+   "av": 21,
+   "p": 35
   },
   {
    "team": "Vissel Kobe",
@@ -27,51 +33,51 @@
    "p": 33
   },
   {
-   "team": "Sanfrecce Hiroshima",
-   "o": 18,
-   "av": 19,
-   "p": 32
-  },
-  {
    "team": "Yokohama F. Marinos",
-   "o": 18,
-   "av": 7,
-   "p": 28
+   "o": 19,
+   "av": 8,
+   "p": 31
   },
   {
    "team": "Kawasaki Frontale",
-   "o": 18,
-   "av": 4,
-   "p": 28
-  },
-  {
-   "team": "Kashima Antlers",
-   "o": 17,
-   "av": 4,
-   "p": 25
+   "o": 19,
+   "av": 7,
+   "p": 31
   },
   {
    "team": "Fagiano Okayama",
-   "o": 18,
+   "o": 19,
    "av": -3,
+   "p": 26
+  },
+  {
+   "team": "Kashima Antlers",
+   "o": 18,
+   "av": 2,
    "p": 25
   },
   {
    "team": "Urawa Red Diamonds",
-   "o": 18,
-   "av": -8,
+   "o": 19,
+   "av": -11,
    "p": 24
   },
   {
+   "team": "Nagoya Grampus",
+   "o": 19,
+   "av": -6,
+   "p": 23
+  },
+  {
    "team": "Kyoto Sanga",
-   "o": 17,
-   "av": -1,
+   "o": 18,
+   "av": -3,
    "p": 22
   },
   {
-   "team": "Nagoya Grampus",
-   "o": 18,
-   "av": -6,
+   "team": "JEF United Ichihara-Chiba",
+   "o": 19,
+   "av": -7,
    "p": 22
   },
   {
@@ -81,21 +87,15 @@
    "p": 22
   },
   {
+   "team": "Mito Hollyhock",
+   "o": 19,
+   "av": -11,
+   "p": 20
+  },
+  {
    "team": "Gamba Osaka",
    "o": 18,
    "av": -7,
-   "p": 19
-  },
-  {
-   "team": "JEF United Ichihara-Chiba",
-   "o": 18,
-   "av": -9,
-   "p": 19
-  },
-  {
-   "team": "Mito Hollyhock",
-   "o": 18,
-   "av": -11,
    "p": 19
   },
   {
@@ -112,14 +112,14 @@
   },
   {
    "team": "V-Varen Nagasaki",
-   "o": 18,
-   "av": -7,
+   "o": 19,
+   "av": -8,
    "p": 15
   },
   {
    "team": "Avispa Fukuoka",
-   "o": 18,
-   "av": -15,
+   "o": 19,
+   "av": -17,
    "p": 8
   }
  ]
