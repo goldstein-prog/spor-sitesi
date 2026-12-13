@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-13-manchester-city-chelsea-3-3-var",
+ "source_id": "50762482",
+ "date": "2026-12-12T22:08:05Z",
+ "league": "premier-lig",
+ "title": "Manchester City ile Chelsea arasında altı gollü, VAR'lı gece: 3-3",
+ "lead": "Etihad'daki maçta iki uzun VAR incelemesi ve tuhaf bir kendi kalesine golle 3-3 biten karşılaşma, City'nin lider Arsenal ile farkı üç puana indirmesine yetti.",
+ "body": [
+  "Chelsea, 20. dakikada Morgan Rogers'ın hızlı kullandığı serbest vuruşun ardından Pedro Neto'nun geri çevirdiği topu Levi Colwill'in tamamlamasıyla öne geçti ve ilk yarıyı önde kapattı. İkinci yarıda Antoine Semenyo'nun yerine oyuna giren Iliman Ndiaye ile canlanan City, 52. dakikada Jérémy Doku'nun pasında Erling Haaland'ın golüyle eşitliği yakaladı. Haaland bu golle ligdeki gol sayısını 13'e çıkardı ve krallık yarışında zirvedeki yerini korudu. Kısa süre sonra Elliot Anderson'ın hazırladığı topta Ndiaye skoru 2-1'e getirdi.",
+  "Chelsea, Rogers'ın yakın direkte kafayla attığı golle yeniden dengeyi kurdu. 78. dakikada Estêvão'dan seken top Cole Palmer'ın önüne düştü; başlangıçta ofsayt denilen gol uzun bir VAR incelemesinin ardından geçerli sayıldı ve konuk ekip 3-2 öne geçti. Altı dakika sonra Joško Gvardiol'un ortasını kontrol eden Emiliano Martínez, Colwill ile çarpıştı ve top kendi ağlarına gitti. Bu pozisyon da ofsayt ve Marc Guéhi'nin itme ihtimali açısından incelendikten sonra gol verildi.",
+  "Eklenen 11 dakikalık uzatmada City'nin en net fırsatını Haaland kaçırdı. Rogers, rakibinin bu pozisyonu kaçırmasına inanamadıklarını söyledi. Enzo Maresca ise oyuncusuna sahip çıkarak Haaland'ın ceza sahasında hep diri olduğunu, gol atmaya devam edeceğini belirtti.",
+  "City son sekiz lig maçında yalnızca bir galibiyet alabildi. Rogers ve Palmer, gol sevinçlerinde hafta içindeki otel olayına gönderme yapan bir hareket yaptı. Xabi Alonso, Guéhi'nin Colwill'e ittiğini gördüğünü ama VAR'ı büyütmek istemediğini söyledi. Arsenal pazar günü eksik maçında Bournemouth'u ağırlayacak."
+ ],
+ "players": [
+  "levi-colwill",
+  "morgan-rogers",
+  "pedro-neto",
+  "antoine-semenyo",
+  "iliman-ndiaye",
+  "jeremy-doku",
+  "erling-haaland",
+  "elliot-anderson",
+  "estevao",
+  "cole-palmer",
+  "josko-gvardiol",
+  "emiliano-martinez",
+  "marc-guehi",
+  "gianluigi-donnarumma"
+ ],
+ "clubs": [
+  "manchester-city",
+  "chelsea"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league"
+ }
+}

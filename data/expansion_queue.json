@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "careers": 273,
+ "updated": "2026-12-13",
+ "careers": 305,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -17,37 +17,27 @@
    ]
   },
   {
-   "club": "FC Basel",
-   "links": 6,
-   "players": [
-    "mohamed-salah",
-    "riccardo-calafiori",
-    "thierno-barry",
-    "strahinja-pavlovic",
-    "dan-ndoye",
-    "noah-okafor"
-   ]
-  },
-  {
    "club": "Leicester City",
-   "links": 5,
+   "links": 6,
    "players": [
     "harry-kane",
     "wilfred-ndidi",
     "harvey-barnes",
     "kiernan-dewsbury-hall",
-    "youri-tielemans"
+    "youri-tielemans",
+    "wesley-fofana"
    ]
   },
   {
    "club": "Jong PSV",
-   "links": 5,
+   "links": 6,
    "players": [
     "donyell-malen",
     "ismael-saibari",
     "cody-gakpo",
     "savio",
-    "noni-madueke"
+    "noni-madueke",
+    "jarrad-branthwaite"
    ]
   },
   {
@@ -112,19 +102,19 @@
    ]
   },
   {
+   "club": "Spezia",
+   "links": 2,
+   "players": [
+    "pio-esposito",
+    "ethan-ampadu"
+   ]
+  },
+  {
    "club": "Mirandés",
    "links": 2,
    "players": [
     "nicolas-jackson",
     "sergio-camello"
-   ]
-  },
-  {
-   "club": "FC Sion",
-   "links": 2,
-   "players": [
-    "matheus-cunha",
-    "federico-dimarco"
    ]
   },
   {
@@ -160,11 +150,27 @@
    ]
   },
   {
+   "club": "Jong AZ",
+   "links": 2,
+   "players": [
+    "milos-kerkez",
+    "teun-koopmeiners"
+   ]
+  },
+  {
    "club": "Sparta Prague",
    "links": 2,
    "players": [
     "patrik-schick",
     "david-hancko"
+   ]
+  },
+  {
+   "club": "Fortuna Düsseldorf",
+   "links": 2,
+   "players": [
+    "christos-tzolis",
+    "ao-tanaka"
    ]
   },
   {
@@ -273,13 +279,6 @@
    ]
   },
   {
-   "club": "Spezia",
-   "links": 1,
-   "players": [
-    "pio-esposito"
-   ]
-  },
-  {
    "club": "Newport County",
    "links": 1,
    "players": [
@@ -308,13 +307,6 @@
    ]
   },
   {
-   "club": "Dynamo Kyiv",
-   "links": 1,
-   "players": [
-    "illia-zabarnyi"
-   ]
-  },
-  {
    "club": "Ludogorets Razgrad",
    "links": 1,
    "players": [
@@ -333,13 +325,6 @@
    "links": 1,
    "players": [
     "antonio-raimondo"
-   ]
-  },
-  {
-   "club": "Jong AZ",
-   "links": 1,
-   "players": [
-    "milos-kerkez"
    ]
   },
   {
@@ -462,13 +447,6 @@
    ]
   },
   {
-   "club": "Fortuna Düsseldorf",
-   "links": 1,
-   "players": [
-    "christos-tzolis"
-   ]
-  },
-  {
    "club": "Ferroviária",
    "links": 1,
    "players": [
@@ -494,6 +472,55 @@
    "links": 1,
    "players": [
     "younes-ebnoutalib"
+   ]
+  },
+  {
+   "club": "Carlisle United",
+   "links": 1,
+   "players": [
+    "jarrad-branthwaite"
+   ]
+  },
+  {
+   "club": "Fleetwood Town",
+   "links": 1,
+   "players": [
+    "james-hill"
+   ]
+  },
+  {
+   "club": "Caen",
+   "links": 1,
+   "players": [
+    "tidiam-gomis"
+   ]
+  },
+  {
+   "club": "Exeter City",
+   "links": 1,
+   "players": [
+    "ethan-ampadu"
+   ]
+  },
+  {
+   "club": "Hercules",
+   "links": 1,
+   "players": [
+    "abde-ezzalzouli"
+   ]
+  },
+  {
+   "club": "Rotherham United",
+   "links": 1,
+   "players": [
+    "reece-james"
+   ]
+  },
+  {
+   "club": "Accrington Stanley",
+   "links": 1,
+   "players": [
+    "james-trafford"
    ]
   }
  ]
