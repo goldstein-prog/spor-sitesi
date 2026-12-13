@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 17,
  "rows": [
   {
@@ -22,14 +22,14 @@
   },
   {
    "team": "Falkirk",
-   "o": 17,
+   "o": 18,
    "av": 5,
-   "p": 25
+   "p": 26
   },
   {
    "team": "Dundee United",
-   "o": 16,
-   "av": -3,
+   "o": 17,
+   "av": -5,
    "p": 23
   },
   {
@@ -40,9 +40,27 @@
   },
   {
    "team": "Dundee",
-   "o": 17,
-   "av": -9,
+   "o": 18,
+   "av": -11,
    "p": 20
+  },
+  {
+   "team": "St Mirren",
+   "o": 18,
+   "av": -16,
+   "p": 20
+  },
+  {
+   "team": "Aberdeen",
+   "o": 18,
+   "av": -7,
+   "p": 18
+  },
+  {
+   "team": "Kilmarnock",
+   "o": 18,
+   "av": -13,
+   "p": 18
   },
   {
    "team": "Motherwell",
@@ -51,28 +69,10 @@
    "p": 17
   },
   {
-   "team": "Aberdeen",
-   "o": 17,
-   "av": -7,
-   "p": 17
-  },
-  {
    "team": "Hibernian",
    "o": 17,
    "av": -8,
    "p": 17
-  },
-  {
-   "team": "St Mirren",
-   "o": 17,
-   "av": -18,
-   "p": 17
-  },
-  {
-   "team": "Kilmarnock",
-   "o": 17,
-   "av": -15,
-   "p": 15
   }
  ]
 }

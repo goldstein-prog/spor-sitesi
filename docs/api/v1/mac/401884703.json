@@ -1,1 +1,1 @@
-{"id":"401884703","league":"bundesliga","date":"2026-12-12T14:30Z","completed":false,"home":"fc-koln","away":"rb-leipzig","score":null,"venue":"RheinEnergieStadion","prob":{"home":0.249,"draw":0.25,"away":0.501},"xg":[1.05,1.59],"teams":{}}
+{"id":"401884703","league":"bundesliga","date":"2026-12-12T14:30Z","completed":true,"home":"fc-koln","away":"rb-leipzig","score":["4","1"],"venue":"RheinEnergieStadion","prob":{"home":0.293,"draw":0.259,"away":0.448},"xg":[1.14,1.47]}

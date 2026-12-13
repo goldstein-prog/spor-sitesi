@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 15,
  "rows": [
+  {
+   "team": "Etimesgutspor",
+   "o": 16,
+   "av": 32,
+   "p": 36
+  },
   {
    "team": "Eskişehirspor",
    "o": 15,
    "av": 30,
    "p": 34
-  },
-  {
-   "team": "Etimesgutspor",
-   "o": 15,
-   "av": 23,
-   "p": 33
   },
   {
    "team": "Balıkesirspor",
@@ -34,9 +34,9 @@
   },
   {
    "team": "Bursa Yıldırımspor",
-   "o": 15,
-   "av": 5,
-   "p": 26
+   "o": 16,
+   "av": 8,
+   "p": 29
   },
   {
    "team": "Bigaspor",
@@ -45,16 +45,16 @@
    "p": 26
   },
   {
-   "team": "Eskişehir Anadoluspor",
-   "o": 15,
-   "av": 6,
-   "p": 25
+   "team": "Ayvalıkgücü Belediyespor",
+   "o": 16,
+   "av": 1,
+   "p": 26
   },
   {
-   "team": "Ayvalıkgücü Belediyespor",
-   "o": 15,
-   "av": 0,
-   "p": 23
+   "team": "Eskişehir Anadoluspor",
+   "o": 16,
+   "av": 3,
+   "p": 25
   },
   {
    "team": "Gaziemir GOG",
@@ -87,15 +87,15 @@
    "p": 11
   },
   {
-   "team": "Söke 1970 Spor",
-   "o": 15,
-   "av": -14,
+   "team": "Altay",
+   "o": 16,
+   "av": -17,
    "p": 10
   },
   {
-   "team": "Altay",
-   "o": 15,
-   "av": -16,
+   "team": "Söke 1970 Spor",
+   "o": 16,
+   "av": -23,
    "p": 10
   },
   {

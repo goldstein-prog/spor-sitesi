@@ -1,1 +1,1 @@
-{"id":"401884708","league":"bundesliga","date":"2026-12-12T14:30Z","completed":false,"home":"vfb-stuttgart","away":"union-berlin","score":null,"venue":"MHPArena","prob":{"home":0.712,"draw":0.178,"away":0.11},"xg":[2.23,0.75],"teams":{}}
+{"id":"401884708","league":"bundesliga","date":"2026-12-12T14:30Z","completed":true,"home":"vfb-stuttgart","away":"union-berlin","score":["2","1"],"venue":"MHPArena","prob":{"home":0.715,"draw":0.177,"away":0.108},"xg":[2.25,0.74]}

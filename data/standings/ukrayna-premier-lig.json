@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 16,
  "rows": [
   {
@@ -23,11 +23,11 @@
   {
    "team": "Dynamo Kyiv",
    "o": 15,
-   "w": 9,
-   "d": 3,
+   "w": 10,
+   "d": 2,
    "l": 3,
-   "av": 9,
-   "p": 30
+   "av": 10,
+   "p": 32
   },
   {
    "team": "Karpaty Lviv",
@@ -87,10 +87,10 @@
    "team": "Livyi Bereh Kyiv",
    "o": 15,
    "w": 2,
-   "d": 8,
-   "l": 5,
-   "av": -5,
-   "p": 14
+   "d": 7,
+   "l": 6,
+   "av": -6,
+   "p": 13
   },
   {
    "team": "Epicentr Kamianets-Podilskyi",

@@ -1,1 +1,1 @@
-{"id":"401874820","league":"serie-a","date":"2026-12-12T14:00Z","completed":false,"home":"cagliari","away":"venezia","score":null,"venue":"Unipol Domus","prob":{"home":0.549,"draw":0.239,"away":0.213},"xg":[1.72,0.97],"teams":{}}
+{"id":"401874820","league":"serie-a","date":"2026-12-12T14:00Z","completed":true,"home":"cagliari","away":"venezia","score":["0","0"],"venue":"Unipol Domus","prob":{"home":0.546,"draw":0.239,"away":0.215},"xg":[1.71,0.98]}

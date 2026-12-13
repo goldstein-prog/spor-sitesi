@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 15,
  "rows": [
   {
    "team": "Saint-Étienne",
-   "o": 14,
+   "o": 15,
    "av": 15,
-   "p": 32
+   "p": 33
   },
   {
    "team": "AS Nancy Lorraine",
@@ -15,16 +15,16 @@
    "p": 30
   },
   {
+   "team": "Stade de Reims",
+   "o": 15,
+   "av": 10,
+   "p": 27
+  },
+  {
    "team": "Montpellier",
    "o": 14,
    "av": 8,
    "p": 25
-  },
-  {
-   "team": "Stade de Reims",
-   "o": 14,
-   "av": 9,
-   "p": 24
   },
   {
    "team": "Dunkerque",
@@ -34,8 +34,14 @@
   },
   {
    "team": "Metz",
-   "o": 14,
-   "av": 5,
+   "o": 15,
+   "av": 4,
+   "p": 23
+  },
+  {
+   "team": "Red Star FC 93",
+   "o": 15,
+   "av": -2,
    "p": 23
   },
   {
@@ -45,22 +51,16 @@
    "p": 22
   },
   {
+   "team": "Pau",
+   "o": 15,
+   "av": 1,
+   "p": 21
+  },
+  {
    "team": "Annecy",
    "o": 15,
    "av": -2,
    "p": 21
-  },
-  {
-   "team": "Pau",
-   "o": 14,
-   "av": 1,
-   "p": 20
-  },
-  {
-   "team": "Red Star FC 93",
-   "o": 14,
-   "av": -3,
-   "p": 20
   },
   {
    "team": "Boulogne",
@@ -106,8 +106,8 @@
   },
   {
    "team": "Grenoble",
-   "o": 14,
-   "av": -11,
+   "o": 15,
+   "av": -12,
    "p": 11
   }
  ]

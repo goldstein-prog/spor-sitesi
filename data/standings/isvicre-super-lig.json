@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-12",
- "week": 16,
+ "updated": "2026-12-13",
+ "week": 17,
  "rows": [
+  {
+   "team": "BSC Young Boys",
+   "o": 17,
+   "w": 12,
+   "d": 4,
+   "l": 1,
+   "av": 23,
+   "p": 40
+  },
   {
    "team": "FC Lugano",
    "o": 16,
@@ -10,15 +19,6 @@
    "l": 1,
    "av": 22,
    "p": 39
-  },
-  {
-   "team": "BSC Young Boys",
-   "o": 16,
-   "w": 11,
-   "d": 4,
-   "l": 1,
-   "av": 19,
-   "p": 37
   },
   {
    "team": "FC Sion",
@@ -31,21 +31,21 @@
   },
   {
    "team": "FC St. Gallen",
-   "o": 16,
+   "o": 17,
    "w": 8,
    "d": 2,
-   "l": 6,
-   "av": 2,
+   "l": 7,
+   "av": 1,
    "p": 26
   },
   {
    "team": "FC Zürich",
-   "o": 16,
+   "o": 17,
    "w": 6,
-   "d": 6,
+   "d": 7,
    "l": 4,
    "av": -1,
-   "p": 24
+   "p": 25
   },
   {
    "team": "Servette FC",
@@ -84,30 +84,30 @@
    "p": 16
   },
   {
-   "team": "Grasshopper Club Zürich",
-   "o": 16,
-   "w": 3,
-   "d": 5,
-   "l": 8,
-   "av": -15,
-   "p": 14
-  },
-  {
    "team": "FC Vaduz",
-   "o": 16,
-   "w": 3,
+   "o": 17,
+   "w": 4,
    "d": 3,
    "l": 10,
-   "av": -6,
-   "p": 12
+   "av": -5,
+   "p": 15
+  },
+  {
+   "team": "Grasshopper Club Zürich",
+   "o": 17,
+   "w": 3,
+   "d": 6,
+   "l": 8,
+   "av": -15,
+   "p": 15
   },
   {
    "team": "FC Lausanne-Sport",
-   "o": 16,
+   "o": 17,
    "w": 1,
    "d": 7,
-   "l": 8,
-   "av": -11,
+   "l": 9,
+   "av": -15,
    "p": 10
   }
  ]

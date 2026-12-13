@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 14,
  "rows": [
   {
@@ -10,14 +10,20 @@
   },
   {
    "team": "Manchester City",
-   "o": 14,
+   "o": 15,
    "av": 10,
-   "p": 27
+   "p": 28
   },
   {
    "team": "Liverpool",
-   "o": 14,
+   "o": 15,
    "av": 6,
+   "p": 26
+  },
+  {
+   "team": "Brentford",
+   "o": 15,
+   "av": 15,
    "p": 25
   },
   {
@@ -28,26 +34,26 @@
   },
   {
    "team": "Leeds United",
-   "o": 14,
+   "o": 15,
    "av": 7,
-   "p": 23
-  },
-  {
-   "team": "Brentford",
-   "o": 14,
-   "av": 13,
-   "p": 22
+   "p": 24
   },
   {
    "team": "Chelsea",
-   "o": 14,
+   "o": 15,
    "av": 3,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Bournemouth",
    "o": 14,
    "av": 3,
+   "p": 22
+  },
+  {
+   "team": "Newcastle United",
+   "o": 15,
+   "av": 1,
    "p": 22
   },
   {
@@ -64,12 +70,6 @@
   },
   {
    "team": "Aston Villa",
-   "o": 14,
-   "av": -2,
-   "p": 19
-  },
-  {
-   "team": "Newcastle United",
    "o": 14,
    "av": -2,
    "p": 19
@@ -94,20 +94,20 @@
   },
   {
    "team": "Fulham",
-   "o": 14,
-   "av": -3,
+   "o": 15,
+   "av": -5,
    "p": 13
-  },
-  {
-   "team": "Ipswich Town",
-   "o": 14,
-   "av": -10,
-   "p": 12
   },
   {
    "team": "Sunderland",
    "o": 14,
    "av": -11,
+   "p": 12
+  },
+  {
+   "team": "Ipswich Town",
+   "o": 15,
+   "av": -13,
    "p": 12
   },
   {

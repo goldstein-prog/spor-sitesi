@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "week": 13,
+ "updated": "2026-12-13",
+ "week": 14,
  "rows": [
   {
    "team": "Panathinaikos",
@@ -27,16 +27,22 @@
    "p": 25
   },
   {
+   "team": "Aris",
+   "o": 14,
+   "av": -3,
+   "p": 25
+  },
+  {
    "team": "OFI Crete",
    "o": 13,
    "av": 3,
    "p": 23
   },
   {
-   "team": "Aris",
-   "o": 13,
-   "av": -4,
-   "p": 22
+   "team": "Kalamata",
+   "o": 14,
+   "av": -2,
+   "p": 19
   },
   {
    "team": "Kifisia",
@@ -45,39 +51,33 @@
    "p": 18
   },
   {
-   "team": "Kalamata",
-   "o": 13,
-   "av": -3,
-   "p": 16
-  },
-  {
    "team": "Panetolikos",
-   "o": 13,
-   "av": -13,
+   "o": 14,
+   "av": -14,
    "p": 15
   },
   {
    "team": "Iraklis",
-   "o": 13,
-   "av": -6,
+   "o": 14,
+   "av": -7,
    "p": 13
   },
   {
    "team": "Asteras Tripoli",
-   "o": 13,
+   "o": 14,
    "av": -13,
+   "p": 9
+  },
+  {
+   "team": "Levadiakos",
+   "o": 14,
+   "av": -12,
    "p": 8
   },
   {
    "team": "Atromitos",
    "o": 12,
    "av": -8,
-   "p": 7
-  },
-  {
-   "team": "Levadiakos",
-   "o": 13,
-   "av": -12,
    "p": 7
   },
   {

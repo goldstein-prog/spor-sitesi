@@ -1,1 +1,1 @@
-{"id":"401884709","league":"bundesliga","date":"2026-12-12T14:30Z","completed":false,"home":"borussia-dortmund","away":"fc-augsburg","score":null,"venue":"Signal Iduna Park","prob":{"home":0.507,"draw":0.249,"away":0.244},"xg":[1.61,1.04],"teams":{}}
+{"id":"401884709","league":"bundesliga","date":"2026-12-12T14:30Z","completed":true,"home":"borussia-dortmund","away":"fc-augsburg","score":["4","2"],"venue":"Signal Iduna Park","prob":{"home":0.535,"draw":0.242,"away":0.223},"xg":[1.68,0.99]}

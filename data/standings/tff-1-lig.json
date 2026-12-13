@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 17,
  "rows": [
   {
@@ -7,6 +7,12 @@
    "o": 17,
    "av": 23,
    "p": 39
+  },
+  {
+   "team": "Iğdır FK",
+   "o": 18,
+   "av": 7,
+   "p": 35
   },
   {
    "team": "Kayserispor",
@@ -21,22 +27,16 @@
    "p": 33
   },
   {
-   "team": "Iğdır FK",
-   "o": 17,
-   "av": 6,
-   "p": 32
-  },
-  {
    "team": "Bodrum FK",
-   "o": 17,
-   "av": 12,
+   "o": 18,
+   "av": 11,
    "p": 30
   },
   {
    "team": "Keçiörengücü",
-   "o": 17,
-   "av": 7,
-   "p": 27
+   "o": 18,
+   "av": 8,
+   "p": 30
   },
   {
    "team": "Esenler Erokspor",
@@ -51,27 +51,27 @@
    "p": 27
   },
   {
+   "team": "Fatih Karagümrük",
+   "o": 18,
+   "av": 4,
+   "p": 26
+  },
+  {
    "team": "Mardin 1969 Spor",
-   "o": 16,
-   "av": 2,
+   "o": 17,
+   "av": 1,
    "p": 25
   },
   {
-   "team": "Fatih Karagümrük",
-   "o": 17,
-   "av": 3,
-   "p": 23
+   "team": "Muğlaspor",
+   "o": 18,
+   "av": -5,
+   "p": 25
   },
   {
    "team": "Ümraniyespor",
    "o": 17,
    "av": 4,
-   "p": 22
-  },
-  {
-   "team": "Muğlaspor",
-   "o": 17,
-   "av": -6,
    "p": 22
   },
   {
@@ -100,14 +100,14 @@
   },
   {
    "team": "Pendikspor",
-   "o": 17,
-   "av": -10,
+   "o": 18,
+   "av": -11,
    "p": 17
   },
   {
    "team": "Sivasspor",
-   "o": 17,
-   "av": -13,
+   "o": 18,
+   "av": -14,
    "p": 13
   },
   {

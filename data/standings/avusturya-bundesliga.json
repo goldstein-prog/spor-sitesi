@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12",
- "week": 15,
+ "updated": "2026-12-13",
+ "week": 16,
  "rows": [
   {
    "team": "Rapid Vienna",
-   "o": 15,
-   "av": 33,
-   "p": 39
+   "o": 16,
+   "av": 37,
+   "p": 42
   },
   {
    "team": "RB Salzburg",
@@ -28,8 +28,8 @@
   },
   {
    "team": "SV Josko Ried",
-   "o": 15,
-   "av": 2,
+   "o": 16,
+   "av": -2,
    "p": 23
   },
   {
@@ -40,14 +40,14 @@
   },
   {
    "team": "SC Rheindorf Altach",
-   "o": 15,
-   "av": -12,
-   "p": 16
+   "o": 16,
+   "av": -9,
+   "p": 19
   },
   {
    "team": "WSG Swarovski Tirol",
-   "o": 15,
-   "av": -5,
+   "o": 16,
+   "av": -8,
    "p": 16
   },
   {

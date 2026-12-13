@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12",
- "week": 15,
+ "updated": "2026-12-13",
+ "week": 16,
  "rows": [
   {
    "team": "Barcelona",
-   "o": 16,
-   "av": 44,
-   "p": 45
+   "o": 17,
+   "av": 50,
+   "p": 48
   },
   {
    "team": "Real Madrid",
@@ -22,15 +22,21 @@
   },
   {
    "team": "Real Betis",
-   "o": 15,
+   "o": 16,
    "av": 5,
-   "p": 30
+   "p": 31
   },
   {
    "team": "Sevilla",
    "o": 16,
    "av": 5,
    "p": 26
+  },
+  {
+   "team": "Villarreal",
+   "o": 16,
+   "av": 6,
+   "p": 24
   },
   {
    "team": "Athletic Club",
@@ -45,22 +51,16 @@
    "p": 22
   },
   {
-   "team": "Villarreal",
-   "o": 15,
-   "av": 4,
+   "team": "Alavés",
+   "o": 16,
+   "av": 1,
    "p": 21
   },
   {
-   "team": "Alavés",
-   "o": 15,
-   "av": 1,
-   "p": 20
-  },
-  {
    "team": "Racing Santander",
-   "o": 15,
+   "o": 16,
    "av": -11,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Osasuna",
@@ -76,8 +76,8 @@
   },
   {
    "team": "Rayo Vallecano",
-   "o": 15,
-   "av": -10,
+   "o": 16,
+   "av": -12,
    "p": 18
   },
   {
@@ -99,16 +99,16 @@
    "p": 13
   },
   {
+   "team": "Levante",
+   "o": 16,
+   "av": -8,
+   "p": 13
+  },
+  {
    "team": "Getafe",
    "o": 15,
    "av": -16,
    "p": 13
-  },
-  {
-   "team": "Levante",
-   "o": 15,
-   "av": -8,
-   "p": 12
   },
   {
    "team": "Elche",
@@ -118,8 +118,8 @@
   },
   {
    "team": "Málaga",
-   "o": 15,
-   "av": -21,
+   "o": 16,
+   "av": -27,
    "p": 5
   }
  ]

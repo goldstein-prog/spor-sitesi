@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "week": 13,
+ "updated": "2026-12-13",
+ "week": 14,
  "rows": [
   {
    "team": "Union St.-Gilloise",
@@ -34,8 +34,8 @@
   },
   {
    "team": "Standard Liege",
-   "o": 13,
-   "av": 5,
+   "o": 14,
+   "av": 3,
    "p": 21
   },
   {
@@ -45,10 +45,22 @@
    "p": 19
   },
   {
+   "team": "Zulte-Waregem",
+   "o": 14,
+   "av": -4,
+   "p": 18
+  },
+  {
+   "team": "Waasland-Beveren",
+   "o": 14,
+   "av": -6,
+   "p": 17
+  },
+  {
    "team": "Lommel SK",
-   "o": 13,
+   "o": 14,
    "av": 0,
-   "p": 16
+   "p": 17
   },
   {
    "team": "OH Leuven",
@@ -58,26 +70,14 @@
   },
   {
    "team": "Cercle Brugge KSV",
-   "o": 13,
-   "av": -5,
-   "p": 15
-  },
-  {
-   "team": "Zulte-Waregem",
-   "o": 13,
-   "av": -6,
+   "o": 14,
+   "av": -8,
    "p": 15
   },
   {
    "team": "KVC Westerlo",
    "o": 13,
    "av": -7,
-   "p": 14
-  },
-  {
-   "team": "Waasland-Beveren",
-   "o": 13,
-   "av": -9,
    "p": 14
   },
   {
@@ -88,9 +88,9 @@
   },
   {
    "team": "Antwerp",
-   "o": 13,
+   "o": 14,
    "av": -7,
-   "p": 12
+   "p": 13
   },
   {
    "team": "KV Mechelen",
@@ -100,15 +100,15 @@
   },
   {
    "team": "RAAL La Louvière",
-   "o": 13,
+   "o": 14,
    "av": -12,
-   "p": 10
+   "p": 11
   },
   {
    "team": "KV Kortrijk",
-   "o": 13,
+   "o": 14,
    "av": -20,
-   "p": 5
+   "p": 6
   }
  ]
 }

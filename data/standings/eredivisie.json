@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "week": 15,
  "rows": [
   {
@@ -7,6 +7,12 @@
    "o": 15,
    "av": 33,
    "p": 35
+  },
+  {
+   "team": "Heerenveen",
+   "o": 16,
+   "av": 15,
+   "p": 33
   },
   {
    "team": "Ajax Amsterdam",
@@ -18,12 +24,6 @@
    "team": "FC Twente",
    "o": 15,
    "av": 19,
-   "p": 30
-  },
-  {
-   "team": "Heerenveen",
-   "o": 15,
-   "av": 12,
    "p": 30
   },
   {
@@ -40,14 +40,20 @@
   },
   {
    "team": "Fortuna Sittard",
-   "o": 15,
-   "av": 0,
+   "o": 16,
+   "av": -1,
    "p": 24
   },
   {
-   "team": "Go Ahead Eagles",
+   "team": "Excelsior",
    "o": 15,
-   "av": -7,
+   "av": -9,
+   "p": 20
+  },
+  {
+   "team": "Go Ahead Eagles",
+   "o": 16,
+   "av": -10,
    "p": 20
   },
   {
@@ -57,10 +63,10 @@
    "p": 19
   },
   {
-   "team": "Excelsior",
-   "o": 14,
-   "av": -11,
-   "p": 17
+   "team": "FC Utrecht",
+   "o": 16,
+   "av": -16,
+   "p": 18
   },
   {
    "team": "FC Groningen",
@@ -76,15 +82,9 @@
   },
   {
    "team": "PEC Zwolle",
-   "o": 15,
-   "av": -9,
+   "o": 16,
+   "av": -11,
    "p": 17
-  },
-  {
-   "team": "FC Utrecht",
-   "o": 15,
-   "av": -17,
-   "p": 15
   },
   {
    "team": "Sparta Rotterdam",
