@@ -14,6 +14,7 @@ from valuation import fmt, POS_NAME
 from valuation_v2 import value  # formül v2 (2 Ara 2026)
 import kits
 import match_pages
+import tahmin_page
 import club_strength
 import urllib.parse
 import news_pages
@@ -24,6 +25,7 @@ C = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 BASE, URL, L, SN = C["base_path"].rstrip("/"), C["site_url"].rstrip("/"), C["lang"], C["site_name"]
 TODAY = date.today().isoformat()
 _md = os.path.join(ROOT, "data", "matches")
+HAS_TAHMIN = bool(C.get("tahmin", {}).get("public"))  # tahmin oyunu menüde (config.json)
 HAS_MATCHES = os.path.isdir(_md) and any(f.endswith(".json") for f in os.listdir(_md))  # maç sayfaları yazılmadan önce menüde görünsün
 HAS_NEWS = bool(news_pages.load())
 e = html.escape
@@ -86,7 +88,7 @@ def tabbar(parts):
             ("Ligler", ["ligler"], "cup", sec in ("ligler", "lig", "kulup", "oyuncu")),
             *([("Haberler", ["haberler"], "news", sec in ("haberler", "haber"))] if HAS_NEWS else [])]
     more = [("Karşılaştır", ["karsilastir"]), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-            ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
+            *([("Kim kazanır?", ["tahmin"])] if HAS_TAHMIN else []), ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"]), *([("Bize yazın", ["bize-yazin"])] if FB else []), ("Gizlilik Politikası", ["gizlilik"])]
     svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{_ICON[k]}</svg>'
     links = "".join(f'<a href="{link(*p)}"{" class=on aria-current=page" if on else ""}>{svg(i)}<span>{n}</span></a>' for n, p, i, on in tabs)
     on_more = sec in ("karsilastir", "en-degerli-oyuncular", "kulupler", "genc-yetenekler", "transferler", "serbest-oyuncular", "milli-takimlar", "milli-takim", "para-ve-puan", "deger-degisimleri", "nasil-hesapliyoruz", "bize-yazin", "gizlilik")
@@ -104,7 +106,7 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     nav = "".join(f'<a href="{link(*p)}">{n}</a>' for n, p in [(f"{lg['flag']} {lg['short']}", ["lig", lg["id"]]) for lg in leagues if lg.get("tier", 1) == 1 and not lg.get("group")] + [
         *([("Maçlar", ["maclar"])] if HAS_MATCHES else []), ("Oyuncular", ["en-degerli-oyuncular"]), ("Kulüpler", ["kulupler"]), ("Genç Yetenekler", ["genc-yetenekler"]),
-        ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
+        *([("Kim kazanır?", ["tahmin"])] if HAS_TAHMIN else []), ("Transferler", ["transferler"]), ("Serbest Oyuncular", ["serbest-oyuncular"]), ("Milli Takımlar", ["milli-takimlar"]), ("Para ve Puan", ["para-ve-puan"]), ("Değer Değişimleri", ["deger-degisimleri"]), ("Nasıl Hesaplıyoruz?", ["nasil-hesapliyoruz"])])
     open(path, "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="{L}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | {SN}</title><meta property="og:site_name" content="{SN}"><meta name="description" content="{e(desc)}">
@@ -489,6 +491,8 @@ def build():
     mctx = {"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
                                                 "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")}
     fixtures, HAS_MATCHES = match_pages.render(mctx)
+    global HAS_TAHMIN
+    HAS_TAHMIN = tahmin_page.render({**mctx, "config": C})
 
     club_news, _ = news_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "player_index": {p["slug"]: p for p in players},
                                       "write": write, "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
@@ -743,12 +747,13 @@ def build():
           """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
           [("Karşılaştır", None)])
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 12 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<p class="muted">Son güncelleme: 13 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
 <section class="card"><h2>Geliştirici</h2><p>Kramponomi, <b>Turqaven Interactive</b> tarafından geliştirilir. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
-<section class="card"><h2>Kısaca</h2><p>Kramponomi'de hesap yoktur; adını, e-postanı veya konumunu istemeyiz ve toplamayız. Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
+<section class="card"><h2>Kısaca</h2><p>Kramponomi'yi kullanmak için hesap gerekmez; adını, e-postanı veya konumunu istemeyiz. Tek istisna, isteğe bağlı <b>"Kim kazanır?" tahmin oyunudur</b>: oynamak istersen Google hesabınla giriş yaparsın (aşağıda ayrıntısı var). Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
 <section class="card"><h2>Hangi veriler işlenir?</h2><ul>
 <li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
 <li><b>Cihazındaki önbellek:</b> Sayfaların çevrimdışı açılabilmesi için tarayıcı/uygulama, sayfaları yalnız senin cihazında saklar. Bu veri bize gönderilmez; tarayıcı ayarlarından silebilirsin.</li>
+<li><b>"Kim kazanır?" tahmin oyunu (isteğe bağlı):</b> Google ile giriş yaptığında Google'dan hesap kimliğin, e-posta adresin ve adın gelir; bunlar giriş için Supabase (Supabase Inc.; veriler Frankfurt, Almanya'daki sunucularda) üzerinde saklanır. Ayrıca seçtiğin takma ad, tahminlerin ve puanların saklanır. Sıralamada <b>yalnızca takma adın</b> ve puanın görünür; e-postan ve adın hiçbir yerde gösterilmez, üçüncü kişilerle paylaşılmaz, reklam için kullanılmaz. Amaç yalnızca oyunu oynatmak, puanları hesaplamak ve hileyi önlemektir (KVKK m.5/2-c, sözleşmenin ifası). Oyun sayfasındaki <b>"Hesabımı ve tahminlerimi sil"</b> düğmesiyle hesabını ve tüm verilerini istediğin an kalıcı olarak silebilirsin. Veriler yurt dışında (AB) barındırıldığı için girişte bu aktarıma açık rızan da alınır.</li>
 <li><b>Geri bildirim formu:</b> "Bize yazın" formu Google Formlar ile çalışır. Ad istenmez; e-posta isteğe bağlıdır ve yalnız sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz, konu kapanınca silinir. Formu kullanırken Google'ın gizlilik politikası da geçerlidir.</li>
 </ul></section>
 <section class="card"><h2>Çocuklar</h2><p>Kramponomi çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p></section>

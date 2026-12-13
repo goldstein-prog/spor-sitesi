@@ -15,5 +15,10 @@
       "mesaj": "entry.5939728",
       "eposta": "entry.627608134"
     }
+  },
+  "tahmin": {
+    "url": "https://kphoeoluvwkvqrnrpyuh.supabase.co",
+    "key": "sb_publishable_D33v6dN15FS9uN853blvxg_LeGRPqaD",
+    "public": false
   }
 }
