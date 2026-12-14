@@ -1,1 +1,1 @@
-{"id":"401878916","league":"belcika-pro-lig","date":"2026-12-13T17:30Z","completed":false,"home":"kv-mechelen","away":"union-st-gilloise","score":null,"venue":"AFAS Stadion","prob":{"home":0.14,"draw":0.201,"away":0.659},"xg":[0.82,2.04]}
+{"id":"401878916","league":"belcika-pro-lig","date":"2026-12-13T17:30Z","completed":true,"home":"kv-mechelen","away":"union-st-gilloise","score":["0","4"],"venue":"AFAS Stadion","prob":{"home":0.122,"draw":0.188,"away":0.69},"xg":[0.78,2.15]}

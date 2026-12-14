@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401931985",
-   "league": "meksika-liga-mx",
-   "date": "2026-12-06T03:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "cruz-azul",
-   "away": "toluca",
-   "hs": "2",
-   "as": "0",
-   "venue": "Estadio Banorte",
-   "light": true
-  },
   {
    "id": "401931987",
    "league": "meksika-liga-mx",

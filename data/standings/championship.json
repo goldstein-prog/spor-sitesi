@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "week": 21,
  "rows": [
   {
@@ -69,6 +69,12 @@
    "p": 30
   },
   {
+   "team": "Norwich City",
+   "o": 21,
+   "av": 9,
+   "p": 29
+  },
+  {
    "team": "Wrexham",
    "o": 21,
    "av": 1,
@@ -85,12 +91,6 @@
    "o": 21,
    "av": -2,
    "p": 29
-  },
-  {
-   "team": "Norwich City",
-   "o": 20,
-   "av": 9,
-   "p": 28
   },
   {
    "team": "Cardiff City",
@@ -112,9 +112,9 @@
   },
   {
    "team": "Lincoln City",
-   "o": 20,
+   "o": 21,
    "av": -15,
-   "p": 19
+   "p": 20
   },
   {
    "team": "Bristol City",

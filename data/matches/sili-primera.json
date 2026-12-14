@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401850709",
-   "league": "sili-primera",
-   "date": "2026-12-05T21:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "deportes-limache",
-   "away": "deportes-concepcion",
-   "hs": "1",
-   "as": "0",
-   "venue": "Estadio Lucio Fariña Fernández",
-   "light": true
-  },
-  {
-   "id": "401850710",
-   "league": "sili-primera",
-   "date": "2026-12-05T21:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "huachipato",
-   "away": "nublense",
-   "hs": "1",
-   "as": "1",
-   "venue": "Estadio Huachipato-CAP Acero",
-   "light": true
-  },
-  {
-   "id": "401850715",
-   "league": "sili-primera",
-   "date": "2026-12-05T21:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "la-serena",
-   "away": "audax-italiano",
-   "hs": "0",
-   "as": "0",
-   "venue": "Estadio La Portada",
-   "light": true
-  },
-  {
-   "id": "401850713",
-   "league": "sili-primera",
-   "date": "2026-12-05T21:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "palestino",
-   "away": "everton-cd",
-   "hs": "0",
-   "as": "3",
-   "venue": "Estadio Municipal de La Cisterna",
-   "light": true
-  },
   {
    "id": "401850711",
    "league": "sili-primera",

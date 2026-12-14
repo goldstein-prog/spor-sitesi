@@ -1,1 +1,1 @@
-{"id":"401843514","league":"eliteserien","date":"2026-12-13T16:00Z","completed":false,"home":"lillestrom","away":"tromso","score":null,"venue":"Arasen Stadion","prob":{"home":0.455,"draw":0.258,"away":0.287},"xg":[1.48,1.12]}
+{"id":"401843514","league":"eliteserien","date":"2026-12-13T16:00Z","completed":true,"home":"lillestrom","away":"tromso","score":["0","3"],"venue":"Arasen Stadion","prob":{"home":0.437,"draw":0.261,"away":0.303},"xg":[1.44,1.16]}

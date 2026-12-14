@@ -1,1 +1,1 @@
-{"id":"401885021","league":"2-bundesliga","date":"2026-12-13T12:30Z","completed":false,"home":"vfl-osnabruck","away":"st-pauli","score":null,"venue":"Stadion an der Bremer Brücke'","prob":{"home":0.317,"draw":0.262,"away":0.421},"xg":[1.19,1.41]}
+{"id":"401885021","league":"2-bundesliga","date":"2026-12-13T12:30Z","completed":true,"home":"vfl-osnabruck","away":"st-pauli","score":["0","0"],"venue":"Stadion an der Bremer Brücke'","prob":{"home":0.319,"draw":0.263,"away":0.419},"xg":[1.19,1.4]}

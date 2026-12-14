@@ -1,1 +1,1 @@
-{"id":"401896709","league":"yunanistan-super-lig","date":"2026-12-13T17:30Z","completed":false,"home":"paok","away":"panathinaikos","score":null,"venue":"Toumba Stadium","prob":{"home":0.338,"draw":0.264,"away":0.397},"xg":[1.23,1.36]}
+{"id":"401896709","league":"yunanistan-super-lig","date":"2026-12-13T17:30Z","completed":true,"home":"paok","away":"panathinaikos","score":["1","2"],"venue":"Toumba Stadium","prob":{"home":0.333,"draw":0.264,"away":0.403},"xg":[1.22,1.37]}

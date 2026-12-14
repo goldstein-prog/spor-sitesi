@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "week": 17,
  "rows": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "team": "Heart of Midlothian",
-   "o": 16,
-   "av": 22,
-   "p": 32
+   "o": 17,
+   "av": 25,
+   "p": 35
   },
   {
    "team": "Falkirk",
@@ -64,8 +64,8 @@
   },
   {
    "team": "Motherwell",
-   "o": 17,
-   "av": -5,
+   "o": 18,
+   "av": -8,
    "p": 17
   },
   {

@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-13",
- "week": 17,
+ "updated": "2026-12-14",
+ "week": 18,
  "rows": [
   {
    "team": "Bursaspor",
-   "o": 17,
-   "av": 23,
-   "p": 39
+   "o": 18,
+   "av": 25,
+   "p": 42
+  },
+  {
+   "team": "Kayserispor",
+   "o": 18,
+   "av": 24,
+   "p": 37
   },
   {
    "team": "Iğdır FK",
@@ -15,15 +21,9 @@
    "p": 35
   },
   {
-   "team": "Kayserispor",
-   "o": 17,
-   "av": 22,
-   "p": 34
-  },
-  {
    "team": "Batman Petrolspor",
-   "o": 17,
-   "av": 10,
+   "o": 18,
+   "av": 8,
    "p": 33
   },
   {
@@ -57,6 +57,12 @@
    "p": 26
   },
   {
+   "team": "Ümraniyespor",
+   "o": 18,
+   "av": 6,
+   "p": 25
+  },
+  {
    "team": "Mardin 1969 Spor",
    "o": 17,
    "av": 1,
@@ -69,15 +75,9 @@
    "p": 25
   },
   {
-   "team": "Ümraniyespor",
-   "o": 17,
-   "av": 4,
-   "p": 22
-  },
-  {
    "team": "Sarıyer",
-   "o": 16,
-   "av": -5,
+   "o": 17,
+   "av": -7,
    "p": 20
   },
   {
@@ -88,8 +88,8 @@
   },
   {
    "team": "Bandırmaspor",
-   "o": 17,
-   "av": -2,
+   "o": 18,
+   "av": -4,
    "p": 18
   },
   {
@@ -105,21 +105,21 @@
    "p": 17
   },
   {
+   "team": "İstanbulspor",
+   "o": 18,
+   "av": -21,
+   "p": 14
+  },
+  {
    "team": "Sivasspor",
    "o": 18,
    "av": -14,
    "p": 13
   },
   {
-   "team": "İstanbulspor",
-   "o": 17,
-   "av": -22,
-   "p": 11
-  },
-  {
    "team": "Boluspor",
-   "o": 17,
-   "av": -28,
+   "o": 18,
+   "av": -29,
    "p": 5
   }
  ]

@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401874722",
-   "league": "danimarka-superliga",
-   "date": "2026-12-05T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "agf",
-   "away": "randers-fc",
-   "hs": "2",
-   "as": "2",
-   "venue": "Vejlby Stadion",
-   "light": true
-  },
   {
    "id": "401874733",
    "league": "danimarka-superliga",

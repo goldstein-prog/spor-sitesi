@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401879786",
-   "league": "rusya-premier-lig",
-   "date": "2026-12-05T10:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "akron-tolyatti",
-   "away": "gazovik-orenburg",
-   "hs": "1",
-   "as": "1",
-   "venue": "Samara Arena",
-   "light": true
-  },
-  {
-   "id": "401879787",
-   "league": "rusya-premier-lig",
-   "date": "2026-12-05T12:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "rodina-moscow",
-   "away": "cska-moscow",
-   "hs": "7",
-   "as": "3",
-   "venue": "Arena Khimki",
-   "light": true
-  },
-  {
-   "id": "401879785",
-   "league": "rusya-premier-lig",
-   "date": "2026-12-05T14:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "zenit-st-petersburg",
-   "away": "fc-baltika-kaliningrad",
-   "hs": "1",
-   "as": "1",
-   "venue": "Saint Petersburg Stadium",
-   "light": true
-  },
-  {
-   "id": "401879788",
-   "league": "rusya-premier-lig",
-   "date": "2026-12-05T16:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "akhmat-grozny",
-   "away": "lokomotiv-moscow",
-   "hs": "2",
-   "as": "2",
-   "venue": "Akhmat-Arena",
-   "light": true
-  },
   {
    "id": "401879784",
    "league": "rusya-premier-lig",

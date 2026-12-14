@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "week": 7,
  "rows": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "team": "FC GOA",
-   "o": 8,
+   "o": 9,
    "av": 4,
-   "p": 14
+   "p": 15
   },
   {
    "team": "Kerala Blasters FC",
@@ -45,22 +45,22 @@
    "p": 11
   },
   {
+   "team": "East Bengal FC",
+   "o": 7,
+   "av": 6,
+   "p": 10
+  },
+  {
    "team": "Sporting Club Delhi",
    "o": 8,
    "av": 2,
    "p": 10
   },
   {
-   "team": "East Bengal FC",
-   "o": 6,
-   "av": 4,
-   "p": 7
-  },
-  {
    "team": "Churchill Brothers",
-   "o": 8,
+   "o": 9,
    "av": -13,
-   "p": 6
+   "p": 7
   },
   {
    "team": "Odisha FC",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Mumbai City FC",
-   "o": 7,
-   "av": -8,
+   "o": 8,
+   "av": -10,
    "p": 2
   },
   {

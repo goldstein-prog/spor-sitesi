@@ -1,1 +1,1 @@
-{"id":"401896712","league":"yunanistan-super-lig","date":"2026-12-13T15:00Z","completed":false,"home":"atromitos","away":"olympiacos","score":null,"venue":"Peristeri Stadium","prob":{"home":0.147,"draw":0.206,"away":0.647},"xg":[0.83,2.0]}
+{"id":"401896712","league":"yunanistan-super-lig","date":"2026-12-13T15:00Z","completed":true,"home":"atromitos","away":"olympiacos","score":["1","2"],"venue":"Peristeri Stadium","prob":{"home":0.147,"draw":0.206,"away":0.647},"xg":[0.83,2.0]}

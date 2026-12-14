@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "week": 18,
  "rows": [
   {
    "team": "SK Slavia Praha",
-   "o": 17,
-   "av": 32,
+   "o": 18,
+   "av": 31,
    "p": 43
   },
   {
    "team": "FC Slovan Liberec",
-   "o": 17,
-   "av": 12,
-   "p": 34
+   "o": 18,
+   "av": 13,
+   "p": 37
   },
   {
    "team": "FK Mladá Boleslav",
@@ -34,8 +34,8 @@
   },
   {
    "team": "SK Sigma Olomouc",
-   "o": 17,
-   "av": 2,
+   "o": 18,
+   "av": 1,
    "p": 27
   },
   {
@@ -88,9 +88,9 @@
   },
   {
    "team": "1.FC Slovácko",
-   "o": 17,
-   "av": -15,
-   "p": 13
+   "o": 18,
+   "av": -14,
+   "p": 16
   },
   {
    "team": "FC Zlín",

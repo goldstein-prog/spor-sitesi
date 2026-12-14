@@ -1,1 +1,1 @@
-{"id":"401885028","league":"2-bundesliga","date":"2026-12-13T12:30Z","completed":false,"home":"vfl-bochum","away":"fc-heidenheim","score":null,"venue":"Vonovia Ruhrstadion","prob":{"home":0.451,"draw":0.259,"away":0.29},"xg":[1.48,1.13]}
+{"id":"401885028","league":"2-bundesliga","date":"2026-12-13T12:30Z","completed":true,"home":"vfl-bochum","away":"fc-heidenheim","score":["4","2"],"venue":"Vonovia Ruhrstadion","prob":{"home":0.475,"draw":0.255,"away":0.27},"xg":[1.53,1.09]}

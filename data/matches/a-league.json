@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401892131",
-   "league": "a-league",
-   "date": "2026-12-06T02:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "wellington-phoenix",
-   "away": "adelaide-united-fc",
-   "hs": "2",
-   "as": "1",
-   "venue": "Sky Stadium",
-   "light": true
-  },
   {
    "id": "401892129",
    "league": "a-league",
@@ -96,12 +83,12 @@
    "id": "401892123",
    "league": "a-league",
    "date": "2026-12-13T08:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "western-sydney-wanderers-fc",
    "away": "wellington-phoenix",
    "hs": "1",
-   "as": "4",
+   "as": "6",
    "venue": "CommBank Stadium",
    "light": true
   },

@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "week": 18,
  "rows": [
+  {
+   "team": "Lech Poznań",
+   "o": 17,
+   "w": 12,
+   "d": 3,
+   "l": 2,
+   "av": 22,
+   "p": 39
+  },
   {
    "team": "Górnik Zabrze",
    "o": 18,
@@ -10,15 +19,6 @@
    "l": 2,
    "av": 12,
    "p": 38
-  },
-  {
-   "team": "Lech Poznań",
-   "o": 16,
-   "w": 11,
-   "d": 3,
-   "l": 2,
-   "av": 19,
-   "p": 36
   },
   {
    "team": "Legia Warszawa",
@@ -37,6 +37,15 @@
    "l": 4,
    "av": 2,
    "p": 29
+  },
+  {
+   "team": "GKS Katowice",
+   "o": 18,
+   "w": 9,
+   "d": 1,
+   "l": 8,
+   "av": 9,
+   "p": 28
   },
   {
    "team": "Piast Gliwice",
@@ -58,30 +67,30 @@
   },
   {
    "team": "Jagiellonia Białystok",
-   "o": 16,
+   "o": 17,
    "w": 9,
    "d": 0,
-   "l": 7,
-   "av": 0,
+   "l": 8,
+   "av": -1,
    "p": 27
   },
   {
    "team": "Wisła Kraków",
-   "o": 17,
+   "o": 18,
    "w": 7,
    "d": 5,
-   "l": 5,
-   "av": 2,
+   "l": 6,
+   "av": 0,
    "p": 26
   },
   {
-   "team": "GKS Katowice",
-   "o": 17,
-   "w": 8,
-   "d": 1,
+   "team": "Korona Kielce",
+   "o": 18,
+   "w": 7,
+   "d": 3,
    "l": 8,
-   "av": 7,
-   "p": 25
+   "av": -8,
+   "p": 24
   },
   {
    "team": "Raków Częstochowa",
@@ -90,15 +99,6 @@
    "d": 0,
    "l": 11,
    "av": -1,
-   "p": 21
-  },
-  {
-   "team": "Cracovia",
-   "o": 17,
-   "w": 6,
-   "d": 3,
-   "l": 8,
-   "av": -2,
    "p": 21
   },
   {
@@ -111,12 +111,12 @@
    "p": 21
   },
   {
-   "team": "Korona Kielce",
-   "o": 17,
+   "team": "Cracovia",
+   "o": 18,
    "w": 6,
    "d": 3,
-   "l": 8,
-   "av": -9,
+   "l": 9,
+   "av": -5,
    "p": 21
   },
   {

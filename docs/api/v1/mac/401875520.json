@@ -1,1 +1,1 @@
-{"id":"401875520","league":"eredivisie","date":"2026-12-13T19:00Z","completed":false,"home":"ajax-amsterdam","away":"sc-cambuur","score":null,"venue":"Johan Cruijff Arena","prob":{"home":0.659,"draw":0.201,"away":0.14},"xg":[2.04,0.82]}
+{"id":"401875520","league":"eredivisie","date":"2026-12-13T19:00Z","completed":true,"home":"ajax-amsterdam","away":"sc-cambuur","score":["2","1"],"venue":"Johan Cruijff Arena","prob":{"home":0.66,"draw":0.201,"away":0.139},"xg":[2.05,0.81]}

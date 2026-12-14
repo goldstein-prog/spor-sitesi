@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401876678",
-   "league": "ligue-2",
-   "date": "2026-12-05T13:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "dunkerque",
-   "away": "red-star-fc",
-   "hs": "3",
-   "as": "2",
-   "venue": "Stade Marcel-Tribut",
-   "light": true
-  },
-  {
-   "id": "401876674",
-   "league": "ligue-2",
-   "date": "2026-12-05T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "saint-etienne",
-   "away": "as-nancy-lorraine",
-   "hs": "0",
-   "as": "0",
-   "venue": "Stade Geoffroy Guichard",
-   "light": true
-  },
   {
    "id": "401876675",
    "league": "ligue-2",

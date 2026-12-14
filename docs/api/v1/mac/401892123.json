@@ -1,1 +1,1 @@
-{"id":"401892123","league":"a-league","date":"2026-12-13T08:00Z","completed":false,"home":"western-sydney-wanderers-fc","away":"wellington-phoenix","score":null,"venue":"CommBank Stadium","prob":{"home":0.454,"draw":0.259,"away":0.288},"xg":[1.48,1.12]}
+{"id":"401892123","league":"a-league","date":"2026-12-13T08:00Z","completed":true,"home":"western-sydney-wanderers-fc","away":"wellington-phoenix","score":["1","6"],"venue":"CommBank Stadium","prob":{"home":0.329,"draw":0.264,"away":0.407},"xg":[1.21,1.38]}

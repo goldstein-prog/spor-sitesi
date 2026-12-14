@@ -1,1 +1,1 @@
-{"id":"401880096","league":"championship","date":"2026-12-13T14:00Z","completed":false,"home":"lincoln-city","away":"norwich-city","score":null,"venue":"LNER Stadium","prob":{"home":0.25,"draw":0.25,"away":0.499},"xg":[1.05,1.59]}
+{"id":"401880096","league":"championship","date":"2026-12-13T14:00Z","completed":true,"home":"lincoln-city","away":"norwich-city","score":["2","2"],"venue":"LNER Stadium","prob":{"home":0.254,"draw":0.252,"away":0.494},"xg":[1.06,1.58]}

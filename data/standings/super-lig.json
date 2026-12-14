@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "week": 14,
+ "updated": "2026-12-14",
+ "week": 15,
  "rows": [
   {
    "team": "Galatasaray",
@@ -10,8 +10,8 @@
   },
   {
    "team": "Trabzonspor",
-   "o": 14,
-   "av": 23,
+   "o": 15,
+   "av": 21,
    "p": 34
   },
   {
@@ -27,40 +27,40 @@
    "p": 29
   },
   {
+   "team": "Fenerbahçe",
+   "o": 15,
+   "av": 24,
+   "p": 27
+  },
+  {
    "team": "Kasımpaşa",
    "o": 15,
    "av": 7,
    "p": 27
   },
   {
-   "team": "Fenerbahçe",
-   "o": 14,
-   "av": 22,
-   "p": 24
+   "team": "Kocaelispor",
+   "o": 15,
+   "av": 6,
+   "p": 27
   },
   {
    "team": "Başakşehir",
-   "o": 14,
-   "av": 8,
-   "p": 24
-  },
-  {
-   "team": "Kocaelispor",
-   "o": 14,
-   "av": 5,
+   "o": 15,
+   "av": 6,
    "p": 24
   },
   {
    "team": "Çaykur Rizespor",
-   "o": 14,
-   "av": -1,
-   "p": 20
+   "o": 15,
+   "av": 1,
+   "p": 23
   },
   {
    "team": "Göztepe",
-   "o": 14,
-   "av": 3,
-   "p": 19
+   "o": 15,
+   "av": 5,
+   "p": 22
   },
   {
    "team": "Çorum FK",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Gençlerbirliği",
-   "o": 14,
-   "av": -10,
+   "o": 15,
+   "av": -11,
    "p": 15
   },
   {
@@ -82,8 +82,8 @@
   },
   {
    "team": "Konyaspor",
-   "o": 14,
-   "av": -7,
+   "o": 15,
+   "av": -9,
    "p": 14
   },
   {

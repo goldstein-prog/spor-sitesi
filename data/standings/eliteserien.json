@@ -1,101 +1,101 @@
 {
- "updated": "2026-12-13",
- "week": 29,
+ "updated": "2026-12-14",
+ "week": 30,
  "rows": [
   {
    "team": "Bodo/Glimt",
-   "o": 29,
+   "o": 30,
+   "av": 52,
+   "p": 74
+  },
+  {
+   "team": "Viking FK",
+   "o": 30,
    "av": 51,
    "p": 71
   },
   {
-   "team": "Viking FK",
-   "o": 29,
-   "av": 48,
-   "p": 68
-  },
-  {
    "team": "Rosenborg",
-   "o": 29,
-   "av": 22,
-   "p": 51
+   "o": 30,
+   "av": 26,
+   "p": 54
   },
   {
    "team": "Lillestrom",
-   "o": 29,
-   "av": 4,
+   "o": 30,
+   "av": 1,
    "p": 51
   },
   {
    "team": "Tromso",
-   "o": 29,
-   "av": 9,
-   "p": 47
+   "o": 30,
+   "av": 12,
+   "p": 50
   },
   {
    "team": "Molde",
-   "o": 29,
+   "o": 30,
    "av": 15,
-   "p": 44
+   "p": 45
   },
   {
    "team": "SK Brann",
-   "o": 29,
-   "av": 5,
+   "o": 30,
+   "av": 3,
    "p": 39
   },
   {
-   "team": "Sarpsborg FK",
-   "o": 29,
-   "av": -12,
+   "team": "Fredrikstad",
+   "o": 30,
+   "av": -15,
+   "p": 35
+  },
+  {
+   "team": "Sandefjord",
+   "o": 30,
+   "av": -5,
    "p": 34
   },
   {
-   "team": "Fredrikstad",
-   "o": 29,
-   "av": -15,
+   "team": "Sarpsborg FK",
+   "o": 30,
+   "av": -13,
    "p": 34
   },
   {
    "team": "KFUM Oslo",
-   "o": 29,
-   "av": -19,
+   "o": 30,
+   "av": -23,
    "p": 34
   },
   {
    "team": "Vålerenga",
-   "o": 29,
-   "av": -10,
+   "o": 30,
+   "av": -13,
+   "p": 33
+  },
+  {
+   "team": "Kristiansund BK",
+   "o": 30,
+   "av": -17,
    "p": 33
   },
   {
    "team": "Hamarkameratene",
-   "o": 29,
-   "av": -17,
+   "o": 30,
+   "av": -20,
    "p": 32
   },
   {
-   "team": "Sandefjord",
-   "o": 29,
-   "av": -8,
-   "p": 31
-  },
-  {
-   "team": "Kristiansund BK",
-   "o": 29,
-   "av": -19,
-   "p": 30
-  },
-  {
    "team": "Aalesund",
-   "o": 29,
-   "av": -19,
-   "p": 25
+   "o": 30,
+   "av": -17,
+   "p": 28
   },
   {
    "team": "IK Start",
-   "o": 29,
-   "av": -35,
+   "o": 30,
+   "av": -37,
    "p": 25
   }
  ]

@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401925399",
-   "league": "hindistan-super-lig",
-   "date": "2026-12-05T11:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "fc-goa",
-   "away": "mumbai-city-fc",
-   "hs": "2",
-   "as": "0",
-   "venue": "Pandit Jawaharlal Nehru Stadium",
-   "light": true
-  },
-  {
-   "id": "401925398",
-   "league": "hindistan-super-lig",
-   "date": "2026-12-05T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "inter-kashi",
-   "away": "mohun-bagan-super-giant",
-   "hs": "2",
-   "as": "2",
-   "venue": "Shree Shiv Chhatrapati Sports Complex",
-   "light": true
-  },
   {
    "id": "401925397",
    "league": "hindistan-super-lig",
@@ -122,12 +96,12 @@
    "id": "401925390",
    "league": "hindistan-super-lig",
    "date": "2026-12-13T11:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "mumbai-city-fc",
    "away": "east-bengal-fc",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Mumbai Football Arena",
    "light": true
   },
@@ -135,12 +109,12 @@
    "id": "401925389",
    "league": "hindistan-super-lig",
    "date": "2026-12-13T14:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "churchill-brothers",
    "away": "fc-goa",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Pandit Jawaharlal Nehru Stadium",
    "light": true
   },
@@ -233,6 +207,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Kalinga Stadium",
+   "light": true
+  },
+  {
+   "id": "401925381",
+   "league": "hindistan-super-lig",
+   "date": "2026-12-21T14:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "mumbai-city-fc",
+   "away": "inter-kashi",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mumbai Football Arena",
    "light": true
   }
  ]

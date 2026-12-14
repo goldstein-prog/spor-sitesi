@@ -1,1 +1,1 @@
-{"id":"401899494","league":"serie-b","date":"2026-12-13T18:30Z","completed":false,"home":"modena","away":"catanzaro","score":null,"venue":"Alberto Braglia","prob":{"home":0.579,"draw":0.23,"away":0.191},"xg":[1.8,0.93]}
+{"id":"401899494","league":"serie-b","date":"2026-12-13T18:30Z","completed":true,"home":"modena","away":"catanzaro","score":["1","0"],"venue":"Alberto Braglia","prob":{"home":0.583,"draw":0.228,"away":0.189},"xg":[1.81,0.92]}

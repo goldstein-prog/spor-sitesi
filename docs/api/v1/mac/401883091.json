@@ -1,1 +1,1 @@
-{"id":"401883091","league":"laliga-2","date":"2026-12-13T13:00Z","completed":false,"home":"eibar","away":"sporting-gijon","score":null,"venue":"Ipurua","prob":{"home":0.475,"draw":0.255,"away":0.27},"xg":[1.53,1.09]}
+{"id":"401883091","league":"laliga-2","date":"2026-12-13T13:00Z","completed":true,"home":"eibar","away":"sporting-gijon","score":["0","0"],"venue":"Ipurua","prob":{"home":0.472,"draw":0.256,"away":0.272},"xg":[1.52,1.09]}

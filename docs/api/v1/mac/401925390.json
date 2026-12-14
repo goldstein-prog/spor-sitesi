@@ -1,1 +1,1 @@
-{"id":"401925390","league":"hindistan-super-lig","date":"2026-12-13T11:30Z","completed":false,"home":"mumbai-city-fc","away":"east-bengal-fc","score":null,"venue":"Mumbai Football Arena","prob":{"home":0.233,"draw":0.246,"away":0.521},"xg":[1.01,1.64]}
+{"id":"401925390","league":"hindistan-super-lig","date":"2026-12-13T11:30Z","completed":true,"home":"mumbai-city-fc","away":"east-bengal-fc","score":["0","2"],"venue":"Mumbai Football Arena","prob":{"home":0.213,"draw":0.238,"away":0.549},"xg":[0.97,1.72]}

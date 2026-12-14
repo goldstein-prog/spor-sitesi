@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-13T09:38+00:00",
+ "updated": "2026-12-14T01:49+00:00",
  "matches": [
-  {
-   "id": "401901999",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-05T13:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "golden-arrows",
-   "away": "kruger-united",
-   "hs": "3",
-   "as": "0",
-   "venue": "King Goodwill Zwelithini Stadium",
-   "light": true
-  },
-  {
-   "id": "401901995",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-05T13:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "milford-fc",
-   "away": "kaizer-chiefs",
-   "hs": "1",
-   "as": "2",
-   "venue": "Chatsworth Stadium",
-   "light": true
-  },
-  {
-   "id": "401901997",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-05T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "mamelodi-sundowns",
-   "away": "polokwane-city-fc",
-   "hs": "3",
-   "as": "0",
-   "venue": "Loftus Versfeld Stadium",
-   "light": true
-  },
-  {
-   "id": "401901996",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-05T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sekhukhune-united-fc",
-   "away": "amazulu",
-   "hs": "1",
-   "as": "1",
-   "venue": "Peter Mokaba Stadium",
-   "light": true
-  },
   {
    "id": "401901993",
    "league": "guney-afrika-premiership",

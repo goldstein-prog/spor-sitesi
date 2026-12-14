@@ -1,1 +1,1 @@
-{"id":"401896713","league":"yunanistan-super-lig","date":"2026-12-13T17:00Z","completed":false,"home":"aek-athens","away":"volos-nfc","score":null,"venue":"OPAP Arena","prob":{"home":0.816,"draw":0.125,"away":0.059},"xg":[2.73,0.61]}
+{"id":"401896713","league":"yunanistan-super-lig","date":"2026-12-13T17:00Z","completed":true,"home":"aek-athens","away":"volos-nfc","score":["4","0"],"venue":"OPAP Arena","prob":{"home":0.841,"draw":0.11,"away":0.049},"xg":[2.88,0.58]}

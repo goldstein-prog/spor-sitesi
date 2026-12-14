@@ -1,1 +1,1 @@
-{"id":"401888222","league":"super-lig","date":"2026-12-13T10:30Z","completed":false,"home":"kocaelispor","away":"genclerbirligi","score":null,"venue":"Yildiz Entegre Kocaeli Stadyumu","prob":{"home":0.561,"draw":0.235,"away":0.204},"xg":[1.75,0.95],"teams":{}}
+{"id":"401888222","league":"super-lig","date":"2026-12-13T10:30Z","completed":true,"home":"kocaelispor","away":"genclerbirligi","score":["2","1"],"venue":"Yildiz Entegre Kocaeli Stadyumu","prob":{"home":0.566,"draw":0.233,"away":0.2},"xg":[1.76,0.95]}
