@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-14T05:00+00:00",
+ "updated": "2026-12-14T09:58+00:00",
  "matches": [
-  {
-   "id": "401892129",
-   "league": "a-league",
-   "date": "2026-12-06T06:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sydney-fc",
-   "away": "melbourne-victory",
-   "hs": "2",
-   "as": "2",
-   "venue": "Allianz Stadium",
-   "light": true
-  },
   {
    "id": "401892128",
    "league": "a-league",

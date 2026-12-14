@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-14T05:00+00:00",
+ "updated": "2026-12-14T09:58+00:00",
  "matches": [
-  {
-   "id": "401877511",
-   "league": "j1-lig",
-   "date": "2026-12-06T06:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "gamba-osaka",
-   "away": "yokohama-f-marinos",
-   "hs": "0",
-   "as": "0",
-   "venue": "Suita City Football Stadium",
-   "light": true
-  },
-  {
-   "id": "401877521",
-   "league": "j1-lig",
-   "date": "2026-12-06T07:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "kashiwa-reysol",
-   "away": "avispa-fukuoka",
-   "hs": "1",
-   "as": "0",
-   "venue": "Sankyo Frontier Kashiwa Stadium",
-   "light": true
-  },
-  {
-   "id": "401877512",
-   "league": "j1-lig",
-   "date": "2026-12-06T07:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "machida-zelvia",
-   "away": "fagiano-okayama",
-   "hs": "1",
-   "as": "1",
-   "venue": "Machida Gion Stadium",
-   "light": true
-  },
   {
    "id": "401877495",
    "league": "j1-lig",
