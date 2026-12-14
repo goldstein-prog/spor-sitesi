@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13",
- "careers": 305,
+ "updated": "2026-12-14",
+ "careers": 335,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 8,
+   "links": 9,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -13,19 +13,21 @@
     "francisco-conceicao",
     "kenneth-taylor",
     "jurrien-timber",
-    "justin-kluivert"
+    "justin-kluivert",
+    "matthijs-de-ligt"
    ]
   },
   {
    "club": "Leicester City",
-   "links": 6,
+   "links": 7,
    "players": [
     "harry-kane",
     "wilfred-ndidi",
     "harvey-barnes",
     "kiernan-dewsbury-hall",
     "youri-tielemans",
-    "wesley-fofana"
+    "wesley-fofana",
+    "bilal-el-khannouss"
    ]
   },
   {
@@ -110,6 +112,14 @@
    ]
   },
   {
+   "club": "Newport County",
+   "links": 2,
+   "players": [
+    "antoine-semenyo",
+    "ben-white"
+   ]
+  },
+  {
    "club": "Mirandés",
    "links": 2,
    "players": [
@@ -131,6 +141,14 @@
    "players": [
     "bruno-guimaraes",
     "romulo"
+   ]
+  },
+  {
+   "club": "Real Zaragoza",
+   "links": 2,
+   "players": [
+    "giuliano-simeone",
+    "luis-suarez"
    ]
   },
   {
@@ -279,13 +297,6 @@
    ]
   },
   {
-   "club": "Newport County",
-   "links": 1,
-   "players": [
-    "antoine-semenyo"
-   ]
-  },
-  {
    "club": "Audax - SP",
    "links": 1,
    "players": [
@@ -297,13 +308,6 @@
    "links": 1,
    "players": [
     "micky-van-de-ven"
-   ]
-  },
-  {
-   "club": "Real Zaragoza",
-   "links": 1,
-   "players": [
-    "giuliano-simeone"
    ]
   },
   {
@@ -521,6 +525,90 @@
    "links": 1,
    "players": [
     "james-trafford"
+   ]
+  },
+  {
+   "club": "FC Admira Wacker Modling",
+   "links": 1,
+   "players": [
+    "morten-hjulmand"
+   ]
+  },
+  {
+   "club": "RFC Seraing",
+   "links": 1,
+   "players": [
+    "georges-mikautadze"
+   ]
+  },
+  {
+   "club": "Gimnàstic de Tarragona",
+   "links": 1,
+   "players": [
+    "luis-suarez"
+   ]
+  },
+  {
+   "club": "Barcelona B",
+   "links": 1,
+   "players": [
+    "marc-cucurella"
+   ]
+  },
+  {
+   "club": "FC Halifax Town",
+   "links": 1,
+   "players": [
+    "nathaniel-brown"
+   ]
+  },
+  {
+   "club": "Macclesfield Town",
+   "links": 1,
+   "players": [
+    "nathaniel-brown"
+   ]
+  },
+  {
+   "club": "AC Ajaccio",
+   "links": 1,
+   "players": [
+    "yoane-wissa"
+   ]
+  },
+  {
+   "club": "Macará",
+   "links": 1,
+   "players": [
+    "cristian-romero"
+   ]
+  },
+  {
+   "club": "SC Amiens",
+   "links": 1,
+   "players": [
+    "serhou-guirassy"
+   ]
+  },
+  {
+   "club": "Peterborough United",
+   "links": 1,
+   "players": [
+    "ben-white"
+   ]
+  },
+  {
+   "club": "Slavia Prague",
+   "links": 1,
+   "players": [
+    "antonin-kinsky"
+   ]
+  },
+  {
+   "club": "Doncaster Rovers",
+   "links": 1,
+   "players": [
+    "jacob-ramsey"
    ]
   }
  ]
