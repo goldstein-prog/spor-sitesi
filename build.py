@@ -495,7 +495,7 @@ def build():
     HAS_TAHMIN = tahmin_page.render({**mctx, "config": C})
 
     club_news, _ = news_pages.render({"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "player_index": {p["slug"]: p for p in players},
-                                      "write": write, "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")})
+                                      "write": write, "link": link, "e": e, "fmt": fmt, "BASE": BASE, "URL": URL, "L": L, "api": os.path.join(OUT, "api", "v1")})
 
     def standings_rows(lg, n=None):
         st, known = lg["standings"], {c["name"]: c for c in lg["clubs"]}
