@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-14T01:49+00:00",
+ "updated": "2026-12-14T05:00+00:00",
  "matches": [
-  {
-   "id": "401877510",
-   "league": "j1-lig",
-   "date": "2026-12-06T05:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sanfrecce-hiroshima",
-   "away": "vissel-kobe",
-   "hs": "0",
-   "as": "1",
-   "venue": "Edion Peace Wing Hiroshima",
-   "light": true
-  },
   {
    "id": "401877511",
    "league": "j1-lig",

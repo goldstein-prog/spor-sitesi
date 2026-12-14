@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:49+00:00",
+ "updated": "2026-12-14T05:00+00:00",
  "matches": [
   {
    "id": "401931987",
@@ -31,12 +31,12 @@
    "id": "401938872",
    "league": "meksika-liga-mx",
    "date": "2026-12-14T02:07Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "guadalajara",
    "away": "cruz-azul",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Estadio Akron",
    "light": true
   }
