@@ -150,6 +150,6 @@ table.cmptbl td{width:33%;font-weight:600}table.cmptbl td.win{color:#1f9d6b}
 @media(max-width:640px){.hero-s h1{font-size:21px}.hero-s{padding:14px 16px}}
 .dup{color:var(--accent)!important;font-weight:700}.ddn{color:#d0473b!important;font-weight:700}
 .share{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.shbtn{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.shbtn{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
 .shbtn:hover{border-color:currentColor}
 .shbtn[hidden]{display:none}
