@@ -36,6 +36,17 @@ def render(ctx):
         return (f"<a class='ncard{' big' if big else ''}' href='{link('haber', n['id'])}'>{tag}<b>{e(n['title'])}</b>"
                 f"<span>{e(n['lead'])}</span><small class='muted'>{when(n['dt'])}</small></a>")
 
+    def share(n):
+        """Paylaş: telefonda sistemin paylaşım menüsü (WhatsApp, Instagram...), yoksa WhatsApp / X / bağlantıyı kopyala."""
+        import urllib.parse as up
+        url = f"{ctx['URL']}/{ctx.get('L', 'tr')}/haber/{n['id']}/"
+        t = up.quote(n["title"] + " " + url)
+        return (f"<div class='share' data-url='{e(url)}' data-title='{e(n['title'])}'>"
+                f"<button type='button' class='shbtn sh-native' hidden>Paylaş</button>"
+                f"<a class='shbtn' href='https://wa.me/?text={t}' target='_blank' rel='noopener'>WhatsApp</a>"
+                f"<a class='shbtn' href='https://x.com/intent/post?text={t}' target='_blank' rel='noopener'>X</a>"
+                f"<button type='button' class='shbtn sh-copy'>Bağlantıyı kopyala</button></div>")
+
     by_club = {}
     for n in news:
         for c in n.get("clubs", []):
@@ -51,7 +62,7 @@ def render(ctx):
         body = (f"<article class='narticle'><h1>{e(n['title'])}</h1><p class='muted'>{when(n['dt'])} · Kramponomi</p>"
                 f"<p class='nlead'>{e(n['lead'])}</p>" + "".join(f"<p>{e(p)}</p>" for p in n["body"]) +
                 (f"<p class='muted nsrc'>Kaynak: <a href='{e(src['url'])}' rel='nofollow noopener' target='_blank'>{e(src['name'])}</a></p>" if src.get("url") else "") +
-                (f"<p>{clubs}</p>" if clubs else "") + f"</article>{note}")
+                (f"<p>{clubs}</p>" if clubs else "") + share(n) + f"</article>{note}")
         others = [x for x in news if x is not n][:4]
         if others:
             body += f"<section class='card'><h2>Diğer haberler</h2><div class='nlist'>{''.join(card(x) for x in others)}</div></section>"

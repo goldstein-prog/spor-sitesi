@@ -184,3 +184,14 @@ document.addEventListener("click", function (ev) {
     document.title = A.ad + " - " + B.ad + " Karşılaştırması | Kramponomi";
   }).catch(function () { out.innerHTML = "<p>Karşılaştırma yüklenemedi. Seçimleri temizleyip yeniden dene.</p>"; });
 })();
+
+/* Haber paylaş */
+document.querySelectorAll('.share').forEach(function(s){
+  var u=s.dataset.url,t=s.dataset.title,n=s.querySelector('.sh-native'),c=s.querySelector('.sh-copy');
+  if(navigator.share&&n){n.hidden=false;n.onclick=function(){navigator.share({title:t,url:u}).catch(function(){});};}
+  if(c)c.onclick=function(){
+    var ok=function(){c.textContent='Kopyalandı ✓';};
+    if(navigator.clipboard)navigator.clipboard.writeText(u).then(ok,function(){prompt('Bağlantı:',u);});
+    else prompt('Bağlantı:',u);
+  };
+});
