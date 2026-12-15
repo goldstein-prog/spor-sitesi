@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:36+00:00",
+ "updated": "2026-12-15T11:24+00:00",
  "matches": [
   {
    "id": "401892128",
@@ -83,12 +83,12 @@
    "id": "401892157",
    "league": "a-league",
    "date": "2026-12-15T08:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "adelaide-united-fc",
    "away": "brisbane-roar-fc",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Hindmarsh Stadium",
    "light": true
   },

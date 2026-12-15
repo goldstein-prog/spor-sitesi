@@ -15,16 +15,16 @@
    "p": 14
   },
   {
+   "team": "Brisbane Roar FC",
+   "o": 6,
+   "av": 4,
+   "p": 14
+  },
+  {
    "team": "Sydney FC",
    "o": 7,
    "av": 4,
    "p": 12
-  },
-  {
-   "team": "Brisbane Roar FC",
-   "o": 5,
-   "av": 3,
-   "p": 11
   },
   {
    "team": "Western Sydney Wanderers FC",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Adelaide United FC",
-   "o": 6,
-   "av": -9,
+   "o": 7,
+   "av": -10,
    "p": 1
   }
  ]
