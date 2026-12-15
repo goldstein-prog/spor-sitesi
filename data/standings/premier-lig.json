@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 15,
  "rows": [
   {
@@ -33,6 +33,12 @@
    "p": 25
   },
   {
+   "team": "Hull City",
+   "o": 15,
+   "av": 7,
+   "p": 24
+  },
+  {
    "team": "Leeds United",
    "o": 15,
    "av": 7,
@@ -63,15 +69,9 @@
    "p": 22
   },
   {
-   "team": "Hull City",
-   "o": 14,
-   "av": 5,
-   "p": 21
-  },
-  {
    "team": "Tottenham Hotspur",
-   "o": 14,
-   "av": 3,
+   "o": 15,
+   "av": 1,
    "p": 20
   },
   {

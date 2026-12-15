@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
-  {
-   "id": "401875524",
-   "league": "eredivisie",
-   "date": "2026-12-06T11:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "heerenveen",
-   "away": "sc-cambuur",
-   "hs": "2",
-   "as": "1",
-   "venue": "Abe Lenstra Stadion",
-   "light": true
-  },
-  {
-   "id": "401875528",
-   "league": "eredivisie",
-   "date": "2026-12-06T13:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "ajax-amsterdam",
-   "away": "fc-utrecht",
-   "hs": "4",
-   "as": "0",
-   "venue": "Johan Cruijff Arena",
-   "light": true
-  },
-  {
-   "id": "401875525",
-   "league": "eredivisie",
-   "date": "2026-12-06T13:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "go-ahead-eagles",
-   "away": "fc-twente",
-   "hs": "3",
-   "as": "2",
-   "venue": "De Adelaarshorst",
-   "light": true
-  },
-  {
-   "id": "401875529",
-   "league": "eredivisie",
-   "date": "2026-12-06T15:45Z",
-   "state": "post",
-   "completed": false,
-   "home": "ado-den-haag",
-   "away": "excelsior",
-   "hs": "0",
-   "as": "0",
-   "venue": "ADO Den Haag Stadium",
-   "light": true
-  },
   {
    "id": "401875516",
    "league": "eredivisie",

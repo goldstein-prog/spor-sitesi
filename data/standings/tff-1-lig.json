@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 18,
  "rows": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "team": "Esenler Erokspor",
-   "o": 17,
-   "av": 6,
-   "p": 27
+   "o": 18,
+   "av": 8,
+   "p": 30
   },
   {
    "team": "Antalyaspor",
@@ -94,8 +94,8 @@
   },
   {
    "team": "Vanspor",
-   "o": 17,
-   "av": -9,
+   "o": 18,
+   "av": -11,
    "p": 17
   },
   {

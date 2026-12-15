@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 16,
  "rows": [
   {
@@ -31,12 +31,12 @@
   },
   {
    "team": "Karpaty Lviv",
-   "o": 15,
+   "o": 16,
    "w": 8,
-   "d": 5,
+   "d": 6,
    "l": 2,
    "av": 17,
-   "p": 29
+   "p": 30
   },
   {
    "team": "LNZ Cherkasy",
@@ -84,6 +84,15 @@
    "p": 15
   },
   {
+   "team": "Obolon Kyiv",
+   "o": 16,
+   "w": 3,
+   "d": 6,
+   "l": 7,
+   "av": -12,
+   "p": 15
+  },
+  {
    "team": "Veres Rivne",
    "o": 16,
    "w": 4,
@@ -103,11 +112,11 @@
   },
   {
    "team": "Epicentr Kamianets-Podilskyi",
-   "o": 15,
+   "o": 16,
    "w": 3,
    "d": 4,
-   "l": 8,
-   "av": -12,
+   "l": 9,
+   "av": -14,
    "p": 13
   },
   {
@@ -120,22 +129,13 @@
    "p": 12
   },
   {
-   "team": "Obolon Kyiv",
+   "team": "Kryvbas Kryvyi Rih",
    "o": 15,
    "w": 2,
    "d": 6,
    "l": 7,
-   "av": -14,
-   "p": 12
-  },
-  {
-   "team": "Kryvbas Kryvyi Rih",
-   "o": 14,
-   "w": 2,
-   "d": 5,
-   "l": 7,
    "av": -10,
-   "p": 11
+   "p": 12
   },
   {
    "team": "Kudrivka Kudrivka",

@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:36+00:00",
  "matches": [
-  {
-   "id": "401925397",
-   "league": "hindistan-super-lig",
-   "date": "2026-12-06T11:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "kerala-blasters-fc",
-   "away": "churchill-brothers",
-   "hs": "4",
-   "as": "1",
-   "venue": "Jawaharlal Nehru Stadium (Kochi)",
-   "light": true
-  },
-  {
-   "id": "401925396",
-   "league": "hindistan-super-lig",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "northeast-united-fc",
-   "away": "chennaiyin-fc",
-   "hs": "1",
-   "as": "3",
-   "venue": "Indira Gandhi Stadium",
-   "light": true
-  },
   {
    "id": "401925395",
    "league": "hindistan-super-lig",
@@ -122,8 +96,8 @@
    "id": "401925388",
    "league": "hindistan-super-lig",
    "date": "2026-12-14T14:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "kerala-blasters-fc",
    "away": "punjab-fc",
    "hs": "0",
@@ -220,6 +194,32 @@
    "hs": "0",
    "as": "0",
    "venue": "Mumbai Football Arena",
+   "light": true
+  },
+  {
+   "id": "401925379",
+   "league": "hindistan-super-lig",
+   "date": "2026-12-22T11:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "bengaluru-fc",
+   "away": "punjab-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Sree Kanteerava Stadium",
+   "light": true
+  },
+  {
+   "id": "401925378",
+   "league": "hindistan-super-lig",
+   "date": "2026-12-22T14:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "fc-goa",
+   "away": "mohun-bagan-super-giant",
+   "hs": "0",
+   "as": "0",
+   "venue": "Pandit Jawaharlal Nehru Stadium",
    "light": true
   }
  ]

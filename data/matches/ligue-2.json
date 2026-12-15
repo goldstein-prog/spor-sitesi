@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
   {
    "id": "401876675",
@@ -122,8 +122,8 @@
    "id": "401876665",
    "league": "ligue-2",
    "date": "2026-12-14T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "sochaux",
    "away": "montpellier",
    "hs": "0",

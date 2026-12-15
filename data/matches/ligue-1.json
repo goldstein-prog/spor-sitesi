@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
-  {
-   "id": "401876377",
-   "league": "ligue-1",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "troyes",
-   "away": "lyon",
-   "hs": "1",
-   "as": "2",
-   "venue": "Stade de l'Aube"
-  },
-  {
-   "id": "401876380",
-   "league": "ligue-1",
-   "date": "2026-12-06T16:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "rennes",
-   "away": "brest",
-   "hs": "4",
-   "as": "3",
-   "venue": "Roazhon Park"
-  },
-  {
-   "id": "401876383",
-   "league": "ligue-1",
-   "date": "2026-12-06T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "marseille",
-   "away": "nice",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stade Vélodrome"
-  },
   {
    "id": "401876375",
    "league": "ligue-1",

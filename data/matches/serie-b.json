@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
-  {
-   "id": "401899517",
-   "league": "serie-b",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "cremonese",
-   "away": "catanzaro",
-   "hs": "1",
-   "as": "1",
-   "venue": "Stadio Giovanni Zini",
-   "light": true
-  },
-  {
-   "id": "401899519",
-   "league": "serie-b",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "us-avellino",
-   "away": "sudtirol",
-   "hs": "1",
-   "as": "1",
-   "venue": "Partenio",
-   "light": true
-  },
-  {
-   "id": "401899516",
-   "league": "serie-b",
-   "date": "2026-12-06T16:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "hellas-verona",
-   "away": "palermo",
-   "hs": "2",
-   "as": "2",
-   "venue": "Stadio Marcantonio Bentegodi",
-   "light": true
-  },
-  {
-   "id": "401899510",
-   "league": "serie-b",
-   "date": "2026-12-06T18:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "virtus-entella",
-   "away": "empoli",
-   "hs": "1",
-   "as": "1",
-   "venue": "Comunale Aldo Gastaldi",
-   "light": true
-  },
   {
    "id": "401899507",
    "league": "serie-b",

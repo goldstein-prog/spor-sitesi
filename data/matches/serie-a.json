@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
-  {
-   "id": "401875017",
-   "league": "serie-a",
-   "date": "2026-12-06T11:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "genoa",
-   "away": "torino",
-   "hs": "2",
-   "as": "2",
-   "venue": "Stadio Luigi Ferraris"
-  },
-  {
-   "id": "401875029",
-   "league": "serie-a",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "lazio",
-   "away": "atalanta",
-   "hs": "2",
-   "as": "2",
-   "venue": "Olimpico"
-  },
-  {
-   "id": "401875006",
-   "league": "serie-a",
-   "date": "2026-12-06T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "juventus",
-   "away": "udinese",
-   "hs": "4",
-   "as": "0",
-   "venue": "Allianz Stadium"
-  },
-  {
-   "id": "401874995",
-   "league": "serie-a",
-   "date": "2026-12-06T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "milan",
-   "away": "parma",
-   "hs": "1",
-   "as": "0",
-   "venue": "San Siro"
-  },
   {
    "id": "401875011",
    "league": "serie-a",
@@ -173,351 +125,25 @@
    "id": "401875032",
    "league": "serie-a",
    "date": "2026-12-14T17:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "atalanta",
    "away": "genoa",
-   "hs": null,
-   "as": null,
-   "venue": "New Balance Arena",
-   "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Marco Sportiello",
-      "jersey": "57",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Raoul Bellanova",
-      "jersey": "16",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Davide Zappacosta",
-      "jersey": "77",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Mario Pasalic",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Thomas Kristensen",
-      "jersey": "31",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Giorgio Scalvini",
-      "jersey": "42",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Eljif Elmas",
-      "jersey": "99",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Franck Kessié",
-      "jersey": "19",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Nikola Krstovic",
-      "jersey": "90",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Charles De Ketelaere",
-      "jersey": "17",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Nicola Zalewski",
-      "jersey": "59",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "B",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Justin Bijlow",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Mikael Ellertsson",
-      "jersey": "77",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Mario Mitaj",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Johan Vásquez",
-      "jersey": "22",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alessandro Marcandalli",
-      "jersey": "27",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Kingsley Ehizibue",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Morten Frendrup",
-      "jersey": "32",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Djibril Sow",
-      "jersey": "97",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Milutin Osmajic",
-      "jersey": "18",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Junior Messias",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Hamed Traoré",
-      "jersey": "25",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "M",
-     "B"
-    ]
-   }
+   "hs": "3",
+   "as": "0",
+   "venue": "New Balance Arena"
   },
   {
    "id": "401874783",
    "league": "serie-a",
    "date": "2026-12-14T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "juventus",
    "away": "monza",
-   "hs": null,
-   "as": null,
-   "venue": "Allianz Stadium",
-   "home_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Guglielmo Vicario",
-      "jersey": "25",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Zeki Çelik",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Andrea Cambiaso",
-      "jersey": "20",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Lloyd Kelly",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Bremer",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Pierre Kalulu",
-      "jersey": "15",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Weston McKennie",
-      "jersey": "22",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Teun Koopmeiners",
-      "jersey": "8",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Nick Woltemade",
-      "jersey": "27",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Francisco Conceição",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Kerim Alajbegovic",
-      "jersey": "17",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Randal Kolo Muani"
-    ],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "M",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Demba Thiam",
-      "jersey": "20",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Samuele Birindelli",
-      "jersey": "19",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Ricardo Mangas",
-      "jersey": "7",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Lorenzo Lucchesi",
-      "jersey": "3",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Jan Ziólkowski",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Eddy Kouadio",
-      "jersey": "60",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Leonardo Colombo",
-      "jersey": "21",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Matteo Pessina",
-      "jersey": "32",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Gustavo Varela",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Dany Mota",
-      "jersey": "47",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Jay Robinson",
-      "jersey": "46",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "M",
-     "G"
-    ]
-   }
+   "hs": "1",
+   "as": "2",
+   "venue": "Allianz Stadium"
   },
   {
    "id": "401875016",
@@ -1343,8 +969,8 @@
       "pos": "LM"
      },
      {
-      "name": "Lloyd Kelly",
-      "jersey": "6",
+      "name": "Jhon Lucumí",
+      "jersey": "26",
       "place": 4,
       "pos": "CD-L"
      },
@@ -1391,16 +1017,14 @@
       "pos": "CF-L"
      }
     ],
-    "out": [
-     "Randal Kolo Muani"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "M",
-     "G"
+     "G",
+     "M"
     ]
    }
   },
@@ -1853,8 +1477,8 @@
       "pos": "G"
      },
      {
-      "name": "Samuele Birindelli",
-      "jersey": "19",
+      "name": "Idrissa Touré",
+      "jersey": "27",
       "place": 2,
       "pos": "RM"
      },
@@ -1865,8 +1489,8 @@
       "pos": "LM"
      },
      {
-      "name": "Lorenzo Lucchesi",
-      "jersey": "3",
+      "name": "Andrea Carboni",
+      "jersey": "44",
       "place": 4,
       "pos": "CD-L"
      },
@@ -1913,13 +1537,15 @@
       "pos": "CF-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Samuele Birindelli"
+    ],
     "banned": [],
     "form": [
      "M",
-     "M",
      "G",
      "M",
+     "G",
      "G"
     ]
    }
@@ -1937,7 +1563,7 @@
    "venue": "Stadio Luigi Ferraris",
    "home_team": {
     "source": "son maç",
-    "formation": "3-4-2-1",
+    "formation": "4-4-2",
     "xi": [
      {
       "name": "Justin Bijlow",
@@ -1946,40 +1572,40 @@
       "pos": "G"
      },
      {
-      "name": "Mikael Ellertsson",
-      "jersey": "77",
+      "name": "Kingsley Ehizibue",
+      "jersey": "3",
       "place": 2,
-      "pos": "RM"
+      "pos": "RB"
      },
      {
       "name": "Mario Mitaj",
       "jersey": "2",
       "place": 3,
-      "pos": "LM"
+      "pos": "LB"
      },
      {
-      "name": "Johan Vásquez",
-      "jersey": "22",
+      "name": "Morten Frendrup",
+      "jersey": "32",
       "place": 4,
-      "pos": "CD-L"
+      "pos": "CM-R"
      },
      {
       "name": "Alessandro Marcandalli",
       "jersey": "27",
       "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Kingsley Ehizibue",
-      "jersey": "3",
-      "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Morten Frendrup",
-      "jersey": "32",
+      "name": "Johan Vásquez",
+      "jersey": "22",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Junior Messias",
+      "jersey": "10",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
       "name": "Djibril Sow",
@@ -1988,32 +1614,32 @@
       "pos": "CM-L"
      },
      {
-      "name": "Milutin Osmajic",
-      "jersey": "18",
+      "name": "Hamed Traoré",
+      "jersey": "25",
       "place": 9,
-      "pos": "F"
+      "pos": "CF-L"
      },
      {
-      "name": "Junior Messias",
-      "jersey": "10",
+      "name": "Milutin Osmajic",
+      "jersey": "18",
       "place": 10,
       "pos": "CF-R"
      },
      {
-      "name": "Hamed Traoré",
-      "jersey": "25",
+      "name": "Mikael Ellertsson",
+      "jersey": "77",
       "place": 11,
-      "pos": "CF-L"
+      "pos": "LM"
      }
     ],
     "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "G",
      "M",
-     "B"
+     "B",
+     "M"
     ]
    },
    "away_team": {
@@ -2183,11 +1809,11 @@
     "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
      "B",
      "G",
-     "B"
+     "B",
+     "G"
     ]
    },
    "away_team": {

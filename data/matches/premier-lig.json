@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:35+00:00",
  "matches": [
-  {
-   "id": "401879212",
-   "league": "premier-lig",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "everton",
-   "away": "fulham",
-   "hs": "2",
-   "as": "2",
-   "venue": "Hill Dickinson Stadium"
-  },
-  {
-   "id": "401878748",
-   "league": "premier-lig",
-   "date": "2026-12-06T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "newcastle-united",
-   "away": "sunderland",
-   "hs": "0",
-   "as": "1",
-   "venue": "St. James' Park"
-  },
-  {
-   "id": "401879209",
-   "league": "premier-lig",
-   "date": "2026-12-06T16:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "tottenham-hotspur",
-   "away": "arsenal",
-   "hs": "1",
-   "as": "1",
-   "venue": "Tottenham Hotspur Stadium"
-  },
   {
    "id": "401879206",
    "league": "premier-lig",
@@ -149,178 +113,13 @@
    "id": "401879205",
    "league": "premier-lig",
    "date": "2026-12-14T20:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "hull-city",
    "away": "tottenham-hotspur",
-   "hs": null,
-   "as": null,
-   "venue": "The MKM Stadium",
-   "home_team": {
-    "source": "son maç",
-    "formation": "5-4-1",
-    "xi": [
-     {
-      "name": "Konstantinos Tzolakis",
-      "jersey": "19",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Brooke Norton-Cuffy",
-      "jersey": "18",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Ryan Giles",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Nobel Mendy",
-      "jersey": "32",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "John Egan",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Semi Ajayi",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Matt Crooks",
-      "jersey": "25",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Lucas Gourna-Douath",
-      "jersey": "29",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Mohamed-Ali Cho",
-      "jersey": "50",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Regan Slater",
-      "jersey": "27",
-      "place": 10,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Sorba Thomas",
-      "jersey": "7",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [
-     "Elliot Stroud",
-     "Oliver McBurnie"
-    ],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "B",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Antonín Kinsky",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Pedro Porro",
-      "jersey": "23",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Andy Robertson",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Rodrigo Bentancur",
-      "jersey": "30",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Jan Paul van Hecke",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Micky van de Ven",
-      "jersey": "37",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Mohammed Kudus",
-      "jersey": "20",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Sandro Tonali",
-      "jersey": "16",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Dominic Solanke",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "James Maddison",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Luca Williams-Barnett",
-      "jersey": "68",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "G",
-     "B",
-     "B"
-    ]
-   }
+   "hs": "2",
+   "as": "0",
+   "venue": "The MKM Stadium"
   },
   {
    "id": "401879203",
@@ -948,7 +747,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "5-4-1",
+    "formation": "5-3-2",
     "xi": [
      {
       "name": "Konstantinos Tzolakis",
@@ -957,8 +756,8 @@
       "pos": "G"
      },
      {
-      "name": "Brooke Norton-Cuffy",
-      "jersey": "18",
+      "name": "Lewie Coyle",
+      "jersey": "2",
       "place": 2,
       "pos": "RB"
      },
@@ -990,43 +789,40 @@
       "name": "Matt Crooks",
       "jersey": "25",
       "place": 7,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "Lucas Gourna-Douath",
       "jersey": "29",
       "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Mohamed-Ali Cho",
-      "jersey": "50",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Regan Slater",
-      "jersey": "27",
-      "place": 10,
-      "pos": "CM-L"
+      "pos": "CM"
      },
      {
       "name": "Sorba Thomas",
       "jersey": "7",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Oliver McBurnie",
+      "jersey": "9",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Regan Slater",
+      "jersey": "27",
       "place": 11,
-      "pos": "LM"
+      "pos": "CM-L"
      }
     ],
-    "out": [
-     "Elliot Stroud",
-     "Oliver McBurnie"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "M",
      "G",
      "G",
      "B",
+     "G",
      "G"
     ]
    }
@@ -1154,8 +950,8 @@
       "pos": "LM"
      },
      {
-      "name": "Jan Paul van Hecke",
-      "jersey": "6",
+      "name": "Tosin Adarabioyo",
+      "jersey": "4",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1172,8 +968,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Sandro Tonali",
-      "jersey": "16",
+      "name": "Archie Gray",
+      "jersey": "14",
       "place": 8,
       "pos": "RM"
      },
@@ -1196,14 +992,17 @@
       "pos": "AM-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Jan Paul van Hecke",
+     "Sandro Tonali"
+    ],
     "banned": [],
     "form": [
-     "M",
      "G",
      "G",
      "B",
-     "B"
+     "B",
+     "M"
     ]
    }
   },

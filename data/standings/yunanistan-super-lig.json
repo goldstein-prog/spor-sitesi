@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 14,
  "rows": [
   {
@@ -34,21 +34,21 @@
   },
   {
    "team": "OFI Crete",
-   "o": 13,
+   "o": 14,
    "av": 3,
-   "p": 23
+   "p": 24
+  },
+  {
+   "team": "Kifisia",
+   "o": 14,
+   "av": -1,
+   "p": 19
   },
   {
    "team": "Kalamata",
    "o": 14,
    "av": -2,
    "p": 19
-  },
-  {
-   "team": "Kifisia",
-   "o": 13,
-   "av": -1,
-   "p": 18
   },
   {
    "team": "Panetolikos",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 16,
  "rows": [
   {
@@ -75,16 +75,16 @@
    "p": 19
   },
   {
+   "team": "Espanyol",
+   "o": 16,
+   "av": 0,
+   "p": 18
+  },
+  {
    "team": "Rayo Vallecano",
    "o": 16,
    "av": -12,
    "p": 18
-  },
-  {
-   "team": "Espanyol",
-   "o": 15,
-   "av": 0,
-   "p": 17
   },
   {
    "team": "Valencia",
@@ -94,9 +94,9 @@
   },
   {
    "team": "Celta Vigo",
-   "o": 15,
+   "o": 16,
    "av": -5,
-   "p": 13
+   "p": 14
   },
   {
    "team": "Levante",

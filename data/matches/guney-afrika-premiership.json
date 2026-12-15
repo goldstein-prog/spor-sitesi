@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-14T09:58+00:00",
+ "updated": "2026-12-15T07:36+00:00",
  "matches": [
-  {
-   "id": "401901993",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-06T13:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "ts-galaxy-fc",
-   "away": "richards-bay-fc",
-   "hs": "1",
-   "as": "1",
-   "venue": "Mbombela Stadium",
-   "light": true
-  },
   {
    "id": "401901998",
    "league": "guney-afrika-premiership",
@@ -246,6 +233,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Chatsworth Stadium",
+   "light": true
+  },
+  {
+   "id": "401901980",
+   "league": "guney-afrika-premiership",
+   "date": "2026-12-22T17:30Z",
+   "state": "post",
+   "completed": false,
+   "home": "orlando-pirates",
+   "away": "polokwane-city-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Orlando Stadium",
    "light": true
   }
  ]

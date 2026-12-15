@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "week": 18,
  "rows": [
   {
@@ -88,9 +88,15 @@
   },
   {
    "team": "Eldense",
-   "o": 17,
-   "av": -5,
+   "o": 18,
+   "av": -6,
    "p": 21
+  },
+  {
+   "team": "FC Andorra",
+   "o": 18,
+   "av": -8,
+   "p": 20
   },
   {
    "team": "Leganés",
@@ -103,12 +109,6 @@
    "o": 18,
    "av": -7,
    "p": 18
-  },
-  {
-   "team": "FC Andorra",
-   "o": 17,
-   "av": -9,
-   "p": 17
   },
   {
    "team": "RC Celta Fortuna",

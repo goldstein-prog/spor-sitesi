@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "week": 7,
+ "updated": "2026-12-15",
+ "week": 8,
  "rows": [
   {
    "team": "Bengaluru FC",
@@ -34,15 +34,15 @@
   },
   {
    "team": "Kerala Blasters FC",
-   "o": 7,
+   "o": 8,
    "av": 3,
-   "p": 12
+   "p": 13
   },
   {
    "team": "Punjab FC",
-   "o": 7,
+   "o": 8,
    "av": -1,
-   "p": 11
+   "p": 12
   },
   {
    "team": "East Bengal FC",
