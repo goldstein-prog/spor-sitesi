@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-15T11:24+00:00",
+ "updated": "2026-12-15T16:00+00:00",
  "matches": [
-  {
-   "id": "401882293",
-   "league": "laliga-2",
-   "date": "2026-12-07T15:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "burgos",
-   "away": "cadiz",
-   "hs": "4",
-   "as": "3",
-   "venue": "Estadio Municipal de El Plantío",
-   "light": true
-  },
   {
    "id": "401883098",
    "league": "laliga-2",

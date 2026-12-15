@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-15T11:24+00:00",
+ "updated": "2026-12-15T16:00+00:00",
  "matches": [
-  {
-   "id": "401900898",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-07T13:40Z",
-   "state": "post",
-   "completed": true,
-   "home": "abha",
-   "away": "al-kholood",
-   "hs": "1",
-   "as": "1",
-   "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-   "light": true
-  },
   {
    "id": "401900862",
    "league": "suudi-pro-lig",
@@ -135,12 +122,12 @@
    "id": "401900851",
    "league": "suudi-pro-lig",
    "date": "2026-12-15T14:50Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "al-hazem",
    "away": "al-qadsiah",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "venue": "Al-Hazm Club Stadium",
    "light": true
   },
