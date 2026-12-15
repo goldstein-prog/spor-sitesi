@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "careers": 335,
+ "updated": "2026-12-15",
+ "careers": 365,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -32,14 +32,15 @@
   },
   {
    "club": "Jong PSV",
-   "links": 6,
+   "links": 7,
    "players": [
     "donyell-malen",
     "ismael-saibari",
     "cody-gakpo",
     "savio",
     "noni-madueke",
-    "jarrad-branthwaite"
+    "jarrad-branthwaite",
+    "malik-tillman"
    ]
   },
   {
@@ -609,6 +610,41 @@
    "links": 1,
    "players": [
     "jacob-ramsey"
+   ]
+  },
+  {
+   "club": "Heracles Almelo",
+   "links": 1,
+   "players": [
+    "gonzalo-garcia"
+   ]
+  },
+  {
+   "club": "Anorthosis",
+   "links": 1,
+   "players": [
+    "gonzalo-garcia"
+   ]
+  },
+  {
+   "club": "AEK Larnaca",
+   "links": 1,
+   "players": [
+    "gonzalo-garcia"
+   ]
+  },
+  {
+   "club": "Independiente del Valle",
+   "links": 1,
+   "players": [
+    "willian-pacho"
+   ]
+  },
+  {
+   "club": "ASEC Mimosas",
+   "links": 1,
+   "players": [
+    "bazoumana-toure"
    ]
   }
  ]
