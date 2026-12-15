@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-15-transfer-iddialari-osimhen-havertz-nusa",
+ "source_id": "50787460",
+ "date": "2026-12-15T10:51:53Z",
+ "league": "super-lig",
+ "title": "Transfer iddiaları: Osimhen Manchester United'a gitmek istiyor, Bayern'in gözü Havertz'de",
+ "lead": "Son transfer iddialarında Galatasaray'ın golcüsü Victor Osimhen'in Manchester United'a sıcak baktığı, Bayern Münih'in ise Arsenal'den Kai Havertz'i istediği öne sürüldü.",
+ "body": [
+  "TEAMtalk'ın iddiasına göre Galatasaray'ın 27 yaşındaki Nijeryalı golcüsü Victor Osimhen, Manchester United'a transfer olmak istiyor. Oyuncunun temsilcilerinin İngiliz kulübüyle görüşmeyi umduğu, ancak beklenen bonservis bedeli ve maaş taleplerinin transferi zorlaştırabileceği belirtiliyor. Aynı kaynağa göre United, Freiburg forveti Igor Matanović için 60 milyon euroluk bir transferde ilerleme kaydetti. Gazzetta dello Sport ise United'ın Milan'ın orta sahası Ardon Jashari ile de ilgilendiğini yazdı.",
+  "Alman gazetesi Bild'e göre Bayern Münih, sakat olan Harry Kane'in yedeği olarak Arsenal'in 27 yaşındaki forveti Kai Havertz'i transfer etmeyi düşünüyor. Bayern'in, ocakta sözleşmesinin son 18 ayına girecek olan oyuncu için 60 milyon euroluk teklifin yeterli olacağını düşündüğü iddia ediliyor.",
+  "TEAMtalk'a göre Arsenal, Manchester United'ın da ilgilendiği Villarreal'in 22 yaşındaki ABD'li savunmacısı Alex Freeman için yarışa katıldı. The Mirror ise United ile Everton'ın Viktoria Plzeň'in sağ beki Amar Memić'i izlediğini yazdı.",
+  "L'Équipe'in haberine göre Paris Saint-Germain, sakatlığı süren Khvicha Kvaratskhelia'nın yerini doldurabilecek uzun vadeli bir seçenek olarak RB Leipzig'in 21 yaşındaki kanat oyuncusu Antonio Nusa'yı listesine aldı. Arsenal ve Chelsea'nin de ilgilendiği oyuncu için ocakta 100 milyon euroya varabilecek bir hamle planlandığı belirtiliyor. Bu haberlerin hiçbiri kulüpler tarafından doğrulanmadı."
+ ],
+ "players": [
+  "victor-osimhen",
+  "igor-matanovic",
+  "ardon-jashari",
+  "kai-havertz",
+  "harry-kane",
+  "alex-freeman",
+  "amar-memic",
+  "antonio-nusa",
+  "khvicha-kvaratskhelia"
+ ],
+ "clubs": [
+  "galatasaray",
+  "manchester-united",
+  "sc-freiburg",
+  "milan",
+  "bayern-munich",
+  "arsenal",
+  "villarreal",
+  "fc-viktoria-plzen",
+  "psg",
+  "rb-leipzig"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane"
+ }
+}
