@@ -1,7 +1,13 @@
 {
  "updated": "2026-12-16",
- "week": 15,
+ "week": 16,
  "rows": [
+  {
+   "team": "Al Nassr",
+   "o": 16,
+   "av": 20,
+   "p": 40
+  },
   {
    "team": "Al Hilal",
    "o": 14,
@@ -12,12 +18,6 @@
    "team": "Al Qadsiah",
    "o": 16,
    "av": 27,
-   "p": 37
-  },
-  {
-   "team": "Al Nassr",
-   "o": 15,
-   "av": 18,
    "p": 37
   },
   {
@@ -33,9 +33,21 @@
    "p": 29
   },
   {
-   "team": "Neom SC",
+   "team": "Al Shabab",
    "o": 15,
-   "av": 5,
+   "av": 8,
+   "p": 23
+  },
+  {
+   "team": "Neom SC",
+   "o": 16,
+   "av": 3,
+   "p": 23
+  },
+  {
+   "team": "Al Kholood",
+   "o": 16,
+   "av": -5,
    "p": 23
   },
   {
@@ -43,18 +55,6 @@
    "o": 16,
    "av": -3,
    "p": 22
-  },
-  {
-   "team": "Al Shabab",
-   "o": 14,
-   "av": 6,
-   "p": 20
-  },
-  {
-   "team": "Al Kholood",
-   "o": 15,
-   "av": -6,
-   "p": 20
   },
   {
    "team": "Al Diriyah",
@@ -70,8 +70,8 @@
   },
   {
    "team": "Al Fayha",
-   "o": 15,
-   "av": -4,
+   "o": 16,
+   "av": -6,
    "p": 15
   },
   {
@@ -100,8 +100,8 @@
   },
   {
    "team": "Al Fateh",
-   "o": 15,
-   "av": -17,
+   "o": 16,
+   "av": -18,
    "p": 9
   },
   {

@@ -1,1 +1,1 @@
-{"id":"401900847","league":"suudi-pro-lig","date":"2026-12-16T14:45Z","completed":false,"home":"al-shabab","away":"neom-sc","score":null,"venue":"Al-Shabab Club Stadium","prob":{"home":0.458,"draw":0.258,"away":0.284},"xg":[1.49,1.12]}
+{"id":"401900847","league":"suudi-pro-lig","date":"2026-12-16T14:45Z","completed":true,"home":"al-shabab","away":"neom-sc","score":["4","2"],"venue":"Al-Shabab Club Stadium","prob":{"home":0.481,"draw":0.254,"away":0.265},"xg":[1.55,1.08]}

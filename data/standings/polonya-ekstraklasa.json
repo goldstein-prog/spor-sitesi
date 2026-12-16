@@ -39,6 +39,15 @@
    "p": 31
   },
   {
+   "team": "Jagiellonia Białystok",
+   "o": 18,
+   "w": 10,
+   "d": 0,
+   "l": 8,
+   "av": 0,
+   "p": 30
+  },
+  {
    "team": "Zagłębie Lubin",
    "o": 18,
    "w": 8,
@@ -58,21 +67,12 @@
   },
   {
    "team": "Pogoń Szczecin",
-   "o": 17,
+   "o": 18,
    "w": 8,
    "d": 4,
-   "l": 5,
-   "av": 5,
+   "l": 6,
+   "av": 4,
    "p": 28
-  },
-  {
-   "team": "Jagiellonia Białystok",
-   "o": 17,
-   "w": 9,
-   "d": 0,
-   "l": 8,
-   "av": -1,
-   "p": 27
   },
   {
    "team": "Wisła Kraków",

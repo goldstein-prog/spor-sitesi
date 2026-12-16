@@ -1,1 +1,1 @@
-{"id":"401877544","league":"j1-lig","date":"2026-12-16T10:00Z","completed":false,"home":"kashima-antlers","away":"machida-zelvia","score":null,"venue":"Kashima Soccer Stadium","prob":{"home":0.36,"draw":0.265,"away":0.375},"xg":[1.28,1.31]}
+{"id":"401877544","league":"j1-lig","date":"2026-12-16T10:00Z","completed":true,"home":"kashima-antlers","away":"machida-zelvia","score":["1","0"],"venue":"Kashima Soccer Stadium","prob":{"home":0.375,"draw":0.265,"away":0.36},"xg":[1.31,1.28]}

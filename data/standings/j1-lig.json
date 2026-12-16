@@ -10,14 +10,14 @@
   },
   {
    "team": "Kashiwa Reysol",
-   "o": 18,
-   "av": 13,
+   "o": 19,
+   "av": 12,
    "p": 38
   },
   {
    "team": "Machida Zelvia",
-   "o": 18,
-   "av": 24,
+   "o": 19,
+   "av": 23,
    "p": 37
   },
   {
@@ -45,16 +45,16 @@
    "p": 31
   },
   {
+   "team": "Kashima Antlers",
+   "o": 19,
+   "av": 3,
+   "p": 28
+  },
+  {
    "team": "Fagiano Okayama",
    "o": 19,
    "av": -3,
    "p": 26
-  },
-  {
-   "team": "Kashima Antlers",
-   "o": 18,
-   "av": 2,
-   "p": 25
   },
   {
    "team": "Urawa Red Diamonds",
@@ -75,6 +75,12 @@
    "p": 22
   },
   {
+   "team": "Gamba Osaka",
+   "o": 19,
+   "av": -6,
+   "p": 22
+  },
+  {
    "team": "JEF United Ichihara-Chiba",
    "o": 19,
    "av": -7,
@@ -91,12 +97,6 @@
    "o": 19,
    "av": -11,
    "p": 20
-  },
-  {
-   "team": "Gamba Osaka",
-   "o": 18,
-   "av": -7,
-   "p": 19
   },
   {
    "team": "Cerezo Osaka",

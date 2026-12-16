@@ -9,16 +9,16 @@
    "p": 32
   },
   {
+   "team": "Orlando Pirates",
+   "o": 11,
+   "av": 21,
+   "p": 29
+  },
+  {
    "team": "AmaZulu",
    "o": 12,
    "av": 7,
    "p": 29
-  },
-  {
-   "team": "Orlando Pirates",
-   "o": 10,
-   "av": 21,
-   "p": 28
   },
   {
    "team": "Milford FC",
@@ -45,16 +45,16 @@
    "p": 14
   },
   {
+   "team": "Golden Arrows",
+   "o": 12,
+   "av": 0,
+   "p": 14
+  },
+  {
    "team": "Chippa United",
    "o": 12,
    "av": -2,
    "p": 14
-  },
-  {
-   "team": "Golden Arrows",
-   "o": 11,
-   "av": -1,
-   "p": 11
   },
   {
    "team": "Siwelele",
@@ -88,15 +88,15 @@
   },
   {
    "team": "Polokwane City FC",
-   "o": 11,
-   "av": -8,
+   "o": 12,
+   "av": -9,
    "p": 8
   },
   {
    "team": "Richards Bay FC",
-   "o": 11,
+   "o": 12,
    "av": -11,
-   "p": 7
+   "p": 8
   }
  ]
 }

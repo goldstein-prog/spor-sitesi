@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-16T09:49+00:00",
+ "updated": "2026-12-16T19:54+00:00",
  "matches": [
-  {
-   "id": "401901998",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-08T17:30Z",
-   "state": "post",
-   "completed": false,
-   "home": "orlando-pirates",
-   "away": "stellenbosch",
-   "hs": "0",
-   "as": "0",
-   "venue": "Orlando Stadium",
-   "light": true
-  },
-  {
-   "id": "401901994",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-08T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "siwelele",
-   "away": "durban-city",
-   "hs": "2",
-   "as": "0",
-   "venue": "Free State Stadium",
-   "light": true
-  },
   {
    "id": "401902006",
    "league": "guney-afrika-premiership",
@@ -122,8 +96,8 @@
    "id": "401901986",
    "league": "guney-afrika-premiership",
    "date": "2026-12-16T13:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "richards-bay-fc",
    "away": "orlando-pirates",
    "hs": "0",
@@ -135,12 +109,12 @@
    "id": "401901985",
    "league": "guney-afrika-premiership",
    "date": "2026-12-16T16:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "polokwane-city-fc",
    "away": "golden-arrows",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Old Peter Mokaba Stadium",
    "light": true
   },
@@ -193,7 +167,7 @@
    "away": "siwelele",
    "hs": "0",
    "as": "0",
-   "venue": "Richards Bay Stadium",
+   "venue": "Sugar Ray Xulu Stadium",
    "light": true
   },
   {
