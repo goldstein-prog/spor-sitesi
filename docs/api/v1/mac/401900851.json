@@ -1,1 +1,1 @@
-{"id":"401900851","league":"suudi-pro-lig","date":"2026-12-15T14:50Z","completed":false,"home":"al-hazem","away":"al-qadsiah","score":null,"venue":"Al-Hazm Club Stadium","prob":{"home":0.18,"draw":0.224,"away":0.595},"xg":[0.9,1.84]}
+{"id":"401900851","league":"suudi-pro-lig","date":"2026-12-15T14:50Z","completed":true,"home":"al-hazem","away":"al-qadsiah","score":["1","6"],"venue":"Al-Hazm Club Stadium","prob":{"home":0.15,"draw":0.208,"away":0.642},"xg":[0.84,1.99]}

@@ -1,1 +1,1 @@
-{"id":"401901992","league":"guney-afrika-premiership","date":"2026-12-15T17:30Z","completed":false,"home":"chippa-united","away":"amazulu","score":null,"venue":"Buffalo City Stadium","prob":{"home":0.369,"draw":0.265,"away":0.366},"xg":[1.3,1.29]}
+{"id":"401901992","league":"guney-afrika-premiership","date":"2026-12-15T17:30Z","completed":true,"home":"chippa-united","away":"amazulu","score":["0","1"],"venue":"Buffalo City Stadium","prob":{"home":0.359,"draw":0.265,"away":0.376},"xg":[1.27,1.31]}

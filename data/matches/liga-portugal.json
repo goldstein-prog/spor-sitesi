@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
-  {
-   "id": "401885384",
-   "league": "liga-portugal",
-   "date": "2026-12-07T20:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "alverca",
-   "away": "moreirense",
-   "hs": "4",
-   "as": "2",
-   "venue": "Complexo Desportivo FC Alverca"
-  },
   {
    "id": "401885375",
    "league": "liga-portugal",

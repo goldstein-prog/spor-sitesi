@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
-  {
-   "id": "401883098",
-   "league": "laliga-2",
-   "date": "2026-12-07T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "cordoba",
-   "away": "las-palmas",
-   "hs": "4",
-   "as": "1",
-   "venue": "Estadio Municipal Nuevo El Arcángel",
-   "light": true
-  },
   {
    "id": "401883120",
    "league": "laliga-2",

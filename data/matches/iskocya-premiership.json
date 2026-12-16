@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
-  {
-   "id": "401878317",
-   "league": "iskocya-premiership",
-   "date": "2026-12-07T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "hibernian",
-   "away": "rangers",
-   "hs": "1",
-   "as": "2",
-   "venue": "Easter Road",
-   "light": true
-  },
   {
    "id": "401878313",
    "league": "iskocya-premiership",

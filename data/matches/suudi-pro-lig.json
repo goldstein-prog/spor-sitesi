@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
   {
    "id": "401900862",
@@ -122,12 +122,12 @@
    "id": "401900851",
    "league": "suudi-pro-lig",
    "date": "2026-12-15T14:50Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "al-hazem",
    "away": "al-qadsiah",
    "hs": "1",
-   "as": "3",
+   "as": "6",
    "venue": "Al-Hazm Club Stadium",
    "light": true
   },
@@ -135,12 +135,12 @@
    "id": "401900854",
    "league": "suudi-pro-lig",
    "date": "2026-12-15T17:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "al-ahli",
    "away": "al-ettifaq",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "1",
    "venue": "Prince Abdullah Al-Faisal Stadium",
    "light": true
   },

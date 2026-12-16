@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
-  {
-   "id": "401882778",
-   "league": "la-liga",
-   "date": "2026-12-07T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sevilla",
-   "away": "malaga",
-   "hs": "6",
-   "as": "1",
-   "venue": "Ramón Sánchez Pizjuán Stadium"
-  },
   {
    "id": "401882849",
    "league": "la-liga",

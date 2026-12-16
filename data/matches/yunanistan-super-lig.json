@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-15T16:00+00:00",
+ "updated": "2026-12-16T04:44+00:00",
  "matches": [
-  {
-   "id": "401896715",
-   "league": "yunanistan-super-lig",
-   "date": "2026-12-07T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "panetolikos",
-   "away": "atromitos",
-   "hs": "2",
-   "as": "1",
-   "venue": "Panetolikos Stadium",
-   "light": true
-  },
   {
    "id": "401896804",
    "league": "yunanistan-super-lig",
@@ -207,6 +194,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Kleánthis Vikelídis Stadium",
+   "light": true
+  },
+  {
+   "id": "401896717",
+   "league": "yunanistan-super-lig",
+   "date": "2026-12-23T18:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "olympiacos",
+   "away": "aek-athens",
+   "hs": "0",
+   "as": "0",
+   "venue": "Georgios Karaiskakis Stadium",
    "light": true
   }
  ]
