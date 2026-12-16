@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
- "careers": 365,
+ "updated": "2026-12-16",
+ "careers": 394,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 9,
+   "links": 10,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -14,12 +14,13 @@
     "kenneth-taylor",
     "jurrien-timber",
     "justin-kluivert",
-    "matthijs-de-ligt"
+    "matthijs-de-ligt",
+    "mika-godts"
    ]
   },
   {
    "club": "Leicester City",
-   "links": 7,
+   "links": 8,
    "players": [
     "harry-kane",
     "wilfred-ndidi",
@@ -27,7 +28,8 @@
     "kiernan-dewsbury-hall",
     "youri-tielemans",
     "wesley-fofana",
-    "bilal-el-khannouss"
+    "bilal-el-khannouss",
+    "james-maddison"
    ]
   },
   {
@@ -86,6 +88,14 @@
    "players": [
     "raphinha",
     "gabriel-magalhaes"
+   ]
+  },
+  {
+   "club": "Legia Warsaw",
+   "links": 2,
+   "players": [
+    "ernest-muci",
+    "sebastian-szymanski"
    ]
   },
   {
@@ -225,13 +235,6 @@
    "links": 1,
    "players": [
     "federico-valverde"
-   ]
-  },
-  {
-   "club": "Legia Warsaw",
-   "links": 1,
-   "players": [
-    "ernest-muci"
    ]
   },
   {
@@ -645,6 +648,13 @@
    "links": 1,
    "players": [
     "bazoumana-toure"
+   ]
+  },
+  {
+   "club": "Philadelphia Union II",
+   "links": 1,
+   "players": [
+    "brenden-aaronson"
    ]
   }
  ]
