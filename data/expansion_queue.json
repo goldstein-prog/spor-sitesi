@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "careers": 394,
+ "updated": "2026-12-17",
+ "careers": 423,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -65,6 +65,15 @@
    ]
   },
   {
+   "club": "Spezia",
+   "links": 3,
+   "players": [
+    "pio-esposito",
+    "ethan-ampadu",
+    "lucien-agoume"
+   ]
+  },
+  {
    "club": "Bordeaux",
    "links": 3,
    "players": [
@@ -80,6 +89,15 @@
     "jan-paul-van-hecke",
     "ezechiel-banzuzi",
     "bart-verbruggen"
+   ]
+  },
+  {
+   "club": "Fortuna Düsseldorf",
+   "links": 3,
+   "players": [
+    "christos-tzolis",
+    "ao-tanaka",
+    "yannick-engelhardt"
    ]
   },
   {
@@ -112,14 +130,6 @@
    "players": [
     "elliot-anderson",
     "jarell-quansah"
-   ]
-  },
-  {
-   "club": "Spezia",
-   "links": 2,
-   "players": [
-    "pio-esposito",
-    "ethan-ampadu"
    ]
   },
   {
@@ -195,11 +205,11 @@
    ]
   },
   {
-   "club": "Fortuna Düsseldorf",
+   "club": "Young Boys",
    "links": 2,
    "players": [
-    "christos-tzolis",
-    "ao-tanaka"
+    "fabian-rieder",
+    "zachary-athekame"
    ]
   },
   {
@@ -375,13 +385,6 @@
    "links": 1,
    "players": [
     "ezechiel-banzuzi"
-   ]
-  },
-  {
-   "club": "Young Boys",
-   "links": 1,
-   "players": [
-    "fabian-rieder"
    ]
   },
   {
@@ -655,6 +658,27 @@
    "links": 1,
    "players": [
     "brenden-aaronson"
+   ]
+  },
+  {
+   "club": "ES Setif",
+   "links": 1,
+   "players": [
+    "mohamed-amoura"
+   ]
+  },
+  {
+   "club": "UE Cornellà",
+   "links": 1,
+   "players": [
+    "gerard-martin"
+   ]
+  },
+  {
+   "club": "Varbergs BoIS FC",
+   "links": 1,
+   "players": [
+    "sebastian-nanasi"
    ]
   }
  ]
