@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-16T22:10+00:00",
+ "updated": "2026-12-17T02:19+00:00",
  "matches": [
-  {
-   "id": "401937811",
-   "league": "kolombiya-primera-a",
-   "date": "2026-12-09T01:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "america-de-cali",
-   "away": "atletico-bucaramanga",
-   "hs": "1",
-   "as": "2",
-   "venue": "Pascual Guerrero",
-   "light": true
-  },
-  {
-   "id": "401937812",
-   "league": "kolombiya-primera-a",
-   "date": "2026-12-09T01:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "millonarios",
-   "away": "deportivo-cali",
-   "hs": "2",
-   "as": "2",
-   "venue": "Estadio Nemesio Camacho El Campín",
-   "light": true
-  },
   {
    "id": "401937813",
    "league": "kolombiya-primera-a",
@@ -70,12 +44,12 @@
    "id": "401940757",
    "league": "kolombiya-primera-a",
    "date": "2026-12-17T00:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "atletico-bucaramanga",
    "away": "independiente-santa-fe",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "venue": "Estadio Alfonso López",
    "light": true
   }
