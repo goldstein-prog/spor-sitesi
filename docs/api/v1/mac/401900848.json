@@ -1,1 +1,1 @@
-{"id":"401900848","league":"suudi-pro-lig","date":"2026-12-17T14:45Z","completed":false,"home":"al-riyadh","away":"al-ittihad","score":null,"venue":"Prince Faisal bin Fahd Stadium","prob":{"home":0.179,"draw":0.224,"away":0.597},"xg":[0.9,1.85]}
+{"id":"401900848","league":"suudi-pro-lig","date":"2026-12-17T14:45Z","completed":true,"home":"al-riyadh","away":"al-ittihad","score":["0","2"],"venue":"Prince Faisal bin Fahd Stadium","prob":{"home":0.172,"draw":0.22,"away":0.608},"xg":[0.89,1.88]}

@@ -1,1 +1,1 @@
-{"id":"401900850","league":"suudi-pro-lig","date":"2026-12-17T16:00Z","completed":false,"home":"al-hilal","away":"abha","score":null,"venue":"Kingdom Arena","prob":{"home":0.822,"draw":0.121,"away":0.057},"xg":[2.76,0.6]}
+{"id":"401900850","league":"suudi-pro-lig","date":"2026-12-17T16:00Z","completed":true,"home":"al-hilal","away":"abha","score":["1","0"],"venue":"Kingdom Arena","prob":{"home":0.818,"draw":0.124,"away":0.059},"xg":[2.74,0.61]}

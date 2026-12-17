@@ -57,15 +57,15 @@
    "p": 26
   },
   {
+   "team": "Mardin 1969 Spor",
+   "o": 18,
+   "av": 1,
+   "p": 26
+  },
+  {
    "team": "Ümraniyespor",
    "o": 18,
    "av": 6,
-   "p": 25
-  },
-  {
-   "team": "Mardin 1969 Spor",
-   "o": 17,
-   "av": 1,
    "p": 25
   },
   {
@@ -76,9 +76,9 @@
   },
   {
    "team": "Sarıyer",
-   "o": 17,
+   "o": 18,
    "av": -7,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Manisa FK",

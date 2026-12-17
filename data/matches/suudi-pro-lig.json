@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:29+00:00",
+ "updated": "2026-12-17T18:58+00:00",
  "matches": [
   {
    "id": "401900862",
@@ -187,8 +187,8 @@
    "id": "401900848",
    "league": "suudi-pro-lig",
    "date": "2026-12-17T14:45Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "al-riyadh",
    "away": "al-ittihad",
    "hs": "0",
@@ -200,11 +200,11 @@
    "id": "401900850",
    "league": "suudi-pro-lig",
    "date": "2026-12-17T16:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "al-hilal",
    "away": "abha",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Kingdom Arena",
    "light": true
