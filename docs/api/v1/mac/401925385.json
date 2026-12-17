@@ -1,1 +1,1 @@
-{"id":"401925385","league":"hindistan-super-lig","date":"2026-12-17T11:30Z","completed":false,"home":"mumbai-city-fc","away":"mohun-bagan-super-giant","score":null,"venue":"Mumbai Football Arena","prob":{"home":0.258,"draw":0.252,"away":0.49},"xg":[1.06,1.57]}
+{"id":"401925385","league":"hindistan-super-lig","date":"2026-12-17T11:30Z","completed":true,"home":"mumbai-city-fc","away":"mohun-bagan-super-giant","score":["2","2"],"venue":"Mumbai Football Arena","prob":{"home":0.272,"draw":0.256,"away":0.473},"xg":[1.09,1.53]}

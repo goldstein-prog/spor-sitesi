@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:19+00:00",
+ "updated": "2026-12-17T16:29+00:00",
  "matches": [
   {
    "id": "401902006",
@@ -64,19 +64,6 @@
    "hs": "1",
    "as": "1",
    "venue": "Mbombela Stadium",
-   "light": true
-  },
-  {
-   "id": "401901990",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-15T17:30Z",
-   "state": "post",
-   "completed": false,
-   "home": "mamelodi-sundowns",
-   "away": "sekhukhune-united-fc",
-   "hs": "0",
-   "as": "0",
-   "venue": "Loftus Versfeld Stadium",
    "light": true
   },
   {
@@ -197,19 +184,6 @@
    "light": true
   },
   {
-   "id": "401901977",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-20T16:00Z",
-   "state": "pre",
-   "completed": false,
-   "home": "durban-city",
-   "away": "chippa-united",
-   "hs": "0",
-   "as": "0",
-   "venue": "Chatsworth Stadium",
-   "light": true
-  },
-  {
    "id": "401901980",
    "league": "guney-afrika-premiership",
    "date": "2026-12-22T17:30Z",
@@ -220,6 +194,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Orlando Stadium",
+   "light": true
+  },
+  {
+   "id": "401901977",
+   "league": "guney-afrika-premiership",
+   "date": "2026-12-23T17:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "durban-city",
+   "away": "chippa-united",
+   "hs": "0",
+   "as": "0",
+   "venue": "Chatsworth Stadium",
    "light": true
   }
  ]

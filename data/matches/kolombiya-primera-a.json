@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:19+00:00",
+ "updated": "2026-12-17T16:29+00:00",
  "matches": [
   {
    "id": "401937813",
@@ -44,8 +44,8 @@
    "id": "401940757",
    "league": "kolombiya-primera-a",
    "date": "2026-12-17T00:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "atletico-bucaramanga",
    "away": "independiente-santa-fe",
    "hs": "1",
