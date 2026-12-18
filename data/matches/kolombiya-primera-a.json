@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-17T18:58+00:00",
+ "updated": "2026-12-18T01:28+00:00",
  "matches": [
-  {
-   "id": "401937813",
-   "league": "kolombiya-primera-a",
-   "date": "2026-12-10T00:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "atletico-nacional",
-   "away": "once-caldas",
-   "hs": "2",
-   "as": "2",
-   "venue": "Atanasio Girardot",
-   "light": true
-  },
-  {
-   "id": "401937810",
-   "league": "kolombiya-primera-a",
-   "date": "2026-12-10T00:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "independiente-santa-fe",
-   "away": "independiente-medellin",
-   "hs": "2",
-   "as": "0",
-   "venue": "Estadio Nemesio Camacho El Campín",
-   "light": true
-  },
   {
    "id": "401940753",
    "league": "kolombiya-primera-a",

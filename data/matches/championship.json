@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-17T18:58+00:00",
+ "updated": "2026-12-18T01:28+00:00",
  "matches": [
-  {
-   "id": "401880104",
-   "league": "championship",
-   "date": "2026-12-09T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "derby-county",
-   "away": "bristol-city",
-   "hs": "3",
-   "as": "0",
-   "venue": "Pride Park",
-   "light": true
-  },
-  {
-   "id": "401880103",
-   "league": "championship",
-   "date": "2026-12-09T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "lincoln-city",
-   "away": "stoke-city",
-   "hs": "2",
-   "as": "0",
-   "venue": "LNER Stadium",
-   "light": true
-  },
-  {
-   "id": "401880102",
-   "league": "championship",
-   "date": "2026-12-09T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "preston-north-end",
-   "away": "portsmouth",
-   "hs": "0",
-   "as": "1",
-   "venue": "Deepdale",
-   "light": true
-  },
-  {
-   "id": "401880101",
-   "league": "championship",
-   "date": "2026-12-09T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "southampton",
-   "away": "burnley",
-   "hs": "1",
-   "as": "1",
-   "venue": "St. Mary's Stadium",
-   "light": true
-  },
   {
    "id": "401880099",
    "league": "championship",

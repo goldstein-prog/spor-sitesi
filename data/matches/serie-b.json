@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-17T18:58+00:00",
+ "updated": "2026-12-18T01:28+00:00",
  "matches": [
-  {
-   "id": "401899509",
-   "league": "serie-b",
-   "date": "2026-12-09T19:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "arezzo",
-   "away": "cesena",
-   "hs": "2",
-   "as": "1",
-   "venue": "Stadio Città di Arezzo",
-   "light": true
-  },
-  {
-   "id": "401899505",
-   "league": "serie-b",
-   "date": "2026-12-09T19:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "catanzaro",
-   "away": "virtus-entella",
-   "hs": "3",
-   "as": "1",
-   "venue": "Stadio Nicola Ceravolo",
-   "light": true
-  },
-  {
-   "id": "401899504",
-   "league": "serie-b",
-   "date": "2026-12-09T19:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "empoli",
-   "away": "sudtirol",
-   "hs": "0",
-   "as": "2",
-   "venue": "Stadio Carlo Castellani - Computer Gross Arena",
-   "light": true
-  },
-  {
-   "id": "401899501",
-   "league": "serie-b",
-   "date": "2026-12-09T19:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "palermo",
-   "away": "cremonese",
-   "hs": "2",
-   "as": "2",
-   "venue": "Stadio Renzo Barbera",
-   "light": true
-  },
   {
    "id": "401899496",
    "league": "serie-b",

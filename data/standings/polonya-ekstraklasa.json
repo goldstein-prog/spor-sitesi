@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "week": 18,
  "rows": [
   {
    "team": "Lech Poznań",
-   "o": 17,
+   "o": 18,
    "w": 12,
-   "d": 3,
+   "d": 4,
    "l": 2,
    "av": 22,
-   "p": 39
+   "p": 40
   },
   {
    "team": "Górnik Zabrze",
@@ -130,12 +130,12 @@
   },
   {
    "team": "Wisła Płock",
-   "o": 17,
+   "o": 18,
    "w": 5,
-   "d": 3,
+   "d": 4,
    "l": 9,
    "av": -9,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Radomiak Radom",
