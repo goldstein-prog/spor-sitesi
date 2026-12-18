@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:27+00:00",
+ "updated": "2026-12-18T16:12+00:00",
  "matches": [
   {
    "id": "401888364",
@@ -121,7 +121,7 @@
    "as": null,
    "venue": "Diyarbakir Stadyumu",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -131,46 +131,46 @@
       "pos": "G"
      },
      {
-      "name": "Amadou Cissé",
-      "jersey": "33",
+      "name": "Ermal Krasniqi",
+      "jersey": "7",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Umut Meras",
       "jersey": "17",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
-      "name": "Cem Üstündag",
-      "jersey": "6",
+      "name": "Furkan Soyalp",
+      "jersey": "8",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
-      "name": "David Bates",
-      "jersey": "4",
+      "name": "Mehmet Yesil",
+      "jersey": "21",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Lumbardh Dellova",
       "jersey": "5",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Samuel Ballet",
-      "jersey": "10",
+      "name": "Rayan Lutin",
+      "jersey": "93",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
       "name": "Rayan Raveloson",
       "jersey": "22",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Gift Orban",
@@ -179,23 +179,19 @@
       "pos": "F"
      },
      {
-      "name": "Rayan Lutin",
-      "jersey": "93",
+      "name": "Dia Saba",
+      "jersey": "91",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
       "name": "Yira Sor",
       "jersey": "11",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
-    "out": [
-     "Mehmet Yesil",
-     "Dia Saba",
-     "Furkan Soyalp"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -206,7 +202,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "3-4-1-2",
     "xi": [
      {
@@ -219,66 +215,64 @@
       "name": "Arda Okan Kurtulan",
       "jersey": "2",
       "place": 2,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Richard Akonnor",
       "jersey": "12",
       "place": 3,
-      "pos": "LM"
+      "pos": "M"
      },
      {
       "name": "Malcom Bokele",
       "jersey": "26",
       "place": 4,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
       "name": "Noah Sonko Sundberg",
       "jersey": "19",
       "place": 5,
-      "pos": "CD"
+      "pos": "D"
      },
      {
       "name": "Taha Altikardes",
       "jersey": "4",
       "place": 6,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Rhaldney",
       "jersey": "5",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "M"
      },
      {
       "name": "Alex Matos",
       "jersey": "6",
       "place": 8,
-      "pos": "CM-L"
+      "pos": "M"
      },
      {
       "name": "Alexis Antunes",
       "jersey": "8",
       "place": 9,
-      "pos": "AM"
+      "pos": "M"
      },
      {
-      "name": "André Henrique",
-      "jersey": "7",
+      "name": "Sinclair Armstrong",
+      "jersey": "22",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "F"
      },
      {
       "name": "Juan",
       "jersey": "9",
       "place": 11,
-      "pos": "CF-L"
+      "pos": "F"
      }
     ],
-    "out": [
-     "Faustino Anjorin"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -301,81 +295,77 @@
    "as": null,
    "venue": "Recep Tayyip Erdogan Stadium",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
-      "name": "Ali Yanar",
-      "jersey": "25",
+      "name": "Andreas Gianniotis",
+      "jersey": "1",
       "place": 1,
-      "pos": "G"
+      "pos": "SUB"
      },
      {
-      "name": "Andri Fannar Baldursson",
-      "jersey": "16",
+      "name": "Cláudio Winck",
+      "jersey": "2",
       "place": 2,
-      "pos": "RB"
+      "pos": "SUB"
      },
      {
       "name": "Jakob Jessen",
       "jersey": "5",
       "place": 3,
-      "pos": "LB"
+      "pos": "SUB"
      },
      {
-      "name": "Kerem Demirbay",
-      "jersey": "26",
+      "name": "Andri Fannar Baldursson",
+      "jersey": "16",
       "place": 4,
-      "pos": "LM"
+      "pos": "SUB"
      },
      {
       "name": "Ayberk Karapo",
       "jersey": "45",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "SUB"
      },
      {
       "name": "Matei Ilie",
       "jersey": "27",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "SUB"
      },
      {
-      "name": "Jesurun Rak-Sakyi",
-      "jersey": "17",
+      "name": "Thiemoko Diarra",
+      "jersey": "11",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "SUB"
      },
      {
       "name": "Elson Mendes Da Silva",
       "jersey": "51",
       "place": 8,
-      "pos": "RM"
+      "pos": "SUB"
      },
      {
       "name": "Adrian Benedyczak",
       "jersey": "9",
       "place": 9,
-      "pos": "F"
+      "pos": "SUB"
      },
      {
       "name": "Haris Hajradinovic",
       "jersey": "10",
       "place": 10,
-      "pos": "AM"
+      "pos": "SUB"
      },
      {
-      "name": "Thiemoko Diarra",
-      "jersey": "11",
+      "name": "Marcus Rafferty",
+      "jersey": "19",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "SUB"
      }
     ],
-    "out": [
-     "Andreas Gianniotis",
-     "Adem Arous",
-     "Cláudio Winck"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",
@@ -386,7 +376,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -396,46 +386,46 @@
       "pos": "G"
      },
      {
-      "name": "Nélson Semedo",
-      "jersey": "27",
+      "name": "Mert Müldür",
+      "jersey": "18",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Archie Brown",
       "jersey": "3",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
       "name": "Matteo Guendouzi",
       "jersey": "6",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
       "name": "Milan Skriniar",
       "jersey": "37",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Nathan Aké",
       "jersey": "15",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Irfan Can Kahveci",
-      "jersey": "17",
+      "name": "Mason Greenwood",
+      "jersey": "11",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
       "name": "N'Golo Kanté",
       "jersey": "91",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Vedat Muriqi",
@@ -444,16 +434,16 @@
       "pos": "F"
      },
      {
-      "name": "Mason Greenwood",
-      "jersey": "11",
+      "name": "Irfan Can Kahveci",
+      "jersey": "17",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
       "name": "Oguz Aydin",
       "jersey": "70",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
     "out": [],

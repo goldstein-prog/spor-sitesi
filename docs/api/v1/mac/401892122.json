@@ -1,1 +1,1 @@
-{"id":"401892122","league":"a-league","date":"2026-12-18T08:40Z","completed":false,"home":"sydney-fc","away":"perth-glory-fc","score":null,"venue":"Allianz Stadium","prob":{"home":0.479,"draw":0.254,"away":0.266},"xg":[1.54,1.08]}
+{"id":"401892122","league":"a-league","date":"2026-12-18T08:40Z","completed":true,"home":"sydney-fc","away":"perth-glory-fc","score":["2","1"],"venue":"Allianz Stadium","prob":{"home":0.498,"draw":0.251,"away":0.251},"xg":[1.59,1.05]}

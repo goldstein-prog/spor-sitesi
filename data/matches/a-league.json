@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:28+00:00",
+ "updated": "2026-12-18T16:12+00:00",
  "matches": [
   {
    "id": "401892128",
@@ -96,12 +96,12 @@
    "id": "401892122",
    "league": "a-league",
    "date": "2026-12-18T08:40Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "sydney-fc",
    "away": "perth-glory-fc",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Allianz Stadium",
    "light": true
   },
@@ -168,6 +168,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Campbelltown Sports Stadium",
+   "light": true
+  },
+  {
+   "id": "401892116",
+   "league": "a-league",
+   "date": "2026-12-26T08:40Z",
+   "state": "pre",
+   "completed": false,
+   "home": "western-sydney-wanderers-fc",
+   "away": "newcastle-jets",
+   "hs": "0",
+   "as": "0",
+   "venue": "CommBank Stadium",
    "light": true
   }
  ]

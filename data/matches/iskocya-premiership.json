@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:28+00:00",
+ "updated": "2026-12-18T16:12+00:00",
  "matches": [
   {
    "id": "401878313",
@@ -129,6 +129,58 @@
    "hs": "0",
    "as": "0",
    "venue": "Ibrox Stadium",
+   "light": true
+  },
+  {
+   "id": "401878302",
+   "league": "iskocya-premiership",
+   "date": "2026-12-26T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "celtic",
+   "away": "motherwell",
+   "hs": "0",
+   "as": "0",
+   "venue": "Celtic Park",
+   "light": true
+  },
+  {
+   "id": "401878301",
+   "league": "iskocya-premiership",
+   "date": "2026-12-26T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "dundee",
+   "away": "st-mirren",
+   "hs": "0",
+   "as": "0",
+   "venue": "The Scot Foam Stadium at Dens Park",
+   "light": true
+  },
+  {
+   "id": "401878300",
+   "league": "iskocya-premiership",
+   "date": "2026-12-26T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "falkirk",
+   "away": "dundee-united",
+   "hs": "0",
+   "as": "0",
+   "venue": "Falkirk Stadium",
+   "light": true
+  },
+  {
+   "id": "401878297",
+   "league": "iskocya-premiership",
+   "date": "2026-12-26T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "st-johnstone",
+   "away": "aberdeen",
+   "hs": "0",
+   "as": "0",
+   "venue": "McDiarmid Park",
    "light": true
   }
  ]

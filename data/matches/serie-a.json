@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:27+00:00",
+ "updated": "2026-12-18T16:12+00:00",
  "matches": [
   {
    "id": "401874775",
@@ -133,76 +133,9 @@
    "as": null,
    "venue": "Stadio Benito Stirpe",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Lorenzo Palmisani",
-      "jersey": "22",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Anthony Oyono",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Gabriele Bracaglia",
-      "jersey": "79",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Giacomo Calo",
-      "jersey": "14",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Ilario Monterisi",
-      "jersey": "30",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Giorgio Cittadini",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Farès Ghedjemis",
-      "jersey": "7",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Patrizio Masini",
-      "jersey": "73",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Tomas Bobcek",
-      "jersey": "89",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Romano Schmid",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Alessio Zerbin",
-      "jersey": "24",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -214,79 +147,10 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Christos Mandas",
-      "jersey": "35",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Romano Floriani",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Nuno Tavares",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Reda Belahyane",
-      "jersey": "21",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Diogo Leite",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Oliver Provstgaard",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Davide Frattesi",
-      "jersey": "16",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Kenneth Taylor",
-      "jersey": "24",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Tijjani Noslin",
-      "jersey": "14",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Gustav Isaksen",
-      "jersey": "11",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Mattia Zaccagni",
-      "jersey": "10",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [
-     "Fisayo Dele-Bashiru"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "B",

@@ -9,6 +9,12 @@
    "p": 16
   },
   {
+   "team": "Sydney FC",
+   "o": 8,
+   "av": 5,
+   "p": 15
+  },
+  {
    "team": "Macarthur FC",
    "o": 7,
    "av": 4,
@@ -19,12 +25,6 @@
    "o": 6,
    "av": 4,
    "p": 14
-  },
-  {
-   "team": "Sydney FC",
-   "o": 7,
-   "av": 4,
-   "p": 12
   },
   {
    "team": "Western Sydney Wanderers FC",
@@ -52,8 +52,8 @@
   },
   {
    "team": "Perth Glory FC",
-   "o": 7,
-   "av": 1,
+   "o": 8,
+   "av": 0,
    "p": 7
   },
   {

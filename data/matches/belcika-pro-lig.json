@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:28+00:00",
+ "updated": "2026-12-18T16:12+00:00",
  "matches": [
   {
    "id": "401878924",
@@ -233,6 +233,32 @@
    "hs": "0",
    "as": "0",
    "venue": "Het Kuipje",
+   "light": true
+  },
+  {
+   "id": "401878906",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-26T12:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "club-brugge",
+   "away": "royal-charleroi-sc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Jan Breydel Stadium",
+   "light": true
+  },
+  {
+   "id": "401878903",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-26T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "kv-kortrijk",
+   "away": "cercle-brugge-ksv",
+   "hs": "0",
+   "as": "0",
+   "venue": "Guldensporenstadion",
    "light": true
   }
  ]
