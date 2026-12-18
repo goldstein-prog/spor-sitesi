@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17",
- "careers": 423,
+ "updated": "2026-12-18",
+ "careers": 453,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 10,
+   "links": 12,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -15,12 +15,14 @@
     "jurrien-timber",
     "justin-kluivert",
     "matthijs-de-ligt",
-    "mika-godts"
+    "mika-godts",
+    "brian-brobbey",
+    "sean-steur"
    ]
   },
   {
    "club": "Leicester City",
-   "links": 8,
+   "links": 10,
    "players": [
     "harry-kane",
     "wilfred-ndidi",
@@ -29,7 +31,9 @@
     "youri-tielemans",
     "wesley-fofana",
     "bilal-el-khannouss",
-    "james-maddison"
+    "james-maddison",
+    "ademola-lookman",
+    "fatawu-issahaku"
    ]
   },
   {
@@ -46,6 +50,16 @@
    ]
   },
   {
+   "club": "Vitesse",
+   "links": 4,
+   "players": [
+    "milot-rashica",
+    "martin-degaard",
+    "dominic-solanke",
+    "lois-openda"
+   ]
+  },
+  {
    "club": "Dinamo Zagreb",
    "links": 4,
    "players": [
@@ -53,15 +67,6 @@
     "martin-baturina",
     "dani-olmo",
     "petar-sucic"
-   ]
-  },
-  {
-   "club": "Vitesse",
-   "links": 3,
-   "players": [
-    "milot-rashica",
-    "martin-degaard",
-    "dominic-solanke"
    ]
   },
   {
@@ -89,6 +94,15 @@
     "jan-paul-van-hecke",
     "ezechiel-banzuzi",
     "bart-verbruggen"
+   ]
+  },
+  {
+   "club": "Mirandés",
+   "links": 3,
+   "players": [
+    "nicolas-jackson",
+    "sergio-camello",
+    "javi-hernandez"
    ]
   },
   {
@@ -141,14 +155,6 @@
    ]
   },
   {
-   "club": "Mirandés",
-   "links": 2,
-   "players": [
-    "nicolas-jackson",
-    "sergio-camello"
-   ]
-  },
-  {
    "club": "Libertad",
    "links": 2,
    "players": [
@@ -197,6 +203,22 @@
    ]
   },
   {
+   "club": "Huddersfield Town",
+   "links": 2,
+   "players": [
+    "levi-colwill",
+    "jack-rudoni"
+   ]
+  },
+  {
+   "club": "Lausanne Sports",
+   "links": 2,
+   "players": [
+    "dan-ndoye",
+    "lucas-da-cunha"
+   ]
+  },
+  {
    "club": "Sparta Prague",
    "links": 2,
    "players": [
@@ -210,6 +232,14 @@
    "players": [
     "fabian-rieder",
     "zachary-athekame"
+   ]
+  },
+  {
+   "club": "Huesca",
+   "links": 2,
+   "players": [
+    "cucho-hernandez",
+    "javi-hernandez"
    ]
   },
   {
@@ -346,13 +376,6 @@
    ]
   },
   {
-   "club": "Huddersfield Town",
-   "links": 1,
-   "players": [
-    "levi-colwill"
-   ]
-  },
-  {
    "club": "Partizan Belgrade",
    "links": 1,
    "players": [
@@ -364,13 +387,6 @@
    "links": 1,
    "players": [
     "ederson"
-   ]
-  },
-  {
-   "club": "Lausanne Sports",
-   "links": 1,
-   "players": [
-    "dan-ndoye"
    ]
   },
   {
@@ -679,6 +695,41 @@
    "links": 1,
    "players": [
     "sebastian-nanasi"
+   ]
+  },
+  {
+   "club": "Southport",
+   "links": 1,
+   "players": [
+    "david-raya"
+   ]
+  },
+  {
+   "club": "GD Chaves",
+   "links": 1,
+   "players": [
+    "dario-essugo"
+   ]
+  },
+  {
+   "club": "Boavista",
+   "links": 1,
+   "players": [
+    "angel-gomes"
+   ]
+  },
+  {
+   "club": "Nimes",
+   "links": 1,
+   "players": [
+    "pablo-pagis"
+   ]
+  },
+  {
+   "club": "AFC Wimbledon",
+   "links": 1,
+   "players": [
+    "jack-rudoni"
    ]
   }
  ]
