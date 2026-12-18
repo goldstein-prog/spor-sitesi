@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:12+00:00",
+ "updated": "2026-12-18T18:50+00:00",
  "matches": [
   {
    "id": "401885024",
@@ -122,11 +122,11 @@
    "id": "401885015",
    "league": "2-bundesliga",
    "date": "2026-12-18T17:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "fc-nurnberg",
    "away": "vfl-osnabruck",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Max-Morlock-Stadion",
    "light": true
@@ -135,7 +135,7 @@
    "id": "401885012",
    "league": "2-bundesliga",
    "date": "2026-12-18T17:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "energie-cottbus",
    "away": "holstein-kiel",

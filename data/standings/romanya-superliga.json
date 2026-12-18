@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "week": 19,
+ "week": 20,
  "rows": [
   {
    "team": "Universitatea Craiova",
@@ -67,12 +67,12 @@
   },
   {
    "team": "Farul Constanța",
-   "o": 19,
-   "w": 6,
+   "o": 20,
+   "w": 7,
    "d": 6,
    "l": 7,
-   "av": -3,
-   "p": 24
+   "av": -1,
+   "p": 27
   },
   {
    "team": "CFR Cluj",
@@ -103,11 +103,11 @@
   },
   {
    "team": "FC Argeș",
-   "o": 18,
+   "o": 19,
    "w": 5,
    "d": 5,
-   "l": 8,
-   "av": -6,
+   "l": 9,
+   "av": -8,
    "p": 20
   },
   {

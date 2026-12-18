@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-18T16:12+00:00",
+ "updated": "2026-12-18T18:50+00:00",
  "matches": [
-  {
-   "id": "401900856",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-10T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-diriyah",
-   "away": "al-fayha",
-   "hs": "1",
-   "as": "1",
-   "venue": "Al-Awwal Park",
-   "light": true
-  },
   {
    "id": "401900857",
    "league": "suudi-pro-lig",
@@ -200,8 +187,8 @@
    "id": "401900846",
    "league": "suudi-pro-lig",
    "date": "2026-12-18T14:45Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "al-taawoun",
    "away": "al-faisaly",
    "hs": "2",

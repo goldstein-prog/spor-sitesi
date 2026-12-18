@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:12+00:00",
+ "updated": "2026-12-18T18:50+00:00",
  "matches": [
   {
    "id": "401884704",
@@ -121,74 +121,74 @@
    "as": null,
    "venue": "Allianz Arena",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
-      "name": "Sven Ulreich",
-      "jersey": "26",
+      "name": "Jonas Urbig",
+      "jersey": "40",
       "place": 1,
-      "pos": "G"
+      "pos": "SUB"
      },
      {
       "name": "Josip Stanisic",
       "jersey": "44",
       "place": 2,
-      "pos": "RB"
+      "pos": "SUB"
      },
      {
-      "name": "Hiroki Ito",
-      "jersey": "21",
+      "name": "Alphonso Davies",
+      "jersey": "19",
       "place": 3,
-      "pos": "LB"
+      "pos": "SUB"
      },
      {
-      "name": "Aleksandar Pavlovic",
-      "jersey": "45",
+      "name": "Nathaniel Brown",
+      "jersey": "11",
       "place": 4,
-      "pos": "LM"
+      "pos": "SUB"
      },
      {
       "name": "Dayot Upamecano",
       "jersey": "2",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "SUB"
      },
      {
-      "name": "Jonathan Tah",
-      "jersey": "4",
+      "name": "Kim Min-Jae",
+      "jersey": "3",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "SUB"
      },
      {
-      "name": "Lennart Karl",
-      "jersey": "42",
+      "name": "Michael Olise",
+      "jersey": "17",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "SUB"
      },
      {
       "name": "Tom Bischof",
       "jersey": "8",
       "place": 8,
-      "pos": "RM"
+      "pos": "SUB"
      },
      {
-      "name": "Noah Codjo-Evora",
-      "jersey": "36",
+      "name": "Serge Gnabry",
+      "jersey": "7",
       "place": 9,
-      "pos": "F"
+      "pos": "SUB"
      },
      {
-      "name": "Nathaniel Brown",
-      "jersey": "11",
+      "name": "Lennart Karl",
+      "jersey": "42",
       "place": 10,
-      "pos": "AM"
+      "pos": "SUB"
      },
      {
       "name": "Luis Díaz",
       "jersey": "14",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "SUB"
      }
     ],
     "out": [],
@@ -202,7 +202,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -215,37 +215,43 @@
       "name": "Arthur",
       "jersey": "13",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Mick Schmetgens",
       "jersey": "33",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
-      "name": "Youri Regeer",
-      "jersey": "44",
+      "name": "Senne Lynen",
+      "jersey": "14",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
+     },
+     {
+      "name": "Oskar Wójcik",
+      "jersey": "3",
+      "place": 5,
+      "pos": "D"
      },
      {
       "name": "Amos Pieper",
       "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
+      "place": 6,
+      "pos": "D"
      },
      {
-      "name": "Eren Dinkci",
-      "jersey": "18",
+      "name": "Justin Njinmah",
+      "jersey": "11",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
       "name": "Ludovit Reis",
       "jersey": "15",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Niclas Füllkrug",
@@ -254,21 +260,19 @@
       "pos": "F"
      },
      {
-      "name": "Chuki",
-      "jersey": "20",
+      "name": "Eren Dinkci",
+      "jersey": "18",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
       "name": "Marco Grüll",
       "jersey": "17",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
-    "out": [
-     "Olivier Deman"
-    ],
+    "out": [],
     "banned": [
      "Marco Friedl"
     ],

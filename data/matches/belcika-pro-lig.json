@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:12+00:00",
+ "updated": "2026-12-18T18:50+00:00",
  "matches": [
   {
    "id": "401878924",
@@ -259,6 +259,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Guldensporenstadion",
+   "light": true
+  },
+  {
+   "id": "401878902",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-26T17:15Z",
+   "state": "pre",
+   "completed": false,
+   "home": "oh-leuven",
+   "away": "kvc-westerlo",
+   "hs": "0",
+   "as": "0",
+   "venue": "King Power at Den Dreef Stadion",
    "light": true
   }
  ]
