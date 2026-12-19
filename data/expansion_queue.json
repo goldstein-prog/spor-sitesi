@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18",
- "careers": 453,
+ "updated": "2026-12-19",
+ "careers": 482,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 12,
+   "links": 13,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -17,7 +17,8 @@
     "matthijs-de-ligt",
     "mika-godts",
     "brian-brobbey",
-    "sean-steur"
+    "sean-steur",
+    "quinten-timber"
    ]
   },
   {
@@ -38,7 +39,7 @@
   },
   {
    "club": "Jong PSV",
-   "links": 7,
+   "links": 8,
    "players": [
     "donyell-malen",
     "ismael-saibari",
@@ -46,7 +47,8 @@
     "savio",
     "noni-madueke",
     "jarrad-branthwaite",
-    "malik-tillman"
+    "malik-tillman",
+    "cj-egan-riley"
    ]
   },
   {
@@ -106,6 +108,15 @@
    ]
   },
   {
+   "club": "Milton Keynes Dons",
+   "links": 3,
+   "players": [
+    "marcus-tavernier",
+    "harvey-barnes",
+    "matt-o-riley"
+   ]
+  },
+  {
    "club": "Fortuna Düsseldorf",
    "links": 3,
    "players": [
@@ -147,6 +158,14 @@
    ]
   },
   {
+   "club": "Red Star Belgrade",
+   "links": 2,
+   "players": [
+    "nikola-krstovic",
+    "andrija-maksimovic"
+   ]
+  },
+  {
    "club": "Newport County",
    "links": 2,
    "players": [
@@ -176,14 +195,6 @@
    "players": [
     "giuliano-simeone",
     "luis-suarez"
-   ]
-  },
-  {
-   "club": "Milton Keynes Dons",
-   "links": 2,
-   "players": [
-    "marcus-tavernier",
-    "harvey-barnes"
    ]
   },
   {
@@ -240,6 +251,14 @@
    "players": [
     "cucho-hernandez",
     "javi-hernandez"
+   ]
+  },
+  {
+   "club": "Nimes",
+   "links": 2,
+   "players": [
+    "pablo-pagis",
+    "olivier-boscagli"
    ]
   },
   {
@@ -321,13 +340,6 @@
   },
   {
    "club": "Dunajska Streda",
-   "links": 1,
-   "players": [
-    "nikola-krstovic"
-   ]
-  },
-  {
-   "club": "Red Star Belgrade",
    "links": 1,
    "players": [
     "nikola-krstovic"
@@ -719,17 +731,38 @@
    ]
   },
   {
-   "club": "Nimes",
-   "links": 1,
-   "players": [
-    "pablo-pagis"
-   ]
-  },
-  {
    "club": "AFC Wimbledon",
    "links": 1,
    "players": [
     "jack-rudoni"
+   ]
+  },
+  {
+   "club": "Villarreal B",
+   "links": 1,
+   "players": [
+    "ilias-akhomach"
+   ]
+  },
+  {
+   "club": "Istanbul Basaksehir",
+   "links": 1,
+   "players": [
+    "amine-harit"
+   ]
+  },
+  {
+   "club": "New York Red Bulls II",
+   "links": 1,
+   "players": [
+    "cristian-casseres-jr"
+   ]
+  },
+  {
+   "club": "Hvidovre IF",
+   "links": 1,
+   "players": [
+    "thomas-jrgensen"
    ]
   }
  ]
