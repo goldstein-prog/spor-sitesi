@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
-  {
-   "id": "401938871",
-   "league": "meksika-liga-mx",
-   "date": "2026-12-11T02:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "cruz-azul",
-   "away": "guadalajara",
-   "hs": "2",
-   "as": "1",
-   "venue": "Estadio Banorte",
-   "light": true
-  },
   {
    "id": "401938872",
    "league": "meksika-liga-mx",

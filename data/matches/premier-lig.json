@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
   {
    "id": "401879206",
@@ -2940,6 +2940,183 @@
      "B",
      "G",
      "M",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "401878732",
+   "league": "premier-lig",
+   "date": "2026-12-26T20:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "newcastle-united",
+   "away": "manchester-city",
+   "hs": null,
+   "as": null,
+   "venue": "St. James' Park",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Lukás Hornícek",
+      "jersey": "21",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Lewis Miley",
+      "jersey": "67",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Lewis Hall",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Nico González",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Malick Thiaw",
+      "jersey": "12",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Dan Burn",
+      "jersey": "33",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jacob Murphy",
+      "jersey": "23",
+      "place": 7,
+      "pos": "AM"
+     },
+     {
+      "name": "Jacob Ramsey",
+      "jersey": "41",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Matias Fernandez-Pardo",
+      "jersey": "20",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Joelinton",
+      "jersey": "7",
+      "place": 10,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Harvey Barnes",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Joe Willock",
+     "Anthony Elanga"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "G",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Gianluigi Donnarumma",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Abdukodir Khusanov",
+      "jersey": "45",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Josko Gvardiol",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Elliot Anderson",
+      "jersey": "5",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Rúben Dias",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Marc Guéhi",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Antoine Semenyo",
+      "jersey": "42",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Ayyoub Bouaddi",
+      "jersey": "32",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Erling Haaland",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Enzo Fernández",
+      "jersey": "17",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Jérémy Doku",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "B",
+     "G",
+     "B",
      "B"
     ]
    }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
   {
    "id": "401878924",
@@ -122,11 +122,11 @@
    "id": "401878914",
    "league": "belcika-pro-lig",
    "date": "2026-12-18T19:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "antwerp",
    "away": "oh-leuven",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Bosuilstadion",
    "light": true
@@ -272,6 +272,32 @@
    "hs": "0",
    "as": "0",
    "venue": "King Power at Den Dreef Stadion",
+   "light": true
+  },
+  {
+   "id": "401878899",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-26T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "raal-la-louviere",
+   "away": "waasland-beveren",
+   "hs": "0",
+   "as": "0",
+   "venue": "Easi Arena",
+   "light": true
+  },
+  {
+   "id": "401878898",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-26T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "standard-liege",
+   "away": "union-st-gilloise",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Maurice Dufrasne",
    "light": true
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 13,
  "rows": [
   {
@@ -7,6 +7,12 @@
    "o": 13,
    "av": 12,
    "p": 30
+  },
+  {
+   "team": "Bayern Münih",
+   "o": 14,
+   "av": 21,
+   "p": 29
   },
   {
    "team": "Bayer Leverkusen",
@@ -19,12 +25,6 @@
    "o": 13,
    "av": 14,
    "p": 27
-  },
-  {
-   "team": "Bayern Münih",
-   "o": 13,
-   "av": 19,
-   "p": 26
   },
   {
    "team": "RB Leipzig",
@@ -40,8 +40,8 @@
   },
   {
    "team": "Werder Bremen",
-   "o": 13,
-   "av": 2,
+   "o": 14,
+   "av": 0,
    "p": 19
   },
   {

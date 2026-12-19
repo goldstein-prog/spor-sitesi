@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
   {
    "id": "401884704",
@@ -113,177 +113,13 @@
    "id": "401884700",
    "league": "bundesliga",
    "date": "2026-12-18T19:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "bayern-munich",
    "away": "werder-bremen",
-   "hs": null,
-   "as": null,
-   "venue": "Allianz Arena",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Jonas Urbig",
-      "jersey": "40",
-      "place": 1,
-      "pos": "SUB"
-     },
-     {
-      "name": "Josip Stanisic",
-      "jersey": "44",
-      "place": 2,
-      "pos": "SUB"
-     },
-     {
-      "name": "Alphonso Davies",
-      "jersey": "19",
-      "place": 3,
-      "pos": "SUB"
-     },
-     {
-      "name": "Nathaniel Brown",
-      "jersey": "11",
-      "place": 4,
-      "pos": "SUB"
-     },
-     {
-      "name": "Dayot Upamecano",
-      "jersey": "2",
-      "place": 5,
-      "pos": "SUB"
-     },
-     {
-      "name": "Kim Min-Jae",
-      "jersey": "3",
-      "place": 6,
-      "pos": "SUB"
-     },
-     {
-      "name": "Michael Olise",
-      "jersey": "17",
-      "place": 7,
-      "pos": "SUB"
-     },
-     {
-      "name": "Tom Bischof",
-      "jersey": "8",
-      "place": 8,
-      "pos": "SUB"
-     },
-     {
-      "name": "Serge Gnabry",
-      "jersey": "7",
-      "place": 9,
-      "pos": "SUB"
-     },
-     {
-      "name": "Lennart Karl",
-      "jersey": "42",
-      "place": 10,
-      "pos": "SUB"
-     },
-     {
-      "name": "Luis Díaz",
-      "jersey": "14",
-      "place": 11,
-      "pos": "SUB"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "B",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Karl Hein",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Arthur",
-      "jersey": "13",
-      "place": 2,
-      "pos": "D"
-     },
-     {
-      "name": "Mick Schmetgens",
-      "jersey": "33",
-      "place": 3,
-      "pos": "D"
-     },
-     {
-      "name": "Senne Lynen",
-      "jersey": "14",
-      "place": 4,
-      "pos": "M"
-     },
-     {
-      "name": "Oskar Wójcik",
-      "jersey": "3",
-      "place": 5,
-      "pos": "D"
-     },
-     {
-      "name": "Amos Pieper",
-      "jersey": "5",
-      "place": 6,
-      "pos": "D"
-     },
-     {
-      "name": "Justin Njinmah",
-      "jersey": "11",
-      "place": 7,
-      "pos": "M"
-     },
-     {
-      "name": "Ludovit Reis",
-      "jersey": "15",
-      "place": 8,
-      "pos": "M"
-     },
-     {
-      "name": "Niclas Füllkrug",
-      "jersey": "10",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Eren Dinkci",
-      "jersey": "18",
-      "place": 10,
-      "pos": "M"
-     },
-     {
-      "name": "Marco Grüll",
-      "jersey": "17",
-      "place": 11,
-      "pos": "M"
-     }
-    ],
-    "out": [],
-    "banned": [
-     "Marco Friedl"
-    ],
-    "form": [
-     "M",
-     "G",
-     "B",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "2",
+   "as": "0",
+   "venue": "Allianz Arena"
   },
   {
    "id": "401884698",

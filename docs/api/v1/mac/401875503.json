@@ -1,1 +1,1 @@
-{"id":"401875503","league":"eredivisie","date":"2026-12-18T19:00Z","completed":false,"home":"telstar","away":"willem-ii","score":null,"venue":"711 Stadion","prob":{"home":0.485,"draw":0.253,"away":0.262},"xg":[1.56,1.07]}
+{"id":"401875503","league":"eredivisie","date":"2026-12-18T19:00Z","completed":true,"home":"telstar","away":"willem-ii","score":["2","0"],"venue":"711 Stadion","prob":{"home":0.502,"draw":0.25,"away":0.248},"xg":[1.6,1.04]}

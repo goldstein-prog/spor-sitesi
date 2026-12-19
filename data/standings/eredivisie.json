@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 16,
  "rows": [
   {
@@ -87,16 +87,16 @@
    "p": 17
   },
   {
+   "team": "Telstar",
+   "o": 17,
+   "av": -11,
+   "p": 14
+  },
+  {
    "team": "Sparta Rotterdam",
    "o": 15,
    "av": -15,
    "p": 13
-  },
-  {
-   "team": "Telstar",
-   "o": 16,
-   "av": -13,
-   "p": 11
   },
   {
    "team": "ADO Den Haag",
@@ -106,8 +106,8 @@
   },
   {
    "team": "Willem II",
-   "o": 16,
-   "av": -29,
+   "o": 17,
+   "av": -31,
    "p": 8
   }
  ]

@@ -1,1 +1,1 @@
-{"id":"401880078","league":"championship","date":"2026-12-18T20:00Z","completed":false,"home":"west-bromwich-albion","away":"sheffield-united","score":null,"venue":"The Hawthorns","prob":{"home":0.482,"draw":0.254,"away":0.264},"xg":[1.55,1.08]}
+{"id":"401880078","league":"championship","date":"2026-12-18T20:00Z","completed":true,"home":"west-bromwich-albion","away":"sheffield-united","score":["2","0"],"venue":"The Hawthorns","prob":{"home":0.498,"draw":0.251,"away":0.251},"xg":[1.59,1.05]}

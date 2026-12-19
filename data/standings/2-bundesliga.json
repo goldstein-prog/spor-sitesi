@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 15,
  "rows": [
   {
@@ -21,16 +21,16 @@
    "p": 26
   },
   {
+   "team": "1. FC Nürnberg",
+   "o": 16,
+   "av": 8,
+   "p": 26
+  },
+  {
    "team": "Kaiserslautern",
    "o": 15,
    "av": 1,
    "p": 26
-  },
-  {
-   "team": "1. FC Nürnberg",
-   "o": 15,
-   "av": 8,
-   "p": 25
   },
   {
    "team": "VfL Bochum",
@@ -76,8 +76,14 @@
   },
   {
    "team": "Holstein Kiel",
-   "o": 15,
-   "av": 2,
+   "o": 16,
+   "av": 1,
+   "p": 17
+  },
+  {
+   "team": "Energie Cottbus",
+   "o": 16,
+   "av": -8,
    "p": 17
   },
   {
@@ -87,16 +93,10 @@
    "p": 16
   },
   {
-   "team": "Energie Cottbus",
-   "o": 15,
-   "av": -9,
-   "p": 14
-  },
-  {
    "team": "VfL Osnabruck",
-   "o": 15,
+   "o": 16,
    "av": -6,
-   "p": 13
+   "p": 14
   },
   {
    "team": "SpVgg Greuther Fürth",

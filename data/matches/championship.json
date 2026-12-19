@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
   {
    "id": "401880099",
@@ -161,11 +161,11 @@
    "id": "401880078",
    "league": "championship",
    "date": "2026-12-18T20:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "west-bromwich-albion",
    "away": "sheffield-united",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "The Hawthorns",
    "light": true

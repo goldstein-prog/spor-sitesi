@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 21,
  "rows": [
   {
@@ -15,16 +15,16 @@
    "p": 42
   },
   {
+   "team": "West Bromwich Albion",
+   "o": 22,
+   "av": 14,
+   "p": 42
+  },
+  {
    "team": "Stoke City",
    "o": 21,
    "av": 7,
    "p": 41
-  },
-  {
-   "team": "West Bromwich Albion",
-   "o": 21,
-   "av": 12,
-   "p": 39
   },
   {
    "team": "Birmingham City",
@@ -46,8 +46,8 @@
   },
   {
    "team": "Sheffield United",
-   "o": 21,
-   "av": 9,
+   "o": 22,
+   "av": 7,
    "p": 32
   },
   {

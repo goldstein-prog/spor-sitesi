@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:50+00:00",
+ "updated": "2026-12-19T01:13+00:00",
  "matches": [
   {
    "id": "401875516",
@@ -109,11 +109,11 @@
    "id": "401875503",
    "league": "eredivisie",
    "date": "2026-12-18T19:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "telstar",
    "away": "willem-ii",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "711 Stadion",
    "light": true

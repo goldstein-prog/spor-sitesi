@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 15,
  "rows": [
   {
@@ -15,28 +15,28 @@
    "p": 34
   },
   {
+   "team": "Amed Sportif Faaliyetler",
+   "o": 16,
+   "av": 19,
+   "p": 33
+  },
+  {
    "team": "Beşiktaş",
    "o": 15,
    "av": 19,
    "p": 32
   },
   {
-   "team": "Amed Sportif Faaliyetler",
-   "o": 15,
-   "av": 16,
-   "p": 30
-  },
-  {
    "team": "Fenerbahçe",
-   "o": 15,
+   "o": 16,
    "av": 24,
-   "p": 27
+   "p": 28
   },
   {
    "team": "Kasımpaşa",
-   "o": 15,
+   "o": 16,
    "av": 7,
-   "p": 27
+   "p": 28
   },
   {
    "team": "Kocaelispor",
@@ -58,8 +58,8 @@
   },
   {
    "team": "Göztepe",
-   "o": 15,
-   "av": 5,
+   "o": 16,
+   "av": 2,
    "p": 22
   },
   {

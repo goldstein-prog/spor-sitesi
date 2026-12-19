@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "week": 18,
  "rows": [
   {
    "team": "Bursaspor",
-   "o": 18,
-   "av": 25,
-   "p": 42
+   "o": 19,
+   "av": 27,
+   "p": 45
   },
   {
    "team": "Kayserispor",
@@ -64,8 +64,8 @@
   },
   {
    "team": "Ümraniyespor",
-   "o": 18,
-   "av": 6,
+   "o": 19,
+   "av": 4,
    "p": 25
   },
   {

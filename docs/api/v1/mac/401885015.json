@@ -1,1 +1,1 @@
-{"id":"401885015","league":"2-bundesliga","date":"2026-12-18T17:30Z","completed":false,"home":"fc-nurnberg","away":"vfl-osnabruck","score":null,"venue":"Max-Morlock-Stadion","prob":{"home":0.613,"draw":0.218,"away":0.168},"xg":[1.9,0.88]}
+{"id":"401885015","league":"2-bundesliga","date":"2026-12-18T17:30Z","completed":true,"home":"fc-nurnberg","away":"vfl-osnabruck","score":["2","2"],"venue":"Max-Morlock-Stadion","prob":{"home":0.608,"draw":0.22,"away":0.172},"xg":[1.88,0.89]}
