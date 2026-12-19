@@ -1,1 +1,1 @@
-{"id":"401899485","league":"serie-b","date":"2026-12-19T16:15Z","completed":false,"home":"empoli","away":"sampdoria","score":null,"venue":"Stadio Carlo Castellani - Computer Gross Arena","prob":{"home":0.3,"draw":0.26,"away":0.44},"xg":[1.15,1.45]}
+{"id":"401899485","league":"serie-b","date":"2026-12-19T16:15Z","completed":true,"home":"empoli","away":"sampdoria","score":["2","0"],"venue":"Stadio Carlo Castellani - Computer Gross Arena","prob":{"home":0.321,"draw":0.263,"away":0.416},"xg":[1.19,1.4]}

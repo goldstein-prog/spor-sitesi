@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:27+00:00",
+ "updated": "2026-12-19T18:20+00:00",
  "matches": [
   {
    "id": "401878924",
@@ -135,12 +135,12 @@
    "id": "401878915",
    "league": "belcika-pro-lig",
    "date": "2026-12-19T15:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "waasland-beveren",
    "away": "kv-mechelen",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Freethielstadion",
    "light": true
   },
@@ -148,12 +148,12 @@
    "id": "401878913",
    "league": "belcika-pro-lig",
    "date": "2026-12-19T17:15Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "cercle-brugge-ksv",
    "away": "zulte-waregem",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Jan Breydel Stadium",
    "light": true
   },
@@ -324,6 +324,32 @@
    "hs": "0",
    "as": "0",
    "venue": "Cegeka Arena",
+   "light": true
+  },
+  {
+   "id": "401878904",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-27T17:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "kaa-gent",
+   "away": "antwerp",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ghelamco Arena",
+   "light": true
+  },
+  {
+   "id": "401878900",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-27T18:15Z",
+   "state": "pre",
+   "completed": false,
+   "home": "kv-mechelen",
+   "away": "zulte-waregem",
+   "hs": "0",
+   "as": "0",
+   "venue": "AFAS Stadion",
    "light": true
   }
  ]

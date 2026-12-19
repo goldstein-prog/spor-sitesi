@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:27+00:00",
+ "updated": "2026-12-19T18:20+00:00",
  "matches": [
   {
    "id": "401883094",
@@ -161,12 +161,12 @@
    "id": "401883083",
    "league": "laliga-2",
    "date": "2026-12-19T15:15Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "ceuta",
    "away": "eibar",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Estadio Alfonso Murube",
    "light": true
   },
@@ -174,12 +174,12 @@
    "id": "401883084",
    "league": "laliga-2",
    "date": "2026-12-19T17:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "burgos",
    "away": "girona",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Estadio Municipal de El Plantío",
    "light": true
   },
@@ -187,12 +187,12 @@
    "id": "401882285",
    "league": "laliga-2",
    "date": "2026-12-19T17:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "real-sociedad-ii",
    "away": "cordoba",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Instalaciones de Zubieta",
    "light": true
   },

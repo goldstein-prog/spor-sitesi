@@ -1,1 +1,1 @@
-{"id":"401899488","league":"serie-b","date":"2026-12-19T14:00Z","completed":false,"home":"benevento","away":"pisa","score":null,"venue":"Stadio Ciro Vigorito","prob":{"home":0.43,"draw":0.261,"away":0.308},"xg":[1.43,1.17]}
+{"id":"401899488","league":"serie-b","date":"2026-12-19T14:00Z","completed":true,"home":"benevento","away":"pisa","score":["4","1"],"venue":"Stadio Ciro Vigorito","prob":{"home":0.461,"draw":0.258,"away":0.282},"xg":[1.5,1.11]}

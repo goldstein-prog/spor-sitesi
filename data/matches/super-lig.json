@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-19T15:27+00:00",
+ "updated": "2026-12-19T18:20+00:00",
  "matches": [
-  {
-   "id": "401888364",
-   "league": "super-lig",
-   "date": "2026-12-11T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "corum-fk",
-   "away": "amed-sportif-faaliyetler",
-   "hs": "0",
-   "as": "4",
-   "venue": "Çorum Sehir Stadyumu"
-  },
   {
    "id": "401888221",
    "league": "super-lig",
@@ -161,175 +149,13 @@
    "id": "401888216",
    "league": "super-lig",
    "date": "2026-12-19T16:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "galatasaray",
    "away": "alanyaspor",
-   "hs": null,
-   "as": null,
-   "venue": "RAMS Park",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Ugurcan Çakir",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Roland Sallai",
-      "jersey": "7",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Ismail Jakobs",
-      "jersey": "4",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Gabriel Sara",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Davinson Sánchez",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Abdülkerim Bardakçi",
-      "jersey": "42",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Yunus Akgün",
-      "jersey": "11",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Lucas Torreira",
-      "jersey": "34",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Deniz Gül",
-      "jersey": "21",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Alexey Batrakov",
-      "jersey": "83",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Baris Alper Yilmaz",
-      "jersey": "53",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "B",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-4-1-2",
-    "xi": [
-     {
-      "name": "Paulo Victor",
-      "jersey": "48",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Gaïus Makouta",
-      "jersey": "42",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Ruan",
-      "jersey": "11",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Florent Hadergjonaj",
-      "jersey": "94",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Fidan Aliti",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Nuno Lima",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Enes Keskin",
-      "jersey": "8",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Maestro",
-      "jersey": "58",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Ianis Hagi",
-      "jersey": "10",
-      "place": 9,
-      "pos": "AM"
-     },
-     {
-      "name": "Meschack Elia",
-      "jersey": "12",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Paolo Fernandes",
-      "jersey": "22",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "B",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "1",
+   "venue": "RAMS Park"
   },
   {
    "id": "401888362",

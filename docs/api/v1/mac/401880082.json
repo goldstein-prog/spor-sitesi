@@ -1,1 +1,1 @@
-{"id":"401880082","league":"championship","date":"2026-12-19T15:00Z","completed":false,"home":"norwich-city","away":"wolves","score":null,"venue":"Carrow Road","prob":{"home":0.399,"draw":0.264,"away":0.337},"xg":[1.36,1.23]}
+{"id":"401880082","league":"championship","date":"2026-12-19T15:00Z","completed":true,"home":"norwich-city","away":"wolves","score":["3","1"],"venue":"Carrow Road","prob":{"home":0.417,"draw":0.263,"away":0.321},"xg":[1.4,1.19]}

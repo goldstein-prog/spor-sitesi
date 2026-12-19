@@ -63,16 +63,16 @@
    "p": 13
   },
   {
+   "team": "Levadiakos",
+   "o": 15,
+   "av": -12,
+   "p": 9
+  },
+  {
    "team": "Asteras Tripoli",
    "o": 14,
    "av": -13,
    "p": 9
-  },
-  {
-   "team": "Levadiakos",
-   "o": 14,
-   "av": -12,
-   "p": 8
   },
   {
    "team": "Atromitos",
@@ -82,9 +82,9 @@
   },
   {
    "team": "Volos NFC",
-   "o": 14,
+   "o": 15,
    "av": -19,
-   "p": 1
+   "p": 2
   }
  ]
 }

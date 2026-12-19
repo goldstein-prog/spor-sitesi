@@ -1,1 +1,1 @@
-{"id":"401899483","league":"serie-b","date":"2026-12-19T14:00Z","completed":false,"home":"juve-stabia","away":"mantova","score":null,"venue":"Romeo Menti di Castellammare","prob":{"home":0.365,"draw":0.265,"away":0.37},"xg":[1.29,1.3]}
+{"id":"401899483","league":"serie-b","date":"2026-12-19T14:00Z","completed":true,"home":"juve-stabia","away":"mantova","score":["1","2"],"venue":"Romeo Menti di Castellammare","prob":{"home":0.359,"draw":0.265,"away":0.376},"xg":[1.27,1.31]}

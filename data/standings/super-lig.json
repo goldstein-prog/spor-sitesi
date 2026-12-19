@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-19",
- "week": 15,
+ "week": 16,
  "rows": [
   {
    "team": "Galatasaray",
-   "o": 15,
+   "o": 16,
    "av": 18,
-   "p": 38
+   "p": 39
   },
   {
    "team": "Trabzonspor",
@@ -88,9 +88,9 @@
   },
   {
    "team": "Alanyaspor",
-   "o": 15,
+   "o": 16,
    "av": -12,
-   "p": 13
+   "p": 14
   },
   {
    "team": "Samsunspor",

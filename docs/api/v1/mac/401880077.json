@@ -1,1 +1,1 @@
-{"id":"401880077","league":"championship","date":"2026-12-19T15:00Z","completed":false,"home":"wrexham","away":"queens-park-rangers","score":null,"venue":"STōK Cae Ras","prob":{"home":0.405,"draw":0.264,"away":0.331},"xg":[1.37,1.22]}
+{"id":"401880077","league":"championship","date":"2026-12-19T15:00Z","completed":true,"home":"wrexham","away":"queens-park-rangers","score":["2","1"],"venue":"STōK Cae Ras","prob":{"home":0.414,"draw":0.263,"away":0.323},"xg":[1.39,1.2]}

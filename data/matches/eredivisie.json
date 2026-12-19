@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:27+00:00",
+ "updated": "2026-12-19T18:20+00:00",
  "matches": [
   {
    "id": "401875516",
@@ -122,12 +122,12 @@
    "id": "401875511",
    "league": "eredivisie",
    "date": "2026-12-19T15:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "excelsior",
    "away": "az-alkmaar",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "venue": "Stadion Woudestein",
    "light": true
   },
@@ -135,7 +135,7 @@
    "id": "401875508",
    "league": "eredivisie",
    "date": "2026-12-19T17:45Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "fortuna-sittard",
    "away": "sparta-rotterdam",

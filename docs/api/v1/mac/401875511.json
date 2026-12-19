@@ -1,1 +1,1 @@
-{"id":"401875511","league":"eredivisie","date":"2026-12-19T15:30Z","completed":false,"home":"excelsior","away":"az-alkmaar","score":null,"venue":"Stadion Woudestein","prob":{"home":0.23,"draw":0.245,"away":0.525},"xg":[1.01,1.65]}
+{"id":"401875511","league":"eredivisie","date":"2026-12-19T15:30Z","completed":true,"home":"excelsior","away":"az-alkmaar","score":["1","3"],"venue":"Stadion Woudestein","prob":{"home":0.218,"draw":0.241,"away":0.541},"xg":[0.98,1.7]}

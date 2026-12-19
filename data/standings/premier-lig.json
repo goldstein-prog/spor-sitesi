@@ -10,14 +10,20 @@
   },
   {
    "team": "Manchester City",
-   "o": 15,
-   "av": 10,
-   "p": 28
+   "o": 16,
+   "av": 11,
+   "p": 31
   },
   {
    "team": "Brighton",
    "o": 15,
    "av": 17,
+   "p": 27
+  },
+  {
+   "team": "Leeds United",
+   "o": 16,
+   "av": 10,
    "p": 27
   },
   {
@@ -40,14 +46,8 @@
   },
   {
    "team": "Hull City",
-   "o": 15,
-   "av": 7,
-   "p": 24
-  },
-  {
-   "team": "Leeds United",
-   "o": 15,
-   "av": 7,
+   "o": 16,
+   "av": 6,
    "p": 24
   },
   {
@@ -57,15 +57,15 @@
    "p": 23
   },
   {
+   "team": "Bournemouth",
+   "o": 16,
+   "av": 0,
+   "p": 23
+  },
+  {
    "team": "Aston Villa",
    "o": 15,
    "av": 4,
-   "p": 22
-  },
-  {
-   "team": "Bournemouth",
-   "o": 15,
-   "av": 0,
    "p": 22
   },
   {
@@ -81,21 +81,21 @@
    "p": 18
   },
   {
+   "team": "Coventry City",
+   "o": 16,
+   "av": -17,
+   "p": 16
+  },
+  {
    "team": "Nottingham Forest",
    "o": 15,
    "av": -5,
    "p": 15
   },
   {
-   "team": "Coventry City",
-   "o": 15,
-   "av": -17,
-   "p": 15
-  },
-  {
    "team": "Fulham",
-   "o": 15,
-   "av": -5,
+   "o": 16,
+   "av": -8,
    "p": 13
   },
   {

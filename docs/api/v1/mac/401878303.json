@@ -1,1 +1,1 @@
-{"id":"401878303","league":"iskocya-premiership","date":"2026-12-19T15:00Z","completed":false,"home":"st-mirren","away":"falkirk","score":null,"venue":"The SMISA Stadium","prob":{"home":0.313,"draw":0.262,"away":0.424},"xg":[1.18,1.42]}
+{"id":"401878303","league":"iskocya-premiership","date":"2026-12-19T15:00Z","completed":true,"home":"st-mirren","away":"falkirk","score":["2","2"],"venue":"The SMISA Stadium","prob":{"home":0.319,"draw":0.263,"away":0.419},"xg":[1.19,1.4]}

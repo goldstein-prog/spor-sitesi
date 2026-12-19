@@ -21,16 +21,16 @@
    "p": 29
   },
   {
+   "team": "Kaizer Chiefs",
+   "o": 13,
+   "av": 4,
+   "p": 19
+  },
+  {
    "team": "Milford FC",
    "o": 13,
    "av": 2,
    "p": 19
-  },
-  {
-   "team": "Kaizer Chiefs",
-   "o": 12,
-   "av": 4,
-   "p": 18
   },
   {
    "team": "Golden Arrows",
@@ -57,15 +57,15 @@
    "p": 14
   },
   {
+   "team": "Marumo Gallants",
+   "o": 13,
+   "av": -6,
+   "p": 12
+  },
+  {
    "team": "Siwelele",
    "o": 12,
    "av": -5,
-   "p": 11
-  },
-  {
-   "team": "Marumo Gallants",
-   "o": 12,
-   "av": -6,
    "p": 11
   },
   {
