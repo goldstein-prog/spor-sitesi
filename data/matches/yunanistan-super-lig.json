@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401896804",
@@ -109,12 +109,12 @@
    "id": "401896706",
    "league": "yunanistan-super-lig",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "volos-nfc",
    "away": "levadiakos",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Panthessaliko Stadium",
    "light": true
   },

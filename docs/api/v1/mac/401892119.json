@@ -1,1 +1,1 @@
-{"id":"401892119","league":"a-league","date":"2026-12-19T08:40Z","completed":false,"home":"melbourne-city-fc","away":"melbourne-victory","score":null,"venue":"Melbourne Rectangular Stadium","prob":{"home":0.418,"draw":0.263,"away":0.319},"xg":[1.4,1.19]}
+{"id":"401892119","league":"a-league","date":"2026-12-19T08:40Z","completed":true,"home":"melbourne-city-fc","away":"melbourne-victory","score":["0","0"],"venue":"Melbourne Rectangular Stadium","prob":{"home":0.421,"draw":0.262,"away":0.317},"xg":[1.41,1.19]}

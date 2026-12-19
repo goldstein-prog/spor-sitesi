@@ -1,17 +1,23 @@
 {
  "updated": "2026-12-19",
- "week": 16,
+ "week": 17,
  "rows": [
   {
    "team": "Fatsa Belediyespor",
-   "o": 16,
+   "o": 17,
    "av": 13,
-   "p": 31
+   "p": 32
   },
   {
    "team": "Küçükçekmece Sinopspor",
-   "o": 16,
+   "o": 17,
    "av": 8,
+   "p": 30
+  },
+  {
+   "team": "Pazarspor",
+   "o": 17,
+   "av": 7,
    "p": 29
   },
   {
@@ -22,20 +28,20 @@
   },
   {
    "team": "Karabük İdmanyurdu",
-   "o": 16,
-   "av": 3,
+   "o": 17,
+   "av": 1,
    "p": 28
   },
   {
-   "team": "Pazarspor",
-   "o": 16,
-   "av": 6,
-   "p": 26
+   "team": "Orduspor 1967",
+   "o": 17,
+   "av": 4,
+   "p": 25
   },
   {
-   "team": "Orduspor 1967",
-   "o": 16,
-   "av": 4,
+   "team": "Kartal Bulvarspor",
+   "o": 17,
+   "av": 9,
    "p": 24
   },
   {
@@ -45,10 +51,16 @@
    "p": 24
   },
   {
-   "team": "Kartal Bulvarspor",
-   "o": 16,
-   "av": 9,
-   "p": 23
+   "team": "İnkılap FK",
+   "o": 17,
+   "av": -2,
+   "p": 24
+  },
+  {
+   "team": "Zonguldakspor",
+   "o": 17,
+   "av": 1,
+   "p": 22
   },
   {
    "team": "Düzcespor",
@@ -58,21 +70,9 @@
   },
   {
    "team": "Galataspor",
-   "o": 16,
-   "av": 0,
+   "o": 17,
+   "av": -1,
    "p": 21
-  },
-  {
-   "team": "İnkılap FK",
-   "o": 16,
-   "av": -4,
-   "p": 21
-  },
-  {
-   "team": "Zonguldakspor",
-   "o": 16,
-   "av": 0,
-   "p": 19
   },
   {
    "team": "Tokat Belediyespor",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Beykoz Anadoluspor",
-   "o": 16,
-   "av": -4,
+   "o": 17,
+   "av": -5,
    "p": 17
   },
   {

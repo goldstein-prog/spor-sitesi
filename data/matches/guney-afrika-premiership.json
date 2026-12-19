@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401901992",
@@ -96,8 +96,8 @@
    "id": "401901983",
    "league": "guney-afrika-premiership",
    "date": "2026-12-19T13:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "marumo-gallants",
    "away": "kaizer-chiefs",
    "hs": "0",
@@ -109,12 +109,12 @@
    "id": "401901982",
    "league": "guney-afrika-premiership",
    "date": "2026-12-19T13:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "sekhukhune-united-fc",
    "away": "golden-arrows",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Peter Mokaba Stadium",
    "light": true
   },
@@ -187,7 +187,7 @@
    "id": "401901977",
    "league": "guney-afrika-premiership",
    "date": "2026-12-23T17:30Z",
-   "state": "pre",
+   "state": "post",
    "completed": false,
    "home": "durban-city",
    "away": "chippa-united",

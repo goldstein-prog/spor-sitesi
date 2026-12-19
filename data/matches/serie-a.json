@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401874775",
@@ -149,15 +149,15 @@
    "id": "401874973",
    "league": "serie-a",
    "date": "2026-12-19T14:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "sassuolo",
    "away": "parma",
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "1",
    "venue": "Mapei Stadium",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-3-3",
     "xi": [
      {
@@ -227,9 +227,7 @@
       "pos": "LF"
      }
     ],
-    "out": [
-     "Kieron Bowie"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -240,7 +238,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "3-5-2",
     "xi": [
      {
@@ -292,8 +290,8 @@
       "pos": "CM-L"
      },
      {
-      "name": "Matija Frigan",
-      "jersey": "20",
+      "name": "Simone Lontani",
+      "jersey": "76",
       "place": 9,
       "pos": "CF-L"
      },
@@ -333,79 +331,10 @@
    "as": null,
    "venue": "San Siro",
    "home_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Mike Maignan",
-      "jersey": "16",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Fikayo Tomori",
-      "jersey": "23",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Diego Moreira",
-      "jersey": "22",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Strahinja Pavlovic",
-      "jersey": "31",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Koni De Winter",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Mario Gila",
-      "jersey": "34",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Luka Modric",
-      "jersey": "14",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Yunus Musah",
-      "jersey": "80",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Gonçalo Ramos",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Omari Hutchinson",
-      "jersey": "20",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Christian Pulisic",
-      "jersey": "11",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [
-     "Adrien Rabiot"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "G",
@@ -416,76 +345,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Jean Butez",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Trevoh Chalobah",
-      "jersey": "99",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Kaiki",
-      "jersey": "16",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Samuele Ricci",
-      "jersey": "21",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Jacobo Ramón",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Marc-Oliver Kempf",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Jayden Addai",
-      "jersey": "42",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Lucas Da Cunha",
-      "jersey": "7",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Tasos Douvikas",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Nico Paz",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Martin Baturina",
-      "jersey": "20",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [

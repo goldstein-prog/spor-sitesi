@@ -33,20 +33,20 @@
    "p": 18
   },
   {
+   "team": "Golden Arrows",
+   "o": 13,
+   "av": 2,
+   "p": 17
+  },
+  {
    "team": "Sekhukhune United FC",
-   "o": 11,
-   "av": 0,
+   "o": 12,
+   "av": -2,
    "p": 16
   },
   {
    "team": "Stellenbosch",
    "o": 11,
-   "av": 0,
-   "p": 14
-  },
-  {
-   "team": "Golden Arrows",
-   "o": 12,
    "av": 0,
    "p": 14
   },

@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-19",
- "week": 7,
+ "week": 8,
  "rows": [
   {
    "team": "Wellington Phoenix",
-   "o": 7,
-   "av": 11,
+   "o": 8,
+   "av": 9,
    "p": 16
   },
   {
@@ -21,34 +21,34 @@
    "p": 14
   },
   {
-   "team": "Brisbane Roar FC",
-   "o": 6,
-   "av": 4,
+   "team": "Western Sydney Wanderers FC",
+   "o": 8,
+   "av": 3,
    "p": 14
   },
   {
-   "team": "Western Sydney Wanderers FC",
+   "team": "Brisbane Roar FC",
    "o": 7,
-   "av": 0,
-   "p": 11
-  },
-  {
-   "team": "Melbourne City FC",
-   "o": 6,
-   "av": -1,
-   "p": 10
+   "av": 1,
+   "p": 14
   },
   {
    "team": "Auckland FC",
+   "o": 8,
+   "av": 1,
+   "p": 12
+  },
+  {
+   "team": "Melbourne City FC",
    "o": 7,
    "av": -1,
-   "p": 9
+   "p": 11
   },
   {
    "team": "Melbourne Victory",
-   "o": 7,
+   "o": 8,
    "av": 0,
-   "p": 8
+   "p": 9
   },
   {
    "team": "Perth Glory FC",

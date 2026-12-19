@@ -4,9 +4,15 @@
  "rows": [
   {
    "team": "Malatya Yeşilyurtspor",
-   "o": 16,
-   "av": 39,
-   "p": 37
+   "o": 17,
+   "av": 40,
+   "p": 40
+  },
+  {
+   "team": "Bitlis 1916 FSK",
+   "o": 17,
+   "av": 29,
+   "p": 38
   },
   {
    "team": "Mazıdağı Fosfatspor",
@@ -21,12 +27,6 @@
    "p": 36
   },
   {
-   "team": "Bitlis 1916 FSK",
-   "o": 16,
-   "av": 27,
-   "p": 35
-  },
-  {
    "team": "Niğde Belediyespor",
    "o": 16,
    "av": 17,
@@ -34,21 +34,21 @@
   },
   {
    "team": "Yeni Mersin İdmanyurdu",
-   "o": 16,
-   "av": 13,
+   "o": 17,
+   "av": 12,
    "p": 34
   },
   {
    "team": "Kırşehir FSK",
-   "o": 16,
-   "av": 16,
-   "p": 30
+   "o": 17,
+   "av": 25,
+   "p": 33
   },
   {
    "team": "Kırıkkale FK",
-   "o": 16,
-   "av": 8,
-   "p": 27
+   "o": 17,
+   "av": 10,
+   "p": 30
   },
   {
    "team": "Karaköprü Belediyespor",
@@ -82,14 +82,14 @@
   },
   {
    "team": "Ağrı 1970 Spor",
-   "o": 16,
-   "av": -9,
+   "o": 17,
+   "av": -11,
    "p": 14
   },
   {
    "team": "Adana Adaletgücü",
-   "o": 16,
-   "av": -15,
+   "o": 17,
+   "av": -17,
    "p": 13
   },
   {
@@ -100,8 +100,8 @@
   },
   {
    "team": "Adanaspor",
-   "o": 16,
-   "av": -36,
+   "o": 17,
+   "av": -45,
    "p": 7
   },
   {

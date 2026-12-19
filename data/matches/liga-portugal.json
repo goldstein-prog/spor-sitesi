@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401885375",
@@ -121,76 +121,9 @@
    "as": null,
    "venue": "Complexo Desportivo FC Alverca",
    "home_team": {
-    "source": "son maç",
-    "formation": "3-4-3",
-    "xi": [
-     {
-      "name": "Matheus Mendes",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Diogo Spencer",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Isaac James",
-      "jersey": "12",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Julián Martinez",
-      "jersey": "3",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sergi Gómez",
-      "jersey": "21",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Steven Baseya",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Ian Luccas",
-      "jersey": "25",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Davy Gui",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Dawda Camara",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Lucas Figueiredo",
-      "jersey": "22",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Chiquinho",
-      "jersey": "10",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -202,79 +135,10 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Lucão",
-      "jersey": "30",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Ricardo Esgaio",
-      "jersey": "47",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "David Moreira",
-      "jersey": "45",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Zé Carlos",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Antonio Espigares",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Buatu",
-      "jersey": "39",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Santi García",
-      "jersey": "10",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Diogo Prioste",
-      "jersey": "86",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Mohamed Kaba",
-      "jersey": "99",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Murilo",
-      "jersey": "77",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Gil Martins",
-      "jersey": "20",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [
-     "Andreas Lausen"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "B",

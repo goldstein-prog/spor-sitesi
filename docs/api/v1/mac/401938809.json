@@ -1,1 +1,1 @@
-{"id":"401938809","league":"mls","date":"2026-12-19T02:00Z","completed":false,"home":"vancouver-whitecaps","away":"new-england-revolution","score":null,"venue":"BC Place","prob":{"home":0.516,"draw":0.247,"away":0.237},"xg":[1.63,1.02]}
+{"id":"401938809","league":"mls","date":"2026-12-19T02:00Z","completed":true,"home":"vancouver-whitecaps","away":"new-england-revolution","score":["1","0"],"venue":"BC Place","prob":{"home":0.516,"draw":0.247,"away":0.237},"xg":[1.63,1.02]}

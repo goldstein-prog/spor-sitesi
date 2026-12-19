@@ -1,1 +1,1 @@
-{"id":"401892121","league":"a-league","date":"2026-12-19T04:00Z","completed":false,"home":"wellington-phoenix","away":"auckland-fc","score":null,"venue":"Sky Stadium","prob":{"home":0.577,"draw":0.23,"away":0.193},"xg":[1.79,0.93]}
+{"id":"401892121","league":"a-league","date":"2026-12-19T04:00Z","completed":true,"home":"wellington-phoenix","away":"auckland-fc","score":["1","3"],"venue":"Sky Stadium","prob":{"home":0.511,"draw":0.248,"away":0.241},"xg":[1.62,1.03]}

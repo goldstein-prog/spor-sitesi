@@ -10,9 +10,15 @@
   },
   {
    "team": "Kayserispor",
-   "o": 18,
+   "o": 19,
    "av": 24,
-   "p": 37
+   "p": 38
+  },
+  {
+   "team": "Batman Petrolspor",
+   "o": 19,
+   "av": 9,
+   "p": 36
   },
   {
    "team": "Iğdır FK",
@@ -21,9 +27,9 @@
    "p": 35
   },
   {
-   "team": "Batman Petrolspor",
-   "o": 18,
-   "av": 8,
+   "team": "Esenler Erokspor",
+   "o": 19,
+   "av": 15,
    "p": 33
   },
   {
@@ -39,15 +45,9 @@
    "p": 30
   },
   {
-   "team": "Esenler Erokspor",
-   "o": 18,
-   "av": 8,
-   "p": 30
-  },
-  {
    "team": "Antalyaspor",
-   "o": 18,
-   "av": 2,
+   "o": 19,
+   "av": 1,
    "p": 27
   },
   {
@@ -88,8 +88,8 @@
   },
   {
    "team": "Bandırmaspor",
-   "o": 18,
-   "av": -4,
+   "o": 19,
+   "av": -11,
    "p": 18
   },
   {
@@ -118,9 +118,9 @@
   },
   {
    "team": "Boluspor",
-   "o": 18,
+   "o": 19,
    "av": -29,
-   "p": 5
+   "p": 6
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401878313",
@@ -57,7 +57,7 @@
    "id": "401878307",
    "league": "iskocya-premiership",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "dundee-united",
    "away": "kilmarnock",
@@ -70,7 +70,7 @@
    "id": "401878306",
    "league": "iskocya-premiership",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "hibernian",
    "away": "st-johnstone",
@@ -83,7 +83,7 @@
    "id": "401878305",
    "league": "iskocya-premiership",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "motherwell",
    "away": "dundee",
@@ -96,11 +96,11 @@
    "id": "401878303",
    "league": "iskocya-premiership",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "st-mirren",
    "away": "falkirk",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "The SMISA Stadium",
    "light": true
@@ -194,6 +194,19 @@
    "hs": "0",
    "as": "0",
    "venue": "The BBSP Stadium",
+   "light": true
+  },
+  {
+   "id": "401878299",
+   "league": "iskocya-premiership",
+   "date": "2026-12-27T12:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "heart-of-midlothian",
+   "away": "hibernian",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tynecastle Park",
    "light": true
   }
  ]

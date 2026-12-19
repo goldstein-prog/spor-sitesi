@@ -1,1 +1,1 @@
-{"id":"401880087","league":"championship","date":"2026-12-19T12:30Z","completed":false,"home":"bristol-city","away":"cardiff-city","score":null,"venue":"Ashton Gate","prob":{"home":0.368,"draw":0.265,"away":0.367},"xg":[1.29,1.29]}
+{"id":"401880087","league":"championship","date":"2026-12-19T12:30Z","completed":true,"home":"bristol-city","away":"cardiff-city","score":["1","4"],"venue":"Ashton Gate","prob":{"home":0.347,"draw":0.265,"away":0.389},"xg":[1.25,1.34]}

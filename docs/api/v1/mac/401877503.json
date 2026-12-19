@@ -1,1 +1,1 @@
-{"id":"401877503","league":"j1-lig","date":"2026-12-19T06:00Z","completed":false,"home":"kashima-antlers","away":"tokyo-verdy","score":null,"venue":"Japan National Stadium","prob":{"home":0.492,"draw":0.252,"away":0.256},"xg":[1.57,1.06]}
+{"id":"401877503","league":"j1-lig","date":"2026-12-19T06:00Z","completed":true,"home":"kashima-antlers","away":"tokyo-verdy","score":["2","1"],"venue":"Japan National Stadium","prob":{"home":0.497,"draw":0.251,"away":0.252},"xg":[1.59,1.05]}

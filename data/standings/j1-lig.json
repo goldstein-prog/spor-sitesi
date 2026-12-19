@@ -1,126 +1,126 @@
 {
  "updated": "2026-12-19",
- "week": 19,
+ "week": 20,
  "rows": [
   {
    "team": "FC Tokyo",
-   "o": 19,
+   "o": 20,
    "av": 31,
-   "p": 44
+   "p": 45
+  },
+  {
+   "team": "Sanfrecce Hiroshima",
+   "o": 20,
+   "av": 25,
+   "p": 38
   },
   {
    "team": "Kashiwa Reysol",
-   "o": 19,
-   "av": 12,
+   "o": 20,
+   "av": 8,
    "p": 38
   },
   {
    "team": "Machida Zelvia",
-   "o": 19,
-   "av": 23,
+   "o": 20,
+   "av": 22,
    "p": 37
   },
   {
-   "team": "Sanfrecce Hiroshima",
-   "o": 19,
-   "av": 21,
-   "p": 35
-  },
-  {
    "team": "Vissel Kobe",
-   "o": 18,
-   "av": 10,
-   "p": 33
-  },
-  {
-   "team": "Yokohama F. Marinos",
    "o": 19,
-   "av": 8,
-   "p": 31
+   "av": 11,
+   "p": 36
   },
   {
    "team": "Kawasaki Frontale",
-   "o": 19,
+   "o": 20,
+   "av": 11,
+   "p": 34
+  },
+  {
+   "team": "Yokohama F. Marinos",
+   "o": 20,
    "av": 7,
    "p": 31
   },
   {
    "team": "Kashima Antlers",
-   "o": 19,
-   "av": 3,
-   "p": 28
+   "o": 20,
+   "av": 4,
+   "p": 31
   },
   {
    "team": "Fagiano Okayama",
-   "o": 19,
-   "av": -3,
+   "o": 20,
+   "av": -7,
    "p": 26
   },
   {
-   "team": "Urawa Red Diamonds",
-   "o": 19,
-   "av": -11,
-   "p": 24
-  },
-  {
-   "team": "Nagoya Grampus",
-   "o": 19,
-   "av": -6,
-   "p": 23
-  },
-  {
    "team": "Kyoto Sanga",
-   "o": 18,
-   "av": -3,
-   "p": 22
+   "o": 19,
+   "av": 1,
+   "p": 25
   },
   {
    "team": "Gamba Osaka",
-   "o": 19,
-   "av": -6,
-   "p": 22
+   "o": 20,
+   "av": -5,
+   "p": 25
   },
   {
    "team": "JEF United Ichihara-Chiba",
-   "o": 19,
-   "av": -7,
-   "p": 22
+   "o": 20,
+   "av": -6,
+   "p": 25
+  },
+  {
+   "team": "Urawa Red Diamonds",
+   "o": 20,
+   "av": -11,
+   "p": 25
+  },
+  {
+   "team": "Nagoya Grampus",
+   "o": 20,
+   "av": -10,
+   "p": 23
   },
   {
    "team": "Shimizu S-Pulse",
-   "o": 19,
+   "o": 20,
    "av": -13,
-   "p": 22
+   "p": 23
   },
   {
    "team": "Mito Hollyhock",
-   "o": 19,
+   "o": 20,
    "av": -11,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Cerezo Osaka",
-   "o": 19,
-   "av": -16,
+   "o": 20,
+   "av": -17,
    "p": 19
   },
   {
    "team": "Tokyo Verdy 1969",
-   "o": 19,
-   "av": -14,
+   "o": 20,
+   "av": -15,
    "p": 18
   },
   {
    "team": "V-Varen Nagasaki",
-   "o": 19,
+   "o": 20,
    "av": -8,
-   "p": 15
+   "p": 16
   },
   {
    "team": "Avispa Fukuoka",
-   "o": 19,
+   "o": 20,
    "av": -17,
-   "p": 8
+   "p": 9
   }
  ]
 }

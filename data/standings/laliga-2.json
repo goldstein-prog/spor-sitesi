@@ -52,14 +52,20 @@
   },
   {
    "team": "Las Palmas",
-   "o": 18,
-   "av": -1,
+   "o": 19,
+   "av": -2,
    "p": 27
   },
   {
    "team": "Real Valladolid",
    "o": 18,
    "av": 2,
+   "p": 25
+  },
+  {
+   "team": "CD Sabadell",
+   "o": 19,
+   "av": 0,
    "p": 25
   },
   {
@@ -79,12 +85,6 @@
    "o": 18,
    "av": -3,
    "p": 23
-  },
-  {
-   "team": "CD Sabadell",
-   "o": 18,
-   "av": -1,
-   "p": 22
   },
   {
    "team": "Eldense",

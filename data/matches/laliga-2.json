@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401883094",
@@ -148,12 +148,12 @@
    "id": "401883082",
    "league": "laliga-2",
    "date": "2026-12-19T13:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "cd-sabadell",
    "away": "las-palmas",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Estadi Municipal de la Nova Creu Alta",
    "light": true
   },
@@ -161,7 +161,7 @@
    "id": "401883083",
    "league": "laliga-2",
    "date": "2026-12-19T15:15Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "ceuta",
    "away": "eibar",

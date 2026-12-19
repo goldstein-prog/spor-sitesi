@@ -1,1 +1,1 @@
-{"id":"401877493","league":"j1-lig","date":"2026-12-19T06:00Z","completed":false,"home":"vissel-kobe","away":"yokohama-f-marinos","score":null,"venue":"Kobe Wing Stadium","prob":{"home":0.434,"draw":0.261,"away":0.305},"xg":[1.44,1.16]}
+{"id":"401877493","league":"j1-lig","date":"2026-12-19T06:00Z","completed":true,"home":"vissel-kobe","away":"yokohama-f-marinos","score":["2","1"],"venue":"Kobe Wing Stadium","prob":{"home":0.442,"draw":0.26,"away":0.298},"xg":[1.46,1.15]}

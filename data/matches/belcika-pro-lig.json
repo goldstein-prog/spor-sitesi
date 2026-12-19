@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
   {
    "id": "401878924",
@@ -135,7 +135,7 @@
    "id": "401878915",
    "league": "belcika-pro-lig",
    "date": "2026-12-19T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "waasland-beveren",
    "away": "kv-mechelen",
@@ -298,6 +298,32 @@
    "hs": "0",
    "as": "0",
    "venue": "Stade Maurice Dufrasne",
+   "light": true
+  },
+  {
+   "id": "401878901",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-27T12:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "anderlecht",
+   "away": "sint-truidense",
+   "hs": "0",
+   "as": "0",
+   "venue": "Lotto Park",
+   "light": true
+  },
+  {
+   "id": "401878905",
+   "league": "belcika-pro-lig",
+   "date": "2026-12-27T15:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "racing-genk",
+   "away": "lommel-sk",
+   "hs": "0",
+   "as": "0",
+   "venue": "Cegeka Arena",
    "light": true
   }
  ]

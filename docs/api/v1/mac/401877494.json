@@ -1,1 +1,1 @@
-{"id":"401877494","league":"j1-lig","date":"2026-12-19T07:00Z","completed":false,"home":"gamba-osaka","away":"machida-zelvia","score":null,"venue":"Suita City Football Stadium","prob":{"home":0.327,"draw":0.263,"away":0.41},"xg":[1.21,1.38]}
+{"id":"401877494","league":"j1-lig","date":"2026-12-19T07:00Z","completed":true,"home":"gamba-osaka","away":"machida-zelvia","score":["1","0"],"venue":"Suita City Football Stadium","prob":{"home":0.341,"draw":0.264,"away":0.394},"xg":[1.24,1.35]}

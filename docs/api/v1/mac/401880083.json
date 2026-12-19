@@ -1,1 +1,1 @@
-{"id":"401880083","league":"championship","date":"2026-12-19T12:30Z","completed":false,"home":"millwall","away":"charlton-athletic","score":null,"venue":"The Den","prob":{"home":0.458,"draw":0.258,"away":0.284},"xg":[1.49,1.12]}
+{"id":"401880083","league":"championship","date":"2026-12-19T12:30Z","completed":true,"home":"millwall","away":"charlton-athletic","score":["1","1"],"venue":"The Den","prob":{"home":0.457,"draw":0.258,"away":0.285},"xg":[1.49,1.12]}

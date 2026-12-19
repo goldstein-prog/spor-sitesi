@@ -46,9 +46,9 @@
   },
   {
    "team": "Başakşehir",
-   "o": 15,
+   "o": 16,
    "av": 6,
-   "p": 24
+   "p": 25
   },
   {
    "team": "Çaykur Rizespor",
@@ -63,9 +63,21 @@
    "p": 22
   },
   {
+   "team": "Konyaspor",
+   "o": 16,
+   "av": -8,
+   "p": 17
+  },
+  {
    "team": "Çorum FK",
    "o": 15,
    "av": -10,
+   "p": 16
+  },
+  {
+   "team": "Erzurumspor FK",
+   "o": 16,
+   "av": -12,
    "p": 16
   },
   {
@@ -73,18 +85,6 @@
    "o": 15,
    "av": -11,
    "p": 15
-  },
-  {
-   "team": "Erzurumspor FK",
-   "o": 15,
-   "av": -12,
-   "p": 15
-  },
-  {
-   "team": "Konyaspor",
-   "o": 15,
-   "av": -9,
-   "p": 14
   },
   {
    "team": "Alanyaspor",
@@ -106,8 +106,8 @@
   },
   {
    "team": "Eyüpspor",
-   "o": 15,
-   "av": -36,
+   "o": 16,
+   "av": -37,
    "p": 4
   }
  ]

@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-19T01:13+00:00",
+ "updated": "2026-12-19T15:27+00:00",
  "matches": [
-  {
-   "id": "401900857",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-11T11:40Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-qadsiah",
-   "away": "al-fateh",
-   "hs": "2",
-   "as": "1",
-   "venue": "Aramco Stadium",
-   "light": true
-  },
-  {
-   "id": "401900859",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-11T14:50Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-kholood",
-   "away": "al-hilal",
-   "hs": "2",
-   "as": "2",
-   "venue": "Al-Hazm Club Stadium",
-   "light": true
-  },
   {
    "id": "401900860",
    "league": "suudi-pro-lig",
