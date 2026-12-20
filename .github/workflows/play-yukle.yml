@@ -1,0 +1,50 @@
+name: Google Play'e yükle (kapalı test)
+
+# Yalnızca elle çalışır. "Android uygulaması" iş akışının son başarılı AAB'sini kapalı teste gönderir.
+# Gerekli secret: PLAY_SERVICE_ACCOUNT_JSON (Play Console'a davet edilmiş hizmet hesabının JSON anahtarı)
+on:
+  workflow_dispatch:
+    inputs:
+      notlar:
+        description: Sürüm notu (Türkçe, en çok 500 karakter)
+        default: Hata düzeltmeleri ve iyileştirmeler
+      kanal:
+        description: Play kanalı (kapalı test = alpha)
+        default: alpha
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: play-yukle
+
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Secret kontrolü
+        env:
+          J: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: '[ -n "$J" ] || { echo "::error::Eksik secret: PLAY_SERVICE_ACCOUNT_JSON"; exit 1; }'
+      - uses: actions/checkout@v4
+      - name: Son başarılı AAB'yi indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow android.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -n "$id" ] || { echo "::error::Başarılı AAB derlemesi yok"; exit 1; }
+          gh run view "$id" --json number,displayTitle --jq '"Derleme #\(.number): \(.displayTitle)"'
+          gh run download "$id" --name kramponomi-play-aab --dir aab
+          echo "AAB=$(ls "$PWD"/aab/*.aab | head -1)" >> "$GITHUB_ENV"
+      - name: Play'e gönder
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          PACKAGE: app.kramponomi
+          TRACK: ${{ inputs.kanal }}
+          NOTES: ${{ inputs.notlar }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/pip" install -q google-api-python-client google-auth
+          "$RUNNER_TEMP/v/bin/python" .github/play_upload.py
