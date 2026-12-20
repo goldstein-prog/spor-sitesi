@@ -321,7 +321,7 @@ def career_rows(p, club_index, countries):
     c = CAREERS.get(p["slug"])
     if not c:
         return ""
-    rows, has_stats, partial = "", False, False
+    items, has_stats, partial = [], False, False
     for item in c["clubs"]:
         name, seasons = item[0], item[1]
         st = item[2] if len(item) > 2 else None
@@ -331,6 +331,7 @@ def career_rows(p, club_index, countries):
         slug = _CAREER_ALIAS.get(key) or club_index.get(key)
         cl = next((x for x in clubs if x["slug"] == slug), None) if slug else None
         label = f'<img class="kit" src="{BASE}/assets/kits/{cl["slug"]}.svg" alt="" width="22" height="22" loading="lazy"><a href="{link("kulup", cl["slug"])}">{e(cl["name"])}</a>' if cl else e(name)
+        cells = None
         if st:
             has_stats = True
             if st.get("sub") is None:
@@ -338,20 +339,26 @@ def career_rows(p, club_index, countries):
             m = st["st"] + (st.get("sub") or 0)
             cells = f"<td>{m}</td><td>{st['g']}</td><td>{st['a']}</td><td>{st['yc']}</td><td>{st['rc']}</td>"
             label += f"<br><small class='muted'>{e(st['comp'])}</small>"
-        else:
-            cells = "<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>"
-        rows += f"<tr><td class='l'><b>{label}</b></td><td>{'-' if seasons is None else seasons}</td>{cells}</tr>"
+        items.append((label, seasons, cells))
     nt = c.get("nt")
+    if not items and not nt:
+        return ""
+    # Kaynakta maç/gol sayısı yoksa boş tire sütunları göstermeyiz; sadece kulüp ve sezon.
+    wide = has_stats or bool(nt)
+    dashes = "<td>-</td>" * 5
+    rows = "".join(f"<tr><td class='l'><b>{lb}</b></td><td>{'-' if sz is None else sz}</td>{(cl or dashes) if wide else ''}</tr>" for lb, sz, cl in items)
     if nt:
         dash = lambda v: "-" if v is None else v
         rows += (f"<tr class='nt-head'><td class='l' colspan='7'><b>A Milli Takım</b></td></tr>"
                  f"<tr><td class='l'><b>{e(nt['team'])}</b><br><small class='muted'>{e(nt.get('src', ''))}, {fmt_d(nt['asof'])} itibarıyla</small></td>"
                  f"<td>-</td><td>{dash(nt.get('caps'))}</td><td>{dash(nt.get('g'))}</td><td>{dash(nt.get('a'))}</td><td>{dash(nt.get('yc'))}</td><td>{dash(nt.get('rc'))}</td></tr>")
-    if not rows:
-        return ""
     note = " Maç sayılarının bir kısmı sadece ilk 11 çıkışlarıdır (yedek girişler kaynakta yok)." if partial else ""
-    stat_note = f" Sz: sezon, M: maç, G: gol, A: asist, SK/KK: sarı/kırmızı kart. İstatistikler o kulüpteki lig maçlarıdır.{note}" if has_stats else ""
-    head = "<tr><th class='l'>Kulüp</th><th title='Sezon'>Sz</th><th title='Maç'>M</th><th title='Gol'>G</th><th title='Asist'>A</th><th title='Sarı kart'>SK</th><th title='Kırmızı kart'>KK</th></tr>"
+    if wide:
+        stat_note = f" Sz: sezon, M: maç, G: gol, A: asist, SK/KK: sarı/kırmızı kart. İstatistikler o kulüpteki lig maçlarıdır.{note}"
+        head = "<tr><th class='l'>Kulüp</th><th title='Sezon'>Sz</th><th title='Maç'>M</th><th title='Gol'>G</th><th title='Asist'>A</th><th title='Sarı kart'>SK</th><th title='Kırmızı kart'>KK</th></tr>"
+    else:
+        stat_note = " Sezon: o kulüpte geçirdiği sezon sayısı. Kulüp bazında maç ve gol sayıları kaynakta yok."
+        head = "<tr><th class='l'>Kulüp</th><th title='Sezon'>Sezon</th></tr>"
     return (f"<section class='card'><h2>Kariyer</h2><div class='tbl'><table class='career'><thead>{head}</thead><tbody>{rows}</tbody></table></div>"
             f"<p class='muted'>En yeni kulüp en üstte. Kaynak: {e(c.get('src', 'ESPN'))} oyuncu biyografisi ve istatistik sayfaları, {fmt_d(c['d'])}. Kulüp satırlarında milli takımlar yok; A milli takım toplamı en altta ayrı gösterilir.{stat_note}</p></section>")
 
