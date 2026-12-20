@@ -30,6 +30,9 @@ jobs:
         run: python3 tools/update_standings.py
       - name: Maç verisini çek
         run: python3 tools/matches.py
+      - name: Süper Lig hakemleri (TFF)
+        continue-on-error: true
+        run: python3 tools/tff_hakem.py
       - name: Siteyi derle
         run: python3 build.py
       - name: Değişiklik varsa gönder
