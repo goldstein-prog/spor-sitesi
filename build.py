@@ -97,6 +97,14 @@ def tabbar(parts):
             f'<div class="tbsheet">{sheet}</div></details></nav>')
 
 
+# Maç bildirimleri (yalnız Android uygulaması). Stil ve betik ayrı: style.css/search.js değişirse tüm sayfalar yeniden yazılır.
+BV = hashlib.sha1(open(os.path.join(ROOT, "assets", "bildirim.js"), "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:8]
+BILDIRIM = ("<style>.takipbtn,.takipcip,a.takiplink{display:inline-block;margin:6px 6px 4px 0;border:1px solid var(--line);background:var(--panel);color:var(--text);"
+            "border-radius:999px;padding:10px 14px;font:600 13px/1 'DM Sans',sans-serif;cursor:pointer}.takipbtn[aria-pressed=true],.takipcip.on{background:#1f9d6b;border-color:#1f9d6b;color:#fff}"
+            "[hidden],#takipmsg:empty{display:none!important}.takipbtn:disabled,.takipcip:disabled{opacity:.6}</style>"
+            f'<script src="{BASE}/assets/bildirim.js?v={BV}" defer></script>')
+
+
 def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
     rel = "/".join([L, *parts])
     path = os.path.join(OUT, rel, "index.html")
@@ -127,10 +135,18 @@ def write(parts, title, desc, body, crumbs=(), jsonld=None, noindex=False):
         sitemap.append(f"{URL}/{rel}/")
 
 
+def takip_btn(c):
+    """Kulüp sayfasındaki takip düğmesi: yalnız canlı skoru izlenen (ESPN) liglerde; desteklemeyen yerde gizli kalır."""
+    if c["league"]["id"] not in ESPN_LIG:
+        return ""
+    return f" <button class='takipbtn' type='button' hidden data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}'>🔔 Maç bildirimi al</button>{BILDIRIM}"
+
+
 # ---------- veri hazırlığı ----------
 leagues = load("leagues.json")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from update_squad import key as _nkey  # noqa: E402
+from espn_fetch import ESPN as ESPN_LIG  # noqa: E402
 _INTL = load("intl.json") if os.path.exists(os.path.join(ROOT, "data", "intl.json")) else {}
 clubs = []
 def de_ek(w):
@@ -495,7 +511,7 @@ def build():
     # maç sayfaları (fikstür, önizleme, kazanma ihtimali); lig sayfalarından önce, çünkü lig sayfası yaklaşan maçları gösterir
     global HAS_MATCHES
     os.makedirs(os.path.join(OUT, "api", "v1", "mac"), exist_ok=True)
-    mctx = {"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write,
+    mctx = {"leagues": leagues, "club_index": {c["slug"]: c for c in clubs}, "write": write, "bildirim": BILDIRIM,
                                                 "link": link, "e": e, "fmt": fmt, "BASE": BASE, "api": os.path.join(OUT, "api", "v1")}
     fixtures, HAS_MATCHES = match_pages.render(mctx)
     global HAS_TAHMIN
@@ -573,7 +589,7 @@ def build():
         if c.get("stats_note"):
             cnote.append("Kaynakta bu kulübün maç sayıları eksik; oynama süresi ve performans hesaba katılamadı.")
         cnote = "".join(f"<p class='muted'>⚠ {x}</p>" for x in cnote)
-        body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><button class='cmpbtn' type='button' data-tur='kulup' data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}' data-kulup='{e('')}'>+ Karşılaştır</button><p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
+        body = f"""<section class="profile"><div class="kitbig">{ckit}</div><div class="pinfo"><h1>{e(c['name'])} Kadro Değeri</h1><button class='cmpbtn' type='button' data-tur='kulup' data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}' data-kulup='{e('')}'>+ Karşılaştır</button>{takip_btn(c)}<p>{lg['flag']} <a href="{link('lig', lg['id'])}">{e(lg['name'])}</a>{' · ' + e(c['city']) if c.get('city') else ''}{' · ' + e(c['stadium']) if c.get('stadium') else ''}</p></div>
 <div class="bigval"><small>Toplam Kadro Değeri</small><b>{fmt(c['total'])}</b><small>{e(de_ek(lg['short']))} {lg['clubs'].index(c)+1}. sırada</small></div></section>{cnote}
 <div class="cards"><div><b>{len(c['players'])}</b><small>Oyuncu</small></div><div><b>{c['avg_age']}</b><small>Yaş ortalaması</small></div>
 <div><b>{c['foreign']}</b><small>Yabancı</small></div><div><b>{e(top['name'])}</b><small>En değerli oyuncu</small></div></div>{byp}
@@ -753,14 +769,25 @@ def build():
     write(["karsilastir"], "Karşılaştır", "İki oyuncuyu, iki kulübü ya da iki ligi piyasa değeri ve istatistikleriyle yan yana karşılaştırın.",
           """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
           [("Karşılaştır", None)])
+    _oneri = sorted((c for c in clubs if c["league"]["id"] == "super-lig"), key=lambda c: -c["total"])
+    write(["bildirimler"], "Maç Bildirimleri", "Takımını seç; maç başlayınca, gol olunca ve maç bitince Kramponomi Android uygulaması haber versin.",
+          "<h1>Maç bildirimleri</h1><p>Takımını seç; maç başlayınca, gol olunca, gol iptal edilince ve maç bitince telefonuna bildirim gelsin.</p>"
+          "<section class='card' id='takipyok' hidden><h2>Android uygulaması gerekir</h2><p>Maç bildirimleri Kramponomi Android uygulamasının güncel sürümünde çalışır.</p></section>"
+          "<div id='takipvar' hidden><section class='card'><h2>Takip ettiklerin</h2><p id='takipmsg' class='warn' role='status'></p><div id='takiplist'></div></section>"
+          "<section class='card'><h2>Süper Lig takımları</h2>"
+          + "".join(f"<button type='button' class='takipcip' data-oneri data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}'>{e(c['name'])}</button>" for c in _oneri)
+          + f"<p class='muted'>Başka bir ligden takım için <a href='{link('kulupler')}'>kulüp sayfasını</a> aç ve <b>Maç bildirimi al</b> düğmesine bas.</p></section>"
+          "<p class='muted'>Bildirimler canlı skor kaynağına bağlıdır, bir iki dakika gecikebilir. Takip listen yalnız bu telefonda durur.</p></div>" + BILDIRIM,
+          [("Maç bildirimleri", None)], noindex=True)
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 13 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<p class="muted">Son güncelleme: 20 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
 <section class="card"><h2>Geliştirici</h2><p>Kramponomi, <b>Turqaven Interactive</b> tarafından geliştirilir. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
 <section class="card"><h2>Kısaca</h2><p>Kramponomi'yi kullanmak için hesap gerekmez; adını, e-postanı veya konumunu istemeyiz. Tek istisna, isteğe bağlı <b>"Kim kazanır?" tahmin oyunudur</b>: oynamak istersen Google hesabınla giriş yaparsın (aşağıda ayrıntısı var). Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
 <section class="card"><h2>Hangi veriler işlenir?</h2><ul>
 <li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
 <li><b>Cihazındaki önbellek:</b> Sayfaların çevrimdışı açılabilmesi için tarayıcı/uygulama, sayfaları yalnız senin cihazında saklar. Bu veri bize gönderilmez; tarayıcı ayarlarından silebilirsin.</li>
 <li><b>"Kim kazanır?" tahmin oyunu (isteğe bağlı):</b> Google ile giriş yaptığında Google'dan hesap kimliğin, e-posta adresin ve adın gelir; bunlar giriş için Supabase (Supabase Inc.; veriler Frankfurt, Almanya'daki sunucularda) üzerinde saklanır. Ayrıca seçtiğin takma ad, tahminlerin ve puanların saklanır. Sıralamada <b>yalnızca takma adın</b> ve puanın görünür; e-postan ve adın hiçbir yerde gösterilmez, üçüncü kişilerle paylaşılmaz, reklam için kullanılmaz. Amaç yalnızca oyunu oynatmak, puanları hesaplamak ve hileyi önlemektir (KVKK m.5/2-c, sözleşmenin ifası). Oyun sayfasındaki <b>"Hesabımı ve tahminlerimi sil"</b> düğmesiyle hesabını ve tüm verilerini istediğin an kalıcı olarak silebilirsin. Veriler yurt dışında (AB) barındırıldığı için girişte bu aktarıma açık rızan da alınır.</li>
+<li><b>Maç bildirimleri (isteğe bağlı, yalnız Android uygulaması):</b> Bir takımı takip edersen telefonun, bildirimleri ileten Google Firebase Cloud Messaging'e bir uygulama kurulum kimliği ve takip ettiğin takımın konusuyla abone olur. Bu kimlik adınla veya hesabınla eşleştirilmez; takip listen yalnız telefonunda durur, bizim sunucumuza gönderilmez. Amaç yalnızca bildirimi iletmektir. Tüm takımları bıraktığında abonelik ve kimlik silinir. Google'ın gizlilik politikası da geçerlidir ve veriler yurt dışında işlenebilir.</li>
 <li><b>Geri bildirim formu:</b> "Bize yazın" formu Google Formlar ile çalışır. Ad istenmez; e-posta isteğe bağlıdır ve yalnız sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz, konu kapanınca silinir. Formu kullanırken Google'ın gizlilik politikası da geçerlidir.</li>
 </ul></section>
 <section class="card"><h2>Çocuklar</h2><p>Kramponomi çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p></section>
@@ -796,6 +823,7 @@ def build():
     body = f"""<section class="hero hero-s"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{format(len(players), ',').replace(',', '.')} oyuncunun piyasa değeri, açık formülle. Son güncelleme <b>{fmt_d(VALUE_DATE)}</b>.</p></section>
 <nav class="lchips" aria-label="Ligler">{chips}</nav>
+<a class="takiplink" href="{link('bildirimler')}" hidden>🔔 Takımını seç, golleri kaçırma</a>{BILDIRIM}
 {star}
 <div class="two">{f'<section class="card"><h2>Sıradaki maçlar</h2>{nxt}<a class="more" href="{link("maclar")}">Tüm maçlar →</a></section>' if nxt else ''}
 <section class="card"><h2>En değerli 10 oyuncu</h2>{player_table(players[:10], compact=True)}<a class="more" href="{link('en-degerli-oyuncular')}">Tüm liste →</a></section></div>
@@ -810,6 +838,10 @@ def build():
 
     # ---------- veri API'si (site ve uygulama tek kaynaktan: data/ -> docs/api/v1/) ----------
     api = os.path.join(OUT, "api", "v1")
+    # maç bildirimi sunucusu için (supabase/functions/mac-bildirim): ESPN lig kodları ve kulüp adları
+    os.makedirs(api, exist_ok=True)
+    json.dump({"espn": ESPN_LIG, "kulup": {c["slug"]: c["name"] for c in clubs if c["league"]["id"] in ESPN_LIG}},
+              open(os.path.join(api, "bildirim.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for sub in ("lig", "kulup"):
         os.makedirs(os.path.join(api, sub), exist_ok=True)
 
