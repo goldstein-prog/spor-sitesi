@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:52+00:00",
+ "updated": "2026-12-20T11:41+00:00",
  "matches": [
   {
    "id": "401875516",
@@ -161,11 +161,11 @@
    "id": "401875506",
    "league": "eredivisie",
    "date": "2026-12-20T11:15Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "nec-nijmegen",
    "away": "ado-den-haag",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Goffertstadion",
    "light": true

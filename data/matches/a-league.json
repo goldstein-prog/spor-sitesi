@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-20T00:52+00:00",
+ "updated": "2026-12-20T11:41+00:00",
  "matches": [
-  {
-   "id": "401892125",
-   "league": "a-league",
-   "date": "2026-12-12T06:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "central-coast-mariners-fc",
-   "away": "brisbane-roar-fc",
-   "hs": "0",
-   "as": "1",
-   "venue": "Central Coast Stadium",
-   "light": true
-  },
-  {
-   "id": "401892124",
-   "league": "a-league",
-   "date": "2026-12-12T08:40Z",
-   "state": "post",
-   "completed": true,
-   "home": "melbourne-victory",
-   "away": "newcastle-jets",
-   "hs": "2",
-   "as": "1",
-   "venue": "Melbourne Rectangular Stadium",
-   "light": true
-  },
   {
    "id": "401892123",
    "league": "a-league",
@@ -109,12 +83,12 @@
    "id": "401892118",
    "league": "a-league",
    "date": "2026-12-20T08:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "adelaide-united-fc",
    "away": "newcastle-jets",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Hindmarsh Stadium",
    "light": true
   },
@@ -168,6 +142,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Hindmarsh Stadium",
+   "light": true
+  },
+  {
+   "id": "401892113",
+   "league": "a-league",
+   "date": "2026-12-28T08:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "sydney-fc",
+   "away": "macarthur-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Stadium",
    "light": true
   }
  ]

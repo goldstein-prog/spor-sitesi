@@ -9,15 +9,15 @@
    "p": 32
   },
   {
+   "team": "AmaZulu",
+   "o": 13,
+   "av": 8,
+   "p": 32
+  },
+  {
    "team": "Orlando Pirates",
    "o": 11,
    "av": 21,
-   "p": 29
-  },
-  {
-   "team": "AmaZulu",
-   "o": 12,
-   "av": 7,
    "p": 29
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "team": "Kruger United",
-   "o": 12,
-   "av": -13,
+   "o": 13,
+   "av": -14,
    "p": 11
   },
   {

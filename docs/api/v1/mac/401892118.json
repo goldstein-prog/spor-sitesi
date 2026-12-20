@@ -1,1 +1,1 @@
-{"id":"401892118","league":"a-league","date":"2026-12-20T08:00Z","completed":false,"home":"adelaide-united-fc","away":"newcastle-jets","score":null,"venue":"Hindmarsh Stadium","referee":null,"prob":{"home":0.507,"draw":0.249,"away":0.244},"xg":[1.61,1.04]}
+{"id":"401892118","league":"a-league","date":"2026-12-20T08:00Z","completed":true,"home":"adelaide-united-fc","away":"newcastle-jets","score":["1","1"],"venue":"Hindmarsh Stadium","referee":null,"prob":{"home":0.508,"draw":0.249,"away":0.243},"xg":[1.61,1.03]}

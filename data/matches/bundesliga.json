@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:52+00:00",
+ "updated": "2026-12-20T11:41+00:00",
  "matches": [
   {
    "id": "401884709",
@@ -181,76 +181,9 @@
    "as": null,
    "venue": "Europa-Park Stadion",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Mio Backhaus",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Lukas Kübler",
-      "jersey": "17",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Philipp Treu",
-      "jersey": "29",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Yannick Engelhardt",
-      "jersey": "16",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Matthias Ginter",
-      "jersey": "28",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Philipp Lienhart",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Niklas Beste",
-      "jersey": "19",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Maximilian Eggestein",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Igor Matanovic",
-      "jersey": "31",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Yuito Suzuki",
-      "jersey": "14",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Lucas Höler",
-      "jersey": "9",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -262,80 +195,10 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Fabian Bredlow",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Lorenz Assignon",
-      "jersey": "22",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Nikolas Nartey",
-      "jersey": "28",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Angelo Stiller",
-      "jersey": "6",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Finn Jeltsch",
-      "jersey": "29",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Dan-Axel Zagadou",
-      "jersey": "23",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Tiago Tomás",
-      "jersey": "8",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Atakan Karazor",
-      "jersey": "16",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Dzenan Pejcinovic",
-      "jersey": "17",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Bilal El Khannouss",
-      "jersey": "11",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Chris Führich",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Dennis Seimen",
-     "Ramon Hendriks"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "G",

@@ -57,22 +57,22 @@
    "p": 7
   },
   {
+   "team": "Newcastle Jets",
+   "o": 6,
+   "av": -5,
+   "p": 3
+  },
+  {
    "team": "Central Coast Mariners FC",
    "o": 7,
    "av": -7,
    "p": 3
   },
   {
-   "team": "Newcastle Jets",
-   "o": 5,
-   "av": -5,
-   "p": 2
-  },
-  {
    "team": "Adelaide United FC",
-   "o": 7,
+   "o": 8,
    "av": -10,
-   "p": 1
+   "p": 2
   }
  ]
 }

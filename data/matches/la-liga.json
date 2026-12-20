@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:52+00:00",
+ "updated": "2026-12-20T11:41+00:00",
  "matches": [
   {
    "id": "401882771",
@@ -169,73 +169,10 @@
    "as": null,
    "venue": "Estadio de Vallecas",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Emil Audero",
-      "jersey": "25",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Andrei Ratiu",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Jozhua Vertrouwd",
-      "jersey": "33",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Óscar Valentín",
-      "jersey": "23",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Florian Lejeune",
-      "jersey": "24",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Pathé Ciss",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Giorgi Tsitaishvili",
-      "jersey": "14",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Sergio Camello",
-      "jersey": "10",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Isi Palazón",
-      "jersey": "7",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Álvaro García",
-      "jersey": "18",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Unai López"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [
      "Pedro Díaz"
     ],
@@ -248,79 +185,10 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Alfonso Herrero",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Carlos Puga",
-      "jersey": "3",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Óscar González",
-      "jersey": "26",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Rafa Rodríguez",
-      "jersey": "14",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Ángel Recio",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Juan Berrocal",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Juan Cruz",
-      "jersey": "19",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Pablo Martínez",
-      "jersey": "18",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Adrián Niño",
-      "jersey": "21",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Chupete",
-      "jersey": "9",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Daniel Lorenzo",
-      "jersey": "22",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [
-     "Diego Murillo"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "M",
