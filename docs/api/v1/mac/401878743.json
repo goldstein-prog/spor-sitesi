@@ -1,1 +1,1 @@
-{"id":"401878743","league":"premier-lig","date":"2026-12-12T15:00Z","completed":true,"home":"liverpool","away":"leeds-united","score":["0","0"],"venue":"Anfield","prob":{"home":0.522,"draw":0.245,"away":0.233},"xg":[1.65,1.01]}
+{"id":"401878743","league":"premier-lig","date":"2026-12-12T15:00Z","completed":true,"home":"liverpool","away":"leeds-united","score":["0","0"],"venue":"Anfield","referee":null,"prob":{"home":0.522,"draw":0.245,"away":0.233},"xg":[1.65,1.01]}

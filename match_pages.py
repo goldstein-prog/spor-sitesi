@@ -92,6 +92,9 @@ def render(ctx):
         return f'<img class="kit" src="{BASE}/assets/kits/{"kaleci" if gk else slug}.svg" alt="" width="{size}" height="{size}" loading="lazy">'
 
     LC = _espn_codes()
+    _hp = os.path.join(ROOT, "data", "matches", "hakemler.json")
+    REFS = json.load(open(_hp, encoding="utf-8")) if os.path.exists(_hp) else {}
+    ROLE_TR = [("hakem", "Hakem"), ("y1", "1. yardımcı"), ("y2", "2. yardımcı"), ("dorduncu", "Dördüncü hakem"), ("var", "VAR"), ("avar", "AVAR")]
 
     def live_attr(m):
         lc = LC.get(m["lg"]["id"])
@@ -133,11 +136,16 @@ def render(ctx):
             return (f"<a class='mteam' href='{link('kulup', c['slug'])}'>{kit(c['slug'], size=56)}<b>{e(c['name'])}</b>"
                     f"<small>{str(p) + '. sırada · ' if p else ''}{fmt(c['total'])}</small></a>")
         lc_ = LC.get(m["lg"]["id"])
+        rf = REFS.get(m["id"]) or {}
+        ref_line = f"<div class='muted'>Hakem: {e(rf['hakem'])}</div>" if rf.get("hakem") else ""
+        ref_card = ("<section class='card'><h2>Hakemler</h2><table class='reft'>"
+                    + "".join(f"<tr><td class='l muted'>{lab}</td><td class='l'><b>{e(rf[k])}</b></td></tr>" for k, lab in ROLE_TR if rf.get(k))
+                    + "</table><p class='muted'>Kaynak: TFF maç sayfası (atama maçtan birkaç gün önce açıklanır).</p></section>") if rf.get("hakem") else ""
         head_attr = (f" data-ev='{m['id']}' data-lc='{lc_}' data-ko='{m['date']}'" + (" data-done='1'" if m["completed"] else "")) if lc_ else ""
-        body = (f"<section class='mhead'{head_attr}>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div></div>"
-                f"{side(ac, m['apos'])}</section>")
+        body = (f"<section class='mhead'{head_attr}>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div>{ref_line}</div>"
+                f"{side(ac, m['apos'])}</section>{ref_card}")
         apiv = {"id": m["id"], "league": lg["id"], "date": m["date"], "completed": m["completed"], "home": hc["slug"], "away": ac["slug"],
-                "score": [m["hs"], m["as"]] if m["completed"] else None, "venue": m["venue"],
+                "score": [m["hs"], m["as"]] if m["completed"] else None, "venue": m["venue"], "referee": (REFS.get(m["id"]) or {}).get("hakem"),
                 "prob": {k: round(pr[k], 3) for k in ("home", "draw", "away")}, "xg": [round(pr["xg_home"], 2), round(pr["xg_away"], 2)]}
         if not m["completed"]:
             body += (f"<section class='card'><h2>Kazanma ihtimali</h2><div class='pbar'><i style='width:{pr['home']*100:.1f}%'><b>%{pr['home']*100:.0f}</b></i>"

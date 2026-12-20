@@ -163,3 +163,4 @@ table.cmptbl td{width:33%;font-weight:600}table.cmptbl td.win{color:#1f9d6b}
 .evl li.away .ev{grid-column:3;grid-row:1}
 .evl li>span:empty{display:none}
 .evl .ev small{color:var(--muted)}
+.reft{width:100%;border-collapse:collapse}.reft td{padding:6px 4px;border-bottom:1px solid var(--line)}.reft td:first-child{width:40%}
