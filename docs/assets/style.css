@@ -153,3 +153,13 @@ table.cmptbl td{width:33%;font-weight:600}table.cmptbl td.win{color:#1f9d6b}
 .shbtn{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
 .shbtn:hover{border-color:currentColor}
 .shbtn[hidden]{display:none}
+.mrow .sc.live{background:var(--red)}
+.mrow .sc[data-min]::after{content:attr(data-min);display:block;font-size:10px;font-weight:600;line-height:1.2;opacity:.9}
+.livetxt{color:var(--red)!important;font-weight:700}
+.evl{list-style:none;margin:0;padding:0}
+.evl li{display:grid;grid-template-columns:1fr 44px 1fr;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.evl li b{grid-column:2;grid-row:1;text-align:center;font-family:Montserrat,sans-serif;color:var(--muted);font-size:13px}
+.evl li.home .ev{grid-column:1;grid-row:1;text-align:right}
+.evl li.away .ev{grid-column:3;grid-row:1}
+.evl li>span:empty{display:none}
+.evl .ev small{color:var(--muted)}

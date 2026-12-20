@@ -53,6 +53,12 @@ PRN_CSS = ("<style>.mrow .prn{grid-column:1/-1;display:flex;justify-content:spac
 LEGEND = PRN_CSS + "<p class='plegend' title='Kazanma ihtimali, kendi modelimiz'><i></i>Ev sahibi <i class='d'></i>Beraberlik <i class='a'></i>Deplasman</p>"
 
 
+def _espn_codes():
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from espn_fetch import ESPN
+    return ESPN
+
+
 def render(ctx):
     """ctx: leagues, club_index, write, link, e, fmt, BASE, URL, out"""
     leagues, ci, write, link, e, fmt, BASE = (ctx[k] for k in ("leagues", "club_index", "write", "link", "e", "fmt", "BASE"))
@@ -85,6 +91,12 @@ def render(ctx):
     def kit(slug, gk=False, size=20):
         return f'<img class="kit" src="{BASE}/assets/kits/{"kaleci" if gk else slug}.svg" alt="" width="{size}" height="{size}" loading="lazy">'
 
+    LC = _espn_codes()
+
+    def live_attr(m):
+        lc = LC.get(m["lg"]["id"])
+        return f" data-ev='{m['id']}' data-lc='{lc}' data-ko='{m['date']}'" if lc and not m["completed"] else ""
+
     def mlink(m):
         return link("mac", slug_of(m))
 
@@ -96,7 +108,7 @@ def render(ctx):
         pr = "" if m["completed"] else (f"<span class='pr' title='{e(m['hc']['name'])} %{m['prob']['home']*100:.0f} · Beraberlik %{m['prob']['draw']*100:.0f} · {e(m['ac']['name'])} %{m['prob']['away']*100:.0f}'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
                                         f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>"
                                         f"<span class='prn'><b>%{m['prob']['home']*100:.0f}</b><b class='d'>Beraberlik %{m['prob']['draw']*100:.0f}</b><b class='a'>%{m['prob']['away']*100:.0f}</b></span>")
-        return (f"<a class='mrow' href='{mlink(m)}'><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
+        return (f"<a class='mrow' href='{mlink(m)}'{live_attr(m)}><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
                 f"<span class='t'>{e(m['ac']['name'])}</span>{pr}</a>")
 
     def fixture_list(ms, upcoming=True):
@@ -120,7 +132,9 @@ def render(ctx):
         def side(c, p):
             return (f"<a class='mteam' href='{link('kulup', c['slug'])}'>{kit(c['slug'], size=56)}<b>{e(c['name'])}</b>"
                     f"<small>{str(p) + '. sırada · ' if p else ''}{fmt(c['total'])}</small></a>")
-        body = (f"<section class='mhead'>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div></div>"
+        lc_ = LC.get(m["lg"]["id"])
+        head_attr = (f" data-ev='{m['id']}' data-lc='{lc_}' data-ko='{m['date']}'" + (" data-done='1'" if m["completed"] else "")) if lc_ else ""
+        body = (f"<section class='mhead'{head_attr}>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div></div>"
                 f"{side(ac, m['apos'])}</section>")
         apiv = {"id": m["id"], "league": lg["id"], "date": m["date"], "completed": m["completed"], "home": hc["slug"], "away": ac["slug"],
                 "score": [m["hs"], m["as"]] if m["completed"] else None, "venue": m["venue"],

@@ -195,3 +195,115 @@ document.querySelectorAll('.share').forEach(function(s){
     else prompt('Bağlantı:',u);
   };
 });
+
+/* Canlı skor: başlama saati gelen maçların skorunu ESPN'den 30 sn'de bir çeker (yalnızca sayfa açıkken). */
+(function () {
+  var els = Array.prototype.slice.call(document.querySelectorAll("[data-ev][data-lc][data-ko]"));
+  if (!els.length || !window.fetch) return;
+  var API = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
+  function due(el) {
+    if (el.dataset.done) return false;
+    var ko = Date.parse(el.dataset.ko), now = Date.now();
+    return now >= ko - 5 * 60000 && now <= ko + 4 * 3600000;
+  }
+  function ymd(iso) { return iso.slice(0, 10).replace(/-/g, ""); }
+  function paint(el, st, hs, as) {
+    var live = st.state === "in", post = st.state === "post";
+    if (!live && !post) return;
+    var lbl = live ? (st.shortDetail === "HT" ? "Devre arası" : (st.clock || "Canlı")) : "MS";
+    if (el.classList.contains("mrow")) {
+      var t = el.querySelector(".tm, .sc");
+      if (!t) return;
+      var b = document.createElement("b");
+      b.className = "sc" + (live ? " live" : "");
+      b.textContent = hs + " - " + as;
+      b.setAttribute("data-min", lbl);
+      t.replaceWith(b);
+      var pr = el.querySelectorAll(".pr, .prn");
+      for (var i = 0; i < pr.length; i++) pr[i].remove();
+    } else {
+      var m = el.querySelector(".msc");
+      if (!m) return;
+      m.textContent = hs + " - " + as;
+      var n = m.nextElementSibling;
+      if (n) { n.textContent = live ? "Canlı · " + lbl : "Maç sonucu"; n.classList.toggle("livetxt", live); }
+    }
+    if (post) el.dataset.done = "1";
+  }
+  function tick() {
+    if (document.hidden) return;
+    var want = els.filter(due);
+    if (!want.length) return;
+    var groups = {};
+    want.forEach(function (el) { var k = el.dataset.lc + "|" + ymd(el.dataset.ko); (groups[k] = groups[k] || []).push(el); });
+    Object.keys(groups).forEach(function (k) {
+      var p = k.split("|");
+      fetch(API + p[0] + "/scoreboard?dates=" + p[1]).then(function (r) { return r.json(); }).then(function (j) {
+        var by = {};
+        (j.events || []).forEach(function (ev) { by[ev.id] = ev; });
+        groups[k].forEach(function (el) {
+          var ev = by[el.dataset.ev];
+          if (!ev) return;
+          var c = ev.competitions[0], s = (c.status || ev.status || {}), ty = s.type || {}, h = "", a = "";
+          c.competitors.forEach(function (x) { if (x.homeAway === "home") h = x.score; else a = x.score; });
+          paint(el, { state: ty.state, shortDetail: ty.shortDetail, clock: s.displayClock && s.displayClock !== "0'" ? s.displayClock : "" }, h, a);
+        });
+      }).catch(function () {});
+    });
+  }
+  tick();
+  setInterval(tick, 30000);
+  document.addEventListener("visibilitychange", tick);
+})();
+
+/* Maç sayfası: goller ve kartlar (ESPN maç özeti). Maç sürerken 30 sn'de bir yenilenir. */
+(function () {
+  var h = document.querySelector(".mhead[data-ev][data-lc][data-ko]");
+  if (!h || !window.fetch) return;
+  var ko = Date.parse(h.dataset.ko), fin = !!h.dataset.done, box = null, busy = false;
+  var URL_ = "https://site.api.espn.com/apis/site/v2/sports/soccer/" + h.dataset.lc + "/summary?event=" + h.dataset.ev;
+  function esc(s) { return String(s || "").replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
+  function kind(t) {
+    t = (t || "").toLowerCase();
+    if (t.indexOf("own-goal") >= 0) return ["og", "⚽", "kendi kalesine"];
+    if (t.indexOf("penalty") >= 0 && t.indexOf("missed") < 0 && t.indexOf("saved") < 0) return ["g", "⚽", "penaltı"];
+    if (t.indexOf("goal") >= 0) return ["g", "⚽", ""];
+    if (t.indexOf("red") >= 0) return ["r", "🟥", ""];
+    if (t.indexOf("yellow") >= 0) return ["y", "🟨", ""];
+    return null;
+  }
+  function load() {
+    if (busy || document.hidden || Date.now() < ko - 5 * 60000) return;
+    busy = true;
+    fetch(URL_).then(function (r) { return r.json(); }).then(function (j) {
+      var comp = j.header && j.header.competitions && j.header.competitions[0];
+      if (!comp) return;
+      var side = {};
+      comp.competitors.forEach(function (c) { side[c.team.id] = c.homeAway; });
+      var st = (comp.status || {}).type || {};
+      var evs = (j.keyEvents || []).map(function (k) {
+        var t = kind(k.type && k.type.type);
+        if (!t) return null;
+        var p = (k.participants || [])[0];
+        return { t: t, min: (k.clock || {}).displayValue || "", who: p ? p.athlete.displayName : "", s: side[(k.team || {}).id] || "home" };
+      }).filter(Boolean);
+      if (!box) {
+        box = document.createElement("section");
+        box.className = "card mev";
+        h.parentNode.insertBefore(box, h.nextSibling);
+      }
+      var g = (j.gameInfo || {}), att = g.attendance;
+      var rows = evs.map(function (x) {
+        var item = "<span class='ev ev-" + x.t[0] + "'>" + x.t[1] + " " + esc(x.who) + (x.t[2] ? " <small>(" + x.t[2] + ")</small>" : "") + "</span>";
+        return "<li class='" + x.s + "'><b>" + esc(x.min) + "</b>" + (x.s === "home" ? item + "<span></span>" : "<span></span>" + item) + "</li>";
+      }).join("");
+      var live = st.state === "in";
+      box.innerHTML = "<h2>Maç olayları" + (live ? " <small class='livetxt'>· canlı</small>" : "") + "</h2>" +
+        (rows ? "<ul class='evl'>" + rows + "</ul>" : "<p class='muted'>" + (st.state === "pre" ? "Maç henüz başlamadı." : "Gol ya da kart yok.") + "</p>") +
+        "<p class='muted'>" + (att ? att.toLocaleString("tr-TR") + " seyirci · " : "") + "Kaynak: ESPN</p>";
+      if (st.state === "post") fin = true;
+    }).catch(function () {}).then(function () { busy = false; });
+  }
+  load();
+  var iv = setInterval(function () { if (fin) clearInterval(iv); else load(); }, 30000);
+})();
