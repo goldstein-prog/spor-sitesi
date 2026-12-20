@@ -1,1 +1,1 @@
-{"id":"401882759","league":"la-liga","date":"2026-12-20T13:00Z","completed":false,"home":"rayo-vallecano","away":"malaga","score":null,"venue":"Estadio de Vallecas","referee":null,"prob":{"home":0.523,"draw":0.245,"away":0.232},"xg":[1.65,1.01],"teams":{}}
+{"id":"401882759","league":"la-liga","date":"2026-12-20T13:00Z","completed":true,"home":"rayo-vallecano","away":"malaga","score":["3","2"],"venue":"Estadio de Vallecas","referee":null,"prob":{"home":0.529,"draw":0.244,"away":0.227},"xg":[1.67,1.0]}

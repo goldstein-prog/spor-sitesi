@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401885373",
-   "league": "liga-portugal",
-   "date": "2026-12-12T15:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "estoril",
-   "away": "santa-clara",
-   "hs": "2",
-   "as": "0",
-   "venue": "Estádio António Coimbra da Mota"
-  },
   {
    "id": "401885371",
    "league": "liga-portugal",
@@ -125,16 +113,16 @@
    "id": "401885361",
    "league": "liga-portugal",
    "date": "2026-12-20T15:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "nacional",
    "away": "moreirense",
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "0",
    "venue": "Estádio da Madeira",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-1-4-1",
+    "source": "resmî",
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Renato Marin",
@@ -155,10 +143,10 @@
       "pos": "LB"
      },
      {
-      "name": "Matheus Dias Moreira Salgado",
-      "jersey": "6",
+      "name": "Chiheb Labidi",
+      "jersey": "15",
       "place": 4,
-      "pos": "DM"
+      "pos": "LM"
      },
      {
       "name": "Francisco Gonçalves",
@@ -176,13 +164,13 @@
       "name": "Markus Jensen",
       "jersey": "7",
       "place": 7,
-      "pos": "RM"
+      "pos": "AM-R"
      },
      {
-      "name": "Miguel Baeza",
-      "jersey": "8",
+      "name": "Matheus Dias Moreira Salgado",
+      "jersey": "6",
       "place": 8,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
       "name": "Njoya Kader",
@@ -191,21 +179,19 @@
       "pos": "F"
      },
      {
-      "name": "Chiheb Labidi",
-      "jersey": "15",
+      "name": "Matchoi Djoló",
+      "jersey": "20",
       "place": 10,
-      "pos": "CM-L"
+      "pos": "AM"
      },
      {
       "name": "Song Min-Kyu",
       "jersey": "12",
       "place": 11,
-      "pos": "LM"
+      "pos": "AM-L"
      }
     ],
-    "out": [
-     "Pablo Ruan"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -216,7 +202,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -262,8 +248,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Rodri Alonso",
-      "jersey": "21",
+      "name": "Nile John",
+      "jersey": "23",
       "place": 8,
       "pos": "RM"
      },
@@ -274,8 +260,8 @@
       "pos": "F"
      },
      {
-      "name": "Manuel Mendonça",
-      "jersey": "7",
+      "name": "Rodri Alonso",
+      "jersey": "21",
       "place": 10,
       "pos": "AM"
      },
@@ -309,76 +295,9 @@
    "as": null,
    "venue": "Estádio José Gomes",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Leo Linck",
-      "jersey": "24",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Luan Patrick",
-      "jersey": "30",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Lucas Mincarelli",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Joan Jordán",
-      "jersey": "19",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Stefan Lekovic",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Bernardo Schappo",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alisson Souza",
-      "jersey": "80",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Kevin Höög Jansson",
-      "jersey": "6",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Leandro Antonetti",
-      "jersey": "37",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Lovro Zvonarek",
-      "jersey": "14",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Ianis Stoica",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -390,79 +309,10 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Gonçalo Tabuaço",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Tomas Tavares",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Paulo Henrique",
-      "jersey": "23",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Vladan Danilovic",
-      "jersey": "18",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Romain Correia",
-      "jersey": "44",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Gábor Szalai",
-      "jersey": "22",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Maxime Dominguez",
-      "jersey": "8",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Rodrigo Andrade",
-      "jersey": "6",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Adrián Butzke",
-      "jersey": "17",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Martín Tejón",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Samuel Bamba",
-      "jersey": "27",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Igor Julião"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "M",

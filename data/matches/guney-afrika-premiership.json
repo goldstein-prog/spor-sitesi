@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
   {
    "id": "401901992",
@@ -135,11 +135,11 @@
    "id": "401901979",
    "league": "guney-afrika-premiership",
    "date": "2026-12-20T13:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "richards-bay-fc",
    "away": "siwelele",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Sugar Ray Xulu Stadium",
    "light": true
@@ -148,7 +148,7 @@
    "id": "401901984",
    "league": "guney-afrika-premiership",
    "date": "2026-12-20T13:30Z",
-   "state": "pre",
+   "state": "post",
    "completed": false,
    "home": "stellenbosch",
    "away": "mamelodi-sundowns",
@@ -161,12 +161,12 @@
    "id": "401901978",
    "league": "guney-afrika-premiership",
    "date": "2026-12-20T13:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "ts-galaxy-fc",
    "away": "milford-fc",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Solomon Mahlangu Stadium",
    "light": true
   },

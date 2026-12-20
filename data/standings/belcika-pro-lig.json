@@ -15,6 +15,12 @@
    "p": 34
   },
   {
+   "team": "Anderlecht",
+   "o": 15,
+   "av": 9,
+   "p": 31
+  },
+  {
    "team": "KAA Gent",
    "o": 14,
    "av": 11,
@@ -27,12 +33,6 @@
    "p": 29
   },
   {
-   "team": "Anderlecht",
-   "o": 14,
-   "av": 7,
-   "p": 28
-  },
-  {
    "team": "Racing Genk",
    "o": 15,
    "av": 5,
@@ -40,8 +40,8 @@
   },
   {
    "team": "Standard Liege",
-   "o": 14,
-   "av": 3,
+   "o": 15,
+   "av": 1,
    "p": 21
   },
   {

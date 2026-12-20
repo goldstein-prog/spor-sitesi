@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "week": 16,
+ "week": 17,
  "rows": [
   {
    "team": "Barcelona",
@@ -63,6 +63,12 @@
    "p": 21
   },
   {
+   "team": "Rayo Vallecano",
+   "o": 17,
+   "av": -11,
+   "p": 21
+  },
+  {
    "team": "Racing Santander",
    "o": 17,
    "av": -15,
@@ -79,12 +85,6 @@
    "o": 17,
    "av": -15,
    "p": 19
-  },
-  {
-   "team": "Rayo Vallecano",
-   "o": 16,
-   "av": -12,
-   "p": 18
   },
   {
    "team": "Valencia",
@@ -118,8 +118,8 @@
   },
   {
    "team": "Málaga",
-   "o": 16,
-   "av": -27,
+   "o": 17,
+   "av": -28,
    "p": 5
   }
  ]

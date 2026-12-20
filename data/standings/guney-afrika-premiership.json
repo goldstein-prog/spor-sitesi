@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "week": 12,
+ "week": 13,
  "rows": [
   {
    "team": "Mamelodi Sundowns",
@@ -21,15 +21,15 @@
    "p": 29
   },
   {
+   "team": "Milford FC",
+   "o": 14,
+   "av": 3,
+   "p": 22
+  },
+  {
    "team": "Kaizer Chiefs",
    "o": 13,
    "av": 4,
-   "p": 19
-  },
-  {
-   "team": "Milford FC",
-   "o": 13,
-   "av": 2,
    "p": 19
   },
   {
@@ -64,8 +64,14 @@
   },
   {
    "team": "Siwelele",
-   "o": 12,
-   "av": -5,
+   "o": 13,
+   "av": -7,
+   "p": 11
+  },
+  {
+   "team": "Richards Bay FC",
+   "o": 13,
+   "av": -9,
    "p": 11
   },
   {
@@ -82,20 +88,14 @@
   },
   {
    "team": "TS Galaxy FC",
-   "o": 12,
-   "av": -6,
+   "o": 13,
+   "av": -7,
    "p": 9
   },
   {
    "team": "Polokwane City FC",
    "o": 12,
    "av": -9,
-   "p": 8
-  },
-  {
-   "team": "Richards Bay FC",
-   "o": 12,
-   "av": -11,
    "p": 8
   }
  ]

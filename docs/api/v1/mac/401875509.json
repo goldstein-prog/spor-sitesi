@@ -1,1 +1,1 @@
-{"id":"401875509","league":"eredivisie","date":"2026-12-20T13:30Z","completed":false,"home":"feyenoord-rotterdam","away":"fc-twente","score":null,"venue":"De Kuip","referee":null,"prob":{"home":0.465,"draw":0.257,"away":0.278},"xg":[1.51,1.1]}
+{"id":"401875509","league":"eredivisie","date":"2026-12-20T13:30Z","completed":true,"home":"feyenoord-rotterdam","away":"fc-twente","score":["1","4"],"venue":"De Kuip","referee":null,"prob":{"home":0.434,"draw":0.261,"away":0.305},"xg":[1.44,1.16]}

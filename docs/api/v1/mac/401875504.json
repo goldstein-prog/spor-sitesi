@@ -1,1 +1,1 @@
-{"id":"401875504","league":"eredivisie","date":"2026-12-20T13:30Z","completed":false,"home":"sc-cambuur","away":"fc-groningen","score":null,"venue":"Kooi Stadium","referee":null,"prob":{"home":0.451,"draw":0.259,"away":0.29},"xg":[1.47,1.13]}
+{"id":"401875504","league":"eredivisie","date":"2026-12-20T13:30Z","completed":true,"home":"sc-cambuur","away":"fc-groningen","score":["1","2"],"venue":"Kooi Stadium","referee":null,"prob":{"home":0.441,"draw":0.26,"away":0.299},"xg":[1.45,1.15]}

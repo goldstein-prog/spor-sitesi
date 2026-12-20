@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "week": 18,
+ "week": 19,
  "rows": [
   {
    "team": "Castellón",
@@ -27,6 +27,12 @@
    "p": 32
   },
   {
+   "team": "Mallorca",
+   "o": 19,
+   "av": 9,
+   "p": 32
+  },
+  {
    "team": "Granada",
    "o": 18,
    "av": 7,
@@ -36,12 +42,6 @@
    "team": "Girona",
    "o": 19,
    "av": 11,
-   "p": 31
-  },
-  {
-   "team": "Mallorca",
-   "o": 18,
-   "av": 9,
    "p": 31
   },
   {
@@ -106,9 +106,9 @@
   },
   {
    "team": "Albacete",
-   "o": 18,
+   "o": 19,
    "av": -7,
-   "p": 18
+   "p": 19
   },
   {
    "team": "Real Sociedad II",

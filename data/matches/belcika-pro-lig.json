@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401878923",
-   "league": "belcika-pro-lig",
-   "date": "2026-12-12T15:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "kv-kortrijk",
-   "away": "lommel-sk",
-   "hs": "1",
-   "as": "1",
-   "venue": "Guldensporenstadion",
-   "light": true
-  },
   {
    "id": "401878922",
    "league": "belcika-pro-lig",
@@ -174,12 +161,12 @@
    "id": "401878910",
    "league": "belcika-pro-lig",
    "date": "2026-12-20T12:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "standard-liege",
    "away": "anderlecht",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Stade Maurice Dufrasne",
    "light": true
   },
@@ -187,11 +174,11 @@
    "id": "401878909",
    "league": "belcika-pro-lig",
    "date": "2026-12-20T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "sint-truidense",
    "away": "kv-kortrijk",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Daio Wasabi Stayen Stadium",
    "light": true

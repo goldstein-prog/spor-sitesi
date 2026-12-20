@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "week": 16,
+ "week": 17,
  "rows": [
   {
    "team": "PSV Eindhoven",
@@ -22,9 +22,9 @@
   },
   {
    "team": "FC Twente",
-   "o": 15,
-   "av": 19,
-   "p": 30
+   "o": 16,
+   "av": 22,
+   "p": 33
   },
   {
    "team": "AZ Alkmaar",
@@ -34,8 +34,8 @@
   },
   {
    "team": "Feyenoord Rotterdam",
-   "o": 16,
-   "av": 16,
+   "o": 17,
+   "av": 13,
    "p": 26
   },
   {
@@ -45,16 +45,16 @@
    "p": 24
   },
   {
-   "team": "FC Groningen",
-   "o": 16,
-   "av": 0,
-   "p": 20
+   "team": "NEC Nijmegen",
+   "o": 17,
+   "av": 2,
+   "p": 23
   },
   {
-   "team": "NEC Nijmegen",
-   "o": 16,
-   "av": -1,
-   "p": 20
+   "team": "FC Groningen",
+   "o": 17,
+   "av": 1,
+   "p": 23
   },
   {
    "team": "Go Ahead Eagles",
@@ -70,8 +70,8 @@
   },
   {
    "team": "SC Cambuur",
-   "o": 16,
-   "av": -3,
+   "o": 17,
+   "av": -4,
    "p": 19
   },
   {
@@ -100,8 +100,8 @@
   },
   {
    "team": "ADO Den Haag",
-   "o": 15,
-   "av": -13,
+   "o": 16,
+   "av": -16,
    "p": 10
   },
   {

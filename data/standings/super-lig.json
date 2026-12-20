@@ -63,6 +63,12 @@
    "p": 22
   },
   {
+   "team": "Gençlerbirliği",
+   "o": 16,
+   "av": -10,
+   "p": 18
+  },
+  {
    "team": "Konyaspor",
    "o": 16,
    "av": -8,
@@ -70,8 +76,8 @@
   },
   {
    "team": "Çorum FK",
-   "o": 15,
-   "av": -10,
+   "o": 16,
+   "av": -11,
    "p": 16
   },
   {
@@ -81,12 +87,6 @@
    "p": 16
   },
   {
-   "team": "Gençlerbirliği",
-   "o": 15,
-   "av": -11,
-   "p": 15
-  },
-  {
    "team": "Alanyaspor",
    "o": 16,
    "av": -12,
@@ -94,15 +94,15 @@
   },
   {
    "team": "Samsunspor",
-   "o": 15,
+   "o": 16,
    "av": -17,
-   "p": 13
+   "p": 14
   },
   {
    "team": "Gaziantep FK",
-   "o": 15,
+   "o": 16,
    "av": -16,
-   "p": 8
+   "p": 9
   },
   {
    "team": "Eyüpspor",

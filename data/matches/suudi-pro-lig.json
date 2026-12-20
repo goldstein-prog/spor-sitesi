@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401900855",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-12T12:40Z",
-   "state": "post",
-   "completed": true,
-   "home": "neom-sc",
-   "away": "al-taawoun",
-   "hs": "0",
-   "as": "0",
-   "venue": "King Khalid Sport City Stadium",
-   "light": true
-  },
-  {
-   "id": "401900861",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-12T14:25Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-ettifaq",
-   "away": "al-hazem",
-   "hs": "2",
-   "as": "1",
-   "venue": "Prince Mohammed Bin Fahd Stadium",
-   "light": true
-  },
   {
    "id": "401900858",
    "league": "suudi-pro-lig",

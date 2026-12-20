@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401899496",
-   "league": "serie-b",
-   "date": "2026-12-12T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "juve-stabia",
-   "away": "padova",
-   "hs": "2",
-   "as": "1",
-   "venue": "Romeo Menti di Castellammare",
-   "light": true
-  },
-  {
-   "id": "401899495",
-   "league": "serie-b",
-   "date": "2026-12-12T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "mantova",
-   "away": "benevento",
-   "hs": "1",
-   "as": "1",
-   "venue": "Stadio Danilo Martelli",
-   "light": true
-  },
-  {
-   "id": "401899493",
-   "league": "serie-b",
-   "date": "2026-12-12T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "pisa",
-   "away": "ascoli",
-   "hs": "1",
-   "as": "1",
-   "venue": "Arena Garibaldi - Stadio Romeo Anconetani",
-   "light": true
-  },
   {
    "id": "401899498",
    "league": "serie-b",
@@ -239,12 +200,12 @@
    "id": "401899486",
    "league": "serie-b",
    "date": "2026-12-20T14:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "catanzaro",
    "away": "arezzo",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Stadio Nicola Ceravolo",
    "light": true
   },

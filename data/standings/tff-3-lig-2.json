@@ -3,28 +3,28 @@
  "week": 17,
  "rows": [
   {
+   "team": "Eskişehirspor",
+   "o": 17,
+   "av": 34,
+   "p": 40
+  },
+  {
    "team": "Etimesgutspor",
    "o": 17,
    "av": 34,
    "p": 39
   },
   {
-   "team": "Eskişehirspor",
-   "o": 16,
-   "av": 32,
-   "p": 37
+   "team": "Karşıyaka",
+   "o": 17,
+   "av": 20,
+   "p": 36
   },
   {
    "team": "Gemlik Sümerbey",
    "o": 17,
    "av": 28,
    "p": 34
-  },
-  {
-   "team": "Karşıyaka",
-   "o": 16,
-   "av": 18,
-   "p": 33
   },
   {
    "team": "Balıkesirspor",
@@ -52,15 +52,15 @@
   },
   {
    "team": "Eskişehir Anadoluspor",
-   "o": 16,
+   "o": 17,
    "av": 3,
-   "p": 25
+   "p": 26
   },
   {
    "team": "Gaziemir GOG",
-   "o": 16,
+   "o": 17,
    "av": -5,
-   "p": 23
+   "p": 24
   },
   {
    "team": "Kepezspor",
@@ -70,15 +70,15 @@
   },
   {
    "team": "Alanya 1221 FSK",
-   "o": 16,
+   "o": 17,
    "av": -16,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Uşakspor",
-   "o": 16,
+   "o": 17,
    "av": -10,
-   "p": 16
+   "p": 17
   },
   {
    "team": "Söke 1970 Spor",
@@ -88,8 +88,8 @@
   },
   {
    "team": "1922 Akşehirspor",
-   "o": 16,
-   "av": -20,
+   "o": 17,
+   "av": -22,
    "p": 11
   },
   {
@@ -106,8 +106,8 @@
   },
   {
    "team": "Bucaspor 1928",
-   "o": 16,
-   "av": -23,
+   "o": 17,
+   "av": -25,
    "p": 8
   }
  ]

@@ -1,1 +1,1 @@
-{"id":"401885018","league":"2-bundesliga","date":"2026-12-20T12:30Z","completed":false,"home":"fc-heidenheim","away":"tsv-eintracht-braunschweig","score":null,"venue":"Voith-Arena","referee":null,"prob":{"home":0.348,"draw":0.265,"away":0.388},"xg":[1.25,1.33]}
+{"id":"401885018","league":"2-bundesliga","date":"2026-12-20T12:30Z","completed":true,"home":"fc-heidenheim","away":"tsv-eintracht-braunschweig","score":["3","2"],"venue":"Voith-Arena","referee":null,"prob":{"home":0.36,"draw":0.265,"away":0.375},"xg":[1.28,1.31]}

@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401896804",
-   "league": "yunanistan-super-lig",
-   "date": "2026-12-12T15:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "kalamata",
-   "away": "panetolikos",
-   "hs": "2",
-   "as": "1",
-   "venue": "Dimotiko Gipedo Neapolis Nikaias",
-   "light": true
-  },
-  {
-   "id": "401896803",
-   "league": "yunanistan-super-lig",
-   "date": "2026-12-12T15:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "iraklis",
-   "away": "aris",
-   "hs": "1",
-   "as": "2",
-   "venue": "Kaftanzoglio Ethniko Stadio",
-   "light": true
-  },
   {
    "id": "401896710",
    "league": "yunanistan-super-lig",
@@ -148,11 +122,11 @@
    "id": "401896704",
    "league": "yunanistan-super-lig",
    "date": "2026-12-20T15:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "olympiacos",
    "away": "panetolikos",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Georgios Karaiskakis Stadium",
    "light": true
@@ -161,7 +135,7 @@
    "id": "401896801",
    "league": "yunanistan-super-lig",
    "date": "2026-12-20T15:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "panathinaikos",
    "away": "iraklis",

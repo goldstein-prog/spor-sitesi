@@ -4,9 +4,9 @@
  "rows": [
   {
    "team": "Elazığspor",
-   "o": 16,
-   "av": 33,
-   "p": 39
+   "o": 17,
+   "av": 36,
+   "p": 42
   },
   {
    "team": "Muşspor",
@@ -34,9 +34,9 @@
   },
   {
    "team": "İnegöl Kafkasspor",
-   "o": 16,
-   "av": 5,
-   "p": 27
+   "o": 17,
+   "av": 6,
+   "p": 30
   },
   {
    "team": "Çorluspor 1947",
@@ -46,14 +46,14 @@
   },
   {
    "team": "Sebat Spor",
-   "o": 16,
-   "av": 17,
+   "o": 17,
+   "av": 16,
    "p": 25
   },
   {
    "team": "Erbaaspor",
-   "o": 16,
-   "av": 7,
+   "o": 17,
+   "av": 6,
    "p": 24
   },
   {
@@ -64,8 +64,8 @@
   },
   {
    "team": "Ankaraspor",
-   "o": 16,
-   "av": 3,
+   "o": 17,
+   "av": 0,
    "p": 22
   },
   {
@@ -75,16 +75,16 @@
    "p": 19
   },
   {
-   "team": "Menemen FK",
+   "team": "Isparta 32 Spor",
    "o": 17,
    "av": -10,
    "p": 19
   },
   {
-   "team": "Isparta 32 Spor",
-   "o": 16,
-   "av": -11,
-   "p": 16
+   "team": "Menemen FK",
+   "o": 17,
+   "av": -10,
+   "p": 19
   },
   {
    "team": "Kastamonuspor",
@@ -94,9 +94,9 @@
   },
   {
    "team": "Arnavutköy Belediyesi",
-   "o": 16,
+   "o": 17,
    "av": -25,
-   "p": 2
+   "p": 3
   },
   {
    "team": "Hatayspor",
@@ -106,9 +106,9 @@
   },
   {
    "team": "Adana Demirspor",
-   "o": 16,
+   "o": 17,
    "av": -22,
-   "p": -69
+   "p": -68
   }
  ]
 }

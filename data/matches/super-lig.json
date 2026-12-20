@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-20T11:41+00:00",
+ "updated": "2026-12-20T15:40+00:00",
  "matches": [
-  {
-   "id": "401888226",
-   "league": "super-lig",
-   "date": "2026-12-12T13:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "alanyaspor",
-   "away": "samsunspor",
-   "hs": "1",
-   "as": "2",
-   "venue": "Kirbiyik Holding Stadyumu"
-  },
   {
    "id": "401888227",
    "league": "super-lig",
@@ -149,217 +137,25 @@
    "id": "401888362",
    "league": "super-lig",
    "date": "2026-12-20T10:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "genclerbirligi",
    "away": "corum-fk",
-   "hs": "1",
+   "hs": "2",
    "as": "1",
-   "venue": "Eryaman Stadium",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Irfan Can Egribayat",
-      "jersey": "70",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Pedro Pereira",
-      "jersey": "13",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Thalisson Kelven",
-      "jersey": "2",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Ousmane Diabate",
-      "jersey": "42",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Arda Çelik",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Metehan Baltaci",
-      "jersey": "90",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Adama Traoré",
-      "jersey": "14",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Salih Ucan",
-      "jersey": "48",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Sekou Koita",
-      "jersey": "20",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Franco Tongya",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Tiago Gouveia",
-      "jersey": "7",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "B",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Marcos Felipe",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Gokhan Sazdagi",
-      "jersey": "11",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Andrei Borza",
-      "jersey": "24",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Markus Karlsbakk",
-      "jersey": "8",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Çaglar Söyüncü",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Hrvoje Smolcic",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Goktan Gurpuz",
-      "jersey": "21",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Ylber Ramadani",
-      "jersey": "20",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Youssoufa Moukoko",
-      "jersey": "14",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Mohammed Diomande",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Alexandros Kyziridis",
-      "jersey": "89",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [
-     "Jesús Ramírez"
-    ],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "M"
-    ]
-   }
+   "venue": "Eryaman Stadium"
   },
   {
    "id": "401888214",
    "league": "super-lig",
    "date": "2026-12-20T13:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "samsunspor",
    "away": "gaziantep-fk",
-   "hs": null,
-   "as": null,
-   "venue": "Samsun 19 Mayis Stadium",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "M",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "1",
+   "venue": "Samsun 19 Mayis Stadium"
   },
   {
    "id": "401888215",
@@ -373,7 +169,7 @@
    "as": null,
    "venue": "Vodafone Park",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-1-4-1",
     "xi": [
      {
@@ -407,8 +203,8 @@
       "pos": "CD-R"
      },
      {
-      "name": "Yasin Ozcan",
-      "jersey": "58",
+      "name": "Emir Han Topcu",
+      "jersey": "53",
       "place": 6,
       "pos": "CD-L"
      },
@@ -443,10 +239,7 @@
       "pos": "LM"
      }
     ],
-    "out": [
-     "Emmanuel Agbadou",
-     "Leandro Trossard"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",
@@ -457,8 +250,8 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-4-2",
+    "source": "resmî",
+    "formation": "4-1-4-1",
     "xi": [
      {
       "name": "Yahia Fofana",
@@ -482,17 +275,17 @@
       "name": "Taylan Antalyali",
       "jersey": "14",
       "place": 4,
-      "pos": "CM-R"
+      "pos": "DM"
      },
      {
-      "name": "Siaka Bakayoko",
-      "jersey": "21",
+      "name": "Tayyib Talha Sanuc",
+      "jersey": "5",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Modibo Sagnan",
-      "jersey": "93",
+      "name": "Siaka Bakayoko",
+      "jersey": "21",
       "place": 6,
       "pos": "CD-L"
      },
@@ -503,22 +296,22 @@
       "pos": "RM"
      },
      {
-      "name": "Moussa Diakité",
-      "jersey": "6",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
       "name": "Ibrahim Olawoyin",
       "jersey": "10",
-      "place": 9,
-      "pos": "CF-L"
+      "place": 8,
+      "pos": "CM-R"
      },
      {
       "name": "Gennaro Borrelli",
       "jersey": "29",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Moussa Diakité",
+      "jersey": "6",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "CM-L"
      },
      {
       "name": "Emrecan Bulut",
@@ -527,11 +320,7 @@
       "pos": "LM"
      }
     ],
-    "out": [
-     "Zafer Görgen",
-     "Attila Mocsi",
-     "Qazim Laçi"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",
