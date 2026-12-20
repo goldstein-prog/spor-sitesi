@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19",
- "careers": 482,
+ "updated": "2026-12-20",
+ "careers": 511,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 13,
+   "links": 14,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -18,7 +18,8 @@
     "mika-godts",
     "brian-brobbey",
     "sean-steur",
-    "quinten-timber"
+    "quinten-timber",
+    "noa-lang"
    ]
   },
   {
@@ -72,6 +73,16 @@
    ]
   },
   {
+   "club": "Milton Keynes Dons",
+   "links": 4,
+   "players": [
+    "marcus-tavernier",
+    "harvey-barnes",
+    "matt-o-riley",
+    "troy-parrott"
+   ]
+  },
+  {
    "club": "Spezia",
    "links": 3,
    "players": [
@@ -105,15 +116,6 @@
     "nicolas-jackson",
     "sergio-camello",
     "javi-hernandez"
-   ]
-  },
-  {
-   "club": "Milton Keynes Dons",
-   "links": 3,
-   "players": [
-    "marcus-tavernier",
-    "harvey-barnes",
-    "matt-o-riley"
    ]
   },
   {
@@ -763,6 +765,34 @@
    "links": 1,
    "players": [
     "thomas-jrgensen"
+   ]
+  },
+  {
+   "club": "Mouscron",
+   "links": 1,
+   "players": [
+    "aleix-garcia"
+   ]
+  },
+  {
+   "club": "Trapani",
+   "links": 1,
+   "players": [
+    "marco-carnesecchi"
+   ]
+  },
+  {
+   "club": "Liga de Quito",
+   "links": 1,
+   "players": [
+    "nilson-angulo"
+   ]
+  },
+  {
+   "club": "Atlético Huila",
+   "links": 1,
+   "players": [
+    "nelson-deossa"
    ]
   }
  ]
