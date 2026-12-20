@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "week": 18,
  "rows": [
+  {
+   "team": "Modena",
+   "o": 18,
+   "av": 20,
+   "p": 39
+  },
   {
    "team": "Palermo",
    "o": 17,
    "av": 17,
    "p": 38
-  },
-  {
-   "team": "Modena",
-   "o": 17,
-   "av": 18,
-   "p": 36
   },
   {
    "team": "Mantova",
@@ -27,15 +27,15 @@
    "p": 28
   },
   {
-   "team": "Ascoli",
-   "o": 17,
+   "team": "US Avellino",
+   "o": 18,
    "av": 8,
    "p": 27
   },
   {
-   "team": "US Avellino",
+   "team": "Ascoli",
    "o": 18,
-   "av": 8,
+   "av": 6,
    "p": 27
   },
   {

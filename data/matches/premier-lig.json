@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
   {
    "id": "401879206",
@@ -173,175 +173,13 @@
    "id": "401879200",
    "league": "premier-lig",
    "date": "2026-12-19T17:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "liverpool",
    "away": "tottenham-hotspur",
-   "hs": "1",
-   "as": "0",
-   "venue": "Anfield",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Alisson Becker",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Dominik Szoboszlai",
-      "jersey": "8",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Milos Kerkez",
-      "jersey": "6",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Trey Nyoni",
-      "jersey": "42",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Ronald Araujo",
-      "jersey": "33",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jérémy Jacquet",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Bradley Barcola",
-      "jersey": "29",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Alexis Mac Allister",
-      "jersey": "10",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Alexander Isak",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Florian Wirtz",
-      "jersey": "7",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Cody Gakpo",
-      "jersey": "18",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "M",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Antonín Kinsky",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Pedro Porro",
-      "jersey": "23",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Andy Robertson",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Mateus Fernandes",
-      "jersey": "18",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Jan Paul van Hecke",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Micky van de Ven",
-      "jersey": "37",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Mohammed Kudus",
-      "jersey": "20",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Sandro Tonali",
-      "jersey": "16",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Dominic Solanke",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "James Maddison",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Mathys Tel",
-      "jersey": "11",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "B",
-     "B",
-     "M"
-    ]
-   }
+   "hs": "2",
+   "as": "1",
+   "venue": "Anfield"
   },
   {
    "id": "401878739",
@@ -1429,14 +1267,14 @@
       "pos": "LB"
      },
      {
-      "name": "Rodrigo Bentancur",
-      "jersey": "30",
+      "name": "Mateus Fernandes",
+      "jersey": "18",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Tosin Adarabioyo",
-      "jersey": "4",
+      "name": "Jan Paul van Hecke",
+      "jersey": "6",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1453,8 +1291,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Archie Gray",
-      "jersey": "14",
+      "name": "Sandro Tonali",
+      "jersey": "16",
       "place": 8,
       "pos": "RM"
      },
@@ -1471,22 +1309,21 @@
       "pos": "AM"
      },
      {
-      "name": "Luca Williams-Barnett",
-      "jersey": "68",
+      "name": "Mathys Tel",
+      "jersey": "11",
       "place": 11,
       "pos": "AM-L"
      }
     ],
     "out": [
-     "Jan Paul van Hecke",
-     "Sandro Tonali"
+     "Luca Williams-Barnett"
     ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "B",
      "B",
+     "M",
      "M"
     ]
    },
@@ -2195,8 +2032,8 @@
       "pos": "G"
      },
      {
-      "name": "Joe Gomez",
-      "jersey": "2",
+      "name": "Dominik Szoboszlai",
+      "jersey": "8",
       "place": 2,
       "pos": "RB"
      },
@@ -2225,14 +2062,14 @@
       "pos": "CD-L"
      },
      {
-      "name": "Víctor Muñoz",
-      "jersey": "23",
+      "name": "Bradley Barcola",
+      "jersey": "29",
       "place": 7,
       "pos": "AM-R"
      },
      {
-      "name": "Dominik Szoboszlai",
-      "jersey": "8",
+      "name": "Alexis Mac Allister",
+      "jersey": "10",
       "place": 8,
       "pos": "RM"
      },
@@ -2255,16 +2092,14 @@
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Virgil van Dijk"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "M",
-     "B"
+     "B",
+     "G"
     ]
    }
   },
@@ -2791,6 +2626,180 @@
      "B",
      "B",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401878735",
+   "league": "premier-lig",
+   "date": "2026-12-27T19:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "crystal-palace",
+   "away": "arsenal",
+   "hs": null,
+   "as": null,
+   "venue": "Selhurst Park",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Dean Henderson",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Óscar Mingueza",
+      "jersey": "30",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Ben Chilwell",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Jaydee Canvot",
+      "jersey": "6",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Axel Disasi",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Chris Richards",
+      "jersey": "26",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Adam Wharton",
+      "jersey": "20",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Daichi Kamada",
+      "jersey": "18",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jean-Philippe Mateta",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Darío Osorio",
+      "jersey": "24",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Yéremy Pino",
+      "jersey": "10",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "B",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "David Raya",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ben White",
+      "jersey": "4",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Riccardo Calafiori",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Bruno Guimarães",
+      "jersey": "39",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "William Saliba",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gabriel Magalhães",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Noni Madueke",
+      "jersey": "20",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Declan Rice",
+      "jersey": "41",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Kai Havertz",
+      "jersey": "29",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Martin Ødegaard",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Christos Tzolis",
+      "jersey": "17",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "G"
     ]
    }
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "week": 18,
  "rows": [
   {
@@ -10,9 +10,15 @@
   },
   {
    "team": "Almería",
-   "o": 18,
-   "av": 15,
+   "o": 19,
+   "av": 13,
    "p": 39
+  },
+  {
+   "team": "Burgos",
+   "o": 19,
+   "av": 3,
+   "p": 33
   },
   {
    "team": "Eibar",
@@ -28,8 +34,8 @@
   },
   {
    "team": "Girona",
-   "o": 18,
-   "av": 13,
+   "o": 19,
+   "av": 11,
    "p": 31
   },
   {
@@ -39,28 +45,22 @@
    "p": 31
   },
   {
-   "team": "Burgos",
-   "o": 18,
-   "av": 1,
+   "team": "Córdoba",
+   "o": 19,
+   "av": 5,
    "p": 30
   },
   {
-   "team": "Córdoba",
-   "o": 18,
-   "av": 5,
-   "p": 29
+   "team": "Real Valladolid",
+   "o": 19,
+   "av": 4,
+   "p": 28
   },
   {
    "team": "Las Palmas",
    "o": 19,
    "av": -2,
    "p": 27
-  },
-  {
-   "team": "Real Valladolid",
-   "o": 18,
-   "av": 2,
-   "p": 25
   },
   {
    "team": "CD Sabadell",
@@ -111,15 +111,15 @@
    "p": 18
   },
   {
+   "team": "Real Sociedad II",
+   "o": 19,
+   "av": -11,
+   "p": 17
+  },
+  {
    "team": "RC Celta Fortuna",
    "o": 18,
    "av": -8,
-   "p": 16
-  },
-  {
-   "team": "Real Sociedad II",
-   "o": 18,
-   "av": -11,
    "p": 16
   },
   {

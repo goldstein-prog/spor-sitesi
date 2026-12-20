@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "week": 14,
  "rows": [
   {
@@ -10,8 +10,8 @@
   },
   {
    "team": "Borussia Dortmund",
-   "o": 13,
-   "av": 12,
+   "o": 14,
+   "av": 10,
    "p": 30
   },
   {
@@ -28,9 +28,9 @@
   },
   {
    "team": "RB Leipzig",
-   "o": 13,
-   "av": 13,
-   "p": 22
+   "o": 14,
+   "av": 15,
+   "p": 25
   },
   {
    "team": "FC Augsburg",

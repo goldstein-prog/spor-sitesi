@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
-  {
-   "id": "401885375",
-   "league": "liga-portugal",
-   "date": "2026-12-11T20:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "academico-de-viseu",
-   "away": "arouca",
-   "hs": "1",
-   "as": "1",
-   "venue": "Estádio do Fontelo"
-  },
   {
    "id": "401885373",
    "league": "liga-portugal",
@@ -113,215 +101,25 @@
    "id": "401885366",
    "league": "liga-portugal",
    "date": "2026-12-19T18:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "alverca",
    "away": "gil-vicente",
-   "hs": null,
-   "as": null,
-   "venue": "Complexo Desportivo FC Alverca",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-4-3",
-    "xi": [
-     {
-      "name": "Matheus Mendes",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Diogo Spencer",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Isaac James",
-      "jersey": "12",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Julián Martinez",
-      "jersey": "3",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Sergi Gómez",
-      "jersey": "21",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Steven Baseya",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Davy Gui",
-      "jersey": "6",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Ian Luccas",
-      "jersey": "25",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Dawda Camara",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "André Vidigal",
-      "jersey": "7",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Chiquinho",
-      "jersey": "10",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "B",
-     "G",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Lucão",
-      "jersey": "30",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "José Silva",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "David Moreira",
-      "jersey": "45",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Zé Carlos",
-      "jersey": "6",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Antonio Espigares",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Buatu",
-      "jersey": "39",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Santi García",
-      "jersey": "10",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Gil Martins",
-      "jersey": "20",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Walace França",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Murilo",
-      "jersey": "77",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Agustín Moreira",
-      "jersey": "27",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "G",
-     "M",
-     "M"
-    ]
-   }
+   "hs": "0",
+   "as": "1",
+   "venue": "Complexo Desportivo FC Alverca"
   },
   {
    "id": "401885364",
    "league": "liga-portugal",
    "date": "2026-12-19T20:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "arouca",
    "away": "casa-pia",
-   "hs": null,
-   "as": null,
-   "venue": "Estádio Municipal de Arouca",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "B",
-     "M",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "B",
-     "B",
-     "B",
-     "M"
-    ]
-   }
+   "hs": "1",
+   "as": "1",
+   "venue": "Estádio Municipal de Arouca"
   },
   {
    "id": "401885361",

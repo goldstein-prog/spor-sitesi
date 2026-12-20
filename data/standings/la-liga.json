@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "week": 16,
  "rows": [
   {
    "team": "Barcelona",
-   "o": 17,
-   "av": 50,
-   "p": 48
+   "o": 18,
+   "av": 53,
+   "p": 51
   },
   {
    "team": "Real Madrid",
@@ -33,21 +33,21 @@
    "p": 29
   },
   {
-   "team": "Real Sociedad",
+   "team": "Villarreal",
    "o": 17,
-   "av": -6,
+   "av": 8,
+   "p": 27
+  },
+  {
+   "team": "Real Sociedad",
+   "o": 18,
+   "av": -9,
    "p": 25
   },
   {
    "team": "Athletic Club",
    "o": 16,
    "av": 9,
-   "p": 24
-  },
-  {
-   "team": "Villarreal",
-   "o": 16,
-   "av": 6,
    "p": 24
   },
   {
@@ -76,8 +76,8 @@
   },
   {
    "team": "Osasuna",
-   "o": 16,
-   "av": -13,
+   "o": 17,
+   "av": -15,
    "p": 19
   },
   {

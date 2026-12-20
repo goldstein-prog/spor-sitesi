@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
-  {
-   "id": "401880099",
-   "league": "championship",
-   "date": "2026-12-11T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "bolton-wanderers",
-   "away": "wrexham",
-   "hs": "1",
-   "as": "0",
-   "venue": "Toughsheet Community Stadium",
-   "light": true
-  },
   {
    "id": "401880094",
    "league": "championship",

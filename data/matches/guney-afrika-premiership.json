@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
   {
    "id": "401901992",
@@ -116,6 +116,19 @@
    "hs": "0",
    "as": "2",
    "venue": "Peter Mokaba Stadium",
+   "light": true
+  },
+  {
+   "id": "401901981",
+   "league": "guney-afrika-premiership",
+   "date": "2026-12-20T09:00Z",
+   "state": "pre",
+   "completed": false,
+   "home": "amazulu",
+   "away": "kruger-united",
+   "hs": "0",
+   "as": "0",
+   "venue": "Moses Mabhida Stadium",
    "light": true
   },
   {

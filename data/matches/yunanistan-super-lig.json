@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
   {
    "id": "401896804",
@@ -122,12 +122,12 @@
    "id": "401896708",
    "league": "yunanistan-super-lig",
    "date": "2026-12-19T17:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "asteras-tripoli",
    "away": "paok",
-   "hs": "0",
-   "as": "1",
+   "hs": "1",
+   "as": "2",
    "venue": "Theodoros Kolokotronis Stadium",
    "light": true
   },
@@ -135,12 +135,12 @@
    "id": "401896705",
    "league": "yunanistan-super-lig",
    "date": "2026-12-19T18:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "kifisia",
    "away": "atromitos",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Apostolos Nikolaidis",
    "light": true
   },

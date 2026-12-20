@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "week": 15,
+ "updated": "2026-12-20",
+ "week": 16,
  "rows": [
   {
    "team": "Lazio",
@@ -16,33 +16,33 @@
   },
   {
    "team": "Milan",
-   "o": 15,
+   "o": 16,
    "av": 16,
-   "p": 34
+   "p": 35
   },
   {
    "team": "Roma",
-   "o": 15,
-   "av": 27,
+   "o": 16,
+   "av": 24,
    "p": 33
   },
   {
    "team": "Como",
-   "o": 15,
+   "o": 16,
    "av": 12,
-   "p": 32
+   "p": 33
+  },
+  {
+   "team": "Juventus",
+   "o": 16,
+   "av": 10,
+   "p": 27
   },
   {
    "team": "Frosinone",
    "o": 16,
    "av": 5,
    "p": 27
-  },
-  {
-   "team": "Juventus",
-   "o": 15,
-   "av": 7,
-   "p": 24
   },
   {
    "team": "Bologna",

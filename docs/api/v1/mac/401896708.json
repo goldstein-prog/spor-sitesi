@@ -1,1 +1,1 @@
-{"id":"401896708","league":"yunanistan-super-lig","date":"2026-12-19T17:30Z","completed":false,"home":"asteras-tripoli","away":"paok","score":null,"venue":"Theodoros Kolokotronis Stadium","prob":{"home":0.185,"draw":0.227,"away":0.588},"xg":[0.91,1.82]}
+{"id":"401896708","league":"yunanistan-super-lig","date":"2026-12-19T17:30Z","completed":true,"home":"asteras-tripoli","away":"paok","score":["1","2"],"venue":"Theodoros Kolokotronis Stadium","prob":{"home":0.183,"draw":0.226,"away":0.591},"xg":[0.91,1.83]}

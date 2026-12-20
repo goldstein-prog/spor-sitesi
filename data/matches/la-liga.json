@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
-  {
-   "id": "401882773",
-   "league": "la-liga",
-   "date": "2026-12-11T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "elche",
-   "away": "sevilla",
-   "hs": "0",
-   "as": "0",
-   "venue": "Estadio Martínez Valero"
-  },
   {
    "id": "401882771",
    "league": "la-liga",
@@ -149,215 +137,25 @@
    "id": "401882760",
    "league": "la-liga",
    "date": "2026-12-19T17:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "osasuna",
    "away": "villarreal",
-   "hs": "2",
+   "hs": "1",
    "as": "3",
-   "venue": "El Sadar",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Sergio Herrera",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Valentin Rosier",
-      "jersey": "19",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Diego Rico",
-      "jersey": "15",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Moi Gómez",
-      "jersey": "16",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Alejandro Catena",
-      "jersey": "24",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Enzo Boyomo",
-      "jersey": "22",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Rubén García",
-      "jersey": "14",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Jon Moncayola",
-      "jersey": "7",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Ante Budimir",
-      "jersey": "17",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Aimar Oroz",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Raúl Moro",
-      "jersey": "18",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "B",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-4-2",
-    "xi": [
-     {
-      "name": "Luiz Júnior",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Alex Freeman",
-      "jersey": "3",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Sergi Cardona",
-      "jersey": "23",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Pape Gueye",
-      "jersey": "18",
-      "place": 4,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Santiago Mouriño",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Logan Costa",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Nicolas Pépé",
-      "jersey": "19",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Santi Comesaña",
-      "jersey": "14",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Georges Mikautadze",
-      "jersey": "9",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Alberto Moleiro",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Carlos Romero",
-      "jersey": "20",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "G",
-     "G"
-    ]
-   }
+   "venue": "El Sadar"
   },
   {
    "id": "401882762",
    "league": "la-liga",
    "date": "2026-12-19T20:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "barcelona",
    "away": "real-sociedad",
-   "hs": null,
-   "as": null,
-   "venue": "Spotify Camp Nou",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "M",
-     "G"
-    ]
-   }
+   "hs": "3",
+   "as": "0",
+   "venue": "Spotify Camp Nou"
   },
   {
    "id": "401882759",

@@ -1,1 +1,1 @@
-{"id":"401878912","league":"belcika-pro-lig","date":"2026-12-19T19:45Z","completed":false,"home":"royal-charleroi-sc","away":"racing-genk","score":null,"venue":"Stade du Pays de Charleroi","prob":{"home":0.447,"draw":0.26,"away":0.294},"xg":[1.47,1.14]}
+{"id":"401878912","league":"belcika-pro-lig","date":"2026-12-19T19:45Z","completed":true,"home":"royal-charleroi-sc","away":"racing-genk","score":["2","3"],"venue":"Stade du Pays de Charleroi","prob":{"home":0.432,"draw":0.261,"away":0.307},"xg":[1.43,1.16]}

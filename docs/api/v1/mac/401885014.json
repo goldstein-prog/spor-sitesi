@@ -1,1 +1,1 @@
-{"id":"401885014","league":"2-bundesliga","date":"2026-12-19T19:30Z","completed":false,"home":"vfl-bochum","away":"fc-magdeburg","score":null,"venue":"Vonovia Ruhrstadion","prob":{"home":0.304,"draw":0.261,"away":0.435},"xg":[1.16,1.44]}
+{"id":"401885014","league":"2-bundesliga","date":"2026-12-19T19:30Z","completed":true,"home":"vfl-bochum","away":"fc-magdeburg","score":["2","3"],"venue":"Vonovia Ruhrstadion","prob":{"home":0.298,"draw":0.26,"away":0.442},"xg":[1.15,1.45]}

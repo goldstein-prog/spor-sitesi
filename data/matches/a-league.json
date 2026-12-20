@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
-  {
-   "id": "401892126",
-   "league": "a-league",
-   "date": "2026-12-12T04:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "auckland-fc",
-   "away": "sydney-fc",
-   "hs": "0",
-   "as": "1",
-   "venue": "Go Media Stadium",
-   "light": true
-  },
   {
    "id": "401892125",
    "league": "a-league",

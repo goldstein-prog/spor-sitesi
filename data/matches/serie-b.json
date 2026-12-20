@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
   {
    "id": "401899496",
@@ -226,12 +226,12 @@
    "id": "401899489",
    "league": "serie-b",
    "date": "2026-12-19T18:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "ascoli",
    "away": "modena",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "Stadio Cino e Lillo Del Duca",
    "light": true
   },
@@ -376,6 +376,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadio Dino Manuzzi",
+   "light": true
+  },
+  {
+   "id": "401899472",
+   "league": "serie-b",
+   "date": "2026-12-27T18:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "sampdoria",
+   "away": "hellas-verona",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Luigi Ferraris",
    "light": true
   }
  ]

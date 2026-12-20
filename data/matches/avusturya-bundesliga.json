@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T18:20+00:00",
+ "updated": "2026-12-20T00:52+00:00",
  "matches": [
-  {
-   "id": "401881726",
-   "league": "avusturya-bundesliga",
-   "date": "2026-12-11T18:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "austria-lustenau",
-   "away": "tsv-hartberg",
-   "hs": "0",
-   "as": "5",
-   "venue": "SUN MINIMEAL Arena",
-   "light": true
-  },
   {
    "id": "401881727",
    "league": "avusturya-bundesliga",
