@@ -3,6 +3,15 @@
  "week": 20,
  "rows": [
   {
+   "team": "Universitatea Craiova",
+   "o": 19,
+   "w": 14,
+   "d": 3,
+   "l": 2,
+   "av": 37,
+   "p": 45
+  },
+  {
    "team": "Rapid București",
    "o": 20,
    "w": 13,
@@ -10,15 +19,6 @@
    "l": 2,
    "av": 19,
    "p": 44
-  },
-  {
-   "team": "Universitatea Craiova",
-   "o": 18,
-   "w": 13,
-   "d": 3,
-   "l": 2,
-   "av": 31,
-   "p": 42
   },
   {
    "team": "Dinamo București",
@@ -103,11 +103,11 @@
   },
   {
    "team": "Oțelul Galați",
-   "o": 19,
+   "o": 20,
    "w": 4,
    "d": 7,
-   "l": 8,
-   "av": -8,
+   "l": 9,
+   "av": -14,
    "p": 19
   },
   {

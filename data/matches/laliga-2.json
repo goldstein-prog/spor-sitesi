@@ -1,200 +1,6 @@
 {
- "updated": "2026-12-21T19:58+00:00",
+ "updated": "2026-12-21T22:02+00:00",
  "matches": [
-  {
-   "id": "401883087",
-   "league": "laliga-2",
-   "date": "2026-12-13T20:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "real-valladolid",
-   "away": "tenerife",
-   "hs": "2",
-   "as": "1",
-   "venue": "Estadio José Zorrilla",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "22'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Adrián Arnun",
-      "out": ""
-     },
-     {
-      "min": "42'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Adrián Arnun",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Daniel Fernández",
-      "out": "Gerard Valentín"
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "r",
-      "s": "home",
-      "who": "Carlos Clerc",
-      "out": ""
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Julien Ponceau",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "pg",
-      "s": "away",
-      "who": "Christian Gomis",
-      "out": ""
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Iván Garriel",
-      "out": "Juan Latasa"
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Miguel Rubio",
-      "out": ""
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Anes Krdzalic",
-      "out": "Juanjo"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Fabricio",
-      "out": "Mauro Pittón"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Noel López",
-      "out": "Neal Viereck"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Stanko Juric",
-      "out": "Thiago Ojeda"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Tai Abed",
-      "out": "Víctor Fernández"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Daniel Pérez",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Victor Barberà",
-      "out": "Adrián Arnun"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Martin Pecar",
-      "out": "César Álvarez"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Luis Rodriguez",
-      "out": "Julien Ponceau"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "César Álvarez",
-      "out": ""
-     },
-     {
-      "min": "90'+3'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Iván Alejo",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "53.7",
-      "totalShots": "12",
-      "shotsOnTarget": "3",
-      "wonCorners": "3",
-      "foulsCommitted": "16",
-      "offsides": "1",
-      "saves": "0",
-      "yellowCards": "4",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "46.3",
-      "totalShots": "8",
-      "shotsOnTarget": "1",
-      "wonCorners": "2",
-      "foulsCommitted": "10",
-      "offsides": "2",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": 10973
-   }
-  },
   {
    "id": "401882289",
    "league": "laliga-2",
@@ -2245,14 +2051,203 @@
    "id": "401883300",
    "league": "laliga-2",
    "date": "2026-12-21T19:30Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "rc-celta-fortuna",
    "away": "eldense",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "venue": "Balaidos",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Manuel Nieto",
+      "out": "Jorge Rastrojo"
+     },
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Marcos Bustillo",
+      "out": ""
+     },
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Alvaro Marin",
+      "out": ""
+     },
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Enrique Ribes",
+      "out": ""
+     },
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Roberto López",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Manuel Nieto",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Alexis Olmedo",
+      "out": "Joel Lopez Salguero"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Adrià Capdevila",
+      "out": "Mateo Sobral"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Roberto López",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Justin Smith",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Javier Martínez",
+      "out": "Marcos Bustillo"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Aingeru Olabarrieta",
+      "out": "Fidel"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Vladimir Silva",
+      "out": "Stefan Bajcetic"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aldrine Kibet",
+      "out": "Pablo Meixús"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Waldo Rubio",
+      "out": "Manuel Nieto"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Carlos Guirao",
+      "out": "Roberto López"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jordi Martín",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Angel Davila Outerelo",
+      "out": "Hugo Cuenca"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Javier Martínez",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Alvaro Marin",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "49.7",
+      "totalShots": "12",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "8",
+      "offsides": "7",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "50.3",
+      "totalShots": "15",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "19",
+      "offsides": "4",
+      "saves": "1",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }
