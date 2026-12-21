@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "careers": 511,
+ "updated": "2026-12-21",
+ "careers": 539,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -119,6 +119,15 @@
    ]
   },
   {
+   "club": "Huddersfield Town",
+   "links": 3,
+   "players": [
+    "levi-colwill",
+    "jack-rudoni",
+    "trevoh-chalobah"
+   ]
+  },
+  {
    "club": "Fortuna Düsseldorf",
    "links": 3,
    "players": [
@@ -133,14 +142,6 @@
    "players": [
     "raphinha",
     "gabriel-magalhaes"
-   ]
-  },
-  {
-   "club": "Legia Warsaw",
-   "links": 2,
-   "players": [
-    "ernest-muci",
-    "sebastian-szymanski"
    ]
   },
   {
@@ -184,14 +185,6 @@
    ]
   },
   {
-   "club": "Athletico Paranaense",
-   "links": 2,
-   "players": [
-    "bruno-guimaraes",
-    "romulo"
-   ]
-  },
-  {
    "club": "Real Zaragoza",
    "links": 2,
    "players": [
@@ -216,38 +209,6 @@
    ]
   },
   {
-   "club": "Huddersfield Town",
-   "links": 2,
-   "players": [
-    "levi-colwill",
-    "jack-rudoni"
-   ]
-  },
-  {
-   "club": "Lausanne Sports",
-   "links": 2,
-   "players": [
-    "dan-ndoye",
-    "lucas-da-cunha"
-   ]
-  },
-  {
-   "club": "Sparta Prague",
-   "links": 2,
-   "players": [
-    "patrik-schick",
-    "david-hancko"
-   ]
-  },
-  {
-   "club": "Young Boys",
-   "links": 2,
-   "players": [
-    "fabian-rieder",
-    "zachary-athekame"
-   ]
-  },
-  {
    "club": "Huesca",
    "links": 2,
    "players": [
@@ -261,6 +222,14 @@
    "players": [
     "pablo-pagis",
     "olivier-boscagli"
+   ]
+  },
+  {
+   "club": "Liga de Quito",
+   "links": 2,
+   "players": [
+    "nilson-angulo",
+    "oscar-zambrano"
    ]
   },
   {
@@ -635,13 +604,6 @@
    ]
   },
   {
-   "club": "Slavia Prague",
-   "links": 1,
-   "players": [
-    "antonin-kinsky"
-   ]
-  },
-  {
    "club": "Doncaster Rovers",
    "links": 1,
    "players": [
@@ -719,13 +681,6 @@
    ]
   },
   {
-   "club": "GD Chaves",
-   "links": 1,
-   "players": [
-    "dario-essugo"
-   ]
-  },
-  {
    "club": "Boavista",
    "links": 1,
    "players": [
@@ -782,17 +737,38 @@
    ]
   },
   {
-   "club": "Liga de Quito",
-   "links": 1,
-   "players": [
-    "nilson-angulo"
-   ]
-  },
-  {
    "club": "Atlético Huila",
    "links": 1,
    "players": [
     "nelson-deossa"
+   ]
+  },
+  {
+   "club": "FC United of Manchester",
+   "links": 1,
+   "players": [
+    "curtis-jones"
+   ]
+  },
+  {
+   "club": "Crewe Alexandra",
+   "links": 1,
+   "players": [
+    "harry-wilson"
+   ]
+  },
+  {
+   "club": "Crotone",
+   "links": 1,
+   "players": [
+    "moussa-diaby"
+   ]
+  },
+  {
+   "club": "Scunthorpe United",
+   "links": 1,
+   "players": [
+    "hayden-hackney"
    ]
   }
  ]
