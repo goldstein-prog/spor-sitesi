@@ -97,7 +97,7 @@ def tabbar(parts):
             f'<div class="tbsheet">{sheet}</div></details></nav>')
 
 
-# Maç bildirimleri (yalnız Android uygulaması). Stil ve betik ayrı: style.css/search.js değişirse tüm sayfalar yeniden yazılır.
+# Maç hatırlatmaları (yalnız Android uygulaması). Stil ve betik ayrı: style.css/search.js değişirse tüm sayfalar yeniden yazılır.
 BV = hashlib.sha1(open(os.path.join(ROOT, "assets", "bildirim.js"), "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:8]
 BILDIRIM = ("<style>.takipbtn,.takipcip,a.takiplink{display:inline-block;margin:6px 6px 4px 0;border:1px solid var(--line);background:var(--panel);color:var(--text);"
             "border-radius:999px;padding:10px 14px;font:600 13px/1 'DM Sans',sans-serif;cursor:pointer}.takipbtn[aria-pressed=true],.takipcip.on{background:#1f9d6b;border-color:#1f9d6b;color:#fff}"
@@ -139,7 +139,7 @@ def takip_btn(c):
     """Kulüp sayfasındaki takip düğmesi: yalnız canlı skoru izlenen (ESPN) liglerde; desteklemeyen yerde gizli kalır."""
     if c["league"]["id"] not in ESPN_LIG:
         return ""
-    return f" <button class='takipbtn' type='button' hidden data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}'>🔔 Maç bildirimi al</button>{BILDIRIM}"
+    return f" <button class='takipbtn' type='button' hidden data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}'>🔔 Maç hatırlatması al</button>{BILDIRIM}"
 
 
 # ---------- veri hazırlığı ----------
@@ -770,15 +770,15 @@ def build():
           """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
           [("Karşılaştır", None)])
     _oneri = sorted((c for c in clubs if c["league"]["id"] == "super-lig"), key=lambda c: -c["total"])
-    write(["bildirimler"], "Maç Bildirimleri", "Takımını seç; maç başlayınca, gol olunca ve maç bitince Kramponomi Android uygulaması haber versin.",
-          "<h1>Maç bildirimleri</h1><p>Takımını seç; maç başlayınca, gol olunca, gol iptal edilince ve maç bitince telefonuna bildirim gelsin.</p>"
-          "<section class='card' id='takipyok' hidden><h2>Android uygulaması gerekir</h2><p>Maç bildirimleri Kramponomi Android uygulamasının güncel sürümünde çalışır.</p></section>"
+    write(["bildirimler"], "Maç Hatırlatmaları", "Takımını seç; maçı başlamadan 15 dakika önce Kramponomi Android uygulaması hatırlatsın.",
+          "<h1>Maç hatırlatmaları</h1><p>Takımını seç; maçı başlamadan 15 dakika önce telefonuna hatırlatma gelsin.</p>"
+          "<section class='card' id='takipyok' hidden><h2>Android uygulaması gerekir</h2><p>Maç hatırlatmaları Kramponomi Android uygulamasının güncel sürümünde çalışır.</p></section>"
           "<div id='takipvar' hidden><section class='card'><h2>Takip ettiklerin</h2><p id='takipmsg' class='warn' role='status'></p><div id='takiplist'></div></section>"
           "<section class='card'><h2>Süper Lig takımları</h2>"
           + "".join(f"<button type='button' class='takipcip' data-oneri data-slug='{e(c['slug'])}' data-ad='{e(c['name'])}'>{e(c['name'])}</button>" for c in _oneri)
-          + f"<p class='muted'>Başka bir ligden takım için <a href='{link('kulupler')}'>kulüp sayfasını</a> aç ve <b>Maç bildirimi al</b> düğmesine bas.</p></section>"
-          "<p class='muted'>Bildirimler canlı skor kaynağına bağlıdır, bir iki dakika gecikebilir. Takip listen yalnız bu telefonda durur.</p></div>" + BILDIRIM,
-          [("Maç bildirimleri", None)], noindex=True)
+          + f"<p class='muted'>Başka bir ligden takım için <a href='{link('kulupler')}'>kulüp sayfasını</a> aç ve <b>Maç hatırlatması al</b> düğmesine bas.</p></section>"
+          "<p class='muted'>Maç saati değişirse hatırlatma birkaç saat içinde kendini günceller. Telefonun pil tasarrufu hatırlatmayı birkaç dakika geciktirebilir. Takip listen yalnız bu telefonda durur.</p></div>" + BILDIRIM,
+          [("Maç hatırlatmaları", None)], noindex=True)
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
 <p class="muted">Son güncelleme: 20 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
 <section class="card"><h2>Geliştirici</h2><p>Kramponomi, <b>Turqaven Interactive</b> tarafından geliştirilir. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
@@ -787,7 +787,7 @@ def build():
 <li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
 <li><b>Cihazındaki önbellek:</b> Sayfaların çevrimdışı açılabilmesi için tarayıcı/uygulama, sayfaları yalnız senin cihazında saklar. Bu veri bize gönderilmez; tarayıcı ayarlarından silebilirsin.</li>
 <li><b>"Kim kazanır?" tahmin oyunu (isteğe bağlı):</b> Google ile giriş yaptığında Google'dan hesap kimliğin, e-posta adresin ve adın gelir; bunlar giriş için Supabase (Supabase Inc.; veriler Frankfurt, Almanya'daki sunucularda) üzerinde saklanır. Ayrıca seçtiğin takma ad, tahminlerin ve puanların saklanır. Sıralamada <b>yalnızca takma adın</b> ve puanın görünür; e-postan ve adın hiçbir yerde gösterilmez, üçüncü kişilerle paylaşılmaz, reklam için kullanılmaz. Amaç yalnızca oyunu oynatmak, puanları hesaplamak ve hileyi önlemektir (KVKK m.5/2-c, sözleşmenin ifası). Oyun sayfasındaki <b>"Hesabımı ve tahminlerimi sil"</b> düğmesiyle hesabını ve tüm verilerini istediğin an kalıcı olarak silebilirsin. Veriler yurt dışında (AB) barındırıldığı için girişte bu aktarıma açık rızan da alınır.</li>
-<li><b>Maç bildirimleri (isteğe bağlı, yalnız Android uygulaması):</b> Bir takımı takip edersen telefonun, bildirimleri ileten Google Firebase Cloud Messaging'e bir uygulama kurulum kimliği ve takip ettiğin takımın konusuyla abone olur. Bu kimlik adınla veya hesabınla eşleştirilmez; takip listen yalnız telefonunda durur, bizim sunucumuza gönderilmez. Amaç yalnızca bildirimi iletmektir. Tüm takımları bıraktığında abonelik ve kimlik silinir. Google'ın gizlilik politikası da geçerlidir ve veriler yurt dışında işlenebilir.</li>
+<li><b>Maç hatırlatmaları (isteğe bağlı, yalnız Android uygulaması):</b> Takip ettiğin takımların listesi yalnız telefonunda durur, hiçbir sunucuya gönderilmez. Uygulama günde birkaç kez sitemizdeki herkese açık maç listesini indirir ve hatırlatmayı telefonunda kurar. Bunun için bir kimlik, hesap ya da bildirim servisi kullanılmaz.</li>
 <li><b>Geri bildirim formu:</b> "Bize yazın" formu Google Formlar ile çalışır. Ad istenmez; e-posta isteğe bağlıdır ve yalnız sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz, konu kapanınca silinir. Formu kullanırken Google'ın gizlilik politikası da geçerlidir.</li>
 </ul></section>
 <section class="card"><h2>Çocuklar</h2><p>Kramponomi çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p></section>
@@ -823,7 +823,7 @@ def build():
     body = f"""<section class="hero hero-s"><h1>Kramponomi: futbolun ekonomisi</h1>
 <p>{format(len(players), ',').replace(',', '.')} oyuncunun piyasa değeri, açık formülle. Son güncelleme <b>{fmt_d(VALUE_DATE)}</b>.</p></section>
 <nav class="lchips" aria-label="Ligler">{chips}</nav>
-<a class="takiplink" href="{link('bildirimler')}" hidden>🔔 Takımını seç, golleri kaçırma</a>{BILDIRIM}
+<a class="takiplink" href="{link('bildirimler')}" hidden>🔔 Takımını seç, maçını kaçırma</a>{BILDIRIM}
 {star}
 <div class="two">{f'<section class="card"><h2>Sıradaki maçlar</h2>{nxt}<a class="more" href="{link("maclar")}">Tüm maçlar →</a></section>' if nxt else ''}
 <section class="card"><h2>En değerli 10 oyuncu</h2>{player_table(players[:10], compact=True)}<a class="more" href="{link('en-degerli-oyuncular')}">Tüm liste →</a></section></div>

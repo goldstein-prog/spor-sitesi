@@ -1,11 +1,10 @@
-// Maç bildirimleri: yalnız bildirim destekli Android uygulamasında çalışır (MacBildirim eklentisi).
-// Takip listesi bu telefonda durur; abonelik doğrudan telefondan Firebase konusuna yapılır, sunucumuza gönderilmez.
+// Maç hatırlatmaları: yalnız Android uygulamasında çalışır (MacBildirim eklentisi).
+// Takip listesi bu telefonda durur; hatırlatmaları telefon kendisi kurar, hiçbir sunucuya gönderilmez.
 (function () {
   var P = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.MacBildirim;
   var K = "kr_takip", KS = "kr_takip_esit";
   function oku() { try { var x = JSON.parse(localStorage.getItem(K)); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
   function yaz(l) { try { localStorage.setItem(K, JSON.stringify(l)); } catch (e) { /* depolama kapalı */ } }
-  var konu = function (s) { return "t_" + s; };
   var kutu = document.getElementById("takiplist"), mesgul = false;
 
   function ciz() {
@@ -14,7 +13,7 @@
       var on = l.some(function (x) { return x.s === b.dataset.slug; });
       b.hidden = false; b.disabled = mesgul;
       b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.textContent = on ? "🔔 Takip ediliyor" : "🔔 Maç bildirimi al";
+      b.textContent = on ? "🔔 Takip ediliyor" : "🔔 Maç hatırlatması al";
     });
     document.querySelectorAll(".takiplink").forEach(function (a) { a.hidden = false; });
     if (!kutu) return;
@@ -34,8 +33,8 @@
     var l = oku(), var_ = l.some(function (x) { return x.s === s; });
     mesgul = true; ciz();
     var is = var_
-      ? P.birak({ konu: konu(s), son: l.length === 1 }).then(function () { yaz(oku().filter(function (x) { return x.s !== s; })); soyle(""); })
-      : P.takip({ konu: konu(s) }).then(function (r) {
+      ? P.birak({ takim: s }).then(function () { yaz(oku().filter(function (x) { return x.s !== s; })); soyle(""); })
+      : P.takip({ takim: s }).then(function (r) {
           if (!r.izin) { soyle("Bildirim izni kapalı. Telefonun Ayarlar > Uygulamalar > Kramponomi > Bildirimler bölümünden açabilirsin."); return; }
           yaz(oku().concat([{ s: s, ad: ad }])); soyle("");
         });
@@ -52,9 +51,9 @@
       var b = ev.target.closest && ev.target.closest(".takipbtn,.takipcip"); if (!b) return;
       degistir(b.dataset.slug, b.dataset.ad);
     });
-    // Telefon değişince yedekten liste gelir ama abonelik gelmez: üç günde bir sessizce yenile
+    // Telefon değişince sayfadaki liste yedekten gelebilir, uygulamanınki gelmeyebilir: üç günde bir eşitle
     var l = oku();
     if (d.izin && l.length && Date.now() - (+localStorage.getItem(KS) || 0) > 2592e5)
-      Promise.all(l.map(function (x) { return P.takip({ konu: konu(x.s) }); })).then(function () { localStorage.setItem(KS, Date.now()); }, function () {});
+      Promise.all(l.map(function (x) { return P.takip({ takim: x.s }); })).then(function () { localStorage.setItem(KS, Date.now()); }, function () {});
   }, function () {});
 })();

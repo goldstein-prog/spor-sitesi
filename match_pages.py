@@ -246,7 +246,7 @@ def render(ctx):
         write(["maclar"], "Maçlar: Fikstür, Sonuçlar ve Maç Önizlemeleri",
               "Yaklaşan maçlar, son sonuçlar, muhtemel 11'ler ve kazanma ihtimalleri.",
               f"<div class='mtop'><h1>Maçlar</h1><div id='dnav' hidden><button type='button' data-s='-1' aria-label='Önceki gün'>‹</button>"
-              f"<b></b><button type='button' data-s='1' aria-label='Sonraki gün'>›</button></div></div><a class='takiplink' href='{link('bildirimler')}' hidden>🔔 Maç bildirimleri</a>{ctx['bildirim']}{star}" + LEGEND + secs, [("Maçlar", None)])
+              f"<b></b><button type='button' data-s='1' aria-label='Sonraki gün'>›</button></div></div><a class='takiplink' href='{link('bildirimler')}' hidden>🔔 Maç hatırlatmaları</a>{ctx['bildirim']}{star}" + LEGEND + secs, [("Maçlar", None)])
     json.dump(api_list, open(os.path.join(ctx["api"], "maclar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     # ana sayfa için: haftanın maçı ve sıradaki maçlar (ilk iki maç günü, üst ligler önce, en fazla 8)
     ctx["home_star"] = star

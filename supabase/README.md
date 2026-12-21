@@ -11,7 +11,12 @@ Proje: **Kramponomi** (`kphoeoluvwkvqrnrpyuh`, Frankfurt). Şema ve yetkiler Sup
 - Sayfa: `tahmin_page.py` → `/tr/tahmin/`. `config.json` → `tahmin.public: false` iken menüde yok, arama motorlarına kapalı.
 - Google girişi Supabase panelinden açılır (Authentication → Providers → Google; Google Cloud OAuth istemcisi gerekir).
 
-# Maç bildirimleri (mac-bildirim)
+# Maç bildirimleri (mac-bildirim): DURDURULDU
+
+ESPN, Supabase sunucusundan gelen istekleri 403 ile reddediyor; pg_cron görevi `mac-bildirim` pasif. Uygulama bunun yerine
+telefonda maç öncesi hatırlatma kuruyor (mobile/android/.../Hatirlatici.java). Aşağıdaki FCM tasarımı ileride izinli bir veri
+kaynağıyla yeniden açmak için duruyor; Android tarafındaki FCM kodu git geçmişinde (d68778c).
+
 
 - Uygulama telefonu doğrudan Firebase (FCM) konusuna abone eder: `t_<kulüp slug>`. Kimin hangi takımı takip ettiği bizde **tutulmaz**.
 - `mac-bildirim` Edge Function: pg_cron (`mac-bildirim`) her dakika, yalnız başlamasına 10 dk kalan / son 4 saatte başlamış ve bitmemiş maç varsa çağırır.
