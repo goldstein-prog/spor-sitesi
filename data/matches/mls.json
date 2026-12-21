@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401938809",
@@ -12,7 +12,116 @@
    "hs": "1",
    "as": "0",
    "venue": "BC Place",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Mathías Laborda",
+      "out": "Édier Ocampo"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Emmanuel Sabbi",
+      "out": "Ryan Gauld"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Andrés Cubas",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Mathías Laborda",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dániel Gazdag",
+      "out": "Mamadou Fofana"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Brooklyn Raines",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Cheick Sabaly",
+      "out": "Bruno Caicedo"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luca Langoni",
+      "out": "Alhassan Yusuf"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jeevan Badwal",
+      "out": "Brian White"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Diego Fagundez",
+      "out": "William Sands"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "45.4",
+      "totalShots": "22",
+      "shotsOnTarget": "10",
+      "wonCorners": "10",
+      "foulsCommitted": "14",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "54.6",
+      "totalShots": "5",
+      "shotsOnTarget": "3",
+      "wonCorners": "3",
+      "foulsCommitted": "5",
+      "offsides": "0",
+      "saves": "9",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

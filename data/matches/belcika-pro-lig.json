@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401878914",
@@ -12,7 +12,180 @@
    "hs": "1",
    "as": "0",
    "venue": "Bosuilstadion",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Roggerio Nyakossi",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Luis Narh",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Semm Renders",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Shinji Yamada",
+      "out": "Robin Mirisola"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jamie Lawrence",
+      "out": "Ewoud Pletinckx"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Luis Narh",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Christopher Scott",
+      "out": "Carlos Daniel Mejia Klinger"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca Schelfhout",
+      "out": "Aaron Ibrahim"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jamie Lawrence",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Modibo Fofana",
+      "out": "Snayder Porozo"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kyan Vaesen",
+      "out": "Takuya Ogiwara"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdoul Traoré",
+      "out": "William Balikwisha"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Michael Frey",
+      "out": "Luis Narh"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Xander Dierckx",
+      "out": "Ibrahim Salah"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Birger Verstraete",
+      "out": "Siebe Schrijvers"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Luca Schelfhout",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Noe Dussenne",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Arthur Vermeeren",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "45.2",
+      "totalShots": "14",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "19",
+      "offsides": "3",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "54.8",
+      "totalShots": "14",
+      "shotsOnTarget": "3",
+      "wonCorners": "8",
+      "foulsCommitted": "15",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878915",
@@ -25,7 +198,116 @@
    "hs": "1",
    "as": "1",
    "venue": "Freethielstadion",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Elohim Kaboré",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Simion Michez",
+      "out": ""
+     },
+     {
+      "min": "49'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Christophe Janssens",
+      "out": ""
+     },
+     {
+      "min": "49'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Dikeni-Rafid Salifou",
+      "out": ""
+     },
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Jearl Margaritha",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Halil Özdemir",
+      "out": "Cedric Jan Van Meirvenne"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kurt Abrahams",
+      "out": "Christian Brüls"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lennart Mertens",
+      "out": "Elohim Kaboré"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ferre Slegers",
+      "out": "Chris Lokesa"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ian Struyf",
+      "out": "Malcolm Bendele Lohunanu-Mbasi"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "62.2",
+      "totalShots": "16",
+      "shotsOnTarget": "6",
+      "wonCorners": "3",
+      "foulsCommitted": "11",
+      "offsides": "5",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "37.8",
+      "totalShots": "4",
+      "shotsOnTarget": "3",
+      "wonCorners": "1",
+      "foulsCommitted": "13",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878913",
@@ -38,7 +320,180 @@
    "hs": "3",
    "as": "3",
    "venue": "Jan Breydel Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "14'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Yannick Cappelle",
+      "out": ""
+     },
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Dirk Asare",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Abdoul Ouattara",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Marley Aké",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Laurent Lemoine",
+      "out": "Benoit De Jaegere"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Babatunde Akinsola",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Tobias Hedl",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Tobias Hedl",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdoulie Manneh",
+      "out": "Abdoul Ouattara"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Charles Herrmann",
+      "out": "Dante Vanzeir"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Gary Magnée",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Wilguens Paugain",
+      "out": "Yannick Cappelle"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Serxho Ujka",
+      "out": "Dirk Asare"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lucas Michel",
+      "out": "Babatunde Akinsola"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lukas Mondele",
+      "out": "Hannes Van Der Bruggen"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Yago Lincoln Rocha Santos",
+      "out": "Royer Caicedo"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Emmanuel Kakou",
+      "out": ""
+     },
+     {
+      "min": "90'+6'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Serxho Ujka",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "60.9",
+      "totalShots": "11",
+      "shotsOnTarget": "7",
+      "wonCorners": "6",
+      "foulsCommitted": "17",
+      "offsides": "4",
+      "saves": "10",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "39.1",
+      "totalShots": "18",
+      "shotsOnTarget": "13",
+      "wonCorners": "2",
+      "foulsCommitted": "14",
+      "offsides": "1",
+      "saves": "4",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878911",
@@ -51,7 +506,180 @@
    "hs": "3",
    "as": "3",
    "venue": "Soeverein Stadion",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Tristan Gooijer",
+      "out": "Shawn Adewoye"
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Nolan Gillot",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Don-Angelo Konadu",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Zsombor Gruber",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thierry Lutonda",
+      "out": "Nolan Gillot"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Lucas Schoofs",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tom Reyners",
+      "out": "Juho Talvitie"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mame Ndiaga Wade",
+      "out": "Marius Courcoul"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Anas Tajaouart",
+      "out": "Zsombor Gruber"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Elias Filet",
+      "out": "Léandro Rousseau"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Don-Angelo Konadu",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ralf Seuntjens",
+      "out": "Stredair Appuah"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Elias Filet",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "pm",
+      "s": "away",
+      "who": "Elias Filet",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "pm",
+      "s": "home",
+      "who": "Matthias Pieklak",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Elias Filet",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Quentin Benaets",
+      "out": "Mustapha Ubandoma"
+     },
+     {
+      "min": "90'+6'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Ralf Seuntjens",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "66.6",
+      "totalShots": "16",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "7",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "33.4",
+      "totalShots": "12",
+      "shotsOnTarget": "5",
+      "wonCorners": "0",
+      "foulsCommitted": "11",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878912",
@@ -64,7 +692,148 @@
    "hs": "2",
    "as": "3",
    "venue": "Stade du Pays de Charleroi",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Aaron Bibout",
+      "out": "Rafiu Durosinmi"
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Kevin Amaro",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Jakob Romsaas",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ayumu Yokoyama",
+      "out": "Noah Adedeji-Sternberg"
+     },
+     {
+      "min": "47'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Bryan Heynen",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Aaron Bibout",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Isaac Cissé",
+      "out": "Amine Boukamir"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Antoine Bernier",
+      "out": "Patrick Pflücke"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Antoine Colassin",
+      "out": "Jakob Romsaas"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ibrahima Bangoura",
+      "out": "Benjamin Tahirovic"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Adama Bojang",
+      "out": "Yassine Khalifi"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gaku Nawata",
+      "out": "Freddy Mbemba"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Adama Bojang",
+      "out": ""
+     },
+     {
+      "min": "90'+5'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Christiaan Ravych",
+      "out": "Joris Kayembe"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55.8",
+      "totalShots": "17",
+      "shotsOnTarget": "7",
+      "wonCorners": "4",
+      "foulsCommitted": "6",
+      "offsides": "1",
+      "saves": "4",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "44.2",
+      "totalShots": "11",
+      "shotsOnTarget": "7",
+      "wonCorners": "7",
+      "foulsCommitted": "11",
+      "offsides": "4",
+      "saves": "5",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878910",
@@ -77,7 +846,188 @@
    "hs": "0",
    "as": "2",
    "venue": "Stade Maurice Dufrasne",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mihajlo Cvetkovic",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Adriano Bertaccini",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Marten Winkler",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Marten Winkler",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bernard Nguene",
+      "out": "Andi Zeqiri"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Giulian Biancone",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ibrahim Karamoko",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rayan Touzghar",
+      "out": "Casper Nielsen"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ludwig Augustinsson",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bruny Nsimba",
+      "out": "Ryan Fosso"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Thelo Aasgaard",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Enric Llansana",
+      "out": "Mihajlo Cvetkovic"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Killian Sardella",
+      "out": "Ludwig Augustinsson"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Andrew Omobamidele",
+      "out": "Giulian Biancone"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dimitri Lavelée",
+      "out": "Ibrahim Karamoko"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tobias Mohr",
+      "out": "Gustav Julius Mortensen"
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Henry Lawrence",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Danylo Sikan",
+      "out": "Adriano Bertaccini"
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Oliver Antman",
+      "out": "Lukás Ambros"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "52.7",
+      "totalShots": "11",
+      "shotsOnTarget": "1",
+      "wonCorners": "4",
+      "foulsCommitted": "20",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "47.3",
+      "totalShots": "9",
+      "shotsOnTarget": "6",
+      "wonCorners": "3",
+      "foulsCommitted": "18",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "5",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878909",
@@ -90,7 +1040,180 @@
    "hs": "5",
    "as": "1",
    "venue": "Daio Wasabi Stayen Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Brecht Dejaegere",
+      "out": ""
+     },
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Samed Bazdar",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Ilias Sebaoui",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Nelson Ishiwatari",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Suf Podgoreanu",
+      "out": "Goduine Koyalipou"
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "og",
+      "s": "home",
+      "who": "Axel Drouhin",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Nathanaël Mbuku",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ryan Merlen",
+      "out": "Nelson Ishiwatari"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kaito Matsuzawa",
+      "out": "Shion Shinkawa"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Arbnor Muja",
+      "out": "Nathanaël Mbuku"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Taiga Hata",
+      "out": "Joederik Pupe"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lenn De Smet",
+      "out": "Shandre Campbell"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohamed Fofana",
+      "out": "Matthew Anderson"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gilles Ruyssen",
+      "out": "Harrison Murray-Campbell"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Lenn De Smet",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Arbnor Muja",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "James Willy Ndjeungoue",
+      "out": "Rudy Kohon"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ben Achour Ilyes",
+      "out": "Ilias Sebaoui"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "60.6",
+      "totalShots": "16",
+      "shotsOnTarget": "6",
+      "wonCorners": "6",
+      "foulsCommitted": "9",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "39.4",
+      "totalShots": "7",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878908",
@@ -103,7 +1226,148 @@
    "hs": "2",
    "as": "2",
    "venue": "Stade Joseph Marien",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Kamiel Van De Perre",
+      "out": ""
+     },
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "og",
+      "s": "away",
+      "who": "Massiré Sylla",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Kevin Rodríguez",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Felix Lemarechal",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hugo Vetlesen",
+      "out": "Felix Lemarechal"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Freddie Potts",
+      "out": "Cheveyo Tsawa"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jan Virgili",
+      "out": "Jorne Spileers"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Guilherme Smith",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Denzel De Roeve",
+      "out": "Guilherme Smith"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nicolo Tresoldi",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dylan Aquino",
+      "out": "Kevin Rodríguez"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Brandon Mechele",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Romeo Vermant",
+      "out": "Nicolo Tresoldi"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Raul Florucz",
+      "out": "Relebohile Mofokeng"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "42.9",
+      "totalShots": "23",
+      "shotsOnTarget": "8",
+      "wonCorners": "7",
+      "foulsCommitted": "10",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "57.1",
+      "totalShots": "6",
+      "shotsOnTarget": "2",
+      "wonCorners": "2",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "6",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878907",
@@ -116,7 +1380,180 @@
    "hs": "3",
    "as": "2",
    "venue": "Het Kuipje",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Issai Sakamoto",
+      "out": ""
+     },
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Norman Bassette",
+      "out": ""
+     },
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mamadou Diallo",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Norman Bassette",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdelkahar Kadri",
+      "out": "Mathias Delorge-Knieper"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "El Hadji Seck",
+      "out": "Matties Volckaert"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Josué Yamir Vergara Ortega",
+      "out": "Ibrahima Cisse"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Cisse Sandra",
+      "out": "Issai Sakamoto"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tiago Araújo",
+      "out": ""
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdul Ayinde",
+      "out": "Tiago Araújo"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Shunsuke Saito",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nikola Storm",
+      "out": "Cameron Congreve"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Emmanuel Tsimba",
+      "out": "Norman Bassette"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Max Dean",
+      "out": "Leo Da Silva Lopes"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Josué Yamir Vergara Ortega",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "David Nicolas Amegnaglo",
+      "out": "Shunsuke Saito"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Reda Laalaoui",
+      "out": "Dogucan Haspolat"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Josué Yamir Vergara Ortega",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "40.5",
+      "totalShots": "12",
+      "shotsOnTarget": "8",
+      "wonCorners": "4",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "9",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "59.5",
+      "totalShots": "23",
+      "shotsOnTarget": "10",
+      "wonCorners": "10",
+      "foulsCommitted": "10",
+      "offsides": "3",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878906",

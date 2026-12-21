@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401940753",
@@ -12,7 +12,188 @@
    "hs": "0",
    "as": "2",
    "venue": "Estadio Nemesio Camacho El Campín",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Adrián Murillo",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Nahuel Bustos",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "José Ortiz",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Enmerson Batalla",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Aldair Zárate",
+      "out": "Adrián Murillo"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Carlos Romaña",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jáder Obrian",
+      "out": "Omar Fernández"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hugo Rodallega",
+      "out": "Nahuel Bustos"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Edwin Fabri Castro",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Jáder Obrian",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Fredy Hinestroza",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Christian Mafla",
+      "out": "Helibelton Palacios"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Enmerson Batalla",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Omar Albornoz",
+      "out": "Enmerson Batalla"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ewil Murillo",
+      "out": "Daniel Torres"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Maximiliano Lovera",
+      "out": "Johan Torres"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kevin Londoño",
+      "out": "Fredy Hinestroza"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Brandon Caicedo",
+      "out": "Luciano Pons"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nilzo Ramírez",
+      "out": "Fredy Salazar"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "61.9",
+      "totalShots": "14",
+      "shotsOnTarget": "3",
+      "wonCorners": "3",
+      "foulsCommitted": "9",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "38.1",
+      "totalShots": "11",
+      "shotsOnTarget": "5",
+      "wonCorners": "5",
+      "foulsCommitted": "9",
+      "offsides": "4",
+      "saves": "3",
+      "yellowCards": "5",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401940757",
@@ -25,7 +206,156 @@
    "hs": "1",
    "as": "3",
    "venue": "Estadio Alfonso López",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "24'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Fredy Hinestroza",
+      "out": ""
+     },
+     {
+      "min": "33'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Daniel Torres",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Edwin Fabri Castro",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alexis Zapata",
+      "out": "Daniel Torres"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hugo Rodallega",
+      "out": "Luis Palacios"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nahuel Bustos",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jáder Obrian",
+      "out": "Maximiliano Lovera"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Adrián Murillo",
+      "out": "Fredy Salazar"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Edwin Fabri Castro",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Diego Novoa",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Christian Mafla",
+      "out": "Victor Moreno"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aldair Zárate",
+      "out": "Luciano Pons"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Franco Fagúndez",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Hugo Rodallega",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fabián Sambueza",
+      "out": "Aldair Gutiérrez"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "28.8",
+      "totalShots": "9",
+      "shotsOnTarget": "6",
+      "wonCorners": "1",
+      "foulsCommitted": "12",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "71.2",
+      "totalShots": "20",
+      "shotsOnTarget": "6",
+      "wonCorners": "8",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

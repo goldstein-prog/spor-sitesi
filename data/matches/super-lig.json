@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:57+00:00",
  "matches": [
   {
    "id": "401888228",
@@ -11,7 +11,172 @@
    "away": "besiktas",
    "hs": "1",
    "as": "3",
-   "venue": "Gaziantep Stadium"
+   "venue": "Gaziantep Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Myenty Abena",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Fabio Miretti",
+      "out": "Junior Olaitan"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Milot Rashica",
+      "out": "Václav Cerný"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Oh Hyeon-Gyu",
+      "out": "Ilhan Fakili"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Drissa Camara",
+      "out": "Halil Dervisoglu"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kacper Kozlowski",
+      "out": "Alexandru Maxim"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Oh Hyeon-Gyu",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Oh Hyeon-Gyu",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Umit Akdag",
+      "out": "Yasin Ozcan"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ridvan Yilmaz",
+      "out": "Kassoum Ouattara"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Victor Gidado",
+      "out": "Ogün Özçiçek"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kerim Çalhanoglu",
+      "out": "Efe Sarikaya"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sontje Hansen",
+      "out": "Deian Sorescu"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Sontje Hansen",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Orkun Kökçü",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Dusan Vlahovic",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Sontje Hansen",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "38.2",
+      "totalShots": "9",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "9",
+      "offsides": "3",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "61.8",
+      "totalShots": "20",
+      "shotsOnTarget": "8",
+      "wonCorners": "6",
+      "foulsCommitted": "14",
+      "offsides": "0",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888363",
@@ -23,7 +188,156 @@
    "away": "goztepe",
    "hs": "3",
    "as": "0",
-   "venue": "Diyarbakir Stadyumu"
+   "venue": "Diyarbakir Stadyumu",
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Gift Orban",
+      "out": ""
+     },
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Dia Saba",
+      "out": ""
+     },
+     {
+      "min": "14'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Gift Orban",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Amadou Cissé",
+      "out": "Ermal Krasniqi"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Richard Akonnor",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Janderson",
+      "out": "Sinclair Armstrong"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gökhan Gül",
+      "out": "Rayan Raveloson"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Cem Üstündag",
+      "out": "Rayan Lutin"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alexis Antunes",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ogün Bayrak",
+      "out": "Arda Okan Kurtulan"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Santos",
+      "out": "Rhaldney"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ege Yildirim",
+      "out": "Richard Akonnor"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Turaç Böke",
+      "out": "Juan"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohamed Khalil",
+      "out": "Umut Meras"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kahraman Demirtapa",
+      "out": "Gift Orban"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "62.5",
+      "totalShots": "14",
+      "shotsOnTarget": "9",
+      "wonCorners": "5",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "37.5",
+      "totalShots": "14",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "6",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888219",
@@ -35,7 +349,140 @@
    "away": "fenerbahce",
    "hs": "0",
    "as": "0",
-   "venue": "Recep Tayyip Erdogan Stadium"
+   "venue": "Recep Tayyip Erdogan Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mason Greenwood",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Haris Hajradinovic",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Adem Arous",
+      "out": "Marcus Rafferty"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kerem Aktürkoglu",
+      "out": "Irfan Can Kahveci"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nene Dorgeles",
+      "out": "Mert Müldür"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Adrian Benedyczak",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Thiemoko Diarra",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ali Yavuz Kol",
+      "out": "Thiemoko Diarra"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ismail Yüksek",
+      "out": "N'Golo Kanté"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Romelu Lukaku",
+      "out": "Matteo Guendouzi"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kojo Peprah Oppong",
+      "out": "Archie Brown"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Omer Bayram",
+      "out": "Jakob Jessen"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ali Yavuz Kol",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "35.7",
+      "totalShots": "9",
+      "shotsOnTarget": "3",
+      "wonCorners": "5",
+      "foulsCommitted": "11",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "64.3",
+      "totalShots": "21",
+      "shotsOnTarget": "3",
+      "wonCorners": "12",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888217",
@@ -47,7 +494,140 @@
    "away": "eyupspor",
    "hs": "1",
    "as": "0",
-   "venue": "Medas Konya Büyüksehir Stadyumu"
+   "venue": "Medas Konya Büyüksehir Stadyumu",
+   "detail": {
+    "events": [
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Enis Destan",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Melih Ibrahimoglu",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lenny Pintor",
+      "out": "Christ Sadia"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rajmund Tóth",
+      "out": "Marko Jevtovic"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hamza Akman",
+      "out": "Halil İbrahim Balta"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Chandrel Géraud Massanga",
+      "out": "Mete Demir"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yusuf Barasi",
+      "out": "Tashkin Ilter"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Enis Bardhi",
+      "out": "Jackson Muleka"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Yhoan Andzouana",
+      "out": "Ahmet Oguz"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Talha Ülvan",
+      "out": "David Costa"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Diogo Gonçalves",
+      "out": "Emir Bars"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mostafa Mohamed",
+      "out": "Enis Destan"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Yhoan Andzouana",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55.6",
+      "totalShots": "12",
+      "shotsOnTarget": "3",
+      "wonCorners": "4",
+      "foulsCommitted": "19",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "44.4",
+      "totalShots": "5",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "9",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888218",
@@ -59,7 +639,156 @@
    "away": "erzurumspor-fk",
    "hs": "1",
    "as": "1",
-   "venue": "Basaksehir Fatih Terim Stadium"
+   "venue": "Basaksehir Fatih Terim Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "2'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Miguel Cardoso",
+      "out": ""
+     },
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Omer Sahiner",
+      "out": ""
+     },
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Umut Günes",
+      "out": ""
+     },
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Miguel Cardoso",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Umut Günes",
+      "out": ""
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Eren Tozlu",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Berkay Özcan",
+      "out": "Edin Visca"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Michal Karbownik",
+      "out": "Saba Kharebashvili"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bertug Yildirim",
+      "out": "Davie Selke"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ibrahim Diabate",
+      "out": "Eren Tozlu"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Umut Bozok",
+      "out": "Umut Günes"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gyrano Kerk",
+      "out": "Mustafa Fettahoglu"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ousseynou Ba",
+      "out": "Omer Sahiner"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Umut Bozok",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sefa Akgün",
+      "out": "Martín Rodríguez"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "68.9",
+      "totalShots": "10",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "11",
+      "offsides": "4",
+      "saves": "1",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "31.1",
+      "totalShots": "5",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "4",
+      "offsides": "4",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888216",
@@ -71,7 +800,140 @@
    "away": "alanyaspor",
    "hs": "1",
    "as": "1",
-   "venue": "RAMS Park"
+   "venue": "RAMS Park",
+   "detail": {
+    "events": [
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Lucas Torreira",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Roland Sallai",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Maestro",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Iván Cédric",
+      "out": "Ianis Hagi"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Baran Gezek",
+      "out": "Paolo Fernandes"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lesley Ugochukwu",
+      "out": "Gabriel Sara"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Leroy Sané",
+      "out": "Deniz Gül"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Fidan Aliti",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Arda Usluoglu",
+      "out": "Enes Keskin"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Renato Nhaga",
+      "out": "Lucas Torreira"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Wilfried Singo",
+      "out": "Roland Sallai"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Eren Elmali",
+      "out": "Alexey Batrakov"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Iván Cédric",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "8",
+      "foulsCommitted": "17",
+      "offsides": "3",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "45",
+      "totalShots": "10",
+      "shotsOnTarget": "4",
+      "wonCorners": "6",
+      "foulsCommitted": "13",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888362",
@@ -83,7 +945,196 @@
    "away": "corum-fk",
    "hs": "2",
    "as": "1",
-   "venue": "Eryaman Stadium"
+   "venue": "Eryaman Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Thalisson Kelven",
+      "out": ""
+     },
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Sekou Koita",
+      "out": ""
+     },
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Alexandros Kyziridis",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Gokhan Sazdagi",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mohammed Diomande",
+      "out": ""
+     },
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Adama Traoré",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ermin Mahmic",
+      "out": "Markus Karlsbakk"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Arda Hilmi Şengül",
+      "out": "Andrei Borza"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Franco Tongya",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Salih Ucan",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mame Thiam",
+      "out": "Youssoufa Moukoko"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Goktan Gurpuz",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Fredy",
+      "out": "Mohammed Diomande"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Sekou Koita",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Victor Orakpo",
+      "out": "Salih Ucan"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rafael Luís",
+      "out": "Tiago Gouveia"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Huseyin Bulut",
+      "out": "Gokhan Sazdagi"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pedro Mendes",
+      "out": "Sekou Koita"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Huseyin Bulut",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Firatacan Uzum",
+      "out": "Adama Traoré"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "49.5",
+      "totalShots": "24",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "11",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "50.5",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "15",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888214",
@@ -95,7 +1146,164 @@
    "away": "gaziantep-fk",
    "hs": "1",
    "as": "1",
-   "venue": "Samsun 19 Mayis Stadium"
+   "venue": "Samsun 19 Mayis Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Efe Sarikaya",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Afonso Sousa",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Halil Dervisoglu",
+      "out": "Alexandru Maxim"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kerim Çalhanoglu",
+      "out": "Efe Sarikaya"
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Kerim Çalhanoglu",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Drissa Camara",
+      "out": "Ogün Özçiçek"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Oskar Øhlenschlaeger",
+      "out": "Antoine Sekongo"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Emre Kilinc",
+      "out": "Afonso Sousa"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Karamba Gassama",
+      "out": "Sontje Hansen"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Haluk Tan",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Victor Gidado",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Juninho Bacuna",
+      "out": "Victor Gidado"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fatih Kaya",
+      "out": "Mohamed Bayo"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Elayis Tavsan",
+      "out": "Tanguy Coulibaly"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Myenty Abena",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Abakar Sylla",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "59.9",
+      "totalShots": "12",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "13",
+      "offsides": "0",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "40.1",
+      "totalShots": "8",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "18",
+      "offsides": "5",
+      "saves": "4",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888215",
@@ -107,7 +1315,180 @@
    "away": "caykur-rizespor",
    "hs": "3",
    "as": "0",
-   "venue": "Vodafone Park"
+   "venue": "Vodafone Park",
+   "detail": {
+    "events": [
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Gennaro Borrelli",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Václav Cerný",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Taylan Antalyali",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ridvan Yilmaz",
+      "out": "Kassoum Ouattara"
+     },
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Junior Olaitan",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ridvan Yilmaz",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ahmed Kutucu",
+      "out": "Adedire Mebude"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Iustin Doicaru",
+      "out": "Emrecan Bulut"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ernest Poku",
+      "out": "Ilhan Fakili"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dal Varesanovic",
+      "out": "Moussa Diakité"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khusniddin Alikulov",
+      "out": "Tayyib Talha Sanuc"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Dusan Vlahovic",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Oh Hyeon-Gyu",
+      "out": "Dusan Vlahovic"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fabio Miretti",
+      "out": "Junior Olaitan"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ahmed Kutucu",
+      "out": ""
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Umut Erdem",
+      "out": "Siaka Bakayoko"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kartal Kayra Yilmaz",
+      "out": "Václav Cerný"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Kartal Kayra Yilmaz",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "62",
+      "totalShots": "24",
+      "shotsOnTarget": "7",
+      "wonCorners": "9",
+      "foulsCommitted": "19",
+      "offsides": "2",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "38",
+      "totalShots": "8",
+      "shotsOnTarget": "1",
+      "wonCorners": "2",
+      "foulsCommitted": "10",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401888220",
@@ -119,7 +1500,148 @@
    "away": "kocaelispor",
    "hs": "0",
    "as": "1",
-   "venue": "Papara Park"
+   "venue": "Papara Park",
+   "detail": {
+    "events": [
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Sidny Lopes Cabral",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mustafa Eskihellac",
+      "out": "Sidny Lopes Cabral"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Franculino Djú",
+      "out": "Ali Habesoglu"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tayfur Bingöl",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Gonçalo Santos Sousa",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ruslan Malinovskyi",
+      "out": "Ozan Tufan"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Noah Saviolo",
+      "out": "Aral Simsir"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tobias Gulliksen",
+      "out": "Tayfur Bingöl"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ruslan Malinovskyi",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Metehan Altunbas",
+      "out": "Florian Ayé"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tanguy Zoukrou",
+      "out": "Gonçalo Santos Sousa"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Emir Ortakaya",
+      "out": "Matej Maglica"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Paul Onuachu",
+      "out": "Melih Kabasakal"
+     },
+     {
+      "min": "90'+5'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Tobias Gulliksen",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "59",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "9",
+      "foulsCommitted": "16",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "41",
+      "totalShots": "8",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "17",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

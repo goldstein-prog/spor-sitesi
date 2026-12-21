@@ -259,7 +259,8 @@ document.querySelectorAll('.share').forEach(function(s){
 /* Maç sayfası: goller ve kartlar (ESPN maç özeti). Maç sürerken 30 sn'de bir yenilenir. */
 (function () {
   var h = document.querySelector(".mhead[data-ev][data-lc][data-ko]");
-  if (!h || !window.fetch) return;
+  // biten maçın olayları sayfaya sunucuda yazıldıysa ayrıca istek atılmaz
+  if (!h || !window.fetch || (h.dataset.done && document.querySelector(".mev[data-baked]"))) return;
   var ko = Date.parse(h.dataset.ko), fin = !!h.dataset.done, box = null, busy = false;
   var URL_ = "https://site.api.espn.com/apis/site/v2/sports/soccer/" + h.dataset.lc + "/summary?event=" + h.dataset.ev;
   function esc(s) { return String(s || "").replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
@@ -270,6 +271,7 @@ document.querySelectorAll('.share').forEach(function(s){
     if (t.indexOf("goal") >= 0) return ["g", "⚽", ""];
     if (t.indexOf("red") >= 0) return ["r", "🟥", ""];
     if (t.indexOf("yellow") >= 0) return ["y", "🟨", ""];
+    if (t.indexOf("substitution") >= 0) return ["s", "🔁", ""];
     return null;
   }
   function load() {
@@ -284,9 +286,10 @@ document.querySelectorAll('.share').forEach(function(s){
       var evs = (j.keyEvents || []).map(function (k) {
         var t = kind(k.type && k.type.type);
         if (!t) return null;
-        var p = (k.participants || [])[0];
-        return { t: t, min: (k.clock || {}).displayValue || "", who: p ? p.athlete.displayName : "", s: side[(k.team || {}).id] || "home" };
+        var ps = k.participants || [], p = ps[0], o = t[0] === "s" && ps[1] ? ps[1].athlete.displayName : "";
+        return { t: t, min: (k.clock || {}).displayValue || "", who: p ? p.athlete.displayName : "", out: o, s: side[(k.team || {}).id] || "home" };
       }).filter(Boolean);
+      if (!box) box = document.querySelector(".mev");
       if (!box) {
         box = document.createElement("section");
         box.className = "card mev";
@@ -294,7 +297,7 @@ document.querySelectorAll('.share').forEach(function(s){
       }
       var g = (j.gameInfo || {}), att = g.attendance;
       var rows = evs.map(function (x) {
-        var item = "<span class='ev ev-" + x.t[0] + "'>" + x.t[1] + " " + esc(x.who) + (x.t[2] ? " <small>(" + x.t[2] + ")</small>" : "") + "</span>";
+        var item = "<span class='ev ev-" + x.t[0] + "'>" + x.t[1] + " " + esc(x.who) + (x.t[2] ? " <small>(" + x.t[2] + ")</small>" : "") + (x.out ? " <small>(çıkan: " + esc(x.out) + ")</small>" : "") + "</span>";
         return "<li class='" + x.s + "'><b>" + esc(x.min) + "</b>" + (x.s === "home" ? item + "<span></span>" : "<span></span>" + item) + "</li>";
       }).join("");
       var live = st.state === "in";
@@ -306,4 +309,16 @@ document.querySelectorAll('.share').forEach(function(s){
   }
   load();
   var iv = setInterval(function () { if (fin) clearInterval(iv); else load(); }, 30000);
+})();
+
+/* Android uygulamasında üst çubukta geri düğmesi (tarayıcının geri tuşu olmadığı için); ana sayfada gizli. */
+(function () {
+  var b = document.getElementById("geri"), C = window.Capacitor;
+  if (!b || !C || !C.isNativePlatform || !C.isNativePlatform()) return;
+  var home = location.pathname.replace(/\/+$/, "") === (window.BASE + "/" + window.LANG).replace(/\/+$/, "");
+  if (home) return;
+  b.hidden = false;
+  b.addEventListener("click", function () {
+    if (history.length > 1) history.back(); else location.href = window.BASE + "/" + window.LANG + "/";
+  });
 })();

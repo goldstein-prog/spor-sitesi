@@ -2,6 +2,8 @@ package app.kramponomi;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.webkit.WebView;
+import androidx.activity.OnBackPressedCallback;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
@@ -13,6 +15,20 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(MacBildirimPlugin.class);
         super.onCreate(savedInstanceState);
         if (savedInstanceState == null) bildirimdenAc(getIntent());
+        // Telefonun geri tuşu önce bir önceki sayfaya döner; geri gidecek sayfa yoksa uygulamadan çıkar
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                WebView w = getBridge() == null ? null : getBridge().getWebView();
+                if (w != null && w.canGoBack()) {
+                    w.goBack();
+                } else {
+                    setEnabled(false);
+                    getOnBackPressedDispatcher().onBackPressed();
+                    setEnabled(true);
+                }
+            }
+        });
     }
 
     @Override

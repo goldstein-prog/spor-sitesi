@@ -59,6 +59,53 @@ def _espn_codes():
     return ESPN
 
 
+
+# tools/matches.py STATS ile aynı sıra
+STATS = [("possessionPct", "Topla oynama (%)"), ("totalShots", "Şut"), ("shotsOnTarget", "İsabetli şut"),
+         ("wonCorners", "Korner"), ("foulsCommitted", "Faul"), ("offsides", "Ofsayt"), ("saves", "Kurtarış"),
+         ("yellowCards", "Sarı kart"), ("redCards", "Kırmızı kart")]
+EV_TR = {"g": ("⚽", ""), "pg": ("⚽", "penaltı"), "og": ("⚽", "kendi kalesine"), "pm": ("❌", "kaçan penaltı"),
+         "y": ("🟨", ""), "yr": ("🟨🟥", "ikinci sarı"), "r": ("🟥", ""), "s": ("🔁", "")}
+
+
+def detail_html(d, e):
+    """Biten maç: dakika dakika olaylar ve istatistikler (sunucuda hazırlanır, telefonda ek istek gerekmez)."""
+    if not d:
+        return ""
+    rows, half = "", 1
+    for x in d["events"]:
+        if x["half"] > half and half == 1:
+            rows += "<li class='ht'><b>İY</b><span>İlk yarı bitti</span></li>"
+        half = max(half, x["half"])
+        icon, note = EV_TR.get(x["k"], ("", ""))
+        if x["k"] == "s":
+            txt = f"{icon} {e(x['who'])}" + (f" <small>(çıkan: {e(x['out'])})</small>" if x.get("out") else "")
+        else:
+            txt = f"{icon} {e(x['who'])}" + (f" <small>({note})</small>" if note else "")
+        item = f"<span class='ev ev-{x['k']}'>{txt}</span>"
+        rows += f"<li class='{x['s']}'><b>{e(x['min'])}</b>" + (item + "<span></span>" if x["s"] == "home" else "<span></span>" + item) + "</li>"
+    att = f"{d['attendance']:,}".replace(",", ".") + " seyirci · " if d.get("attendance") else ""
+    out = (f"<section class='card mev' data-baked='1'><h2>Maç olayları</h2>"
+           + (f"<ul class='evl'>{rows}<li class='ht'><b>MS</b><span>Maç bitti</span></li></ul>" if rows else "<p class='muted'>Gol ya da kart yok.</p>")
+           + f"<p class='muted'>{att}Kaynak: ESPN</p></section>")
+    st = d.get("stats") or {}
+    if st.get("home") and st.get("away"):
+        bars = ""
+        for k, lab in STATS:
+            try:
+                a, b = float(st["home"].get(k) or 0), float(st["away"].get(k) or 0)
+            except ValueError:
+                continue
+            if not a and not b and k in ("redCards", "offsides", "saves"):
+                continue
+            t = (a + b) or 1
+            fa, fb = (f"{v:g}" for v in (a, b))
+            bars += (f"<div class='cmp'><span class='v'>{fa}</span><span class='bar'><i style='width:{a/t*100:.0f}%'></i><i class='a' style='width:{b/t*100:.0f}%'></i></span>"
+                     f"<span class='v r'>{fb}</span><small>{lab}</small></div>")
+        if bars:
+            out += f"<section class='card'><h2>Maç istatistikleri</h2>{bars}</section>"
+    return out
+
 def render(ctx):
     """ctx: leagues, club_index, write, link, e, fmt, BASE, URL, out"""
     leagues, ci, write, link, e, fmt, BASE = (ctx[k] for k in ("leagues", "club_index", "write", "link", "e", "fmt", "BASE"))
@@ -143,7 +190,7 @@ def render(ctx):
                     + "</table><p class='muted'>Kaynak: TFF maç sayfası (atama maçtan birkaç gün önce açıklanır).</p></section>") if rf.get("hakem") else ""
         head_attr = (f" data-ev='{m['id']}' data-lc='{lc_}' data-ko='{m['date']}'" + (" data-done='1'" if m["completed"] else "")) if lc_ else ""
         body = (f"<section class='mhead'{head_attr}>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div>{ref_line}</div>"
-                f"{side(ac, m['apos'])}</section>{ref_card}")
+                f"{side(ac, m['apos'])}</section>{detail_html(m.get('detail'), e) if m['completed'] else ''}{ref_card}")
         apiv = {"id": m["id"], "league": lg["id"], "date": m["date"], "completed": m["completed"], "home": hc["slug"], "away": ac["slug"],
                 "score": [m["hs"], m["as"]] if m["completed"] else None, "venue": m["venue"], "referee": (REFS.get(m["id"]) or {}).get("hakem"),
                 "prob": {k: round(pr[k], 3) for k in ("home", "draw", "away")}, "xg": [round(pr["xg_home"], 2), round(pr["xg_away"], 2)]}

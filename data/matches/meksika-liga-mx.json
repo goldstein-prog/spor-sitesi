@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401938872",
@@ -12,7 +12,204 @@
    "hs": "2",
    "as": "1",
    "venue": "Estadio Akron",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Brian Gutiérrez",
+      "out": "Luis Romo"
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Diego Campillo",
+      "out": ""
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Agustín Palavecino",
+      "out": ""
+     },
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "José Castillo",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Omar Campos",
+      "out": "Nicolás Ibáñez"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gabriel Fernandez",
+      "out": "Andres Montaño"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ángel Márquez",
+      "out": "Rodolfo Rotondi"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Santiago Sandoval",
+      "out": "Ricardo Marín"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Bryan González",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alan Mozo",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Osinachi Ebere",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daniel Aguirre",
+      "out": "Luis Gabriel Rey"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kevin Castañeda",
+      "out": "Efrain Álvarez"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jesús Hernández",
+      "out": "Ángel Sepúlveda"
+     },
+     {
+      "min": "90'",
+      "half": 3,
+      "k": "s",
+      "s": "away",
+      "who": "Luka Romero",
+      "out": "Alan Mozo"
+     },
+     {
+      "min": "93'",
+      "half": 3,
+      "k": "g",
+      "s": "away",
+      "who": "José Paradela",
+      "out": ""
+     },
+     {
+      "min": "95'",
+      "half": 3,
+      "k": "s",
+      "s": "home",
+      "who": "Jordan Carillo",
+      "out": "Bryan González"
+     },
+     {
+      "min": "99'",
+      "half": 3,
+      "k": "s",
+      "s": "away",
+      "who": "Osinachi Ebere",
+      "out": "José Paradela"
+     },
+     {
+      "min": "100'",
+      "half": 3,
+      "k": "s",
+      "s": "away",
+      "who": "Gonzalo Piovi",
+      "out": "Agustín Palavecino"
+     },
+     {
+      "min": "105'",
+      "half": 3,
+      "k": "y",
+      "s": "away",
+      "who": "Luka Romero",
+      "out": ""
+     },
+     {
+      "min": "107'",
+      "half": 4,
+      "k": "g",
+      "s": "home",
+      "who": "Roberto Alvarado",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "61",
+      "totalShots": "29",
+      "shotsOnTarget": "10",
+      "wonCorners": "11",
+      "foulsCommitted": "18",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "39",
+      "totalShots": "20",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "17",
+      "offsides": "3",
+      "saves": "7",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

@@ -12,6 +12,8 @@ Muhtemel 11 = takımın son maçındaki ilk 11 ve dizilişi (resmî 11 açıklan
 Kadro dışı uyarısı: son 3 maçın en az 2'sinde ilk 11'e çıkıp son maçın kadrosunda (ilk 11 + yedek) olmayan oyuncu.
 Cezalı: son maçta kırmızı kart gören oyuncu (ESPN kart istatistiği). Sakatlık verisi kaynakta yok.
 Tamamlanmış maç özetleri önbelleğe alınır (tools/raw/matches/events.json), değişmezler.
+Biten maçların dakika dakika olayları (gol, kart, oyuncu değişikliği) ve istatistikleri de bir kez çekilip
+tools/raw/matches/details.json'da saklanır; maç sayfası bunları tarayıcıdan ayrıca istek atmadan gösterir.
 """
 import concurrent.futures, datetime, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -21,6 +23,76 @@ MATCH_LEAGUES = ["super-lig", "premier-lig", "la-liga", "serie-a", "bundesliga",
 DAYS_AHEAD, DAYS_BACK = 8, 8
 CACHE = os.path.join(ROOT, "tools", "raw", "matches", "events.json")
 OUT = os.path.join(ROOT, "data", "matches")
+DETAILS = os.path.join(ROOT, "tools", "raw", "matches", "details.json")
+# ESPN istatistik adı -> sitede gösterilen ad (sırasıyla)
+STATS = [("possessionPct", "Topla oynama (%)"), ("totalShots", "Şut"), ("shotsOnTarget", "İsabetli şut"),
+         ("wonCorners", "Korner"), ("foulsCommitted", "Faul"), ("offsides", "Ofsayt"), ("saves", "Kurtarış"),
+         ("yellowCards", "Sarı kart"), ("redCards", "Kırmızı kart")]
+
+
+def event_kind(t):
+    t = (t or "").lower()
+    if "own-goal" in t or "own goal" in t:
+        return "og"
+    if "penalty" in t and ("missed" in t or "saved" in t):
+        return "pm"
+    if "goal" in t or ("penalty" in t and "scored" in t):
+        return "pg" if "penalty" in t else "g"
+    if "yellow" in t and "red" in t:
+        return "yr"
+    if "red" in t:
+        return "r"
+    if "yellow" in t:
+        return "y"
+    if "substitution" in t:
+        return "s"
+    return None
+
+
+def match_detail(code, eid, dcache):
+    """Biten maçın olayları ve istatistikleri; bir kez çekilir, sonra önbellekten gelir."""
+    if eid in dcache:
+        return dcache[eid]
+    j = safe_get(f"{API}/{code}/summary?event={eid}")
+    comp = (j.get("header", {}).get("competitions") or [{}])[0]
+    if not comp.get("status", {}).get("type", {}).get("completed"):
+        return None
+    side = {c["team"]["id"]: c["homeAway"] for c in comp.get("competitors", []) if c.get("team")}
+    events = []
+    for k in j.get("keyEvents", []):
+        kind = event_kind((k.get("type") or {}).get("type"))
+        if not kind:
+            continue
+        who = [(p.get("athlete") or {}).get("displayName", "") for p in k.get("participants") or []]
+        events.append({"min": (k.get("clock") or {}).get("displayValue", ""), "half": (k.get("period") or {}).get("number", 1),
+                       "k": kind, "s": side.get((k.get("team") or {}).get("id"), "home"),
+                       "who": who[0] if who else "", "out": who[1] if kind == "s" and len(who) > 1 else ""})
+    stats = {}
+    for t in (j.get("boxscore") or {}).get("teams", []):
+        ha = side.get((t.get("team") or {}).get("id"))
+        vals = {x.get("name"): x.get("displayValue") for x in t.get("statistics", [])}
+        if ha:
+            stats[ha] = {k: vals.get(k) for k, _ in STATS}
+    att = (j.get("gameInfo") or {}).get("attendance")
+    res = {"events": events, "stats": stats if len(stats) == 2 else {}, "attendance": att or None}
+    dcache[eid] = res
+    return res
+
+
+def add_details(code, matches):
+    dcache = json.load(open(DETAILS, encoding="utf-8")) if os.path.exists(DETAILS) else {}
+    done = [m for m in matches if m["completed"]]
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(lambda m: match_detail(code, m["id"], dcache), done))
+    for m, d in zip(done, res):
+        if d:
+            d.setdefault("date", m["date"])
+            m["detail"] = {k: v for k, v in d.items() if k != "date"}
+    # sitede artık görünmeyen eski maçlar silinir, dosya büyümez
+    old = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=DAYS_BACK + 3)).isoformat()
+    dcache = {k: v for k, v in dcache.items() if v.get("date", "9") >= old[:10]}
+    os.makedirs(os.path.dirname(DETAILS), exist_ok=True)
+    json.dump(dcache, open(DETAILS, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 
 def safe_get(url):
@@ -137,6 +209,7 @@ def run_light(league):
                                "hs": teams["home"].get("score"), "as": teams["away"].get("score"),
                                "venue": (c.get("venue") or {}).get("fullName", ""), "light": True}
     matches = sorted(events.values(), key=lambda m: m["date"])
+    add_details(code, matches)
     os.makedirs(OUT, exist_ok=True)
     json.dump({"updated": now.isoformat(timespec="minutes"), "matches": matches},
               open(os.path.join(OUT, f"{league}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -170,6 +243,7 @@ def run(league):
                 prior = [x for x in per_team[tid] if x["date"] < e["date"]]
                 m[side] = {**team_view(code, tid, prior, cache, (official or {}).get(tid)), "form": form(prior, tid)}
         matches.append(m)
+    add_details(code, matches)
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     os.makedirs(OUT, exist_ok=True)

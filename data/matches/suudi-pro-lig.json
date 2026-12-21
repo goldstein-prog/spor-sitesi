@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401900851",
@@ -12,7 +12,180 @@
    "hs": "1",
    "as": "6",
    "venue": "Al-Hazm Club Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Julián Quiñones",
+      "out": ""
+     },
+     {
+      "min": "6'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Mateo Retegui",
+      "out": ""
+     },
+     {
+      "min": "24'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mohammed Al-Qahtani",
+      "out": ""
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Aboubacar Diakite",
+      "out": ""
+     },
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Julián Quiñones",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Julián Quiñones",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohammed Turki Al Hamdani",
+      "out": "Ahmed Al-Nakhli"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulmalik Al Jaber",
+      "out": "Eyad Houssa"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Afimico Pululu",
+      "out": "Abdulaziz Aldhuwayhi"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Turki Al-Ammar",
+      "out": "Sani Suleiman"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nacho",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mahamadou Sangaré",
+      "out": "Julián Quiñones"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Al-Salem",
+      "out": "Mateo Retegui"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Abdullah Al-Salem",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mory Konaté",
+      "out": "Aboubacar Bah"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulaziz Al-Aliwa",
+      "out": "Julian Weigl"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jaser Muneer Shleaah Ateeq",
+      "out": "Amir Sayoud"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Khalid Faisal Hasan Abduljawad",
+      "out": "Bonheur Mugisha"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "36.4",
+      "totalShots": "5",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "10",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "63.6",
+      "totalShots": "16",
+      "shotsOnTarget": "11",
+      "wonCorners": "7",
+      "foulsCommitted": "7",
+      "offsides": "3",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900854",
@@ -25,7 +198,180 @@
    "hs": "3",
    "as": "1",
    "venue": "Prince Abdullah Al-Faisal Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Matheus Gonçalves",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Galeno",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Naif Masoud",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Jack Hendry",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Eduard Spertsyan",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Turki Al Madani",
+      "out": "Radhi Al-Otaibi"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohammed Sulaiman",
+      "out": "Roger Ibañez"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Waheb Saleh",
+      "out": "Naif Masoud"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sultan Ali Harun",
+      "out": "Khalid Al-Ghannam"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Merih Demiral",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Feras Al-Brikan",
+      "out": "Francisco Trincão"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saad Balobaid",
+      "out": "Zakaria Al Hawsawi"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulelah Hawsawi",
+      "out": "Ondrej Duda"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Wafi Sheikh Sharif Mohamed",
+      "out": "Yasir Shammari"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jack Hendry",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Marek Rodák",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Ivan Toney",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ivan Toney",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "48.8",
+      "totalShots": "27",
+      "shotsOnTarget": "12",
+      "wonCorners": "7",
+      "foulsCommitted": "14",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "51.2",
+      "totalShots": "6",
+      "shotsOnTarget": "3",
+      "wonCorners": "1",
+      "foulsCommitted": "5",
+      "offsides": "5",
+      "saves": "9",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900853",
@@ -38,7 +384,172 @@
    "hs": "1",
    "as": "2",
    "venue": "Al Fateh Club Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Sultan Al-Shehri",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Lukás Haraslín",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Guga",
+      "out": "Sultan Al-Shehri"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Zaydou Youssef",
+      "out": "Abdulaziz Al Fawaz"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdulelah Al Khaibari",
+      "out": "Muntathir Al Shaqaq"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Coba da Costa",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohammed Al-Sahihi",
+      "out": "Hossam Essadak"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mohammed Al-Sahihi",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Guga",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Faisal Al Abdulwahed",
+      "out": "Lukás Haraslín"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mansour Camara",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Faisal Al Abdulwahed",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Julien Domingues",
+      "out": "Muhammad Sawan"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Coba da Costa",
+      "out": ""
+     },
+     {
+      "min": "90'+5'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saad Al-Shurafa",
+      "out": "Abdulaziz Anwar Abdulrahman Al Suwailem"
+     },
+     {
+      "min": "90'+5'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Faisal Al Abdulwahed",
+      "out": ""
+     },
+     {
+      "min": "90'+6'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "John Buckley",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "36.4",
+      "totalShots": "7",
+      "shotsOnTarget": "3",
+      "wonCorners": "7",
+      "foulsCommitted": "20",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "63.6",
+      "totalShots": "16",
+      "shotsOnTarget": "4",
+      "wonCorners": "9",
+      "foulsCommitted": "11",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": 6120
+   }
   },
   {
    "id": "401900847",
@@ -51,7 +562,172 @@
    "hs": "4",
    "as": "2",
    "venue": "Al-Shabab Club Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Abdulmalik Al Oyayari",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Mohannad Abu Taha",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Roger Martínez",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohammed Al Thani",
+      "out": "Abdullah Al Hawsawi"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Faisal Al-Ghamdi",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Valentin Vada",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Yannick Carrasco",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alexandre Lacazette",
+      "out": "Haroune Camara"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abbas Al Hassan",
+      "out": "Faisal Al-Ghamdi"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ahmed Al Anazi",
+      "out": "Islam Hawsawi"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "pg",
+      "s": "away",
+      "who": "Saïd Benrahma",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thomas Partey",
+      "out": "Ricardo Mathias"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Thomas Partey",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Yacine Adli",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulaziz Al Othman",
+      "out": "Georgios Masouras"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Awad Al Nashri",
+      "out": "Yacine Adli"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdullah Saeed",
+      "out": "Daniel Podence"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "58.9",
+      "totalShots": "24",
+      "shotsOnTarget": "11",
+      "wonCorners": "4",
+      "foulsCommitted": "10",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "41.1",
+      "totalShots": "7",
+      "shotsOnTarget": "4",
+      "wonCorners": "1",
+      "foulsCommitted": "10",
+      "offsides": "0",
+      "saves": "6",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": 4107
+   }
   },
   {
    "id": "401900852",
@@ -64,7 +740,148 @@
    "hs": "2",
    "as": "4",
    "venue": "Al Majma'a Sport City Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Mohamed Simakan",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Samú Costa",
+      "out": ""
+     },
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Aiman Yahya",
+      "out": "Nader Al Sharari"
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Lázaro",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Alfa Semedo",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Cristiano Ronaldo",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Alfa Semedo",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mohammed Al Baqawi",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Al-Hamdan",
+      "out": "Ângelo Gabriel"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nawaf Al-Harthi",
+      "out": "Ali Al Hussain"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Cristiano Ronaldo",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sami Al-Najei",
+      "out": "João Félix"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Al-Khaibari",
+      "out": "Samú Costa"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulrahman Ghareeb",
+      "out": "Rakan Al Ghamdi"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "40.3",
+      "totalShots": "8",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "6",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "59.7",
+      "totalShots": "21",
+      "shotsOnTarget": "9",
+      "wonCorners": "17",
+      "foulsCommitted": "9",
+      "offsides": "5",
+      "saves": "1",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900848",
@@ -77,7 +894,164 @@
    "hs": "0",
    "as": "2",
    "venue": "Prince Faisal bin Fahd Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Youssef En-Nesyri",
+      "out": ""
+     },
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Trézéguet",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Youssef En-Nesyri",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sultan Alessa",
+      "out": "Awad Dahal"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ahmed Al-Julaydan",
+      "out": "Muhannad Al-Shanqiti"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "George Ilenikhena",
+      "out": "Youssef En-Nesyri"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fahad Al Jayzani",
+      "out": "Teddy Okou"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Dion Lopy",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "George Ilenikhena",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ahmed Al Ghamdi",
+      "out": "Mukhtar Ali"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Suhaib Al Hawsawi",
+      "out": "Marwan Al-Sahafi"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Hussain Salem",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Saleh Al-Shehri",
+      "out": "Houssem Aouar"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Battal Al Harthi",
+      "out": "Leandro Antunes"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sulaiman Hazazi",
+      "out": "Hussain Al Shurafaa"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Bernard Mensah",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "28.2",
+      "totalShots": "6",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "71.8",
+      "totalShots": "14",
+      "shotsOnTarget": "5",
+      "wonCorners": "5",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 4359
+   }
   },
   {
    "id": "401900850",
@@ -90,7 +1064,124 @@
    "hs": "1",
    "as": "0",
    "venue": "Kingdom Arena",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "16'",
+      "half": 1,
+      "k": "pm",
+      "s": "home",
+      "who": "Ollie Watkins",
+      "out": ""
+     },
+     {
+      "min": "24'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mateo Borrell",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Faisal Al Sibyani",
+      "out": "Mateo Borrell"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Crysencio Summerville",
+      "out": "Salem Al-Dawsari"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sultan Mandash",
+      "out": "Hassan Al-Tambakti"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Faisal Al Sibyani",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Feras Al Ghamdi",
+      "out": "Abdullah Al Fahad"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulkarim Darisi",
+      "out": "Alimani Gory"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohamed Kanno",
+      "out": "Nasser Al-Dawsari"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Sergej Milinkovic-Savic",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Amar Al Yuhaybi",
+      "out": "Michy Batshuayi"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "66",
+      "totalShots": "22",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "3",
+      "offsides": "3",
+      "saves": "0",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "34",
+      "totalShots": "1",
+      "shotsOnTarget": "0",
+      "wonCorners": "1",
+      "foulsCommitted": "10",
+      "offsides": "6",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900849",
@@ -103,7 +1194,204 @@
    "hs": "1",
    "as": "5",
    "venue": "Prince Mohammed Bin Fahd Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "2'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Enzo Millot",
+      "out": ""
+     },
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ahmad Asiri",
+      "out": ""
+     },
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Majed Kanabah",
+      "out": ""
+     },
+     {
+      "min": "17'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Enzo Millot",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Joshua King",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Darwin Núñez",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Darwin Núñez",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mateo Benegas",
+      "out": "Musa Barrow"
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Joshua King",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Idrissa Gueye",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Darwin Núñez",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mateo Benegas",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hussain Al-Qahtani",
+      "out": "Sultan Al Farhan"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulelah Al-Malki",
+      "out": "Idrissa Gueye"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdoulie Mboge",
+      "out": "Fawaz Al Saqour"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mansour Hamzi",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Meshari Al Nemer",
+      "out": "Darwin Núñez"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Clayton Diandy",
+      "out": "Adil Boulbina"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thamer Al Khaibri",
+      "out": "Angelo Fulgini"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hussain Ahmed Al Issa",
+      "out": "Joshua King"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Al Zaid",
+      "out": "Enzo Millot"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "0",
+      "totalShots": "0",
+      "shotsOnTarget": "0",
+      "wonCorners": "0",
+      "foulsCommitted": "0",
+      "offsides": "0",
+      "saves": "0",
+      "yellowCards": "4",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "0",
+      "totalShots": "0",
+      "shotsOnTarget": "0",
+      "wonCorners": "0",
+      "foulsCommitted": "0",
+      "offsides": "0",
+      "saves": "0",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900846",
@@ -116,7 +1404,148 @@
    "hs": "2",
    "as": "0",
    "venue": "Al Taawon Club Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Jaime Seoane",
+      "out": ""
+     },
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Faris Al Ghamdi",
+      "out": ""
+     },
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Almogren",
+      "out": "Christian Bassogog"
+     },
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Abdullah Subayt",
+      "out": "Andrei Girotto"
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Younes El Bahraoui",
+      "out": ""
+     },
+     {
+      "min": "49'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Younes El Bahraoui",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Parfait Guiagon",
+      "out": ""
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Mohammed Al Hurayji",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nasser Al Haleel",
+      "out": "Parfait Guiagon"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yousef Al Shammari",
+      "out": "Abdulaziz Al-Bishi"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdulrahman Al Sharif",
+      "out": "Jaime Seoane"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marin Petkov",
+      "out": "Mohammed Al Kuwaykibi"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hussain Al Zarie",
+      "out": "Mohammed Al-Shanqiti"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nedim Bajrami",
+      "out": "Younes El Bahraoui"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "44.1",
+      "totalShots": "9",
+      "shotsOnTarget": "3",
+      "wonCorners": "4",
+      "foulsCommitted": "18",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "55.9",
+      "totalShots": "18",
+      "shotsOnTarget": "3",
+      "wonCorners": "7",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900900",
@@ -129,7 +1558,180 @@
    "hs": "0",
    "as": "4",
    "venue": "Prince Faisal bin Fahd Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Mohamed Kanno",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Abdul Keita",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Gabriel Martinelli",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Ollie Watkins",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hossam Majrashi",
+      "out": "Abdul Keita"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ali Lajami",
+      "out": "Hassan Al-Tambakti"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Essam Bahri",
+      "out": "Hussain Al Shurafaa"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sultan Alessa",
+      "out": "Teddy Okou"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Theo Hernández",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Gabriel Martinelli",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hamad Al-Yami",
+      "out": "Mohammed Mahzari"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Al-Owais",
+      "out": "Yassine Bounou"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Moteb Al-Harbi",
+      "out": "Theo Hernández"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sabri Abdu Dahal",
+      "out": "Gabriel Martinelli"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdulilah Al Tale",
+      "out": "Awad Dahal"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mohamed Kanno",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mohammed Al-Owais",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Battal Al Harthi",
+      "out": "Leandro Antunes"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "34",
+      "totalShots": "5",
+      "shotsOnTarget": "3",
+      "wonCorners": "0",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "9",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "66",
+      "totalShots": "30",
+      "shotsOnTarget": "13",
+      "wonCorners": "9",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900903",
@@ -142,7 +1744,212 @@
    "hs": "4",
    "as": "4",
    "venue": "Prince Abdullah Al-Faisal Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Josh Brownhill",
+      "out": ""
+     },
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Steven Bergwijn",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "pg",
+      "s": "away",
+      "who": "Yannick Carrasco",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Youssef En-Nesyri",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Josh Brownhill",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Roger Martínez",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Steven Bergwijn",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "George Ilenikhena",
+      "out": "Houssem Aouar"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ahmed Al Ghamdi",
+      "out": "Marwan Al-Sahafi"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ricardo Mathias",
+      "out": "Roger Martínez"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Abdullah Al Hawsawi",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Al Thani",
+      "out": "Yacine Adli"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hammam Al-Hammami",
+      "out": "Daniel Podence"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ahmed Al-Julaydan",
+      "out": "Muhannad Al-Shanqiti"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saleh Al-Shehri",
+      "out": "Richard Ríos"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Muath",
+      "out": "Abdi Faris"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Awad Al Nashri",
+      "out": "Abdullah Al Hawsawi"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sultan",
+      "out": "Dhari Al Anazi"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Saleh Al-Shehri",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Yannick Carrasco",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ricardo Mathias",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "George Ilenikhena",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "46.4",
+      "totalShots": "17",
+      "shotsOnTarget": "10",
+      "wonCorners": "4",
+      "foulsCommitted": "17",
+      "offsides": "0",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "53.6",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "3",
+      "foulsCommitted": "15",
+      "offsides": "0",
+      "saves": "6",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

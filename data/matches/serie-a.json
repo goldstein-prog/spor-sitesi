@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401875032",
@@ -11,7 +11,156 @@
    "away": "genoa",
    "hs": "3",
    "as": "0",
-   "venue": "New Balance Arena"
+   "venue": "New Balance Arena",
+   "detail": {
+    "events": [
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Eljif Elmas",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mario Mitaj",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Giorgio Scalvini",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Nikola Krstovic",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Stephan El Shaarawy",
+      "out": "Mikael Ellertsson"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Éderson",
+      "out": "Charles De Ketelaere"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tommaso Baldanzi",
+      "out": "Djibril Sow"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lorenzo Venturino",
+      "out": "Kingsley Ehizibue"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jon Rowe",
+      "out": "Eljif Elmas"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sead Kolasinac",
+      "out": "Davide Zappacosta"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lazar Samardzic",
+      "out": "Franck Kessié"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Vitinha",
+      "out": "Junior Messias"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ethan Meichtry",
+      "out": "Morten Frendrup"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gianluca Scamacca",
+      "out": "Nikola Krstovic"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Gianluca Scamacca",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "49.4",
+      "totalShots": "20",
+      "shotsOnTarget": "8",
+      "wonCorners": "5",
+      "foulsCommitted": "10",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "50.6",
+      "totalShots": "12",
+      "shotsOnTarget": "3",
+      "wonCorners": "3",
+      "foulsCommitted": "11",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874783",
@@ -23,7 +172,164 @@
    "away": "monza",
    "hs": "1",
    "as": "2",
-   "venue": "Allianz Stadium"
+   "venue": "Allianz Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Kerim Alajbegovic",
+      "out": ""
+     },
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Jan Ziólkowski",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Nick Woltemade",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Jay Robinson",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Patrick Cutrone",
+      "out": "Jay Robinson"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Exequiel Zeballos",
+      "out": "Dany Mota"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nico González",
+      "out": "Francisco Conceição"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Federico Gatti",
+      "out": "Pierre Kalulu"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jérémie Boga",
+      "out": "Kerim Alajbegovic"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Idrissa Touré",
+      "out": ""
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ebenezer Akinsanmiro",
+      "out": "Leonardo Colombo"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Saba Goglichidze",
+      "out": "Eddy Kouadio"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jeff Ekhator",
+      "out": "Zeki Çelik"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kenan Yildiz",
+      "out": "Andrea Cambiaso"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "og",
+      "s": "away",
+      "who": "Federico Gatti",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Manga Foe Ondoa",
+      "out": "Gustavo Varela"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55.2",
+      "totalShots": "13",
+      "shotsOnTarget": "3",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "4",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "44.8",
+      "totalShots": "5",
+      "shotsOnTarget": "2",
+      "wonCorners": "2",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401875016",
@@ -35,7 +341,220 @@
    "away": "lazio",
    "hs": "2",
    "as": "6",
-   "venue": "Stadio Benito Stirpe"
+   "venue": "Stadio Benito Stirpe",
+   "detail": {
+    "events": [
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Tomas Bobcek",
+      "out": ""
+     },
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Mattia Zaccagni",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Fisayo Dele-Bashiru",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Romano Floriani",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Gustav Isaksen",
+      "out": ""
+     },
+     {
+      "min": "46'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nicolò Rovella",
+      "out": ""
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Davide Frattesi",
+      "out": "Fisayo Dele-Bashiru"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Manuel Lazzari",
+      "out": "Romano Floriani"
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nicolò Rovella",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Antonio Raimondo",
+      "out": "Giorgi Kvernadze"
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alessio Zerbin",
+      "out": "Gabriele Bracaglia"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Manuel Lazzari",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Giorgio Cittadini",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Mattia Zaccagni",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Davide Frattesi",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Andrea Pinamonti",
+      "out": "Mattia Zaccagni"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Matteo Cancellieri",
+      "out": "Gustav Isaksen"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Enzo Tchato",
+      "out": "Farès Ghedjemis"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Anouar El Azzouzi",
+      "out": "Giacomo Calo"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aleksa Terzic",
+      "out": "Tomas Bobcek"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Albert Gudmundsson",
+      "out": "Tijjani Noslin"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Antonio Raimondo",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Romano Schmid",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "48.9",
+      "totalShots": "21",
+      "shotsOnTarget": "8",
+      "wonCorners": "5",
+      "foulsCommitted": "13",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "51.1",
+      "totalShots": "17",
+      "shotsOnTarget": "10",
+      "wonCorners": "4",
+      "foulsCommitted": "10",
+      "offsides": "0",
+      "saves": "6",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874996",
@@ -47,7 +566,156 @@
    "away": "inter",
    "hs": "1",
    "as": "5",
-   "venue": "Via Del Mare"
+   "venue": "Via Del Mare",
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Pio Esposito",
+      "out": ""
+     },
+     {
+      "min": "17'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Nicolò Barella",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Nicolò Barella",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Konan N’Dri",
+      "out": "Amar Ahmed"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tiago Gabriel",
+      "out": "Ali Dembélé"
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Willem Geubbels",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Curtis Jones",
+      "out": "Henrikh Mkhitaryan"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Marcus Thuram",
+      "out": "Lautaro Martínez"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Marcus Thuram",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Olaf Gorter",
+      "out": "Lassana Coulibaly"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ange-Yoan Bonny",
+      "out": "Pio Esposito"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alessandro Bastoni",
+      "out": "Yann Bisseck"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joel Monteiro",
+      "out": "Youssef Maleh"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Ange-Yoan Bonny",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Leonardo Bovio",
+      "out": "Djed Spence"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "31.9",
+      "totalShots": "18",
+      "shotsOnTarget": "8",
+      "wonCorners": "8",
+      "foulsCommitted": "14",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "68.1",
+      "totalShots": "8",
+      "shotsOnTarget": "7",
+      "wonCorners": "1",
+      "foulsCommitted": "8",
+      "offsides": "3",
+      "saves": "7",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874973",
@@ -59,7 +727,220 @@
    "away": "parma",
    "hs": "4",
    "as": "1",
-   "venue": "Mapei Stadium"
+   "venue": "Mapei Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Pontus Almqvist",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Ousmane Diallo",
+      "out": "Pontus Almqvist"
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Emanuele Valeri",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Domenico Berardi",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mandela Keita",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Nesta Elphege",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Vincent Sierro",
+      "out": "Hans Nicolussi Caviglia"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Christian Ordoñez",
+      "out": "Adrián Bernabé"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "El Bilal Toure",
+      "out": "Simone Lontani"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Cristian Volpato",
+      "out": "Domenico Berardi"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Sebastiano Esposito",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Adrián Bernabé",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Christian Ordoñez",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Josh Doig",
+      "out": "Rafael Obrador"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Benjamín Domínguez",
+      "out": "Armand Laurienté"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Benjamín Domínguez",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Vincent Sierro",
+      "out": ""
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kieron Bowie",
+      "out": "Sebastiano Esposito"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Darryl Bakola",
+      "out": "Nemanja Matic"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Kristian Thorstvedt",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "og",
+      "s": "home",
+      "who": "Emanuele Valeri",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "José Romero",
+      "out": "Mandela Keita"
+     },
+     {
+      "min": "90'+6'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Benjamín Domínguez",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "58",
+      "totalShots": "24",
+      "shotsOnTarget": "8",
+      "wonCorners": "10",
+      "foulsCommitted": "12",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "42",
+      "totalShots": "9",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "14",
+      "offsides": "4",
+      "saves": "5",
+      "yellowCards": "6",
+      "redCards": "0"
+     }
+    },
+    "attendance": 11760
+   }
   },
   {
    "id": "401875044",
@@ -71,7 +952,132 @@
    "away": "como",
    "hs": "1",
    "as": "1",
-   "venue": "San Siro"
+   "venue": "San Siro",
+   "detail": {
+    "events": [
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Fikayo Tomori",
+      "out": "Mario Gila"
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Christian Pulisic",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yan Couto",
+      "out": "Maxence Caqueret"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luis Milla",
+      "out": "Marc-Oliver Kempf"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nico Paz",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ardon Jashari",
+      "out": "Davide Bartesaghi"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ivan Smolcic",
+      "out": "Assane Diao"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sankhoun Diawara",
+      "out": "Strahinja Pavlovic"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Omari Hutchinson",
+      "out": "Alphadjo Cissè"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Francesco Camarda",
+      "out": "Gonçalo Ramos"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Samuele Ricci",
+      "out": "Máximo Perrone"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kaiki",
+      "out": "Álex Valle"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "50.8",
+      "totalShots": "17",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "16",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "49.2",
+      "totalShots": "13",
+      "shotsOnTarget": "3",
+      "wonCorners": "5",
+      "foulsCommitted": "11",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874813",
@@ -83,7 +1089,172 @@
    "away": "juventus",
    "hs": "0",
    "as": "3",
-   "venue": "Olimpico"
+   "venue": "Olimpico",
+   "detail": {
+    "events": [
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Randal Kolo Muani",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Matìas Soulè",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "pg",
+      "s": "away",
+      "who": "Nick Woltemade",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Marten de Roon",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Niccolò Pisilli",
+      "out": "Devyne Rensch"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Manu Koné",
+      "out": "Marten de Roon"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Evan Ndicka",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Francisco Conceição",
+      "out": "Nico González"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Teun Koopmeiners",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daniele Ghilardi",
+      "out": "Emanuele Lulli"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rodrigo Mora",
+      "out": "Paulo Dybala"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Francisco Conceição",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Santiago Castro",
+      "out": "Donyell Malen"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Pape Matar Sarr",
+      "out": "Weston McKennie"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Federico Gatti",
+      "out": "Andrea Cambiaso"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lloyd Kelly",
+      "out": "Jhon Lucumí"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kerim Alajbegovic",
+      "out": "Randal Kolo Muani"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "65.3",
+      "totalShots": "13",
+      "shotsOnTarget": "5",
+      "wonCorners": "8",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "7",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "34.7",
+      "totalShots": "16",
+      "shotsOnTarget": "10",
+      "wonCorners": "3",
+      "foulsCommitted": "12",
+      "offsides": "2",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 65559
+   }
   },
   {
    "id": "401874836",
@@ -95,7 +1266,212 @@
    "away": "bologna",
    "hs": "1",
    "as": "3",
-   "venue": "Stadio Artemio Franchi"
+   "venue": "Stadio Artemio Franchi",
+   "detail": {
+    "events": [
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Mateo Pellegrino",
+      "out": ""
+     },
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Joao Victor",
+      "out": "Pedro Gonçalves"
+     },
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Radu Dragusin",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Oussama El Azzouzi",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Viery",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Nadir Zortea",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Christ Inao Oulaï",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Roberto Piccoli",
+      "out": "Oussama El Azzouzi"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mikel Amondarain",
+      "out": "Nadir Zortea"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Matteo Darmian",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Christ Inao Oulaï",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Matteo Darmian",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Beto",
+      "out": "Mateo Pellegrino"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Cher Ndour",
+      "out": "Wilfried Gnonto"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Torbjørn Heggem",
+      "out": "Matteo Darmian"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "pg",
+      "s": "away",
+      "who": "Roberto Piccoli",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nicolò Fagioli",
+      "out": "Álex Jiménez"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Franco Mastantuono",
+      "out": "Joao Victor"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Juan Miranda",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Federico Bernardeschi",
+      "out": "Nikola Moro"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Jens Odgaard",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Eivind Helland",
+      "out": "Samuel Mbangula"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "47.5",
+      "totalShots": "13",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "13",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "52.5",
+      "totalShots": "12",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "13",
+      "offsides": "3",
+      "saves": "7",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874785",
@@ -107,7 +1483,164 @@
    "away": "cagliari",
    "hs": "1",
    "as": "0",
-   "venue": "Stadio Olimpico Grande Torino"
+   "venue": "Stadio Olimpico Grande Torino",
+   "detail": {
+    "events": [
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Nathan Patterson",
+      "out": ""
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Yerry Mina",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Rolando Mandragora",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Alessandro Romano",
+      "out": "Yerry Mina"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alieu Fadera",
+      "out": "Yukinari Sugawara"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Eray Cömert",
+      "out": "Adrian Ismajli"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alessio Cacciamani",
+      "out": "Nathan Patterson"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Zakaria Aboukhlal",
+      "out": "Gaetano Oristanio"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yanis Massolin",
+      "out": "Harry Winks"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pietro Pellegri",
+      "out": "Ché Adams"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nikola Vlasic",
+      "out": "Daniel Bragança"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jacopo Fazzini",
+      "out": "Michel Adopo"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alessandro Sugamele",
+      "out": "M'Bala Nzola"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Cesare Casadei",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Zakaria Aboukhlal",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Lucas Perri",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.6",
+      "totalShots": "13",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "14",
+      "offsides": "4",
+      "saves": "5",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.4",
+      "totalShots": "12",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "11",
+      "offsides": "5",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 21602
+   }
   },
   {
    "id": "401875118",
@@ -119,7 +1652,188 @@
    "away": "monza",
    "hs": "1",
    "as": "2",
-   "venue": "Stadio Pier Luigi Penzo"
+   "venue": "Stadio Pier Luigi Penzo",
+   "detail": {
+    "events": [
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Akor Adams",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Antoine Hainaut",
+      "out": ""
+     },
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Ebenezer Akinsanmiro",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Leonardo Colombo",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Akor Adams",
+      "out": ""
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Andrea Adorante",
+      "out": "Toni Fernández"
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dany Mota",
+      "out": "Ebenezer Akinsanmiro"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Gustavo Varela",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Gustavo Varela",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Filip Stankovic",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Exequiel Zeballos",
+      "out": "Jay Robinson"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Manga Foe Ondoa",
+      "out": "Leonardo Colombo"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pasquale Mazzocchi",
+      "out": "Antoine Hainaut"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thorir Johann Helgason",
+      "out": "Matteo Dagasso"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Juan Jesus",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thierry Correia",
+      "out": "Matías Moreno"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Albion Rrahmani",
+      "out": "Gianluca Busio"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Adam Bakoune",
+      "out": "Gustavo Varela"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Saba Goglichidze",
+      "out": "Andrea Carboni"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "52.8",
+      "totalShots": "6",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "4",
+      "offsides": "4",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "47.2",
+      "totalShots": "17",
+      "shotsOnTarget": "4",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 10400
+   }
   },
   {
    "id": "401875045",
@@ -131,7 +1845,148 @@
    "away": "udinese",
    "hs": "0",
    "as": "2",
-   "venue": "Stadio Luigi Ferraris"
+   "venue": "Stadio Luigi Ferraris",
+   "detail": {
+    "events": [
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tommaso Baldanzi",
+      "out": "Junior Messias"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Oier Zarraga",
+      "out": "Sandi Lovric"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Oier Zarraga",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Stephan El Shaarawy",
+      "out": "Mikael Ellertsson"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lorenzo Venturino",
+      "out": "Djibril Sow"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Idrissa Gueye",
+      "out": "Bayo Youssouf"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Idrissa Gueye",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Vitinha",
+      "out": "Hamed Traoré"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Samuel Wiafe",
+      "out": "Morten Frendrup"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Oier Zarraga",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "David Alaba",
+      "out": "Hassane Kamara"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Enzo Ebosse",
+      "out": "Nicolò Zaniolo"
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Enzo Ebosse",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Vitinha",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "56.8",
+      "totalShots": "9",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "15",
+      "offsides": "3",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "43.2",
+      "totalShots": "13",
+      "shotsOnTarget": "8",
+      "wonCorners": "4",
+      "foulsCommitted": "12",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401874777",
@@ -143,7 +1998,156 @@
    "away": "napoli",
    "hs": "2",
    "as": "2",
-   "venue": "New Balance Arena"
+   "venue": "New Balance Arena",
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Rasmus Højlund",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Franck Kessié",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Scott McTominay",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Leonardo Spinazzola",
+      "out": "Giovanni Di Lorenzo"
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Franck Kessié",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jon Rowe",
+      "out": "Eljif Elmas"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Éderson",
+      "out": "Franck Kessié"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Nikola Krstovic",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Stanislav Lobotka",
+      "out": "Billy Gilmour"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alisson Santos",
+      "out": "Matteo Politano"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Frank Anguissa",
+      "out": "Noa Lang"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gianluca Gaetano",
+      "out": "Nicola Zalewski"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sead Kolasinac",
+      "out": "Charles De Ketelaere"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gianluca Scamacca",
+      "out": "Nikola Krstovic"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "David Neres",
+      "out": "Rasmus Højlund"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "54.3",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "1",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "45.7",
+      "totalShots": "18",
+      "shotsOnTarget": "5",
+      "wonCorners": "7",
+      "foulsCommitted": "9",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

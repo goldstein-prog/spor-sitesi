@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401901992",
@@ -12,7 +12,164 @@
    "hs": "0",
    "as": "1",
    "venue": "Buffalo City Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Sphamandla Zikhali",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Imraan Jones",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Stanley Nwabali",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Riaan Hanamub",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Langelihle Mhlongo",
+      "out": "Sphamandla Zikhali"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Athini Maqokola",
+      "out": ""
+     },
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Boy Madingwane",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sirgio Kammies",
+      "out": "Asanele Bonani"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Xolani Sithole",
+      "out": "Banele Hlophe"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sammy Maphoko Seabi",
+      "out": "Khaya Mfecane"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Langelihle Mhlongo",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khomotjo Lekoloane",
+      "out": "Mondli Mbanjwa"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Muhammad Carrim",
+      "out": "Ibrahim Bance"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ntuthuko Mlotshwa",
+      "out": "Azola Tshobeni"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sphesihle Maduna",
+      "out": "Thandolwenkosi Ngwenya"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Keenan Phillips",
+      "out": "Nkosikhona Radebe"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "60.7",
+      "totalShots": "8",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "8",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "39.3",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901988",
@@ -25,7 +182,164 @@
    "hs": "0",
    "as": "2",
    "venue": "Chatsworth Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Saketso Moremi",
+      "out": ""
+     },
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Samkelo Maseko",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Brooklyn Poggenpoel",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Ndabayithethwa Ndlondlo",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thabo Nodada",
+      "out": "Kyle Jurgens"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ndabayithethwa Ndlondlo",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jean Lwamba",
+      "out": "Bokang Mokwena"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saziso Magawana",
+      "out": "Samkelo Maseko"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Katlego Otladisa",
+      "out": "Sibusiso Ncube"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Samkele Sihlali",
+      "out": "Onke Moletshe"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Leandro Sirino",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thabiso Mkhwanazi",
+      "out": "Msindisi Ndlovu"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Haashim Domingo",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Katlego Otladisa",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kabelo Mofokeng",
+      "out": "Mfanafuthi Mkhize"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Diala Manaka",
+      "out": "Saketso Moremi"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "57.8",
+      "totalShots": "10",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "16",
+      "offsides": "5",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "42.2",
+      "totalShots": "9",
+      "shotsOnTarget": "4",
+      "wonCorners": "3",
+      "foulsCommitted": "17",
+      "offsides": "3",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901987",
@@ -38,7 +352,164 @@
    "hs": "1",
    "as": "1",
    "venue": "Moses Mabhida Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Ethan Chislett",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Victor Letsoalo",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ethan Chislett",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mlungisi Mbunjana",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mduduzi Shabalala",
+      "out": "Ethan Chislett"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pule Sydney Mmodi",
+      "out": "Langelihle Phili"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Wandile Duba",
+      "out": "Elias Mokwana"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tshepo Kakora",
+      "out": ""
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mpho Mvelase",
+      "out": "Tshepo Kakora"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Siphesihle Ndlovu",
+      "out": "Lebohang Maboe"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ntandoyenkosi Nkosi",
+      "out": "Seluleko Mahlambi"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Inácio Santos",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Wandile Duba",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Asenele Velebayi",
+      "out": "Mfundo Vilakazi"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Patrick Fisher",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "McBeth Mahlangu",
+      "out": "Patrick Fisher"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "64.8",
+      "totalShots": "9",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "16",
+      "offsides": "0",
+      "saves": "0",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "35.2",
+      "totalShots": "7",
+      "shotsOnTarget": "1",
+      "wonCorners": "3",
+      "foulsCommitted": "16",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901991",
@@ -51,7 +522,148 @@
    "hs": "1",
    "as": "1",
    "venue": "Mbombela Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Sipho Sibiya",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Relebogile Mokhuoane",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kwandakwensizwa Mngonyama",
+      "out": "Sipho Sibiya"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Shadrack Kobedi",
+      "out": "Relebogile Mokhuoane"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sphesihle Jeza",
+      "out": "Manelis Mazibuko"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mlungisi Zwane",
+      "out": "Wonderboy Makhubu"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aphiwe Mpothwe",
+      "out": "Lesedi Alton Kapinga"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jaisen Jaren Clifford",
+      "out": "Christian Basomboli"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Vincent Pule",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Katlego Mohamme",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ntsako Neverdie Makhubela",
+      "out": "Boitumelo Malatjie"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Khetukuthula Ndlovu",
+      "out": "Ayabulela Konqobe"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Zakhele Lepasa",
+      "out": "Tebogo Potsane"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kabelo Lekalakala",
+      "out": "Thato Letshedi"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "46.8",
+      "totalShots": "14",
+      "shotsOnTarget": "4",
+      "wonCorners": "2",
+      "foulsCommitted": "17",
+      "offsides": "1",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "53.2",
+      "totalShots": "12",
+      "shotsOnTarget": "7",
+      "wonCorners": "0",
+      "foulsCommitted": "9",
+      "offsides": "3",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901989",
@@ -64,7 +676,156 @@
    "hs": "0",
    "as": "0",
    "venue": "Danie Craven Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Vusumuzi Mthabela",
+      "out": ""
+     },
+     {
+      "min": "6'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Chumani Butsaka",
+      "out": "Lehlogonolo Matlou"
+     },
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Sifiso Mdluli",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Tlakusani Mthethwa",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Siviwe Nkwali",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sicelo Masilela",
+      "out": "Phakamani Jwara"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Chumani Butsaka",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thabiso Lebitso",
+      "out": "Raoul Daniels"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ashley Du Preez",
+      "out": "Adeyanju Kazeem Lateef"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Olwethu Cele",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Menzi Chili",
+      "out": "Thabana Mabena"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Arigo Obus Godspower",
+      "out": "Sinoxolo Kwayiba"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Darrel Matsheke",
+      "out": "Tlakusani Mthethwa"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Cebolenkosi Mthethwa",
+      "out": "Mvelo Zikakayo"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Yanelisa Nomandela",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "38.2",
+      "totalShots": "5",
+      "shotsOnTarget": "0",
+      "wonCorners": "2",
+      "foulsCommitted": "13",
+      "offsides": "7",
+      "saves": "1",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "61.8",
+      "totalShots": "13",
+      "shotsOnTarget": "1",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "3",
+      "saves": "0",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901986",
@@ -77,7 +838,140 @@
    "hs": "0",
    "as": "0",
    "venue": "King Goodwill Zwelithini Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "16'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Makhehlene Makhaula",
+      "out": ""
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Evidence Makgopa",
+      "out": "Yanela Mbuthuma"
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Moses Mthembu",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Siyabonga Nzama",
+      "out": "Sanele Barns"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Thalente Mbatha",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Bheki Mabuza",
+      "out": "Mpho Padime"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mthetheleli Mthiyane",
+      "out": "Makhehlene Makhaula"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luyanda Khumalo",
+      "out": "Lindokuhle Zikhali"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Wandile Ngema",
+      "out": "Thulani Gumede"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lundi Mahala",
+      "out": "Nqaba Xulu"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Simphiwe Selepe",
+      "out": "Kamogelo Sebelebele"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohau Nkota",
+      "out": "Thalente Mbatha"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mpho Chabatsane",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "37",
+      "totalShots": "1",
+      "shotsOnTarget": "0",
+      "wonCorners": "2",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "63",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "5",
+      "foulsCommitted": "12",
+      "offsides": "1",
+      "saves": "0",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901985",
@@ -90,7 +984,140 @@
    "hs": "0",
    "as": "1",
    "venue": "Old Peter Mokaba Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ndamulelo Maphangule",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Banele Mnguni",
+      "out": "Lucky Malatsi"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nduduzo Sibiya",
+      "out": "Osborn Maluleke"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Eroine Agnikoi",
+      "out": "Nhlanhla Gasa"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Banele Mnguni",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Lungelo Nguse",
+      "out": ""
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Ndamulelo Maphangule",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ronaldo Van Neel",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Monty Batlhabane",
+      "out": "Banele Mnguni"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khulekani Shezi",
+      "out": "Ayabulela Maxwele"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sabelo Sithole",
+      "out": "Nhlanhla Zwane"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sekou Baba",
+      "out": "Ronaldo Van Neel"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Eroine Agnikoi",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "34.8",
+      "totalShots": "17",
+      "shotsOnTarget": "4",
+      "wonCorners": "6",
+      "foulsCommitted": "15",
+      "offsides": "5",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "65.2",
+      "totalShots": "14",
+      "shotsOnTarget": "3",
+      "wonCorners": "8",
+      "foulsCommitted": "10",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901983",
@@ -103,7 +1130,164 @@
    "hs": "0",
    "as": "0",
    "venue": "Royal Bafokeng Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "9'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Yanga Madiba",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Ethan Chislett",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Yanga Madiba",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thabiso Mkhwanazi",
+      "out": "Sibusiso Ncube"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Siphosakhe Ntiyantiya",
+      "out": "Onke Moletshe"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mduduzi Shabalala",
+      "out": "Ethan Chislett"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lebohang Maboe",
+      "out": "Elias Mokwana"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mfundo Vilakazi",
+      "out": "Siphesihle Ndlovu"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Katlego Otladisa",
+      "out": "Msindisi Ndlovu"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Bradley Cross",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Langelihle Phili",
+      "out": "Bradley Cross"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Samkele Sihlali",
+      "out": "Saketso Moremi"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khanyisa Mayo",
+      "out": "Pule Sydney Mmodi"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mfundo Vilakazi",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Patrick Motsoeneng",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ndabayithethwa Ndlondlo",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "34.3",
+      "totalShots": "2",
+      "shotsOnTarget": "0",
+      "wonCorners": "1",
+      "foulsCommitted": "13",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "65.7",
+      "totalShots": "10",
+      "shotsOnTarget": "1",
+      "wonCorners": "5",
+      "foulsCommitted": "13",
+      "offsides": "1",
+      "saves": "0",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901982",
@@ -116,7 +1300,132 @@
    "hs": "0",
    "as": "2",
    "venue": "Peter Mokaba Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Sizani Makgalaka",
+      "out": "Chibuike Ohizu"
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Lungelo Nguse",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ndongani Samba Gilbani O’Neil",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lehlohonolo Mojela",
+      "out": "Thabo Nkwana"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Sizani Makgalaka",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alwande Booysen",
+      "out": "Nhlanhla Zwane"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thato Khiba",
+      "out": "Athenkosi Mcaba"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Malekgene Mampuru",
+      "out": "Mcedi Vandala"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thokozani Praisegod Khumalo",
+      "out": "Lungelo Nguse"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Osborn Maluleke",
+      "out": "Ronaldo Van Neel"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Themba Mantshiyane",
+      "out": "Nqobeko Siphelele Dlamini"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Thokozani Praisegod Khumalo",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "53.3",
+      "totalShots": "18",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "13",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "46.7",
+      "totalShots": "11",
+      "shotsOnTarget": "5",
+      "wonCorners": "1",
+      "foulsCommitted": "7",
+      "offsides": "5",
+      "saves": "3",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901981",
@@ -129,7 +1438,140 @@
    "hs": "1",
    "as": "0",
    "venue": "Moses Mabhida Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "og",
+      "s": "home",
+      "who": "Kwandakwensizwa Mngonyama",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Langelihle Ndlovu",
+      "out": "Mlungisi Zwane"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lesedi Alton Kapinga",
+      "out": "Shane Saralina"
+     },
+     {
+      "min": "49'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mondli Mbanjwa",
+      "out": ""
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khetukuthula Ndlovu",
+      "out": "Boitumelo Malatjie"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Thapelo Matlhoko",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Langelihle Mhlongo",
+      "out": "Sphesihle Maduna"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Moses Shummah",
+      "out": "Thapelo Matlhoko"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sphamandla Zikhali",
+      "out": "Siyanda Hlangabeza"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Keenan Phillips",
+      "out": "Nkosikhona Radebe"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Khomotjo Lekoloane",
+      "out": "Mondli Mbanjwa"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ntsako Neverdie Makhubela",
+      "out": "Ayabulela Konqobe"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mancoba Zwane",
+      "out": "Wonderboy Makhubu"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "45.6",
+      "totalShots": "13",
+      "shotsOnTarget": "6",
+      "wonCorners": "9",
+      "foulsCommitted": "8",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "54.4",
+      "totalShots": "13",
+      "shotsOnTarget": "2",
+      "wonCorners": "9",
+      "foulsCommitted": "16",
+      "offsides": "0",
+      "saves": "6",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901979",
@@ -142,7 +1584,140 @@
    "hs": "2",
    "as": "0",
    "venue": "Sugar Ray Xulu Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Nqaba Xulu",
+      "out": ""
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Moses Mthembu",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Manelis Mazibuko",
+      "out": "Jaisen Jaren Clifford"
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sphesihle Jeza",
+      "out": "Christian Basomboli"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Zakhele Lepasa",
+      "out": "Thato Letshedi"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Siyabonga Nzama",
+      "out": "Thulani Gumede"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sanele Barns",
+      "out": "Wandile Ngema"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lundi Mahala",
+      "out": "Nqaba Xulu"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Lundi Mahala",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jody February",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Relebogile Mokhuoane",
+      "out": "Tebogo Potsane"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luyanda Khumalo",
+      "out": "Lindokuhle Zikhali"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Shadrack Kobedi",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "33.7",
+      "totalShots": "11",
+      "shotsOnTarget": "5",
+      "wonCorners": "3",
+      "foulsCommitted": "4",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "66.3",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "3",
+      "foulsCommitted": "5",
+      "offsides": "3",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901984",
@@ -168,7 +1743,140 @@
    "hs": "0",
    "as": "1",
    "venue": "Solomon Mahlangu Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Thabana Mabena",
+      "out": ""
+     },
+     {
+      "min": "45'+2'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Melusi Mathebula",
+      "out": "Sipho Maseti"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sedwyn George",
+      "out": "Mlungisi Mbunjana"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "McBeth Mahlangu",
+      "out": "Lennol Mathebula"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ntandoyenkosi Nkosi",
+      "out": "Seluleko Mahlambi"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sicelo Masilela",
+      "out": "Khunganani Sigadi"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Vusumuzi Mthabela",
+      "out": "Thabana Mabena"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Olwethu Cele",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Siphesihle Tati",
+      "out": "Anslin Williams"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Katekani Mhlongo",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Konke Khwanya",
+      "out": "Siphosethu Ndlabi"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Yanelisa Nomandela",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Tshepo Kakora",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.2",
+      "totalShots": "9",
+      "shotsOnTarget": "1",
+      "wonCorners": "2",
+      "foulsCommitted": "21",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.8",
+      "totalShots": "19",
+      "shotsOnTarget": "5",
+      "wonCorners": "7",
+      "foulsCommitted": "15",
+      "offsides": "0",
+      "saves": "0",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401901980",

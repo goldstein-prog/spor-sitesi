@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:47+00:00",
+ "updated": "2026-12-21T19:58+00:00",
  "matches": [
   {
    "id": "401882769",
@@ -11,7 +11,180 @@
    "away": "osasuna",
    "hs": "5",
    "as": "0",
-   "venue": "Santiago Bernabéu"
+   "venue": "Santiago Bernabéu",
+   "detail": {
+    "events": [
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Raúl Moro",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Kylian Mbappé",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Valentin Rosier",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Iñigo Arguibide",
+      "out": "Valentin Rosier"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Bernardo Silva",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Romain Del Castillo",
+      "out": "Jon Moncayola"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Arda Güler",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Álvaro Carreras",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Raúl García",
+      "out": "Ante Budimir"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Rockson Yeboah",
+      "out": "Enzo Boyomo"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Vinícius Júnior",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Brahim Díaz",
+      "out": "Kylian Mbappé"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Carlos Espí",
+      "out": "Jude Bellingham"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Endrick",
+      "out": "Arda Güler"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thiago Pitarch",
+      "out": "Bernardo Silva"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jonathan Dubasin",
+      "out": "Raúl Moro"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ferland Mendy",
+      "out": "Álvaro Carreras"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Carlos Espí",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "63.7",
+      "totalShots": "29",
+      "shotsOnTarget": "10",
+      "wonCorners": "10",
+      "foulsCommitted": "13",
+      "offsides": "3",
+      "saves": "0",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "36.3",
+      "totalShots": "7",
+      "shotsOnTarget": "0",
+      "wonCorners": "0",
+      "foulsCommitted": "17",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 68106
+   }
   },
   {
    "id": "401882772",
@@ -23,7 +196,180 @@
    "away": "celta-vigo",
    "hs": "1",
    "as": "1",
-   "venue": "RCDE Stadium"
+   "venue": "RCDE Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "16'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Javi Hernandez",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Javi Rodríguez",
+      "out": ""
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Javi Hernandez",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sergio Carreira",
+      "out": "Javi Rodríguez"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Williot Swedberg",
+      "out": "Javi Galán"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jofre Carreras",
+      "out": "Marcos Fernández"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pol Lozano",
+      "out": "Alejandro Santiago"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ilaix Moriba",
+      "out": "Marcos Alonso"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tyrhys Dolan",
+      "out": "Bryan Zaragoza"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Leandro Cabrera",
+      "out": "Javi Hernandez"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Ilaix Moriba",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Couhaib Driouech",
+      "out": "Hugo Álvarez"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Hugo González",
+      "out": "Pablo Durán"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Javier Puado",
+      "out": "Roger Hinojo"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ferran Jutglà",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Aleix Febas",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "r",
+      "s": "away",
+      "who": "Aleix Febas",
+      "out": ""
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "pm",
+      "s": "home",
+      "who": "Javier Puado",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "52.8",
+      "totalShots": "21",
+      "shotsOnTarget": "6",
+      "wonCorners": "11",
+      "foulsCommitted": "18",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "47.2",
+      "totalShots": "13",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "13",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "1"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401882758",
@@ -35,7 +381,188 @@
    "away": "racing-santander",
    "hs": "4",
    "as": "0",
-   "venue": "Ramón Sánchez Pizjuán Stadium"
+   "venue": "Ramón Sánchez Pizjuán Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "14'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Robbie Ure",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Rubén Vargas",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Facundo González",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jorge Castellanos Del Olmo",
+      "out": "Iker Luque"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Aarón Martín",
+      "out": "Facundo González"
+     },
+     {
+      "min": "47'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Pedro Felipe",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Asier Villalibre",
+      "out": "Sergio Canales"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Iñigo Vicente",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Isaac Romero",
+      "out": "Robbie Ure"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Lucien Agoumé",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Giorgi Kochorashvili",
+      "out": "Jon Guridi"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Chidera Ejuke",
+      "out": "Rubén Vargas"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Matteo Prati",
+      "out": "Iñigo Vicente"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Isaac Romero",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Giorgi Kochorashvili",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Juan Carlos Arana",
+      "out": "Yassir Zabiri"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Manu Bueno",
+      "out": "Lucien Agoumé"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marc Scuri",
+      "out": "Felix Correia"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Marc Scuri",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "39.9",
+      "totalShots": "23",
+      "shotsOnTarget": "10",
+      "wonCorners": "6",
+      "foulsCommitted": "19",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "60.1",
+      "totalShots": "11",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "7",
+      "offsides": "0",
+      "saves": "7",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": 34592
+   }
   },
   {
    "id": "401882757",
@@ -47,7 +574,188 @@
    "away": "espanyol",
    "hs": "0",
    "as": "2",
-   "venue": "Mestalla Stadium"
+   "venue": "Mestalla Stadium",
+   "detail": {
+    "events": [
+     {
+      "min": "9'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Roberto Fernández",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "César Tárrega",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Umar Sadiq",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Luis Rioja",
+      "out": ""
+     },
+     {
+      "min": "45'+1'",
+      "half": 1,
+      "k": "og",
+      "s": "away",
+      "who": "Copete",
+      "out": ""
+     },
+     {
+      "min": "47'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Vanja Drkusic",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Javi Guerra",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "David Otorbi",
+      "out": "Luis Rioja"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Arnau Martínez",
+      "out": "Pablo Maffeo"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pepelu",
+      "out": "Copete"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Arnau Martínez",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Urko Gonzalez",
+      "out": "Bryan Zaragoza"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alejandro Santiago",
+      "out": "Edu Expósito"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Harvey Elliott",
+      "out": "José Gayà"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jesús Vázquez",
+      "out": "Guido Rodríguez"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Marcos Fernández",
+      "out": "Roberto Fernández"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Pere Milla",
+      "out": "Javi Hernandez"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Leandro Cabrera",
+      "out": "Vanja Drkusic"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Marcos Fernández",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "50.8",
+      "totalShots": "14",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "19",
+      "offsides": "2",
+      "saves": "6",
+      "yellowCards": "5",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "49.2",
+      "totalShots": "13",
+      "shotsOnTarget": "6",
+      "wonCorners": "7",
+      "foulsCommitted": "10",
+      "offsides": "6",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 43723
+   }
   },
   {
    "id": "401882760",
@@ -59,7 +767,220 @@
    "away": "villarreal",
    "hs": "1",
    "as": "3",
-   "venue": "El Sadar"
+   "venue": "El Sadar",
+   "detail": {
+    "events": [
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Aimar Oroz",
+      "out": ""
+     },
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Carlos Romero",
+      "out": ""
+     },
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ante Budimir",
+      "out": ""
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Santi Comesaña",
+      "out": ""
+     },
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Logan Costa",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Georges Mikautadze",
+      "out": ""
+     },
+     {
+      "min": "35'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Georges Mikautadze",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Aimar Oroz",
+      "out": ""
+     },
+     {
+      "min": "45'+5'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Enzo Boyomo",
+      "out": ""
+     },
+     {
+      "min": "45'+8'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Nicolas Pépé",
+      "out": ""
+     },
+     {
+      "min": "45'+8'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Jon Moncayola",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jorge Herrando",
+      "out": "Moi Gómez"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gerard Moreno",
+      "out": "Nicolas Pépé"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ayoze Pérez",
+      "out": "Carlos Romero"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nizar El Jmili",
+      "out": "Alberto Moleiro"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Carlos Macià",
+      "out": "Santi Comesaña"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alex Freeman",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Diego Rico",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Enrique Barja",
+      "out": "Raúl Moro"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lucas Torró",
+      "out": "Rubén García"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Iñigo Arguibide",
+      "out": "Jon Moncayola"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Raúl García",
+      "out": "Ante Budimir"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Juan Foyth",
+      "out": "Alex Freeman"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "35.3",
+      "totalShots": "15",
+      "shotsOnTarget": "6",
+      "wonCorners": "3",
+      "foulsCommitted": "11",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "64.7",
+      "totalShots": "15",
+      "shotsOnTarget": "6",
+      "wonCorners": "5",
+      "foulsCommitted": "17",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": 18359
+   }
   },
   {
    "id": "401882762",
@@ -71,7 +992,172 @@
    "away": "real-sociedad",
    "hs": "3",
    "as": "0",
-   "venue": "Spotify Camp Nou"
+   "venue": "Spotify Camp Nou",
+   "detail": {
+    "events": [
+     {
+      "min": "1'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Raphinha",
+      "out": ""
+     },
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Raphinha",
+      "out": ""
+     },
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Gerard Martín",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "João Cancelo",
+      "out": "Karim Adeyemi"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yangel Herrera",
+      "out": "Jon Gorrotxategi"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "João Cancelo",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Orri Óskarsson",
+      "out": "Takefusa Kubo"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dominik Livakovic",
+      "out": "Joan García"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jon Martín",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Xavi Espart",
+      "out": "Raphinha"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pedri",
+      "out": "Dani Olmo"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Arsen Zakharyan",
+      "out": "Beñat Turrientes"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Daniel Díaz",
+      "out": "Gonçalo Guedes"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gabriel Jesus",
+      "out": "Fermín López"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ibai Aguirre",
+      "out": "Mikel Oyarzabal"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gavi",
+      "out": "Anthony Gordon"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jon Aramburu",
+      "out": "Héctor Fort"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "61.3",
+      "totalShots": "20",
+      "shotsOnTarget": "7",
+      "wonCorners": "6",
+      "foulsCommitted": "8",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "0",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "38.7",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "12",
+      "offsides": "5",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401882759",
@@ -83,7 +1169,196 @@
    "away": "malaga",
    "hs": "3",
    "as": "2",
-   "venue": "Estadio de Vallecas"
+   "venue": "Estadio de Vallecas",
+   "detail": {
+    "events": [
+     {
+      "min": "3'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Adrián Niño",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "og",
+      "s": "home",
+      "who": "Alfonso Herrero",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Óscar González",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Andrei Ratiu",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Mujaid Sadick",
+      "out": ""
+     },
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Rafa Rodríguez",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Álex Pastor",
+      "out": "Fernando Calero"
+     },
+     {
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Adrià Pedrosa",
+      "out": ""
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Jorge de Frutos",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Randy Nteka",
+      "out": "Sergio Camello"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gnangoro Bouare Samake",
+      "out": "Unai López"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Izan Merino",
+      "out": "Rafa Rodríguez"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Juan Cruz",
+      "out": "Joaquín Muñoz"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alexandre Alemão",
+      "out": "Isi Palazón"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Giorgi Tsitaishvili",
+      "out": "Jorge de Frutos"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Adrián Niño",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jens Cajuste",
+      "out": "David Larrubia"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Adrián López Molina",
+      "out": "Óscar González"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marash Kumbulla",
+      "out": "Óscar Valentín"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Pathé Ciss",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "48.5",
+      "totalShots": "17",
+      "shotsOnTarget": "8",
+      "wonCorners": "12",
+      "foulsCommitted": "6",
+      "offsides": "5",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "51.5",
+      "totalShots": "17",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "7",
+      "offsides": "0",
+      "saves": "6",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401882764",
@@ -95,7 +1370,156 @@
    "away": "atletico-madrid",
    "hs": "0",
    "as": "2",
-   "venue": "Balaidos"
+   "venue": "Balaidos",
+   "detail": {
+    "events": [
+     {
+      "min": "33'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Hugo Burcio",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ilaix Moriba",
+      "out": ""
+     },
+     {
+      "min": "45'+2'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Marcos Llorente",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marcos Alonso",
+      "out": "Carl Starfelt"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Andrés Antañón",
+      "out": "Hugo Burcio"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ferran Jutglà",
+      "out": "Hugo Álvarez"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jones El-Abdellaoui",
+      "out": "Javi Rueda"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jonathan David",
+      "out": "Arnau Ortiz"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Marc Pubill",
+      "out": "Lee Kang-In"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Cristian Romero",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Dávid Hancko",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Williot Swedberg",
+      "out": "Ilaix Moriba"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Robin Le Normand",
+      "out": "Cristian Romero"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Dávid Hancko",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Johnny Cardoso",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "41.4",
+      "totalShots": "13",
+      "shotsOnTarget": "3",
+      "wonCorners": "6",
+      "foulsCommitted": "19",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "58.6",
+      "totalShots": "17",
+      "shotsOnTarget": "6",
+      "wonCorners": "8",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": 20778
+   }
   },
   {
    "id": "401882766",
@@ -107,7 +1531,172 @@
    "away": "elche",
    "hs": "2",
    "as": "0",
-   "venue": "Mendizorrotza"
+   "venue": "Mendizorrotza",
+   "detail": {
+    "events": [
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Kevin Lomónaco",
+      "out": "Pedro Bigas"
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Ángel Pérez",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Toni Martínez",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Grady Diangana",
+      "out": "Javier Morcillo"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abiel Osorio",
+      "out": "Fer Niño"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Nahuel Tenaglia",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Toni Martínez",
+      "out": ""
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Miguel Rodríguez",
+      "out": "Toni Martínez"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Carles Aleñá",
+      "out": "Denis Suárez"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Abde Rebbach",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Lucas Boyé",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Josan",
+      "out": "José Antonio Morente"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ezequiel Ponce",
+      "out": "Martim Neto"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Carlos Protesoni",
+      "out": "Pablo Ibáñez"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Xanet Oláiz",
+      "out": "Jonny"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mariano Díaz",
+      "out": "Lucas Boyé"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ezequiel Ponce",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "41.6",
+      "totalShots": "18",
+      "shotsOnTarget": "7",
+      "wonCorners": "6",
+      "foulsCommitted": "17",
+      "offsides": "4",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "58.4",
+      "totalShots": "7",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "13",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 15773
+   }
   },
   {
    "id": "401882761",
@@ -119,7 +1708,164 @@
    "away": "levante",
    "hs": "1",
    "as": "0",
-   "venue": "Estadio Coliseum"
+   "venue": "Estadio Coliseum",
+   "detail": {
+    "events": [
+     {
+      "min": "2'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Johan Mojica",
+      "out": ""
+     },
+     {
+      "min": "26'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Dani Carvajal",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Nacho Pérez",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Andrés García",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Iván Romero",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Etta Eyong",
+      "out": "Petar Ratkov"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ramón Terrats",
+      "out": "Dani Carvajal"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Enes Ünal",
+      "out": "Ivan Azón"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thiago Fernández",
+      "out": "Enzo Bardeli"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Víctor García",
+      "out": "Hugo Sotelo"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Francho Serrano",
+      "out": "Mario Martín"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Enes Ünal",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "r",
+      "s": "away",
+      "who": "Nacho Pérez",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yanis Kasonga Musuayi",
+      "out": "Iván Romero"
+     },
+     {
+      "min": "90'+6'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Yanis Kasonga Musuayi",
+      "out": ""
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ramón Terrats",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "47.8",
+      "totalShots": "16",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "52.2",
+      "totalShots": "5",
+      "shotsOnTarget": "2",
+      "wonCorners": "2",
+      "foulsCommitted": "13",
+      "offsides": "3",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "1"
+     }
+    },
+    "attendance": 7349
+   }
   },
   {
    "id": "401882763",
@@ -131,7 +1877,180 @@
    "away": "real-madrid",
    "hs": "0",
    "as": "3",
-   "venue": "Riazor"
+   "venue": "Riazor",
+   "detail": {
+    "events": [
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Eduardo Camavinga",
+      "out": ""
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "pg",
+      "s": "away",
+      "who": "Kylian Mbappé",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Bernardo Silva",
+      "out": "Eduardo Camavinga"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luismi Cruz",
+      "out": "David Mella"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Kylian Mbappé",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marc Casadó",
+      "out": "Lorenzo Amatucci"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Adama Traoré",
+      "out": "Mario Soriano Carreno"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Riki Rodríguez",
+      "out": "Diego Villares"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Yeremay Hernández",
+      "out": "Pierre-Emerick Aubameyang"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Jude Bellingham",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Vinícius Júnior",
+      "out": "Arda Güler"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Miguel Loureiro",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Kylian Mbappé",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Marc Casadó",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Trent Alexander-Arnold",
+      "out": "Jude Bellingham"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Endrick",
+      "out": "Kylian Mbappé"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Denzel Dumfries",
+      "out": "Yan Diomande"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Adrià Altimira",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "44.4",
+      "totalShots": "14",
+      "shotsOnTarget": "7",
+      "wonCorners": "4",
+      "foulsCommitted": "17",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "55.6",
+      "totalShots": "14",
+      "shotsOnTarget": "6",
+      "wonCorners": "6",
+      "foulsCommitted": "10",
+      "offsides": "2",
+      "saves": "7",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401882765",
