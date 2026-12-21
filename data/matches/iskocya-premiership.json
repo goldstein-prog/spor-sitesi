@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401878311",
-   "league": "iskocya-premiership",
-   "date": "2026-12-13T15:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "heart-of-midlothian",
-   "away": "motherwell",
-   "hs": "3",
-   "as": "0",
-   "venue": "Tynecastle Park",
-   "light": true
-  },
   {
    "id": "401878307",
    "league": "iskocya-premiership",

@@ -63,21 +63,21 @@
    "p": 10
   },
   {
+   "team": "Mumbai City FC",
+   "o": 10,
+   "av": -9,
+   "p": 6
+  },
+  {
    "team": "Odisha FC",
    "o": 8,
    "av": -6,
    "p": 3
   },
   {
-   "team": "Mumbai City FC",
-   "o": 9,
-   "av": -10,
-   "p": 3
-  },
-  {
    "team": "Inter Kashi",
-   "o": 9,
-   "av": -17,
+   "o": 10,
+   "av": -18,
    "p": 2
   }
  ]

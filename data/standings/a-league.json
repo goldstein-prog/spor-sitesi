@@ -15,13 +15,13 @@
    "p": 15
   },
   {
-   "team": "Macarthur FC",
-   "o": 7,
-   "av": 4,
+   "team": "Western Sydney Wanderers FC",
+   "o": 8,
+   "av": 3,
    "p": 14
   },
   {
-   "team": "Western Sydney Wanderers FC",
+   "team": "Macarthur FC",
    "o": 8,
    "av": 3,
    "p": 14
@@ -57,15 +57,15 @@
    "p": 7
   },
   {
+   "team": "Central Coast Mariners FC",
+   "o": 8,
+   "av": -6,
+   "p": 6
+  },
+  {
    "team": "Newcastle Jets",
    "o": 6,
    "av": -5,
-   "p": 3
-  },
-  {
-   "team": "Central Coast Mariners FC",
-   "o": 7,
-   "av": -7,
    "p": 3
   },
   {

@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401883091",
-   "league": "laliga-2",
-   "date": "2026-12-13T13:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "eibar",
-   "away": "sporting-gijon",
-   "hs": "0",
-   "as": "0",
-   "venue": "Ipurua",
-   "light": true
-  },
-  {
-   "id": "401883090",
-   "league": "laliga-2",
-   "date": "2026-12-13T15:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "granada",
-   "away": "girona",
-   "hs": "0",
-   "as": "0",
-   "venue": "Nuevo Estadio de Los Cármenes",
-   "light": true
-  },
-  {
-   "id": "401883092",
-   "league": "laliga-2",
-   "date": "2026-12-13T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "cordoba",
-   "away": "castellon",
-   "hs": "1",
-   "as": "4",
-   "venue": "Estadio Municipal Nuevo El Arcángel",
-   "light": true
-  },
-  {
-   "id": "401883088",
-   "league": "laliga-2",
-   "date": "2026-12-13T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "mallorca",
-   "away": "burgos",
-   "hs": "1",
-   "as": "0",
-   "venue": "Estadi Mallorca Son Moix",
-   "light": true
-  },
   {
    "id": "401883087",
    "league": "laliga-2",
@@ -213,7 +161,7 @@
    "id": "401883300",
    "league": "laliga-2",
    "date": "2026-12-21T19:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "home": "rc-celta-fortuna",
    "away": "eldense",

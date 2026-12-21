@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401882776",
-   "league": "la-liga",
-   "date": "2026-12-13T13:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "atletico-madrid",
-   "away": "valencia",
-   "hs": "2",
-   "as": "2",
-   "venue": "Riyadh Air Metropolitano"
-  },
-  {
-   "id": "401882774",
-   "league": "la-liga",
-   "date": "2026-12-13T15:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "deportivo",
-   "away": "athletic-club",
-   "hs": "1",
-   "as": "1",
-   "venue": "Riazor"
-  },
-  {
-   "id": "401882768",
-   "league": "la-liga",
-   "date": "2026-12-13T17:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "real-sociedad",
-   "away": "getafe",
-   "hs": "2",
-   "as": "0",
-   "venue": "Reale Arena"
-  },
   {
    "id": "401882769",
    "league": "la-liga",
@@ -181,7 +145,7 @@
    "as": null,
    "venue": "San Mamés",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -191,8 +155,8 @@
       "pos": "G"
      },
      {
-      "name": "Jesús Areso",
-      "jersey": "12",
+      "name": "Hugo Rincón",
+      "jersey": "15",
       "place": 2,
       "pos": "RB"
      },
@@ -203,14 +167,14 @@
       "pos": "LB"
      },
      {
-      "name": "Beñat Prados",
-      "jersey": "6",
+      "name": "Beñat Gerenabarrena",
+      "jersey": "24",
       "place": 4,
       "pos": "LM"
      },
      {
-      "name": "Aitor Paredes",
-      "jersey": "4",
+      "name": "Dani Vivian",
+      "jersey": "3",
       "place": 5,
       "pos": "CD-R"
      },
@@ -221,8 +185,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Álex Berenguer",
-      "jersey": "7",
+      "name": "Robert Navarro",
+      "jersey": "23",
       "place": 7,
       "pos": "AM-R"
      },
@@ -251,9 +215,7 @@
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Beñat Gerenabarrena"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -264,7 +226,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -274,14 +236,14 @@
       "pos": "G"
      },
      {
-      "name": "Ángel Ortiz",
-      "jersey": "12",
+      "name": "Héctor Bellerín",
+      "jersey": "2",
       "place": 2,
       "pos": "RB"
      },
      {
-      "name": "Fran García",
-      "jersey": "11",
+      "name": "Junior Firpo",
+      "jersey": "23",
       "place": 3,
       "pos": "LB"
      },
@@ -298,14 +260,14 @@
       "pos": "CD-R"
      },
      {
-      "name": "Diego Llorente",
-      "jersey": "3",
+      "name": "Natan",
+      "jersey": "4",
       "place": 6,
       "pos": "CD-L"
      },
      {
-      "name": "Rodrigo Riquelme",
-      "jersey": "17",
+      "name": "Aitor Ruibal",
+      "jersey": "24",
       "place": 7,
       "pos": "AM-R"
      },
@@ -334,10 +296,7 @@
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Natan",
-     "Pablo Fornals"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "G",

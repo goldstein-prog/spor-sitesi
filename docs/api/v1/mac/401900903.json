@@ -1,1 +1,1 @@
-{"id":"401900903","league":"suudi-pro-lig","date":"2026-12-21T17:00Z","completed":false,"home":"al-ittihad","away":"al-shabab","score":null,"venue":"Prince Abdullah Al-Faisal Stadium","referee":null,"prob":{"home":0.526,"draw":0.244,"away":0.23},"xg":[1.66,1.01]}
+{"id":"401900903","league":"suudi-pro-lig","date":"2026-12-21T17:00Z","completed":true,"home":"al-ittihad","away":"al-shabab","score":["4","4"],"venue":"Prince Abdullah Al-Faisal Stadium","referee":null,"prob":{"home":0.524,"draw":0.245,"away":0.231},"xg":[1.65,1.01]}

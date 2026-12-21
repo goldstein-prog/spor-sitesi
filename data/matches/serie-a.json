@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401875007",
-   "league": "serie-a",
-   "date": "2026-12-13T11:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "lazio",
-   "away": "roma",
-   "hs": "2",
-   "as": "1",
-   "venue": "Olimpico"
-  },
-  {
-   "id": "401874766",
-   "league": "serie-a",
-   "date": "2026-12-13T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "inter",
-   "away": "torino",
-   "hs": "3",
-   "as": "3",
-   "venue": "San Siro"
-  },
-  {
-   "id": "401874761",
-   "league": "serie-a",
-   "date": "2026-12-13T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "parma",
-   "away": "fiorentina",
-   "hs": "1",
-   "as": "0",
-   "venue": "Ennio Tardini"
-  },
-  {
-   "id": "401875028",
-   "league": "serie-a",
-   "date": "2026-12-13T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "napoli",
-   "away": "milan",
-   "hs": "1",
-   "as": "1",
-   "venue": "Stadio Diego Armando Maradona"
-  },
   {
    "id": "401875032",
    "league": "serie-a",

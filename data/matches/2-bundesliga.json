@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401885022",
-   "league": "2-bundesliga",
-   "date": "2026-12-13T12:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "spvgg-greuther-furth",
-   "away": "vfl-wolfsburg",
-   "hs": "0",
-   "as": "2",
-   "venue": "Sportpark Ronhof - Thomas Sommer",
-   "light": true
-  },
-  {
-   "id": "401885028",
-   "league": "2-bundesliga",
-   "date": "2026-12-13T12:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "vfl-bochum",
-   "away": "fc-heidenheim",
-   "hs": "4",
-   "as": "2",
-   "venue": "Vonovia Ruhrstadion",
-   "light": true
-  },
-  {
-   "id": "401885021",
-   "league": "2-bundesliga",
-   "date": "2026-12-13T12:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "vfl-osnabruck",
-   "away": "st-pauli",
-   "hs": "0",
-   "as": "0",
-   "venue": "Stadion an der Bremer Brücke'",
-   "light": true
-  },
   {
    "id": "401885015",
    "league": "2-bundesliga",

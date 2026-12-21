@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-21T01:12+00:00",
+ "updated": "2026-12-21T19:47+00:00",
  "matches": [
-  {
-   "id": "401878746",
-   "league": "premier-lig",
-   "date": "2026-12-13T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "arsenal",
-   "away": "bournemouth",
-   "hs": "4",
-   "as": "1",
-   "venue": "Emirates Stadium"
-  },
-  {
-   "id": "401878745",
-   "league": "premier-lig",
-   "date": "2026-12-13T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "brighton",
-   "away": "everton",
-   "hs": "2",
-   "as": "1",
-   "venue": "American Express Stadium"
-  },
-  {
-   "id": "401878741",
-   "league": "premier-lig",
-   "date": "2026-12-13T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "sunderland",
-   "away": "nottingham-forest",
-   "hs": "2",
-   "as": "2",
-   "venue": "Stadium of Light"
-  },
-  {
-   "id": "401879208",
-   "league": "premier-lig",
-   "date": "2026-12-13T16:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "coventry-city",
-   "away": "aston-villa",
-   "hs": "0",
-   "as": "6",
-   "venue": "Coventry Building Society Arena"
-  },
-  {
-   "id": "401879207",
-   "league": "premier-lig",
-   "date": "2026-12-13T19:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "crystal-palace",
-   "away": "manchester-united",
-   "hs": "2",
-   "as": "1",
-   "venue": "Selhurst Park"
-  },
   {
    "id": "401879205",
    "league": "premier-lig",
@@ -193,7 +133,7 @@
    "as": null,
    "venue": "Stamford Bridge",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -203,50 +143,50 @@
       "pos": "G"
      },
      {
-      "name": "Marco Palestra",
-      "jersey": "2",
+      "name": "Malo Gusto",
+      "jersey": "27",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Pep Chavarría",
       "jersey": "29",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
       "name": "Moisés Caicedo",
       "jersey": "25",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
       "name": "Josh Acheampong",
       "jersey": "34",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
       "name": "Levi Colwill",
       "jersey": "6",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Cole Palmer",
-      "jersey": "10",
+      "name": "Estêvão",
+      "jersey": "41",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
       "name": "Romeo Lavia",
       "jersey": "45",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
-      "name": "Emmanuel Emegha",
-      "jersey": "22",
+      "name": "Danny Welbeck",
+      "jersey": "18",
       "place": 9,
       "pos": "F"
      },
@@ -254,13 +194,13 @@
       "name": "Morgan Rogers",
       "jersey": "17",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
       "name": "Pedro Neto",
       "jersey": "7",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
     "out": [],
@@ -274,7 +214,7 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -284,46 +224,46 @@
       "pos": "G"
      },
      {
-      "name": "Taylor Harwood-Bellis",
-      "jersey": "4",
+      "name": "Matty Cash",
+      "jersey": "2",
       "place": 2,
-      "pos": "RB"
+      "pos": "D"
      },
      {
       "name": "Ian Maatsen",
       "jersey": "22",
       "place": 3,
-      "pos": "LB"
+      "pos": "D"
      },
      {
-      "name": "Leon Goretzka",
-      "jersey": "27",
+      "name": "João Gomes",
+      "jersey": "35",
       "place": 4,
-      "pos": "LM"
+      "pos": "M"
      },
      {
-      "name": "Victor Lindelöf",
-      "jersey": "3",
+      "name": "Taylor Harwood-Bellis",
+      "jersey": "4",
       "place": 5,
-      "pos": "CD-R"
+      "pos": "D"
      },
      {
-      "name": "Tyrone Mings",
-      "jersey": "5",
+      "name": "Pau Torres",
+      "jersey": "14",
       "place": 6,
-      "pos": "CD-L"
+      "pos": "D"
      },
      {
-      "name": "Ibrahim Mbaye",
-      "jersey": "19",
+      "name": "Alysson",
+      "jersey": "47",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "M"
      },
      {
       "name": "Boubacar Kamara",
       "jersey": "8",
       "place": 8,
-      "pos": "RM"
+      "pos": "M"
      },
      {
       "name": "Nicolas Jackson",
@@ -335,13 +275,13 @@
       "name": "John McGinn",
       "jersey": "7",
       "place": 10,
-      "pos": "AM"
+      "pos": "M"
      },
      {
       "name": "Johan Manzambi",
       "jersey": "44",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "M"
      }
     ],
     "out": [],
@@ -2095,6 +2035,358 @@
      "B",
      "B",
      "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401879186",
+   "league": "premier-lig",
+   "date": "2026-12-29T19:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "tottenham-hotspur",
+   "away": "brighton",
+   "hs": null,
+   "as": null,
+   "venue": "Tottenham Hotspur Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Antonín Kinsky",
+      "jersey": "31",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Pedro Porro",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Andy Robertson",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Mateus Fernandes",
+      "jersey": "18",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Jan Paul van Hecke",
+      "jersey": "6",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Micky van de Ven",
+      "jersey": "37",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Mohammed Kudus",
+      "jersey": "20",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Sandro Tonali",
+      "jersey": "16",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Dominic Solanke",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "James Maddison",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Mathys Tel",
+      "jersey": "11",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Luca Williams-Barnett"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "B",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Bart Verbruggen",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ferdi Kadioglu",
+      "jersey": "24",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Olivier Boscagli",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Chema Andrés",
+      "jersey": "14",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Luka Vuskovic",
+      "jersey": "44",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pascal Struijk",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Diego Gómez",
+      "jersey": "25",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Pascal Gross",
+      "jersey": "13",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Charalambos Kostoulas",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Jack Hinshelwood",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Maxim De Cuyper",
+      "jersey": "29",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "B",
+     "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401879190",
+   "league": "premier-lig",
+   "date": "2026-12-29T19:30Z",
+   "state": "pre",
+   "completed": false,
+   "home": "hull-city",
+   "away": "leeds-united",
+   "hs": null,
+   "as": null,
+   "venue": "The MKM Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "5-3-2",
+    "xi": [
+     {
+      "name": "Konstantinos Tzolakis",
+      "jersey": "19",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Brooke Norton-Cuffy",
+      "jersey": "18",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Lewie Coyle",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Nobel Mendy",
+      "jersey": "32",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "John Egan",
+      "jersey": "15",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Semi Ajayi",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Matt Crooks",
+      "jersey": "25",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "jersey": "29",
+      "place": 8,
+      "pos": "CM"
+     },
+     {
+      "name": "Sorba Thomas",
+      "jersey": "7",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Mohamed Belloumi",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Regan Slater",
+      "jersey": "27",
+      "place": 11,
+      "pos": "CM-L"
+     }
+    ],
+    "out": [
+     "Ryan Giles"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "G",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "James Trafford",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "James Justin",
+      "jersey": "24",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Ao Tanaka",
+      "jersey": "22",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Nico Elvedi",
+      "jersey": "30",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Tarik Muharemovic",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jayden Bogle",
+      "jersey": "2",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "jersey": "4",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Sean Longstaff",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Harry Wilson",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "B",
      "G"
     ]
    }

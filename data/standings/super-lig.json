@@ -16,8 +16,8 @@
   },
   {
    "team": "Trabzonspor",
-   "o": 15,
-   "av": 21,
+   "o": 16,
+   "av": 20,
    "p": 34
   },
   {
@@ -25,6 +25,12 @@
    "o": 16,
    "av": 19,
    "p": 33
+  },
+  {
+   "team": "Kocaelispor",
+   "o": 16,
+   "av": 7,
+   "p": 30
   },
   {
    "team": "Fenerbahçe",
@@ -37,12 +43,6 @@
    "o": 16,
    "av": 7,
    "p": 28
-  },
-  {
-   "team": "Kocaelispor",
-   "o": 15,
-   "av": 6,
-   "p": 27
   },
   {
    "team": "Başakşehir",
