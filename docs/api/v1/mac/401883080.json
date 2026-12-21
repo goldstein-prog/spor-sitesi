@@ -1,1 +1,1 @@
-{"id":"401883080","league":"laliga-2","date":"2026-12-20T15:15Z","completed":false,"home":"tenerife","away":"real-oviedo","score":null,"venue":"Estadio Heliodoro Rodríguez López","referee":null,"prob":{"home":0.441,"draw":0.26,"away":0.299},"xg":[1.45,1.15]}
+{"id":"401883080","league":"laliga-2","date":"2026-12-20T15:15Z","completed":true,"home":"tenerife","away":"real-oviedo","score":["0","0"],"venue":"Estadio Heliodoro Rodríguez López","referee":null,"prob":{"home":0.441,"draw":0.26,"away":0.299},"xg":[1.45,1.15]}

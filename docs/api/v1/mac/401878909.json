@@ -1,1 +1,1 @@
-{"id":"401878909","league":"belcika-pro-lig","date":"2026-12-20T15:00Z","completed":false,"home":"sint-truidense","away":"kv-kortrijk","score":null,"venue":"Daio Wasabi Stayen Stadium","referee":null,"prob":{"home":0.598,"draw":0.224,"away":0.179},"xg":[1.85,0.9]}
+{"id":"401878909","league":"belcika-pro-lig","date":"2026-12-20T15:00Z","completed":true,"home":"sint-truidense","away":"kv-kortrijk","score":["5","1"],"venue":"Daio Wasabi Stayen Stadium","referee":null,"prob":{"home":0.638,"draw":0.209,"away":0.153},"xg":[1.97,0.85]}

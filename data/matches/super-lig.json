@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-20T15:40+00:00",
+ "updated": "2026-12-21T01:12+00:00",
  "matches": [
-  {
-   "id": "401888227",
-   "league": "super-lig",
-   "date": "2026-12-12T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "eyupspor",
-   "away": "galatasaray",
-   "hs": "0",
-   "as": "4",
-   "venue": "Recep Tayyip Erdogan Stadium"
-  },
   {
    "id": "401888222",
    "league": "super-lig",
@@ -161,175 +149,13 @@
    "id": "401888215",
    "league": "super-lig",
    "date": "2026-12-20T16:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "besiktas",
    "away": "caykur-rizespor",
-   "hs": null,
-   "as": null,
-   "venue": "Vodafone Park",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-1-4-1",
-    "xi": [
-     {
-      "name": "Alexander Nübel",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Amir Murillo",
-      "jersey": "62",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Kassoum Ouattara",
-      "jersey": "11",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Salih Özcan",
-      "jersey": "6",
-      "place": 4,
-      "pos": "DM"
-     },
-     {
-      "name": "Tiago Djaló",
-      "jersey": "35",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Emir Han Topcu",
-      "jersey": "53",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Václav Cerný",
-      "jersey": "18",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Junior Olaitan",
-      "jersey": "15",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Dusan Vlahovic",
-      "jersey": "28",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Orkun Kökçü",
-      "jersey": "10",
-      "place": 10,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Ilhan Fakili",
-      "jersey": "29",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "B",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-1-4-1",
-    "xi": [
-     {
-      "name": "Yahia Fofana",
-      "jersey": "75",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Mithat Pala",
-      "jersey": "54",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Zakaria Ariss",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Taylan Antalyali",
-      "jersey": "14",
-      "place": 4,
-      "pos": "DM"
-     },
-     {
-      "name": "Tayyib Talha Sanuc",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Siaka Bakayoko",
-      "jersey": "21",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Adedire Mebude",
-      "jersey": "11",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Ibrahim Olawoyin",
-      "jersey": "10",
-      "place": 8,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Gennaro Borrelli",
-      "jersey": "29",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Moussa Diakité",
-      "jersey": "6",
-      "place": 10,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Emrecan Bulut",
-      "jersey": "99",
-      "place": 11,
-      "pos": "LM"
-     }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "M",
-     "G"
-    ]
-   }
+   "hs": "3",
+   "as": "0",
+   "venue": "Vodafone Park"
   },
   {
    "id": "401888220",

@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "week": 20,
  "rows": [
+  {
+   "team": "Rapid București",
+   "o": 20,
+   "w": 13,
+   "d": 5,
+   "l": 2,
+   "av": 19,
+   "p": 44
+  },
   {
    "team": "Universitatea Craiova",
    "o": 18,
@@ -12,31 +21,22 @@
    "p": 42
   },
   {
-   "team": "Rapid București",
-   "o": 19,
-   "w": 12,
-   "d": 5,
-   "l": 2,
-   "av": 18,
-   "p": 41
-  },
-  {
    "team": "Dinamo București",
-   "o": 19,
+   "o": 20,
    "w": 12,
    "d": 3,
-   "l": 4,
-   "av": 23,
+   "l": 5,
+   "av": 22,
    "p": 39
   },
   {
    "team": "Universitatea Cluj",
-   "o": 19,
-   "w": 11,
+   "o": 20,
+   "w": 12,
    "d": 2,
    "l": 6,
-   "av": 11,
-   "p": 35
+   "av": 12,
+   "p": 38
   },
   {
    "team": "Corvinul Hunedoara",
@@ -85,11 +85,11 @@
   },
   {
    "team": "UTA Arad",
-   "o": 19,
+   "o": 20,
    "w": 6,
    "d": 4,
-   "l": 9,
-   "av": -8,
+   "l": 10,
+   "av": -9,
    "p": 22
   },
   {

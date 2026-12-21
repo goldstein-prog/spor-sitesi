@@ -1,1 +1,1 @@
-{"id":"401878907","league":"belcika-pro-lig","date":"2026-12-20T18:15Z","completed":false,"home":"kvc-westerlo","away":"kaa-gent","score":null,"venue":"Het Kuipje","referee":null,"prob":{"home":0.286,"draw":0.258,"away":0.455},"xg":[1.12,1.49]}
+{"id":"401878907","league":"belcika-pro-lig","date":"2026-12-20T18:15Z","completed":true,"home":"kvc-westerlo","away":"kaa-gent","score":["3","2"],"venue":"Het Kuipje","referee":null,"prob":{"home":0.304,"draw":0.261,"away":0.435},"xg":[1.16,1.44]}

@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-20T15:40+00:00",
+ "updated": "2026-12-21T01:12+00:00",
  "matches": [
-  {
-   "id": "401885027",
-   "league": "2-bundesliga",
-   "date": "2026-12-12T19:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "dynamo-dresden",
-   "away": "energie-cottbus",
-   "hs": "3",
-   "as": "0",
-   "venue": "Rudolf Harbig Stadium",
-   "light": true
-  },
   {
    "id": "401885022",
    "league": "2-bundesliga",

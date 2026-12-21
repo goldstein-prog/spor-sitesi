@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "week": 14,
+ "updated": "2026-12-21",
+ "week": 15,
  "rows": [
   {
    "team": "FC Porto",
@@ -22,9 +22,9 @@
   },
   {
    "team": "Santa Clara",
-   "o": 14,
+   "o": 15,
    "av": 8,
-   "p": 25
+   "p": 26
   },
   {
    "team": "Gil Vicente",
@@ -64,27 +64,27 @@
   },
   {
    "team": "Nacional",
-   "o": 14,
+   "o": 15,
    "av": -10,
-   "p": 16
+   "p": 17
   },
   {
    "team": "Moreirense",
-   "o": 14,
+   "o": 15,
    "av": -9,
-   "p": 15
+   "p": 16
   },
   {
    "team": "Vitória de Guimarães",
-   "o": 14,
+   "o": 15,
    "av": 0,
-   "p": 14
+   "p": 15
   },
   {
    "team": "Estrela Amadora",
-   "o": 14,
+   "o": 15,
    "av": -5,
-   "p": 14
+   "p": 15
   },
   {
    "team": "Rio Ave",
@@ -100,9 +100,9 @@
   },
   {
    "team": "Marítimo",
-   "o": 13,
+   "o": 14,
    "av": -15,
-   "p": 8
+   "p": 9
   },
   {
    "team": "Estoril",

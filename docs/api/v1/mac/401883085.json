@@ -1,1 +1,1 @@
-{"id":"401883085","league":"laliga-2","date":"2026-12-20T17:30Z","completed":false,"home":"fc-andorra","away":"cadiz","score":null,"venue":"Estadi de la FAF d'Encamp","referee":null,"prob":{"home":0.386,"draw":0.265,"away":0.35},"xg":[1.33,1.25]}
+{"id":"401883085","league":"laliga-2","date":"2026-12-20T17:30Z","completed":true,"home":"fc-andorra","away":"cadiz","score":["1","0"],"venue":"Estadi de la FAF d'Encamp","referee":null,"prob":{"home":0.397,"draw":0.264,"away":0.339},"xg":[1.35,1.23]}

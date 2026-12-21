@@ -1,1 +1,1 @@
-{"id":"401885365","league":"liga-portugal","date":"2026-12-20T18:00Z","completed":false,"home":"estrela","away":"maritimo","score":null,"venue":"Estádio José Gomes","referee":null,"prob":{"home":0.58,"draw":0.229,"away":0.191},"xg":[1.8,0.93],"teams":{}}
+{"id":"401885365","league":"liga-portugal","date":"2026-12-20T18:00Z","completed":true,"home":"estrela","away":"maritimo","score":["1","1"],"venue":"Estádio José Gomes","referee":null,"prob":{"home":0.575,"draw":0.231,"away":0.194},"xg":[1.79,0.93]}

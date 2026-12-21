@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "week": 10,
  "rows": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "team": "Kerala Blasters FC",
-   "o": 8,
+   "o": 9,
    "av": 3,
-   "p": 13
+   "p": 14
   },
   {
    "team": "Sporting Club Delhi",
@@ -63,16 +63,16 @@
    "p": 10
   },
   {
+   "team": "Odisha FC",
+   "o": 8,
+   "av": -6,
+   "p": 3
+  },
+  {
    "team": "Mumbai City FC",
    "o": 9,
    "av": -10,
    "p": 3
-  },
-  {
-   "team": "Odisha FC",
-   "o": 7,
-   "av": -6,
-   "p": 2
   },
   {
    "team": "Inter Kashi",

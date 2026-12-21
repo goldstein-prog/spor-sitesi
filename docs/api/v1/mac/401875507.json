@@ -1,1 +1,1 @@
-{"id":"401875507","league":"eredivisie","date":"2026-12-20T15:45Z","completed":false,"home":"go-ahead-eagles","away":"ajax-amsterdam","score":null,"venue":"De Adelaarshorst","referee":null,"prob":{"home":0.18,"draw":0.224,"away":0.596},"xg":[0.9,1.85]}
+{"id":"401875507","league":"eredivisie","date":"2026-12-20T15:45Z","completed":true,"home":"go-ahead-eagles","away":"ajax-amsterdam","score":["0","0"],"venue":"De Adelaarshorst","referee":null,"prob":{"home":0.188,"draw":0.228,"away":0.584},"xg":[0.92,1.81]}

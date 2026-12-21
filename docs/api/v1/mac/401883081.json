@@ -1,1 +1,1 @@
-{"id":"401883081","league":"laliga-2","date":"2026-12-20T17:30Z","completed":false,"home":"sporting-gijon","away":"leganes","score":null,"venue":"Estadio El Molinón-Enrique Castro \"Quini\"","referee":null,"prob":{"home":0.544,"draw":0.24,"away":0.216},"xg":[1.7,0.98]}
+{"id":"401883081","league":"laliga-2","date":"2026-12-20T17:30Z","completed":true,"home":"sporting-gijon","away":"leganes","score":["3","0"],"venue":"Estadio El Molinón-Enrique Castro \"Quini\"","referee":null,"prob":{"home":0.571,"draw":0.232,"away":0.197},"xg":[1.78,0.94]}

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "week": 19,
  "rows": [
   {
    "team": "Castellón",
-   "o": 18,
-   "av": 28,
-   "p": 43
+   "o": 19,
+   "av": 29,
+   "p": 46
   },
   {
    "team": "Almería",
@@ -34,8 +34,8 @@
   },
   {
    "team": "Granada",
-   "o": 18,
-   "av": 7,
+   "o": 19,
+   "av": 6,
    "p": 32
   },
   {
@@ -57,10 +57,22 @@
    "p": 28
   },
   {
+   "team": "Sporting Gijón",
+   "o": 19,
+   "av": -1,
+   "p": 28
+  },
+  {
    "team": "Las Palmas",
    "o": 19,
    "av": -2,
    "p": 27
+  },
+  {
+   "team": "Real Oviedo",
+   "o": 19,
+   "av": -1,
+   "p": 26
   },
   {
    "team": "CD Sabadell",
@@ -69,21 +81,15 @@
    "p": 25
   },
   {
-   "team": "Real Oviedo",
-   "o": 18,
-   "av": -1,
-   "p": 25
-  },
-  {
-   "team": "Sporting Gijón",
-   "o": 18,
-   "av": -4,
-   "p": 25
-  },
-  {
    "team": "Tenerife",
-   "o": 18,
+   "o": 19,
    "av": -3,
+   "p": 24
+  },
+  {
+   "team": "FC Andorra",
+   "o": 19,
+   "av": -7,
    "p": 23
   },
   {
@@ -93,15 +99,9 @@
    "p": 21
   },
   {
-   "team": "FC Andorra",
-   "o": 18,
-   "av": -8,
-   "p": 20
-  },
-  {
    "team": "Leganés",
-   "o": 18,
-   "av": -10,
+   "o": 19,
+   "av": -13,
    "p": 20
   },
   {
@@ -124,8 +124,8 @@
   },
   {
    "team": "Cádiz",
-   "o": 18,
-   "av": -2,
+   "o": 19,
+   "av": -3,
    "p": 15
   },
   {

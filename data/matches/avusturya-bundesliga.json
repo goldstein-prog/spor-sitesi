@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-20T15:40+00:00",
+ "updated": "2026-12-21T01:12+00:00",
  "matches": [
-  {
-   "id": "401881727",
-   "league": "avusturya-bundesliga",
-   "date": "2026-12-12T16:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "wsg-swarovski-tirol",
-   "away": "sc-rheindorf-altach",
-   "hs": "0",
-   "as": "3",
-   "venue": "Tivoli Stadion Tirol",
-   "light": true
-  },
-  {
-   "id": "401881729",
-   "league": "avusturya-bundesliga",
-   "date": "2026-12-12T18:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "rapid-vienna",
-   "away": "sv-josko-ried",
-   "hs": "4",
-   "as": "0",
-   "venue": "Allianz Stadion",
-   "light": true
-  },
   {
    "id": "401881728",
    "league": "avusturya-bundesliga",

@@ -1,1 +1,1 @@
-{"id":"401882761","league":"la-liga","date":"2026-12-20T17:30Z","completed":false,"home":"getafe","away":"levante","score":null,"venue":"Estadio Coliseum","referee":null,"prob":{"home":0.444,"draw":0.26,"away":0.296},"xg":[1.46,1.14],"teams":{}}
+{"id":"401882761","league":"la-liga","date":"2026-12-20T17:30Z","completed":true,"home":"getafe","away":"levante","score":["1","0"],"venue":"Estadio Coliseum","referee":null,"prob":{"home":0.458,"draw":0.258,"away":0.284},"xg":[1.49,1.12]}

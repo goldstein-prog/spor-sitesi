@@ -1,1 +1,1 @@
-{"id":"401884693","league":"bundesliga","date":"2026-12-20T18:30Z","completed":false,"home":"schalke-04","away":"borussia-monchengladbach","score":null,"venue":"Veltins Arena","referee":null,"prob":{"home":0.434,"draw":0.261,"away":0.304},"xg":[1.44,1.16],"teams":{}}
+{"id":"401884693","league":"bundesliga","date":"2026-12-20T18:30Z","completed":true,"home":"schalke-04","away":"borussia-monchengladbach","score":["2","1"],"venue":"Veltins Arena","referee":null,"prob":{"home":0.446,"draw":0.26,"away":0.295},"xg":[1.46,1.14]}

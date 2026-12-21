@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-20T15:40+00:00",
+ "updated": "2026-12-21T01:12+00:00",
  "matches": [
-  {
-   "id": "401876370",
-   "league": "ligue-1",
-   "date": "2026-12-12T16:15Z",
-   "state": "post",
-   "completed": true,
-   "home": "psg",
-   "away": "paris-fc",
-   "hs": "2",
-   "as": "0",
-   "venue": "Parc des Princes"
-  },
-  {
-   "id": "401876376",
-   "league": "ligue-1",
-   "date": "2026-12-12T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "angers",
-   "away": "strasbourg",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stade Raymond Kopa"
-  },
-  {
-   "id": "401876374",
-   "league": "ligue-1",
-   "date": "2026-12-12T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "brest",
-   "away": "troyes",
-   "hs": "0",
-   "as": "1",
-   "venue": "Stade Francis-Le Blé"
-  },
-  {
-   "id": "401876373",
-   "league": "ligue-1",
-   "date": "2026-12-12T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "le-havre",
-   "away": "le-mans",
-   "hs": "2",
-   "as": "0",
-   "venue": "Stade Océane"
-  },
-  {
-   "id": "401876371",
-   "league": "ligue-1",
-   "date": "2026-12-12T19:45Z",
-   "state": "post",
-   "completed": true,
-   "home": "nice",
-   "away": "lens",
-   "hs": "1",
-   "as": "2",
-   "venue": "Allianz Riviera"
-  },
   {
    "id": "401876372",
    "league": "ligue-1",

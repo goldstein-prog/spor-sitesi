@@ -1,1 +1,1 @@
-{"id":"401882766","league":"la-liga","date":"2026-12-20T17:30Z","completed":false,"home":"alaves","away":"elche","score":null,"venue":"Mendizorrotza","referee":null,"prob":{"home":0.478,"draw":0.255,"away":0.267},"xg":[1.54,1.08],"teams":{}}
+{"id":"401882766","league":"la-liga","date":"2026-12-20T17:30Z","completed":true,"home":"alaves","away":"elche","score":["2","0"],"venue":"Mendizorrotza","referee":null,"prob":{"home":0.497,"draw":0.251,"away":0.252},"xg":[1.58,1.05]}
