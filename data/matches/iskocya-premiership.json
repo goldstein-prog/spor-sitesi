@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:31+00:00",
+ "updated": "2026-12-22T20:24+00:00",
  "matches": [
   {
    "id": "401878307",
@@ -1097,6 +1097,84 @@
    "hs": "0",
    "as": "0",
    "venue": "Tynecastle Park",
+   "light": true
+  },
+  {
+   "id": "401878296",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "aberdeen",
+   "away": "motherwell",
+   "hs": "0",
+   "as": "0",
+   "venue": "Pittodrie Stadium",
+   "light": true
+  },
+  {
+   "id": "401878295",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "dundee-united",
+   "away": "celtic",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tannadice Park",
+   "light": true
+  },
+  {
+   "id": "401878294",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "hibernian",
+   "away": "st-mirren",
+   "hs": "0",
+   "as": "0",
+   "venue": "Easter Road",
+   "light": true
+  },
+  {
+   "id": "401878293",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "kilmarnock",
+   "away": "falkirk",
+   "hs": "0",
+   "as": "0",
+   "venue": "The BBSP Stadium",
+   "light": true
+  },
+  {
+   "id": "401878292",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "rangers",
+   "away": "dundee",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ibrox Stadium",
+   "light": true
+  },
+  {
+   "id": "401878291",
+   "league": "iskocya-premiership",
+   "date": "2026-12-30T19:45Z",
+   "state": "pre",
+   "completed": false,
+   "home": "st-johnstone",
+   "away": "heart-of-midlothian",
+   "hs": "0",
+   "as": "0",
+   "venue": "McDiarmid Park",
    "light": true
   }
  ]
