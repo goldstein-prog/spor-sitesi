@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:17+00:00",
+ "updated": "2026-12-22T17:31+00:00",
  "matches": [
   {
    "id": "401885368",
@@ -1461,80 +1461,10 @@
    "as": null,
    "venue": "Estádio Municipal de Braga",
    "home_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Bernardo",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Víctor Gómez",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Diogo Travassos",
-      "jersey": "7",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Gorby",
-      "jersey": "29",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Adrian Leon Barisic",
-      "jersey": "37",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Sergio Barcia",
-      "jersey": "22",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Gabriel Silva",
-      "jersey": "11",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "João Moutinho",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Jovan Milosevic",
-      "jersey": "17",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Pau Víctor",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Ricardo Horta",
-      "jersey": "21",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
-    "out": [
-     "Gustaf Lagerbielke",
-     "Gabri Martínez"
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
+    "out": [],
     "banned": [],
     "form": [
      "G",
@@ -1545,76 +1475,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Ewerton",
-      "jersey": "98",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Tomás Domingos",
-      "jersey": "21",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Gu Costa",
-      "jersey": "57",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Luís Silva",
-      "jersey": "7",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Anthony Correia",
-      "jersey": "41",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Niklaos Michelis",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Soufiane Messeguem",
-      "jersey": "14",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Cihan Kahraman",
-      "jersey": "8",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "André Clóvis",
-      "jersey": "33",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "João Guilherme",
-      "jersey": "31",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Álvaro Zamora",
-      "jersey": "10",
-      "place": 11,
-      "pos": "LF"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [

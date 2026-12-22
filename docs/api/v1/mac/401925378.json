@@ -1,1 +1,1 @@
-{"id":"401925378","league":"hindistan-super-lig","date":"2026-12-22T14:00Z","completed":false,"home":"fc-goa","away":"mohun-bagan-super-giant","score":null,"venue":"Pandit Jawaharlal Nehru Stadium","referee":null,"prob":{"home":0.434,"draw":0.261,"away":0.305},"xg":[1.44,1.16]}
+{"id":"401925378","league":"hindistan-super-lig","date":"2026-12-22T14:00Z","completed":true,"home":"fc-goa","away":"mohun-bagan-super-giant","score":["2","1"],"venue":"Pandit Jawaharlal Nehru Stadium","referee":null,"prob":{"home":0.451,"draw":0.259,"away":0.29},"xg":[1.48,1.13]}

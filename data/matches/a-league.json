@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:17+00:00",
+ "updated": "2026-12-22T17:31+00:00",
  "matches": [
   {
    "id": "401892157",
@@ -1158,6 +1158,19 @@
    "hs": "0",
    "as": "0",
    "venue": "Melbourne Rectangular Stadium",
+   "light": true
+  },
+  {
+   "id": "401892111",
+   "league": "a-league",
+   "date": "2026-12-30T08:40Z",
+   "state": "pre",
+   "completed": false,
+   "home": "brisbane-roar-fc",
+   "away": "perth-glory-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Dolphin Stadium",
    "light": true
   }
  ]

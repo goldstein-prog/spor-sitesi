@@ -1,128 +1,6 @@
 {
- "updated": "2026-12-22T03:17+00:00",
+ "updated": "2026-12-22T17:31+00:00",
  "matches": [
-  {
-   "id": "401925388",
-   "league": "hindistan-super-lig",
-   "date": "2026-12-14T14:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "kerala-blasters-fc",
-   "away": "punjab-fc",
-   "hs": "0",
-   "as": "0",
-   "venue": "Jawaharlal Nehru Stadium (Kochi)",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "28'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Aibanbha Dohling",
-      "out": ""
-     },
-     {
-      "min": "34'",
-      "half": 1,
-      "k": "s",
-      "s": "home",
-      "who": "Vibin Mohanan",
-      "out": "Adrián Luna"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Konsam Sanathoi Singh",
-      "out": "Manglenthang Kipgen"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Arshvir Singh",
-      "out": "Alfred Planas"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ngarin Shaiza",
-      "out": "Khaiminthang Lhungdim"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Nebojsa Kosovic",
-      "out": ""
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Leon Augustine Asokan",
-      "out": "Diego Henrique Oliveira Raposo"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Ms Sreekuttan",
-      "out": "Mohammed Sanan K"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Karish Soram",
-      "out": "Muhammed Uvais Moyikkal"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Sandeep Singh",
-      "out": "Ruivah Hormipam"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "51.2",
-      "totalShots": "9",
-      "shotsOnTarget": "3",
-      "wonCorners": "5",
-      "foulsCommitted": "12",
-      "offsides": "0",
-      "saves": "0",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "48.8",
-      "totalShots": "7",
-      "shotsOnTarget": "0",
-      "wonCorners": "3",
-      "foulsCommitted": "8",
-      "offsides": "4",
-      "saves": "2",
-      "yellowCards": "0",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401925387",
    "league": "hindistan-super-lig",
@@ -1285,27 +1163,349 @@
    "id": "401925379",
    "league": "hindistan-super-lig",
    "date": "2026-12-22T11:30Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "bengaluru-fc",
    "away": "punjab-fc",
    "hs": "0",
    "as": "0",
    "venue": "Sree Kanteerava Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "30'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Naorem Roshan Singh",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Menno Koch",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Soham Naveen Varshneya",
+      "out": ""
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Vinith Venkatesh",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ashique Kuruniyan",
+      "out": "Soham Naveen Varshneya"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lalremtluanga Fanai",
+      "out": "Vinith Venkatesh"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Khaiminthang Lhungdim",
+      "out": "Ngarin Shaiza"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Vishal Yadav",
+      "out": "Diego Henrique Oliveira Raposo"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gurkirat Singh",
+      "out": "Alfred Planas"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Bishu Sharma",
+      "out": "Raphaël Éric Messi Bouli"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sunil Chhetri",
+      "out": "Suresh Singh Wangjam"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ricky Meetei",
+      "out": "Naorem Roshan Singh"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Gurkirat Singh",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Manglenthang Kipgen",
+      "out": "Konsam Sanathoi Singh"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Monirul Molla",
+      "out": "Shivaldo Singh Chingangbam"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ashique Kuruniyan",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Bijoy Varghese",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "61.5",
+      "totalShots": "20",
+      "shotsOnTarget": "3",
+      "wonCorners": "5",
+      "foulsCommitted": "12",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "5",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "38.5",
+      "totalShots": "10",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "4",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401925378",
    "league": "hindistan-super-lig",
    "date": "2026-12-22T14:00Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "fc-goa",
    "away": "mohun-bagan-super-giant",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Pandit Jawaharlal Nehru Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "7'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Christian Borrego",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Deepak Tangri",
+      "out": "Manvir Singh"
+     },
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Haobam Tomba Singh",
+      "out": ""
+     },
+     {
+      "min": "45'+4'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Muhammed Nemil",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alex Saji",
+      "out": "Alberto Rodríguez Martín"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Dejan Drazic",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Alejandro Vallejo",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kc Malsawmsanga",
+      "out": "Isak Vanlalruatfela"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ronney Kharbudon",
+      "out": "Muhammed Nemil"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Prachit Vishwas",
+      "out": "Haobam Tomba Singh"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jamie Maclaren",
+      "out": "Apuia"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Suhail Bhat",
+      "out": "Lee Harry Erwin"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Akash Sangwan",
+      "out": "Franchu"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Álex Zalaya",
+      "out": "Saveme Tariang"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Deepak Tangri",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "r",
+      "s": "away",
+      "who": "Subashish Bose",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "48.2",
+      "totalShots": "16",
+      "shotsOnTarget": "7",
+      "wonCorners": "6",
+      "foulsCommitted": "9",
+      "offsides": "3",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "51.8",
+      "totalShots": "21",
+      "shotsOnTarget": "5",
+      "wonCorners": "9",
+      "foulsCommitted": "4",
+      "offsides": "4",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "1"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

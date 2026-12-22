@@ -4,14 +4,14 @@
  "rows": [
   {
    "team": "Bengaluru FC",
-   "o": 8,
+   "o": 9,
    "av": 8,
-   "p": 20
+   "p": 21
   },
   {
    "team": "Mohun Bagan Super Giant",
-   "o": 10,
-   "av": 4,
+   "o": 11,
+   "av": 3,
    "p": 20
   },
   {
@@ -28,9 +28,9 @@
   },
   {
    "team": "FC GOA",
-   "o": 9,
-   "av": 4,
-   "p": 15
+   "o": 10,
+   "av": 5,
+   "p": 18
   },
   {
    "team": "Kerala Blasters FC",
@@ -46,9 +46,9 @@
   },
   {
    "team": "Punjab FC",
-   "o": 8,
+   "o": 9,
    "av": -1,
-   "p": 12
+   "p": 13
   },
   {
    "team": "East Bengal FC",
