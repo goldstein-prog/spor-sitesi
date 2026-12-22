@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "careers": 539,
+ "updated": "2026-12-22",
+ "careers": 570,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -24,7 +24,7 @@
   },
   {
    "club": "Leicester City",
-   "links": 10,
+   "links": 11,
    "players": [
     "harry-kane",
     "wilfred-ndidi",
@@ -35,7 +35,8 @@
     "bilal-el-khannouss",
     "james-maddison",
     "ademola-lookman",
-    "fatawu-issahaku"
+    "fatawu-issahaku",
+    "yunus-akgun"
    ]
   },
   {
@@ -116,6 +117,15 @@
     "nicolas-jackson",
     "sergio-camello",
     "javi-hernandez"
+   ]
+  },
+  {
+   "club": "Jong AZ",
+   "links": 3,
+   "players": [
+    "milos-kerkez",
+    "teun-koopmeiners",
+    "felix-correia"
    ]
   },
   {
@@ -201,11 +211,11 @@
    ]
   },
   {
-   "club": "Jong AZ",
+   "club": "Doncaster Rovers",
    "links": 2,
    "players": [
-    "milos-kerkez",
-    "teun-koopmeiners"
+    "jacob-ramsey",
+    "lewis-ferguson"
    ]
   },
   {
@@ -222,6 +232,14 @@
    "players": [
     "pablo-pagis",
     "olivier-boscagli"
+   ]
+  },
+  {
+   "club": "Istanbul Basaksehir",
+   "links": 2,
+   "players": [
+    "amine-harit",
+    "youssouf-ndayishimiye"
    ]
   },
   {
@@ -604,13 +622,6 @@
    ]
   },
   {
-   "club": "Doncaster Rovers",
-   "links": 1,
-   "players": [
-    "jacob-ramsey"
-   ]
-  },
-  {
    "club": "Heracles Almelo",
    "links": 1,
    "players": [
@@ -702,13 +713,6 @@
    ]
   },
   {
-   "club": "Istanbul Basaksehir",
-   "links": 1,
-   "players": [
-    "amine-harit"
-   ]
-  },
-  {
    "club": "New York Red Bulls II",
    "links": 1,
    "players": [
@@ -769,6 +773,48 @@
    "links": 1,
    "players": [
     "hayden-hackney"
+   ]
+  },
+  {
+   "club": "Yeni Malatyaspor",
+   "links": 1,
+   "players": [
+    "youssouf-ndayishimiye"
+   ]
+  },
+  {
+   "club": "Hamilton Academical",
+   "links": 1,
+   "players": [
+    "lewis-ferguson"
+   ]
+  },
+  {
+   "club": "Sheffield Wednesday",
+   "links": 1,
+   "players": [
+    "shea-charles"
+   ]
+  },
+  {
+   "club": "FC Ingolstadt 04",
+   "links": 1,
+   "players": [
+    "merlin-rohl"
+   ]
+  },
+  {
+   "club": "Real Unión Irun",
+   "links": 1,
+   "players": [
+    "jon-aramburu"
+   ]
+  },
+  {
+   "club": "Deportivo La Guaira",
+   "links": 1,
+   "players": [
+    "jon-aramburu"
    ]
   }
  ]

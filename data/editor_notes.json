@@ -186,6 +186,24 @@
    "player": "Arthur Sales",
    "club": "Mamelodi Sundowns",
    "note": "Antrenmanda kafa yaralanması, acil ameliyat (kulüp açıklaması, ESPN 20.12.2026). Süre açıklanmadı; sitedeki kaydı ('Arthur') kesin eşlenemedi. Olay sayılmadı."
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Neymar",
+   "club": "Santos",
+   "note": "Sözleşmesi 2027 sonuna kadar uzatıldı (ESPN, 22.12.2026). Sözleşme uzatması olay sayılmaz; değer değişmez."
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Ollie Watkins",
+   "club": "Al Hilal",
+   "note": "Manchester United/Tottenham ilgisi haberlerine karşı Premier Lig'e dönmek istemediğini söyledi (ESPN, 21.12.2026). Söylenti; olay değil."
+  },
+  {
+   "date": "2026-12-22",
+   "player": "João Gomes",
+   "club": "Aston Villa",
+   "note": "Chelsea maçında sezonun ikinci kırmızı kartı; Leeds maçında cezalı. Tek maç; olay değil."
   }
  ]
 }
