@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:02+00:00",
+ "updated": "2026-12-22T03:17+00:00",
  "matches": [
   {
    "id": "401882772",
@@ -1871,174 +1871,185 @@
    "id": "401882765",
    "league": "la-liga",
    "date": "2026-12-21T20:00Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "athletic-club",
    "away": "real-betis",
    "hs": "2",
    "as": "1",
    "venue": "San Mamés",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Unai Simón",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+      "min": "10'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Nelson Deossa",
+      "out": ""
      },
      {
-      "name": "Hugo Rincón",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
+      "min": "27'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Peio Canales",
+      "out": "Iñigo Ruiz de Galarreta"
      },
      {
-      "name": "Yuri Berchiche",
-      "jersey": "17",
-      "place": 3,
-      "pos": "LB"
+      "min": "44'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Iñaki Williams",
+      "out": ""
      },
      {
-      "name": "Beñat Gerenabarrena",
-      "jersey": "24",
-      "place": 4,
-      "pos": "LM"
+      "min": "45'+4'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Aymeric Laporte",
+      "out": ""
      },
      {
-      "name": "Dani Vivian",
-      "jersey": "3",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "49'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Robert Navarro",
+      "out": ""
      },
      {
-      "name": "Aymeric Laporte",
-      "jersey": "14",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Junior Firpo",
+      "out": ""
      },
      {
-      "name": "Robert Navarro",
-      "jersey": "23",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Beñat Prados",
+      "out": "Beñat Gerenabarrena"
      },
      {
-      "name": "Iñigo Ruiz de Galarreta",
-      "jersey": "16",
-      "place": 8,
-      "pos": "RM"
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jesús Areso",
+      "out": "Hugo Rincón"
      },
      {
-      "name": "Iñaki Williams",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Álvaro Fidalgo",
+      "out": "Isco"
      },
      {
-      "name": "Oihan Sancet",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "José Morante",
+      "out": "Héctor Bellerín"
      },
      {
-      "name": "Nico Williams",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "66'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Nico Williams",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Rodrigo Riquelme",
+      "out": "Abde Ezzalzouli"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Troy Parrott",
+      "out": "Cucho Hernández"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mikel Jauregizar",
+      "out": "Robert Navarro"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alejandro Rego",
+      "out": "Peio Canales"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Fran García",
+      "out": "Junior Firpo"
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Natan",
+      "out": ""
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Nelson Deossa",
+      "out": ""
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "B",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Álvaro Valles",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "48.4",
+      "totalShots": "18",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "7",
+      "offsides": "3",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "1"
      },
-     {
-      "name": "Héctor Bellerín",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Junior Firpo",
-      "jersey": "23",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Marc Roca",
-      "jersey": "21",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Marc Bartra",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Natan",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Aitor Ruibal",
-      "jersey": "24",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Nelson Deossa",
-      "jersey": "18",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Cucho Hernández",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Isco",
-      "jersey": "22",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Abde Ezzalzouli",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
+     "away": {
+      "possessionPct": "51.6",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "4",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "M",
-     "G",
-     "B"
-    ]
+    },
+    "attendance": null
    }
   }
  ]

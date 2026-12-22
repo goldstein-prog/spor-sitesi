@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:02+00:00",
+ "updated": "2026-12-22T03:17+00:00",
  "matches": [
   {
    "id": "401885368",
@@ -1204,174 +1204,249 @@
    "id": "401885362",
    "league": "liga-portugal",
    "date": "2026-12-21T20:45Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "famalicao",
    "away": "porto",
-   "hs": "2",
-   "as": "3",
+   "hs": "3",
+   "as": "4",
    "venue": "Estádio Municipal 22 de Junho",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Lazar Carevic",
-      "jersey": "25",
-      "place": 1,
-      "pos": "G"
+      "min": "15'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Samu Aghehowa",
+      "out": ""
      },
      {
-      "name": "Rodrigo Pinheiro",
-      "jersey": "17",
-      "place": 2,
-      "pos": "RB"
+      "min": "19'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Pepê",
+      "out": ""
      },
      {
-      "name": "Pedro Bondo",
-      "jersey": "28",
-      "place": 3,
-      "pos": "LB"
+      "min": "21'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Tom van de Looi",
+      "out": ""
      },
      {
-      "name": "Mathias De Amorim",
-      "jersey": "14",
-      "place": 4,
-      "pos": "LM"
+      "min": "26'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Óscar Aranda",
+      "out": ""
      },
      {
-      "name": "Víctor Rofino",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "30'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Samu Aghehowa",
+      "out": ""
      },
      {
-      "name": "Léo Realpe",
-      "jersey": "3",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "34'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Jakub Kiwior",
+      "out": ""
      },
      {
-      "name": "Gil Dias",
-      "jersey": "23",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "39'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Victor Froholdt",
+      "out": ""
      },
      {
-      "name": "Tom van de Looi",
-      "jersey": "6",
-      "place": 8,
-      "pos": "RM"
+      "min": "45'+2'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Borja Sainz",
+      "out": ""
      },
      {
-      "name": "Georgios Koutsias",
-      "jersey": "70",
-      "place": 9,
-      "pos": "F"
+      "min": "50'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Óscar Aranda",
+      "out": ""
      },
      {
-      "name": "Pedro Santos",
-      "jersey": "10",
-      "place": 10,
-      "pos": "AM"
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alberto Costa",
+      "out": ""
      },
      {
-      "name": "Óscar Aranda",
-      "jersey": "11",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "60'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Óscar Aranda",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Moura",
+      "out": "Zaidu Sanusi"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Pedro Santos",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Pablo Rosario",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "William Gomes",
+      "out": "Pepê"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Oskar Pietuszewski",
+      "out": "Borja Sainz"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Roméo Beney",
+      "out": "Gil Dias"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tamás Szücs",
+      "out": "Pedro Santos"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Pedro Bondo",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "William Gomes",
+      "out": ""
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alan Varela",
+      "out": "Gabri Veiga"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "André Silva",
+      "out": "Samu Aghehowa"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sorriso",
+      "out": "Mathias De Amorim"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Umar Abubakar",
+      "out": "Georgios Koutsias"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jan Bednarek",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Tamás Szücs",
+      "out": ""
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "G",
-     "M",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Diogo Costa",
-      "jersey": "99",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "43.6",
+      "totalShots": "7",
+      "shotsOnTarget": "4",
+      "wonCorners": "0",
+      "foulsCommitted": "9",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "4",
+      "redCards": "0"
      },
-     {
-      "name": "Alberto Costa",
-      "jersey": "20",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Zaidu Sanusi",
-      "jersey": "12",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Pablo Rosario",
-      "jersey": "13",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Jan Bednarek",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jakub Kiwior",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Victor Froholdt",
-      "jersey": "8",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Gabri Veiga",
-      "jersey": "10",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Samu Aghehowa",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Pepê",
-      "jersey": "11",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Borja Sainz",
-      "jersey": "17",
-      "place": 11,
-      "pos": "LF"
+     "away": {
+      "possessionPct": "56.4",
+      "totalShots": "15",
+      "shotsOnTarget": "9",
+      "wonCorners": "12",
+      "foulsCommitted": "15",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "6",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "B",
-     "G"
-    ]
+    },
+    "attendance": null
    }
   },
   {
@@ -2288,14 +2363,14 @@
       "pos": "RB"
      },
      {
-      "name": "Martim Fernandes",
-      "jersey": "52",
+      "name": "Zaidu Sanusi",
+      "jersey": "12",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Alan Varela",
-      "jersey": "22",
+      "name": "Pablo Rosario",
+      "jersey": "13",
       "place": 4,
       "pos": "CM"
      },
@@ -2324,8 +2399,8 @@
       "pos": "LM"
      },
      {
-      "name": "André Silva",
-      "jersey": "19",
+      "name": "Samu Aghehowa",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
@@ -2336,19 +2411,21 @@
       "pos": "RF"
      },
      {
-      "name": "Oskar Pietuszewski",
-      "jersey": "77",
+      "name": "Borja Sainz",
+      "jersey": "17",
       "place": 11,
       "pos": "LF"
      }
     ],
-    "out": [],
+    "out": [
+     "Martim Fernandes"
+    ],
     "banned": [],
     "form": [
      "G",
      "G",
-     "G",
      "B",
+     "G",
      "G"
     ]
    },
@@ -2553,8 +2630,8 @@
       "pos": "LB"
      },
      {
-      "name": "Paulo Moreira",
-      "jersey": "19",
+      "name": "Mathias De Amorim",
+      "jersey": "14",
       "place": 4,
       "pos": "LM"
      },
@@ -2602,15 +2679,15 @@
      }
     ],
     "out": [
-     "Finn van Breemen"
+     "Paulo Moreira"
     ],
     "banned": [],
     "form": [
-     "M",
      "G",
      "M",
      "G",
-     "B"
+     "B",
+     "M"
     ]
    }
   },

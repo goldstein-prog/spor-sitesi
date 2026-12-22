@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "week": 17,
  "rows": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "team": "Real Betis",
-   "o": 16,
-   "av": 5,
+   "o": 17,
+   "av": 4,
    "p": 31
   },
   {
@@ -31,6 +31,12 @@
    "o": 17,
    "av": 9,
    "p": 29
+  },
+  {
+   "team": "Athletic Club",
+   "o": 17,
+   "av": 10,
+   "p": 27
   },
   {
    "team": "Villarreal",
@@ -43,12 +49,6 @@
    "o": 18,
    "av": -9,
    "p": 25
-  },
-  {
-   "team": "Athletic Club",
-   "o": 16,
-   "av": 9,
-   "p": 24
   },
   {
    "team": "Alavés",
