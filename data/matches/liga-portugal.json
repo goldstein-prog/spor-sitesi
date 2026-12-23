@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:24+00:00",
+ "updated": "2026-12-23T02:12+00:00",
  "matches": [
   {
    "id": "401885366",
@@ -1252,348 +1252,386 @@
    "id": "401885363",
    "league": "liga-portugal",
    "date": "2026-12-22T18:45Z",
-   "state": "in",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "braga",
    "away": "academico-de-viseu",
-   "hs": "2",
-   "as": "1",
+   "hs": "3",
+   "as": "2",
    "venue": "Estádio Municipal de Braga",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Bernardo",
-      "jersey": "31",
-      "place": 1,
-      "pos": "G"
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Gabriel Silva",
+      "out": ""
      },
      {
-      "name": "Víctor Gómez",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RB"
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Pau Víctor",
+      "out": ""
      },
      {
-      "name": "Diogo Travassos",
-      "jersey": "7",
-      "place": 3,
-      "pos": "LB"
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nils Mortimer",
+      "out": "Álvaro Zamora"
      },
      {
-      "name": "Gorby",
-      "jersey": "29",
-      "place": 4,
-      "pos": "LM"
+      "min": "69'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Nils Mortimer",
+      "out": ""
      },
      {
-      "name": "Sergio Barcia",
-      "jersey": "22",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gabri Martínez",
+      "out": "Gabriel Silva"
      },
      {
-      "name": "Adrian Bajrami",
-      "jersey": "44",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alejandro Mestanza",
+      "out": "Cihan Kahraman"
      },
      {
-      "name": "Gabriel Silva",
-      "jersey": "11",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Valery Fernández",
+      "out": "João Guilherme"
      },
      {
-      "name": "João Moutinho",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ewerton",
+      "out": ""
      },
      {
-      "name": "Fran Navarro",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "76'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Pau Víctor",
+      "out": ""
      },
      {
-      "name": "Ricardo Horta",
-      "jersey": "21",
-      "place": 10,
-      "pos": "AM"
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jovan Milosevic",
+      "out": "Fran Navarro"
      },
      {
-      "name": "Pau Víctor",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Diego Rodrigues",
+      "out": "Gorby"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mario Dorgeles",
+      "out": "Pau Víctor"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Paulinho",
+      "out": "Tomás Domingos"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Robinho",
+      "out": "Anthony Correia"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Demir Ege Tiknaz",
+      "out": "João Moutinho"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "André Clóvis",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "pg",
+      "s": "home",
+      "who": "Ricardo Horta",
+      "out": ""
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "B",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Ewerton",
-      "jersey": "98",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "55.5",
+      "totalShots": "23",
+      "shotsOnTarget": "8",
+      "wonCorners": "10",
+      "foulsCommitted": "10",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
      },
-     {
-      "name": "Tomás Domingos",
-      "jersey": "21",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Gu Costa",
-      "jersey": "57",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "André Ceitil",
-      "jersey": "6",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Anthony Correia",
-      "jersey": "41",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Niklaos Michelis",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "João Guilherme",
-      "jersey": "31",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Cihan Kahraman",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "André Clóvis",
-      "jersey": "33",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Soufiane Messeguem",
-      "jersey": "14",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Álvaro Zamora",
-      "jersey": "10",
-      "place": 11,
-      "pos": "AM-L"
+     "away": {
+      "possessionPct": "44.5",
+      "totalShots": "7",
+      "shotsOnTarget": "3",
+      "wonCorners": "5",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "M",
-     "M",
-     "B"
-    ]
+    },
+    "attendance": null
    }
   },
   {
    "id": "401885358",
    "league": "liga-portugal",
    "date": "2026-12-22T20:45Z",
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "home": "sporting-cp",
    "away": "estoril",
-   "hs": null,
-   "as": null,
+   "hs": "3",
+   "as": "1",
    "venue": "Estádio José Alvalade",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Kaique",
-      "jersey": "30",
-      "place": 1,
-      "pos": "G"
+      "min": "10'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Antef Tsoungui",
+      "out": ""
      },
      {
-      "name": "Iván Fresneda",
-      "jersey": "22",
-      "place": 2,
-      "pos": "RB"
+      "min": "12'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Ferro",
+      "out": ""
      },
      {
-      "name": "Salvador Blopa",
-      "jersey": "70",
-      "place": 3,
-      "pos": "LB"
+      "min": "36'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Yanis Begraoui",
+      "out": ""
      },
      {
-      "name": "Sergi Altimira",
-      "jersey": "5",
-      "place": 4,
-      "pos": "LM"
+      "min": "45'+1'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Silas Andersen",
+      "out": ""
      },
      {
-      "name": "Gonçalo Inácio",
-      "jersey": "25",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "45'+2'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Ricard Sánchez",
+      "out": ""
      },
      {
-      "name": "Eduardo Felicíssimo",
-      "jersey": "73",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "49'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Rodrigo Zalazar",
+      "out": ""
      },
      {
-      "name": "Luis Guilherme",
-      "jersey": "31",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Axel Camblan",
+      "out": ""
      },
      {
-      "name": "Silas Andersen",
-      "jersey": "4",
-      "place": 8,
-      "pos": "RM"
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Fernando Medrano",
+      "out": "Antef Tsoungui"
      },
      {
-      "name": "Luis Suárez",
-      "jersey": "97",
-      "place": 9,
-      "pos": "F"
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Milan Robin",
+      "out": "Axel Camblan"
      },
      {
-      "name": "Rodrigo Zalazar",
-      "jersey": "17",
-      "place": 10,
-      "pos": "AM"
+      "min": "62'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Luis Guilherme",
+      "out": ""
      },
      {
-      "name": "Flávio Gonçalves",
-      "jersey": "58",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Flávio Gonçalves",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jordan Holsgrove",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Issa Doumbia",
+      "out": "Silas Andersen"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fotis Ioannidis",
+      "out": "Luis Suárez"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Fotis Ioannidis",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Peixinho",
+      "out": "Rafik Guitane"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Pedro Carvalho",
+      "out": "Ricard Sánchez"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "João Simões",
+      "out": "Flávio Gonçalves"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Pedro Lima",
+      "out": "Rodrigo Zalazar"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tiago Brito",
+      "out": "Jordan Holsgrove"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Geny Catamo",
+      "out": "Luis Guilherme"
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-5-2",
-    "xi": [
-     {
-      "name": "Martin Turk",
-      "jersey": "16",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "70.3",
+      "totalShots": "19",
+      "shotsOnTarget": "7",
+      "wonCorners": "6",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
      },
-     {
-      "name": "Ricard Sánchez",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Axel Camblan",
-      "jersey": "9",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Samuel Amissah",
-      "jersey": "35",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ferro",
-      "jersey": "4",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Stelios Andreou",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jordan Holsgrove",
-      "jersey": "10",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Antef Tsoungui",
-      "jersey": "5",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Rafik Guitane",
-      "jersey": "99",
-      "place": 9,
-      "pos": "CF-L"
-     },
-     {
-      "name": "Yanis Begraoui",
-      "jersey": "14",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "João Carvalho",
-      "jersey": "12",
-      "place": 11,
-      "pos": "AM"
+     "away": {
+      "possessionPct": "29.7",
+      "totalShots": "9",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "4",
+      "offsides": "1",
+      "saves": "4",
+      "yellowCards": "5",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "M",
-     "B",
-     "G"
-    ]
+    },
+    "attendance": null
    }
   },
   {
@@ -1895,14 +1933,14 @@
       "pos": "LM"
      },
      {
-      "name": "Adrian Leon Barisic",
-      "jersey": "37",
+      "name": "Sergio Barcia",
+      "jersey": "22",
       "place": 5,
       "pos": "CD-R"
      },
      {
-      "name": "Sergio Barcia",
-      "jersey": "22",
+      "name": "Adrian Bajrami",
+      "jersey": "44",
       "place": 6,
       "pos": "CD-L"
      },
@@ -1919,35 +1957,34 @@
       "pos": "RM"
      },
      {
-      "name": "Jovan Milosevic",
-      "jersey": "17",
+      "name": "Fran Navarro",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
      {
-      "name": "Pau Víctor",
-      "jersey": "10",
+      "name": "Ricardo Horta",
+      "jersey": "21",
       "place": 10,
       "pos": "AM"
      },
      {
-      "name": "Ricardo Horta",
-      "jersey": "21",
+      "name": "Pau Víctor",
+      "jersey": "10",
       "place": 11,
       "pos": "AM-L"
      }
     ],
     "out": [
-     "Gustaf Lagerbielke",
-     "Gabri Martínez"
+     "Adrian Leon Barisic"
     ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "B",
      "G",
-     "M"
+     "M",
+     "G"
     ]
    }
   },
@@ -2579,7 +2616,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-3-3",
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Kaique",
@@ -2594,16 +2631,16 @@
       "pos": "RB"
      },
      {
-      "name": "Maxi Araújo",
-      "jersey": "20",
+      "name": "Salvador Blopa",
+      "jersey": "70",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Sergi Altimira",
-      "jersey": "5",
+      "name": "Silas Andersen",
+      "jersey": "4",
       "place": 4,
-      "pos": "CM"
+      "pos": "LM"
      },
      {
       "name": "Eduardo Felicíssimo",
@@ -2618,16 +2655,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "João Simões",
-      "jersey": "8",
+      "name": "Luis Guilherme",
+      "jersey": "31",
       "place": 7,
-      "pos": "RM"
+      "pos": "AM-R"
      },
      {
-      "name": "Silas Andersen",
-      "jersey": "4",
+      "name": "Sergi Altimira",
+      "jersey": "5",
       "place": 8,
-      "pos": "LM"
+      "pos": "RM"
      },
      {
       "name": "Luis Suárez",
@@ -2636,24 +2673,26 @@
       "pos": "F"
      },
      {
-      "name": "Geny Catamo",
-      "jersey": "10",
+      "name": "Rodrigo Zalazar",
+      "jersey": "17",
       "place": 10,
-      "pos": "RF"
+      "pos": "AM"
      },
      {
       "name": "Flávio Gonçalves",
       "jersey": "58",
       "place": 11,
-      "pos": "LF"
+      "pos": "AM-L"
      }
     ],
-    "out": [],
+    "out": [
+     "Maxi Araújo"
+    ],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
+     "G",
      "G",
      "G"
     ]
@@ -2672,7 +2711,7 @@
    "venue": "Estádio António Coimbra da Mota",
    "home_team": {
     "source": "son maç",
-    "formation": "3-4-2-1",
+    "formation": "5-4-1",
     "xi": [
      {
       "name": "Martin Turk",
@@ -2684,13 +2723,13 @@
       "name": "Ricard Sánchez",
       "jersey": "2",
       "place": 2,
-      "pos": "RM"
+      "pos": "RB"
      },
      {
       "name": "Axel Camblan",
       "jersey": "9",
       "place": 3,
-      "pos": "LM"
+      "pos": "LB"
      },
      {
       "name": "Samuel Amissah",
@@ -2711,16 +2750,16 @@
       "pos": "CD-R"
      },
      {
-      "name": "Jordan Holsgrove",
-      "jersey": "10",
+      "name": "Rafik Guitane",
+      "jersey": "99",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
-      "name": "Tiago Brito",
-      "jersey": "90",
+      "name": "Jordan Holsgrove",
+      "jersey": "10",
       "place": 8,
-      "pos": "CM-L"
+      "pos": "CM-R"
      },
      {
       "name": "Yanis Begraoui",
@@ -2729,28 +2768,26 @@
       "pos": "F"
      },
      {
-      "name": "Rafik Guitane",
-      "jersey": "99",
+      "name": "Antef Tsoungui",
+      "jersey": "5",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "CM-L"
      },
      {
       "name": "João Carvalho",
       "jersey": "12",
       "place": 11,
-      "pos": "CF-L"
+      "pos": "LM"
      }
     ],
-    "out": [
-     "Antef Tsoungui"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
      "M",
-     "M",
      "B",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {
