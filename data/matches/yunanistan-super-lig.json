@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:55+00:00",
+ "updated": "2026-12-23T23:26+00:00",
  "matches": [
   {
    "id": "401896749",
@@ -1325,15 +1325,204 @@
    "id": "401896717",
    "league": "yunanistan-super-lig",
    "date": "2026-12-23T18:00Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "olympiacos",
    "away": "aek-athens",
    "hs": "1",
-   "as": "0",
+   "as": "1",
    "venue": "Georgios Karaiskakis Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "9'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Nayair Tiknizyan",
+      "out": ""
+     },
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Joel Roca",
+      "out": "Kostas Fortounis"
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Joel Roca",
+      "out": ""
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Santiago Hezze",
+      "out": ""
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Filipe Relvas",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Milán Vitális",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lovro Majer",
+      "out": "Mijat Gacinovic"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Manolis Saliakas",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bruno Onyemaechi",
+      "out": "Nayair Tiknizyan"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Armando González",
+      "out": "Roman Yaremchuk"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Barnabás Varga",
+      "out": "Milán Vitális"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Stavros Pilios",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "João Mário",
+      "out": "Zini"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dereck Kutesa",
+      "out": "Aboubakary Koita"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Leon Bailey",
+      "out": "Jota Silva"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marcus Holmgren Pedersen",
+      "out": "Manolis Saliakas"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Gustavo Sá",
+      "out": ""
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "João Mário",
+      "out": ""
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Lazaros Rota",
+      "out": ""
+     },
+     {
+      "min": "90'+11'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Lazaros Rota",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "45.7",
+      "totalShots": "12",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "21",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "54.3",
+      "totalShots": "14",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "20",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "5",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

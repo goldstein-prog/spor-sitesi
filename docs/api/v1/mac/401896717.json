@@ -1,1 +1,1 @@
-{"id":"401896717","league":"yunanistan-super-lig","date":"2026-12-23T18:00Z","completed":false,"home":"olympiacos","away":"aek-athens","score":null,"venue":"Georgios Karaiskakis Stadium","referee":null,"prob":{"home":0.433,"draw":0.261,"away":0.306},"xg":[1.44,1.16]}
+{"id":"401896717","league":"yunanistan-super-lig","date":"2026-12-23T18:00Z","completed":true,"home":"olympiacos","away":"aek-athens","score":["1","1"],"venue":"Georgios Karaiskakis Stadium","referee":null,"prob":{"home":0.435,"draw":0.261,"away":0.304},"xg":[1.44,1.16]}
