@@ -15,7 +15,7 @@ uygulama da güncellenmiş olur (tek kaynak); uygulamayı yeniden derlemek yaln�
 1. Depo ayarları → Secrets and variables → Actions → **New repository secret**: ad `KEYSTORE_PASSWORD`, değer en az 20
    karakterlik, sadece sahibin bildiği bir şifre (bir yere not edilmeli: kaybolursa yeni yükleme anahtarı gerekir).
 2. Actions → "Android yükleme anahtarı oluştur" → Run workflow (bir kez). Anahtar şifrelenip `mobile/upload-key.enc` olarak depoya konur.
-3. Ardından "Android uygulaması" kendiliğinden çalışır; "kramponomi-play-aab" çıktısı Play'e yüklenecek pakettir.
+3. Ardından "Android uygulaması" kendiliğinden çalışır; "kramponomi-play-aab" çıktısı Play'e yüklenecek pakettir. Derleme başarılıysa paket kapalı teste kendiliğinden gönderilir (`PLAY_SERVICE_ACCOUNT_JSON` secret'ı gerekir; göndermemek için commit mesajına `[play-yok]` yaz).
 Play App Signing açık olacağı için bu yalnız **yükleme** anahtarıdır; kaybolursa Play Console'dan sıfırlatılabilir.
 
 ## Mağaza malzemesi

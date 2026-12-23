@@ -1,8 +1,14 @@
 name: Google Play'e yükle (kapalı test)
 
-# Yalnızca elle çalışır. "Android uygulaması" iş akışının son başarılı AAB'sini kapalı teste gönderir.
+# Otomatik: main'deki "Android uygulaması" derlemesi başarıyla bitince o derlemenin AAB'si kapalı teste gider.
+#   Göndermemek için commit mesajına [play-yok] yaz.
+# Elle: Run workflow, son başarılı AAB'yi gönderir.
 # Gerekli secret: PLAY_SERVICE_ACCOUNT_JSON (Play Console'a davet edilmiş hizmet hesabının JSON anahtarı)
 on:
+  workflow_run:
+    workflows: ['Android uygulaması']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       notlar:
@@ -21,6 +27,10 @@ concurrency:
 
 jobs:
   yukle:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       !contains(github.event.workflow_run.head_commit.message, '[play-yok]'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -29,11 +39,13 @@ jobs:
           J: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
         run: '[ -n "$J" ] || { echo "::error::Eksik secret: PLAY_SERVICE_ACCOUNT_JSON"; exit 1; }'
       - uses: actions/checkout@v4
-      - name: Son başarılı AAB'yi indir
+      - name: AAB'yi indir
         env:
+          RUN_ID: ${{ github.event.workflow_run.id }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          id=$(gh run list --workflow android.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          id="$RUN_ID"
+          [ -n "$id" ] || id=$(gh run list --workflow android.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           [ -n "$id" ] || { echo "::error::Başarılı AAB derlemesi yok"; exit 1; }
           gh run view "$id" --json number,displayTitle --jq '"Derleme #\(.number): \(.displayTitle)"'
           gh run download "$id" --name kramponomi-play-aab --dir aab
@@ -42,8 +54,8 @@ jobs:
         env:
           PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
           PACKAGE: app.kramponomi
-          TRACK: ${{ inputs.kanal }}
-          NOTES: ${{ inputs.notlar }}
+          TRACK: ${{ inputs.kanal || 'alpha' }}
+          NOTES: ${{ inputs.notlar || 'Hata düzeltmeleri ve iyileştirmeler' }}
         run: |
           python3 -m venv "$RUNNER_TEMP/v"
           "$RUNNER_TEMP/v/bin/pip" install -q google-api-python-client google-auth
