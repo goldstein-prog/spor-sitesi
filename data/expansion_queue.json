@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22",
- "careers": 570,
+ "updated": "2026-12-23",
+ "careers": 601,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 14,
+   "links": 15,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -19,7 +19,8 @@
     "brian-brobbey",
     "sean-steur",
     "quinten-timber",
-    "noa-lang"
+    "noa-lang",
+    "frenkie-de-jong"
    ]
   },
   {
@@ -55,12 +56,13 @@
   },
   {
    "club": "Vitesse",
-   "links": 4,
+   "links": 5,
    "players": [
     "milot-rashica",
     "martin-degaard",
     "dominic-solanke",
-    "lois-openda"
+    "lois-openda",
+    "mason-mount"
    ]
   },
   {
@@ -71,6 +73,16 @@
     "martin-baturina",
     "dani-olmo",
     "petar-sucic"
+   ]
+  },
+  {
+   "club": "Mirandés",
+   "links": 4,
+   "players": [
+    "nicolas-jackson",
+    "sergio-camello",
+    "javi-hernandez",
+    "joaquin-panichelli"
    ]
   },
   {
@@ -111,15 +123,6 @@
    ]
   },
   {
-   "club": "Mirandés",
-   "links": 3,
-   "players": [
-    "nicolas-jackson",
-    "sergio-camello",
-    "javi-hernandez"
-   ]
-  },
-  {
    "club": "Jong AZ",
    "links": 3,
    "players": [
@@ -147,11 +150,28 @@
    ]
   },
   {
+   "club": "Huesca",
+   "links": 3,
+   "players": [
+    "cucho-hernandez",
+    "javi-hernandez",
+    "yangel-herrera"
+   ]
+  },
+  {
    "club": "Avaí",
    "links": 2,
    "players": [
     "raphinha",
     "gabriel-magalhaes"
+   ]
+  },
+  {
+   "club": "Vejle Boldklub",
+   "links": 2,
+   "players": [
+    "hugo-ekitike",
+    "oliver-provstgaard"
    ]
   },
   {
@@ -195,6 +215,14 @@
    ]
   },
   {
+   "club": "FC Volendam",
+   "links": 2,
+   "players": [
+    "micky-van-de-ven",
+    "joey-veerman"
+   ]
+  },
+  {
    "club": "Real Zaragoza",
    "links": 2,
    "players": [
@@ -216,14 +244,6 @@
    "players": [
     "jacob-ramsey",
     "lewis-ferguson"
-   ]
-  },
-  {
-   "club": "Huesca",
-   "links": 2,
-   "players": [
-    "cucho-hernandez",
-    "javi-hernandez"
    ]
   },
   {
@@ -300,13 +320,6 @@
    ]
   },
   {
-   "club": "Vejle Boldklub",
-   "links": 1,
-   "players": [
-    "hugo-ekitike"
-   ]
-  },
-  {
    "club": "Linares Deportivo",
    "links": 1,
    "players": [
@@ -346,13 +359,6 @@
    "links": 1,
    "players": [
     "bruno-guimaraes"
-   ]
-  },
-  {
-   "club": "FC Volendam",
-   "links": 1,
-   "players": [
-    "micky-van-de-ven"
    ]
   },
   {
@@ -815,6 +821,34 @@
    "links": 1,
    "players": [
     "jon-aramburu"
+   ]
+  },
+  {
+   "club": "Chateauroux",
+   "links": 1,
+   "players": [
+    "ange-yoan-bonny"
+   ]
+  },
+  {
+   "club": "Athletic Club B",
+   "links": 1,
+   "players": [
+    "unai-simon"
+   ]
+  },
+  {
+   "club": "SSV Jahn Regensburg",
+   "links": 1,
+   "players": [
+    "niklas-beste"
+   ]
+  },
+  {
+   "club": "FC Emmen",
+   "links": 1,
+   "players": [
+    "niklas-beste"
    ]
   }
  ]
