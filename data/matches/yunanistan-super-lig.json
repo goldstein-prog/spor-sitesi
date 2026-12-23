@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:12+00:00",
+ "updated": "2026-12-23T19:55+00:00",
  "matches": [
   {
    "id": "401896749",
@@ -1325,12 +1325,12 @@
    "id": "401896717",
    "league": "yunanistan-super-lig",
    "date": "2026-12-23T18:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "olympiacos",
    "away": "aek-athens",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Georgios Karaiskakis Stadium",
    "light": true
