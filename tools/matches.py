@@ -112,7 +112,7 @@ def team_events(code, tid):
                 continue
             st = c.get("status", e.get("status", {})).get("type", {})
             score = lambda x: (x.get("score") or {}).get("displayValue") if isinstance(x.get("score"), dict) else x.get("score")
-            out.append({"id": e["id"], "date": e["date"], "state": st.get("state"), "completed": st.get("completed", False),
+            out.append({"id": e["id"], "date": e["date"], "state": st.get("state"), "status": st.get("name"), "completed": st.get("completed", False),
                         "home": teams["home"]["team"]["id"], "away": teams["away"]["team"]["id"],
                         "hs": score(teams["home"]), "as": score(teams["away"]),
                         "venue": (c.get("venue") or {}).get("fullName", "")})
@@ -205,7 +205,7 @@ def run_light(league):
             if not (now - datetime.timedelta(days=DAYS_BACK) <= d <= now + datetime.timedelta(days=DAYS_AHEAD)):
                 continue
             events[e["id"]] = {"id": e["id"], "league": league, "date": e["date"], "state": st.get("state"),
-                               "completed": st.get("completed", False), "home": inv[h], "away": inv[a],
+                               "status": st.get("name"), "completed": st.get("completed", False), "home": inv[h], "away": inv[a],
                                "hs": teams["home"].get("score"), "as": teams["away"].get("score"),
                                "venue": (c.get("venue") or {}).get("fullName", ""), "light": True}
     matches = sorted(events.values(), key=lambda m: m["date"])
@@ -235,7 +235,7 @@ def run(league):
         d = datetime.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
         if not (now - datetime.timedelta(days=DAYS_BACK) <= d <= now + datetime.timedelta(days=DAYS_AHEAD)):
             continue
-        m = {"id": e["id"], "league": league, "date": e["date"], "state": e["state"], "completed": e["completed"],
+        m = {"id": e["id"], "league": league, "date": e["date"], "state": e["state"], "status": e["status"], "completed": e["completed"],
              "home": inv[e["home"]], "away": inv[e["away"]], "hs": e["hs"], "as": e["as"], "venue": e["venue"]}
         if not e["completed"]:
             official = lineup(code, e["id"], cache) if d - now < datetime.timedelta(hours=3) else {}

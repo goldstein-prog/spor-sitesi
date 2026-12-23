@@ -767,7 +767,8 @@ def build():
 <section class="card"><h2>Kişisel verilerin</h2><p class="muted">Form Google Formlar üzerinden çalışır ve yanıtlar Google sunucularında saklanır. Adın gerekmez. E-posta adresi isteğe bağlıdır; yazarsan yalnızca sana dönüş yapmak için kullanılır, üçüncü kişilerle paylaşılmaz ve konu kapanınca silinir. Mesajına kişisel bilgi (telefon, adres vb.) yazmamanı rica ederiz.</p></section>""",
               [("Bize yazın", None)])
     write(["karsilastir"], "Karşılaştır", "İki oyuncuyu, iki kulübü ya da iki ligi piyasa değeri ve istatistikleriyle yan yana karşılaştırın.",
-          """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>""",
+          """<h1>Karşılaştır</h1><div id="cmpout"><p class="muted">Karşılaştırmak için oyuncu, kulüp ya da lig sayfalarındaki <b>+ Karşılaştır</b> düğmesine bas. Aynı türden iki seçim yap: oyuncu ile oyuncu, kulüp ile kulüp ya da lig ile lig.</p></div>"""
+          + "<script type='application/json' id='cmpligs'>" + json.dumps([{"slug": lg["id"], "ad": lg["name"], "alt": lg["flag"]} for lg in leagues], ensure_ascii=False).replace("<", "\\u003c") + "</script>",
           [("Karşılaştır", None)])
     _oneri = sorted((c for c in clubs if c["league"]["id"] == "super-lig"), key=lambda c: -c["total"])
     write(["bildirimler"], "Maç Hatırlatmaları", "Takımını seç; maçı başlamadan 15 dakika önce Kramponomi Android uygulaması hatırlatsın.",

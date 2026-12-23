@@ -18,11 +18,22 @@ def local(iso):
     return datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ)
 
 
+# Oynanmayan maçlar: ESPN durum adı -> sitede görünen yazı (assets/search.js içindeki OFF ile aynı olmalı)
+OFF_TR = {"STATUS_POSTPONED": "Ertelendi", "STATUS_CANCELED": "İptal edildi", "STATUS_ABANDONED": "Yarıda kaldı", "STATUS_SUSPENDED": "Durduruldu"}
+
+
+def off_label(m):
+    """Ertelenen, iptal edilen ya da yarıda kalan maçın yazısı; normal maçta None."""
+    if m["completed"]:
+        return None
+    return OFF_TR.get(m.get("status")) or ("Sonuç bekleniyor" if m.get("state") == "post" else None)
+
+
 def is_upcoming(m, now=None):
     """Oynanacak ya da oynanmakta olan maç. Ertelenen/yarıda kalan maç ESPN'de "post" durumunda ama completed=False
     kalır; bunlar ve başlama saatinin üstünden 4 saat geçmiş maçlar yaklaşan sayılmaz."""
     now = now or datetime.datetime.now(datetime.timezone.utc)
-    return not m["completed"] and m.get("state") != "post" and local(m["date"]) > now - datetime.timedelta(hours=4)
+    return not m["completed"] and not off_label(m) and local(m["date"]) > now - datetime.timedelta(hours=4)
 
 
 def day_label(d):
@@ -152,7 +163,7 @@ def render(ctx):
 
     def live_attr(m):
         lc = LC.get(m["lg"]["id"])
-        return f" data-ev='{m['id']}' data-lc='{lc}' data-ko='{m['date']}'" if lc and not m["completed"] else ""
+        return f" data-ev='{m['id']}' data-lc='{lc}' data-ko='{m['date']}'" if lc and not m["completed"] and not off_label(m) else ""
 
     def mlink(m):
         return link("mac", slug_of(m))
@@ -160,9 +171,11 @@ def render(ctx):
     def row(m):
         if m["completed"]:
             mid = f"<b class='sc'>{m['hs']} - {m['as']}</b>"
+        elif off_label(m):
+            mid = f"<b class='off'>{off_label(m)}</b>"
         else:
             mid = f"<time class='tm lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time>"
-        pr = "" if m["completed"] else (f"<span class='pr' title='{e(m['hc']['name'])} %{m['prob']['home']*100:.0f} · Beraberlik %{m['prob']['draw']*100:.0f} · {e(m['ac']['name'])} %{m['prob']['away']*100:.0f}'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
+        pr = "" if m["completed"] or off_label(m) else (f"<span class='pr' title='{e(m['hc']['name'])} %{m['prob']['home']*100:.0f} · Beraberlik %{m['prob']['draw']*100:.0f} · {e(m['ac']['name'])} %{m['prob']['away']*100:.0f}'><i style='width:{m['prob']['home']*100:.0f}%'></i><i class='d' style='width:{m['prob']['draw']*100:.0f}%'></i>"
                                         f"<i class='a' style='width:{m['prob']['away']*100:.0f}%'></i></span>"
                                         f"<span class='prn'><b>%{m['prob']['home']*100:.0f}</b><b class='d'>Beraberlik %{m['prob']['draw']*100:.0f}</b><b class='a'>%{m['prob']['away']*100:.0f}</b></span>")
         return (f"<a class='mrow' href='{mlink(m)}'{live_attr(m)}><span class='t h'>{e(m['hc']['name'])}</span>{mid}"
@@ -183,8 +196,9 @@ def render(ctx):
     # ---- maç sayfaları ----
     api_list = []
     for m in all_matches:
-        hc, ac, lg, pr = m["hc"], m["ac"], m["lg"], m["prob"]
+        hc, ac, lg, pr, off = m["hc"], m["ac"], m["lg"], m["prob"], off_label(m)
         head_mid = (f"<div class='msc'>{m['hs']} - {m['as']}</div><div class='muted'>Maç sonucu</div>" if m["completed"] else
+                    f"<div class='msc off'>{off}</div><div class='muted'>{day_label(m['dt'])}</div>" if off else
                     f"<div class='msc'><time class='lt' datetime='{m['date']}'>{m['dt']:%H:%M}</time></div><div class='muted'>{day_label(m['dt'])}</div>")
         def side(c, p):
             return (f"<a class='mteam' href='{link('kulup', c['slug'])}'>{kit(c['slug'], size=56)}<b>{e(c['name'])}</b>"
@@ -195,13 +209,13 @@ def render(ctx):
         ref_card = ("<section class='card'><h2>Hakemler</h2><table class='reft'>"
                     + "".join(f"<tr><td class='l muted'>{lab}</td><td class='l'><b>{e(rf[k])}</b></td></tr>" for k, lab in ROLE_TR if rf.get(k))
                     + "</table><p class='muted'>Kaynak: TFF maç sayfası (atama maçtan birkaç gün önce açıklanır).</p></section>") if rf.get("hakem") else ""
-        head_attr = (f" data-ev='{m['id']}' data-lc='{lc_}' data-ko='{m['date']}'" + (" data-done='1'" if m["completed"] else "")) if lc_ else ""
+        head_attr = (f" data-ev='{m['id']}' data-lc='{lc_}' data-ko='{m['date']}'" + (" data-done='1'" if m["completed"] else "")) if lc_ and not off else ""
         body = (f"<section class='mhead'{head_attr}>{side(hc, m['hpos'])}<div class='mmid'>{head_mid}<div class='muted'>{e(m['venue'])}</div>{ref_line}</div>"
                 f"{side(ac, m['apos'])}</section>{detail_html(m.get('detail'), e) if m['completed'] else ''}{ref_card}")
         apiv = {"id": m["id"], "league": lg["id"], "date": m["date"], "completed": m["completed"], "home": hc["slug"], "away": ac["slug"],
                 "score": [m["hs"], m["as"]] if m["completed"] else None, "venue": m["venue"], "referee": (REFS.get(m["id"]) or {}).get("hakem"),
                 "prob": {k: round(pr[k], 3) for k in ("home", "draw", "away")}, "xg": [round(pr["xg_home"], 2), round(pr["xg_away"], 2)]}
-        if not m["completed"]:
+        if not m["completed"] and not off:
             body += (f"<section class='card'><h2>Kazanma ihtimali</h2><div class='pbar'><i style='width:{pr['home']*100:.1f}%'><b>%{pr['home']*100:.0f}</b></i>"
                      f"<i class='d' style='width:{pr['draw']*100:.1f}%'><b>%{pr['draw']*100:.0f}</b></i><i class='a' style='width:{pr['away']*100:.1f}%'><b>%{pr['away']*100:.0f}</b></i></div>"
                      f"<div class='plab'><span>{e(hc['name'])}</span><span>Beraberlik</span><span>{e(ac['name'])}</span></div>"
@@ -222,7 +236,7 @@ def render(ctx):
                          f"<span class='v r'>{fmt(b)}</span><small>{lab}</small></div>")
         body += f"<section class='card'><h2>Kadro değeri karşılaştırması</h2>{cmp_rows}</section>"
         # muhtemel 11 (hafif moddaki liglerde kadro verisi çekilmez)
-        if not m["completed"] and not m.get("light"):
+        if not m["completed"] and not off and not m.get("light"):
             cols, api_teams = "", {}
             for c, tv in ((hc, m.get("home_team")), (ac, m.get("away_team"))):
                 if not tv or not tv.get("xi"):
@@ -263,8 +277,9 @@ def render(ctx):
         title = f"{hc['name']} - {ac['name']}"
         when = f"{m['dt']:%d.%m.%Y %H:%M}"
         desc = (f"{title} maç sonucu ({m['hs']}-{m['as']}), kadro değerleri." if m["completed"] else
+                f"{title} ({when}) maçı: {off.lower()}. Kadro değeri karşılaştırması." if off else
                 f"{title} ({when}) maç önizlemesi: muhtemel 11'ler, kazanma ihtimali (%{pr['home']*100:.0f} / %{pr['draw']*100:.0f} / %{pr['away']*100:.0f}) ve kadro değeri karşılaştırması.")
-        write(["mac", slug_of(m)], f"{title} {'Maç Sonucu' if m['completed'] else 'Maç Önizlemesi'} ({lg['short']})", desc, body,
+        write(["mac", slug_of(m)], f"{title} {'Maç Sonucu' if m['completed'] else off or 'Maç Önizlemesi'} ({lg['short']})", desc, body,
               [(lg["short"], link("lig", lg["id"])), ("Maçlar", link("maclar")), (title, None)])
         json.dump(apiv, open(os.path.join(ctx["api"], "mac", f"{m['id']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         api_list.append({k: apiv[k] for k in ("id", "league", "date", "completed", "home", "away", "score", "prob")})

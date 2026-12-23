@@ -1,12 +1,13 @@
 (function () {
   var q = document.getElementById("q"), res = document.getElementById("res"), idx = null;
   function norm(s) { return s.toLocaleLowerCase("tr").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i"); }
-  function load(cb) {
-    if (idx) return cb();
+  function load(cb, hata) {
+    if (idx) return cb(idx);
     fetch(window.BASE + "/assets/index.json").then(function (r) { return r.json(); }).then(function (d) {
-      idx = d.map(function (x) { x.k = norm(x.n + " " + x.c); return x; }); cb();
-    });
+      idx = d.map(function (x) { x.k = norm(x.n + " " + x.c); return x; }); cb(idx);
+    }).catch(hata || function () {});
   }
+  window.krpAra = { norm: norm, load: load };  // Karşılaştır sayfasındaki seçici de aynı dizini kullanır
   q.addEventListener("input", function () {
     var v = norm(q.value.trim());
     if (v.length < 2) { res.innerHTML = ""; return; }
@@ -122,7 +123,7 @@ document.addEventListener("click", function (ev) {
   // karşılaştırma sayfası
   var out = document.getElementById("cmpout"); if (!out) return;
   var P = new URLSearchParams(location.search), tur = P.get("tur"), ids = [P.get("a"), P.get("b")].filter(Boolean);
-  if (!tur || ids.length < 2) return;
+  if (!tur || ids.length < 2) { secici(); return; }
   var API = window.BASE + "/api/v1/";
   function J(p) { return fetch(API + p).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
   function fmt(v) {
@@ -171,6 +172,70 @@ document.addEventListener("click", function (ev) {
         ["En değerli kulüp", 0, "<a href='" + top.url + "'>" + esc(top.name) + "</a> · " + fmt(top.total)]]};
     });
   }
+  // Seçim yapılmamışsa: tür seç, ara, iki tarafı doldur
+  function secici() {
+    var s0 = load(), t = s0.tur || "oyuncu", A = window.krpAra, sira = 0;
+    var ligs = JSON.parse(document.getElementById("cmpligs").textContent);
+    out.innerHTML = "<p class='muted'>Aynı türden iki seçim yap, yan yana görelim.</p><div class='cmptabs'>" +
+      [["oyuncu", "Oyuncu"], ["kulup", "Kulüp"], ["lig", "Lig"]].map(function (x) { return "<button type='button' data-t='" + x[0] + "'>" + x[1] + "</button>"; }).join("") +
+      "</div><div class='cmpslots'></div><div class='cmpara'><input class='cmpin' type='search' autocomplete='off'><div class='cmplist' aria-live='polite'></div></div><a class='cmpgo'>Karşılaştır</a>";
+    var slots = out.querySelector(".cmpslots"), inp = out.querySelector(".cmpin"), list = out.querySelector(".cmplist"), go = out.querySelector(".cmpgo");
+    function secili() { var s = load(); return s.tur === t ? s.items : []; }
+    function sec(it) {
+      var items = secili().concat([it]).slice(0, 2), s = {tur: t, items: items};
+      save(s); inp.value = "";
+      if (items.length === 2) location.href = url(s); else { ciz(); inp.focus(); }
+    }
+    function goster(hits, bos) {
+      list.textContent = "";
+      hits.forEach(function (h) {
+        var b = document.createElement("button"), ad = document.createElement("span"), alt = document.createElement("small");
+        b.type = "button"; ad.textContent = h.ad; alt.textContent = h.alt; b.appendChild(ad); b.appendChild(alt);
+        b.onclick = function () { sec({slug: h.slug, ad: h.ad, kulup: h.kulup || ""}); };
+        list.appendChild(b);
+      });
+      if (!hits.length && bos) { var p = document.createElement("p"); p.className = "muted"; p.textContent = bos; list.appendChild(p); }
+    }
+    function ara() {
+      var v = A.norm(inp.value.trim()), n = ++sira, var_ = secili().map(function (x) { return x.slug; });
+      function yeni(h) { return var_.indexOf(h.slug) < 0; }
+      if (t === "lig") { goster(ligs.filter(function (l) { return yeni(l) && A.norm(l.ad).indexOf(v) >= 0; }), "Sonuç yok"); return; }
+      if (v.length < 2) { goster([], ""); return; }
+      A.load(function (idx) {
+        if (n !== sira) return;  // bu arada yazı ya da tür değişti
+        var slug = function (x) { return x.u.split("/").slice(-2)[0]; }, kl = {};
+        idx.forEach(function (x) { if (x.u.indexOf("/kulup/") >= 0) kl[x.n] = slug(x); });
+        goster(idx.filter(function (x) { return x.u.indexOf("/" + t + "/") >= 0 && x.k.indexOf(v) >= 0; }).slice(0, 12).map(function (x) {
+          return {slug: slug(x), ad: x.n, alt: t === "oyuncu" ? x.c + " · " + x.v : x.v, kulup: t === "oyuncu" ? kl[x.c] : ""};
+        }).filter(yeni).slice(0, 10), "Sonuç yok");
+      }, function () { if (n === sira) goster([], "Arama yüklenemedi. İnternet bağlantını kontrol edip yeniden dene."); });
+    }
+    function ciz() {
+      var it = secili();
+      out.querySelectorAll(".cmptabs button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.t === t ? "true" : "false"); });
+      slots.textContent = "";
+      [0, 1].forEach(function (i) {
+        if (i) { var vs = document.createElement("span"); vs.textContent = "vs"; slots.appendChild(vs); }
+        var x = it[i], el = document.createElement(x ? "button" : "div");
+        el.className = "cmpslot"; el.textContent = x ? x.ad + "  ✕" : (i + 1) + ". " + TUR[t];
+        if (x) {
+          el.type = "button"; el.setAttribute("aria-label", x.ad + " seçimini kaldır");
+          el.onclick = function () { var k = secili().filter(function (y) { return y.slug !== x.slug; }); save({tur: k.length ? t : null, items: k}); ciz(); };
+        }
+        slots.appendChild(el);
+      });
+      var tam = it.length === 2;
+      out.querySelector(".cmpara").hidden = tam; go.hidden = !tam;
+      if (tam) go.href = url({tur: t, items: it});
+      inp.placeholder = {oyuncu: "Oyuncu ya da kulüp adı yaz", kulup: "Kulüp adı yaz", lig: "Lig adı yaz"}[t];
+      inp.setAttribute("aria-label", inp.placeholder);
+      ara();
+    }
+    out.querySelectorAll(".cmptabs button").forEach(function (b) { b.onclick = function () { t = b.dataset.t; inp.value = ""; ciz(); }; });
+    inp.addEventListener("input", ara);
+    ciz();
+  }
+  var YENI = "<p><a href='" + window.BASE + "/" + window.LANG + "/karsilastir/'>Seçimleri değiştir</a></p>";
   var get = {oyuncu: oyuncu, kulup: kulup, lig: lig}[tur]; if (!get) return;
   out.innerHTML = "<p class='muted'>Yükleniyor…</p>";
   Promise.all(ids.map(get)).then(function (r) {
@@ -180,9 +245,9 @@ document.addEventListener("click", function (ev) {
       return "<tr><td class='" + (wa ? "win" : "") + "'>" + a[2] + "</td><th>" + a[0] + "</th><td class='" + (wb ? "win" : "") + "'>" + b[2] + "</td></tr>";
     }).join("");
     out.innerHTML = "<div class='cmphead'><a href='" + A.url + "'><b>" + esc(A.ad) + "</b><small>" + A.alt + "</small></a><span>vs</span><a href='" + B.url + "'><b>" + esc(B.ad) + "</b><small>" + B.alt + "</small></a></div>" +
-      "<section class='card'><table class='cmptbl'><tbody>" + rows + "</tbody></table><p class='muted'>Yeşil: o satırda öne çıkan taraf. Değerler Kramponomi formülüyle hesaplanır.</p></section>";
+      "<section class='card'><table class='cmptbl'><tbody>" + rows + "</tbody></table><p class='muted'>Yeşil: o satırda öne çıkan taraf. Değerler Kramponomi formülüyle hesaplanır.</p></section>" + YENI;
     document.title = A.ad + " - " + B.ad + " Karşılaştırması | Kramponomi";
-  }).catch(function () { out.innerHTML = "<p>Karşılaştırma yüklenemedi. Seçimleri temizleyip yeniden dene.</p>"; });
+  }).catch(function () { out.innerHTML = "<p>Karşılaştırma yüklenemedi.</p>" + YENI; });
 })();
 
 /* Haber paylaş */
@@ -207,12 +272,23 @@ document.querySelectorAll('.share').forEach(function(s){
     return now >= ko - 5 * 60000 && now <= ko + 4 * 3600000;
   }
   function ymd(iso) { return iso.slice(0, 10).replace(/-/g, ""); }
+  // match_pages.py içindeki OFF_TR ile aynı: ertelenen maç ESPN'de "post" durumundadır, 0-0 bitmiş gibi gösterilmemeli
+  var OFF = { STATUS_POSTPONED: "Ertelendi", STATUS_CANCELED: "İptal edildi", STATUS_ABANDONED: "Yarıda kaldı", STATUS_SUSPENDED: "Durduruldu" };
   function paint(el, st, hs, as) {
-    var live = st.state === "in", post = st.state === "post";
+    var live = st.state === "in", post = st.state === "post", off = !st.completed && (OFF[st.name] || (post ? "Sonuç bekleniyor" : ""));
+    if (off) {
+      var o = el.querySelector(".tm, .sc, .off, .msc");
+      if (!o) return;
+      if (el.classList.contains("mrow")) {
+        var y = document.createElement("b"); y.className = "off"; y.textContent = off; o.replaceWith(y);
+        el.querySelectorAll(".pr, .prn").forEach(function (x) { x.remove(); });
+      } else { o.textContent = off; o.classList.add("off"); }
+      return;
+    }
     if (!live && !post) return;
     var lbl = live ? (st.shortDetail === "HT" ? "Devre arası" : (st.clock || "Canlı")) : "MS";
     if (el.classList.contains("mrow")) {
-      var t = el.querySelector(".tm, .sc");
+      var t = el.querySelector(".tm, .sc, .off");
       if (!t) return;
       var b = document.createElement("b");
       b.className = "sc" + (live ? " live" : "");
@@ -224,7 +300,7 @@ document.querySelectorAll('.share').forEach(function(s){
     } else {
       var m = el.querySelector(".msc");
       if (!m) return;
-      m.textContent = hs + " - " + as;
+      m.textContent = hs + " - " + as; m.classList.remove("off");
       var n = m.nextElementSibling;
       if (n) { n.textContent = live ? "Canlı · " + lbl : "Maç sonucu"; n.classList.toggle("livetxt", live); }
     }
@@ -246,7 +322,7 @@ document.querySelectorAll('.share').forEach(function(s){
           if (!ev) return;
           var c = ev.competitions[0], s = (c.status || ev.status || {}), ty = s.type || {}, h = "", a = "";
           c.competitors.forEach(function (x) { if (x.homeAway === "home") h = x.score; else a = x.score; });
-          paint(el, { state: ty.state, shortDetail: ty.shortDetail, clock: s.displayClock && s.displayClock !== "0'" ? s.displayClock : "" }, h, a);
+          paint(el, { state: ty.state, name: ty.name, completed: ty.completed, shortDetail: ty.shortDetail, clock: s.displayClock && s.displayClock !== "0'" ? s.displayClock : "" }, h, a);
         });
       }).catch(function () {});
     });
@@ -283,6 +359,7 @@ document.querySelectorAll('.share').forEach(function(s){
       var side = {};
       comp.competitors.forEach(function (c) { side[c.team.id] = c.homeAway; });
       var st = (comp.status || {}).type || {};
+      if (st.state === "post" && !st.completed) return;  // ertelendi/yarıda kaldı
       var evs = (j.keyEvents || []).map(function (k) {
         var t = kind(k.type && k.type.type);
         if (!t) return null;
