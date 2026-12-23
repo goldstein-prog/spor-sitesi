@@ -43,6 +43,37 @@ jobs:
           fi
           git config user.name "kramponomi-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs tools/raw/matches
-          git commit -m "Puan durumu ve maçlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
-          git push
+          mesaj="Puan durumu ve maçlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+
+          # Bu iş sürerken main'e başka bir gönderim (ör. haber güncellemesi) gelirse push reddedilir.
+          # O durumda yeni veriyi saklayıp main'in son haline geçer, siteyi yeniden derler ve tekrar dener.
+          yedek="$RUNNER_TEMP/yeni-veri"
+          rm -rf "$yedek" && mkdir -p "$yedek"
+          cp -a data/standings data/matches "$yedek"/
+          if [ -d tools/raw/matches ]; then cp -a tools/raw/matches "$yedek"/raw-matches; fi
+
+          for deneme in 1 2 3 4; do
+            git add data docs tools/raw/matches
+            git commit -q -m "$mesaj"
+            if git push; then
+              echo "Gönderildi (deneme $deneme)."
+              exit 0
+            fi
+            echo "Push reddedildi (deneme $deneme). main'in son haliyle yeniden derleniyor."
+            sleep $((deneme * 15))
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            rm -rf data/standings data/matches
+            cp -a "$yedek"/standings "$yedek"/matches data/
+            if [ -d "$yedek"/raw-matches ]; then
+              rm -rf tools/raw/matches
+              cp -a "$yedek"/raw-matches tools/raw/matches
+            fi
+            python3 build.py
+            if git diff --quiet -- data/standings data/matches && [ -z "$(git status --porcelain -- data/standings data/matches)" ]; then
+              echo "main zaten bu veriyi içeriyor, gönderilecek bir şey yok."
+              exit 0
+            fi
+          done
+          echo "Dört denemede de gönderilemedi."
+          exit 1
