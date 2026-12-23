@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-23T02:12+00:00",
+ "updated": "2026-12-23T17:12+00:00",
  "matches": [
   {
    "id": "401938809",
    "league": "mls",
    "date": "2026-12-19T02:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "vancouver-whitecaps",
    "away": "new-england-revolution",

@@ -1,173 +1,12 @@
 {
- "updated": "2026-12-23T02:12+00:00",
+ "updated": "2026-12-23T17:12+00:00",
  "matches": [
-  {
-   "id": "401892157",
-   "league": "a-league",
-   "date": "2026-12-15T08:30Z",
-   "state": "post",
-   "completed": true,
-   "home": "adelaide-united-fc",
-   "away": "brisbane-roar-fc",
-   "hs": "0",
-   "as": "1",
-   "venue": "Hindmarsh Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "12'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Nam Tae-Hee",
-      "out": ""
-     },
-     {
-      "min": "57'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Anselmo",
-      "out": "Joey Garuccio"
-     },
-     {
-      "min": "57'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Juan Muñiz",
-      "out": "Luke Duzel"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Hosine Bility",
-      "out": "Milorad Stajic"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Nathan Amanatidis",
-      "out": "Virgiliu Postolachi"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jordan Lauton",
-      "out": "Marko Ilic"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Hosine Bility",
-      "out": ""
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jacob Brazete",
-      "out": "Jonny Yull"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Jordan Lauton",
-      "out": ""
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Emin Durakovic",
-      "out": "Nam Tae-Hee"
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Tyrese Francois",
-      "out": ""
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Dylan Pierias",
-      "out": "Bart Vriends"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Craig Goodwin",
-      "out": "Brody Burkitt"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Ethan Alagich",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jacob Nasso",
-      "out": "Tate Russell"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "60.9",
-      "totalShots": "20",
-      "shotsOnTarget": "11",
-      "wonCorners": "10",
-      "foulsCommitted": "11",
-      "offsides": "1",
-      "saves": "6",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "39.1",
-      "totalShots": "11",
-      "shotsOnTarget": "7",
-      "wonCorners": "2",
-      "foulsCommitted": "10",
-      "offsides": "0",
-      "saves": "10",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": 7172
-   }
-  },
   {
    "id": "401892122",
    "league": "a-league",
    "date": "2026-12-18T08:40Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "sydney-fc",
    "away": "perth-glory-fc",
@@ -346,6 +185,7 @@
    "league": "a-league",
    "date": "2026-12-19T04:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "wellington-phoenix",
    "away": "auckland-fc",
@@ -508,6 +348,7 @@
    "league": "a-league",
    "date": "2026-12-19T06:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "brisbane-roar-fc",
    "away": "western-sydney-wanderers-fc",
@@ -670,6 +511,7 @@
    "league": "a-league",
    "date": "2026-12-19T08:40Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "melbourne-city-fc",
    "away": "melbourne-victory",
@@ -792,6 +634,7 @@
    "league": "a-league",
    "date": "2026-12-20T08:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "adelaide-united-fc",
    "away": "newcastle-jets",
@@ -954,6 +797,7 @@
    "league": "a-league",
    "date": "2026-12-21T08:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "macarthur-fc",
    "away": "central-coast-mariners-fc",
@@ -1100,6 +944,7 @@
    "league": "a-league",
    "date": "2026-12-26T08:40Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "western-sydney-wanderers-fc",
    "away": "newcastle-jets",
@@ -1113,6 +958,7 @@
    "league": "a-league",
    "date": "2026-12-27T07:00Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "melbourne-city-fc",
    "away": "auckland-fc",
@@ -1126,6 +972,7 @@
    "league": "a-league",
    "date": "2026-12-27T09:00Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "adelaide-united-fc",
    "away": "central-coast-mariners-fc",
@@ -1139,6 +986,7 @@
    "league": "a-league",
    "date": "2026-12-28T08:00Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "sydney-fc",
    "away": "macarthur-fc",
@@ -1152,6 +1000,7 @@
    "league": "a-league",
    "date": "2026-12-29T08:00Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "melbourne-victory",
    "away": "wellington-phoenix",
@@ -1165,12 +1014,27 @@
    "league": "a-league",
    "date": "2026-12-30T08:40Z",
    "state": "pre",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "home": "brisbane-roar-fc",
    "away": "perth-glory-fc",
    "hs": "0",
    "as": "0",
    "venue": "Dolphin Stadium",
+   "light": true
+  },
+  {
+   "id": "401892110",
+   "league": "a-league",
+   "date": "2026-12-31T08:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "central-coast-mariners-fc",
+   "away": "melbourne-city-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Central Coast Stadium",
    "light": true
   }
  ]

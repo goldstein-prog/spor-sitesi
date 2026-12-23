@@ -1,383 +1,12 @@
 {
- "updated": "2026-12-23T02:12+00:00",
+ "updated": "2026-12-23T17:12+00:00",
  "matches": [
-  {
-   "id": "401900851",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-15T14:50Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-hazem",
-   "away": "al-qadsiah",
-   "hs": "1",
-   "as": "6",
-   "venue": "Al-Hazm Club Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "4'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Julián Quiñones",
-      "out": ""
-     },
-     {
-      "min": "6'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Mateo Retegui",
-      "out": ""
-     },
-     {
-      "min": "24'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Mohammed Al-Qahtani",
-      "out": ""
-     },
-     {
-      "min": "30'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Aboubacar Diakite",
-      "out": ""
-     },
-     {
-      "min": "38'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Julián Quiñones",
-      "out": ""
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Julián Quiñones",
-      "out": ""
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mohammed Turki Al Hamdani",
-      "out": "Ahmed Al-Nakhli"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdulmalik Al Jaber",
-      "out": "Eyad Houssa"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Afimico Pululu",
-      "out": "Abdulaziz Aldhuwayhi"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Turki Al-Ammar",
-      "out": "Sani Suleiman"
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Nacho",
-      "out": ""
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Mahamadou Sangaré",
-      "out": "Julián Quiñones"
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdullah Al-Salem",
-      "out": "Mateo Retegui"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Abdullah Al-Salem",
-      "out": ""
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mory Konaté",
-      "out": "Aboubacar Bah"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdulaziz Al-Aliwa",
-      "out": "Julian Weigl"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jaser Muneer Shleaah Ateeq",
-      "out": "Amir Sayoud"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Khalid Faisal Hasan Abduljawad",
-      "out": "Bonheur Mugisha"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "36.4",
-      "totalShots": "5",
-      "shotsOnTarget": "2",
-      "wonCorners": "3",
-      "foulsCommitted": "10",
-      "offsides": "4",
-      "saves": "4",
-      "yellowCards": "0",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "63.6",
-      "totalShots": "16",
-      "shotsOnTarget": "11",
-      "wonCorners": "7",
-      "foulsCommitted": "7",
-      "offsides": "3",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401900854",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-15T17:00Z",
-   "state": "post",
-   "completed": true,
-   "home": "al-ahli",
-   "away": "al-ettifaq",
-   "hs": "3",
-   "as": "1",
-   "venue": "Prince Abdullah Al-Faisal Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "19'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Matheus Gonçalves",
-      "out": ""
-     },
-     {
-      "min": "41'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Galeno",
-      "out": ""
-     },
-     {
-      "min": "43'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Naif Masoud",
-      "out": ""
-     },
-     {
-      "min": "45'+1'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Jack Hendry",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Eduard Spertsyan",
-      "out": ""
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Turki Al Madani",
-      "out": "Radhi Al-Otaibi"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mohammed Sulaiman",
-      "out": "Roger Ibañez"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Waheb Saleh",
-      "out": "Naif Masoud"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Sultan Ali Harun",
-      "out": "Khalid Al-Ghannam"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Merih Demiral",
-      "out": ""
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Feras Al-Brikan",
-      "out": "Francisco Trincão"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Saad Balobaid",
-      "out": "Zakaria Al Hawsawi"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdulelah Hawsawi",
-      "out": "Ondrej Duda"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Wafi Sheikh Sharif Mohamed",
-      "out": "Yasir Shammari"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Jack Hendry",
-      "out": ""
-     },
-     {
-      "min": "90'+1'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Marek Rodák",
-      "out": ""
-     },
-     {
-      "min": "90'+2'",
-      "half": 2,
-      "k": "pg",
-      "s": "home",
-      "who": "Ivan Toney",
-      "out": ""
-     },
-     {
-      "min": "90'+3'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Ivan Toney",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "48.8",
-      "totalShots": "27",
-      "shotsOnTarget": "12",
-      "wonCorners": "7",
-      "foulsCommitted": "14",
-      "offsides": "1",
-      "saves": "2",
-      "yellowCards": "4",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "51.2",
-      "totalShots": "6",
-      "shotsOnTarget": "3",
-      "wonCorners": "1",
-      "foulsCommitted": "5",
-      "offsides": "5",
-      "saves": "9",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401900853",
    "league": "suudi-pro-lig",
    "date": "2026-12-16T14:30Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-fateh",
    "away": "al-kholood",
@@ -556,6 +185,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-16T14:45Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-shabab",
    "away": "neom-sc",
@@ -734,6 +364,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-16T16:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-fayha",
    "away": "al-nassr",
@@ -888,6 +519,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-17T14:45Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-riyadh",
    "away": "al-ittihad",
@@ -1058,6 +690,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-17T16:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-hilal",
    "away": "abha",
@@ -1188,6 +821,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-18T13:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-khaleej",
    "away": "al-diriyah",
@@ -1398,6 +1032,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-18T14:45Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-taawoun",
    "away": "al-faisaly",
@@ -1552,6 +1187,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-21T14:45Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-riyadh",
    "away": "al-hilal",
@@ -1738,6 +1374,7 @@
    "league": "suudi-pro-lig",
    "date": "2026-12-21T17:00Z",
    "state": "post",
+   "status": "STATUS_FULL_TIME",
    "completed": true,
    "home": "al-ittihad",
    "away": "al-shabab",
@@ -1950,6 +1587,48 @@
     },
     "attendance": null
    }
+  },
+  {
+   "id": "401900844",
+   "league": "suudi-pro-lig",
+   "date": "2026-12-31T13:10Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "al-ettifaq",
+   "away": "al-fayha",
+   "hs": "0",
+   "as": "0",
+   "venue": "Prince Mohammed Bin Fahd Stadium",
+   "light": true
+  },
+  {
+   "id": "401900842",
+   "league": "suudi-pro-lig",
+   "date": "2026-12-31T15:10Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "al-kholood",
+   "away": "al-hazem",
+   "hs": "0",
+   "as": "0",
+   "venue": "Al-Hazm Club Stadium",
+   "light": true
+  },
+  {
+   "id": "401900843",
+   "league": "suudi-pro-lig",
+   "date": "2026-12-31T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "al-ittihad",
+   "away": "al-taawoun",
+   "hs": "0",
+   "as": "0",
+   "venue": "Prince Abdullah Al-Faisal Stadium",
+   "light": true
   }
  ]
 }
