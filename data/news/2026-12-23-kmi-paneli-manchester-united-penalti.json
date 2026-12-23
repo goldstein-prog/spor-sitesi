@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-23-kmi-paneli-manchester-united-penalti",
+ "source_id": "50865886",
+ "date": "2026-12-23T11:22:00Z",
+ "league": "premier-lig",
+ "title": "Uzman paneli: Manchester United, Crystal Palace maçında penaltı kazanmalıydı",
+ "lead": "Premier Lig'in Kilit Maç Olayları paneli, Manchester United'ın 13 Aralık'ta Crystal Palace'a 2-1 kaybettiği maçta Patrick Dorgu pozisyonunda penaltı verilmesi gerektiğine 3'e 2 oyla karar verdi.",
+ "body": [
+  "Manchester United, 13 Aralık'ta Selhurst Park'ta Crystal Palace karşısında 2-0 gerideyken maçın bitimine 15 dakika kala Patrick Dorgu ceza sahasında Jaydee Canvot'un müdahalesiyle yerde kaldı. Hakem Simon Hooper penaltı vermedi. Bryan Mbeumo 81. dakikada farkı bire indirdi, ancak United maçı 2-1 kaybetti.",
+  "Beş kişiden oluşan Kilit Maç Olayları (KMI) paneli, Hooper'ın penaltı vermesi gerektiğine 3'e 2 oyla hükmetti. Ancak panel, VAR'da görev yapan Paul Howard'ın inceleme önermemesini 4'e 1 oyla doğru buldu; hakemin hatası açık ve net bir hata sayılmadı. Panelin değerlendirmesi, maçtan on gün sonra kamuoyuna yansıdı.",
+  "Noel'i Premier Lig'in son sırasında geçirecek olan United, bu sezon birçok VAR tartışmasının kaybeden tarafında kaldı. Eylül'de Manchester City'nin karşılaşmayı belirleyen golü, Enzo Fernández ofsayt konumunda olup oyuna müdahale ettiği hâlde geçerli sayılmıştı. Liverpool deplasmanında ise Leny Yoro maçın başlarında net gol şansını engellediği gerekçesiyle kırmızı kart görmüştü. Futbol Federasyonu'nun oluşturduğu bağımsız bir komisyon bu ihraç kararını \"bariz hata\" olarak nitelendirip cezayı kaldırmıştı, ancak KMI paneli hakem Sam Barrott'un kararını destekledi.",
+  "Panelin verilerine göre bu sezon 15. haftaya kadar 332 kilit pozisyon incelendi. Saha içindeki kararların yüzde 86'sı doğru bulundu; VAR müdahalesinden sonra bu oran yüzde 97'ye çıktı."
+ ],
+ "players": [
+  "patrick-dorgu",
+  "jaydee-canvot",
+  "bryan-mbeumo",
+  "leny-yoro",
+  "enzo-fernandez"
+ ],
+ "clubs": [
+  "manchester-united",
+  "crystal-palace"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league"
+ }
+}
