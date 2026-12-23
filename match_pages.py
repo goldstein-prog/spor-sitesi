@@ -18,6 +18,13 @@ def local(iso):
     return datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ)
 
 
+def is_upcoming(m, now=None):
+    """Oynanacak ya da oynanmakta olan maç. Ertelenen/yarıda kalan maç ESPN'de "post" durumunda ama completed=False
+    kalır; bunlar ve başlama saatinin üstünden 4 saat geçmiş maçlar yaklaşan sayılmaz."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return not m["completed"] and m.get("state") != "post" and local(m["date"]) > now - datetime.timedelta(hours=4)
+
+
 def day_label(d):
     return f"{d.day} {MONTHS[d.month]} {DAYS[d.weekday()]}"
 
@@ -162,7 +169,7 @@ def render(ctx):
                 f"<span class='t'>{e(m['ac']['name'])}</span>{pr}</a>")
 
     def fixture_list(ms, upcoming=True):
-        ms = [m for m in ms if m["completed"] != upcoming]
+        ms = [m for m in ms if (is_upcoming(m) if upcoming else m["completed"])]
         ms.sort(key=lambda m: m["date"], reverse=not upcoming)
         out, cur = "", None
         for m in ms:
@@ -277,7 +284,7 @@ def render(ctx):
                       + "".join(row(m) for m in ms))
         secs += f"<section class='card mdsec' data-d='{d.isoformat()}' data-l='{e(day_label(days[d][0]['dt']))}'>{inner}</section>"
     # haftanın maçı: oynanacak maçlar içinde toplam kadro değeri en yüksek olan
-    up = [m for m in all_matches if not m["completed"]]
+    up = [m for m in all_matches if is_upcoming(m)]
     star = ""
     if up:
         m = max(up, key=lambda m: m["hc"]["total"] + m["ac"]["total"])
