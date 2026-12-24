@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:30+00:00",
+ "updated": "2026-12-24T17:14+00:00",
  "matches": [
   {
    "id": "401892122",
@@ -1035,6 +1035,34 @@
    "hs": "0",
    "as": "0",
    "venue": "Central Coast Stadium",
+   "light": true
+  },
+  {
+   "id": "401892109",
+   "league": "a-league",
+   "date": "2027-01-01T04:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "auckland-fc",
+   "away": "adelaide-united-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Go Media Stadium",
+   "light": true
+  },
+  {
+   "id": "401892108",
+   "league": "a-league",
+   "date": "2027-01-01T08:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "western-sydney-wanderers-fc",
+   "away": "macarthur-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "CommBank Stadium",
    "light": true
   }
  ]
