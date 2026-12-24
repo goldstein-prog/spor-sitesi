@@ -22331,6 +22331,12 @@
 "v": 21.0,
 "club": "tottenham-hotspur",
 "r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
+},
+{
+"d": "2026-12-24",
+"v": 2.1,
+"club": "trabzonspor",
+"r": "Transfer: Tottenham Hotspur → Trabzonspor"
 }
 ],
 "mathys-tel": [

@@ -2509,17 +2509,18 @@
 "r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
 },
 "richarlison": {
-"v": 21.0,
+"v": 2.1,
 "parts": {
-"Lig tabanı": 20.97,
+"Lig tabanı": 1.19,
 "Yaş": 0.825,
 "Mevki": 1.27,
-"Oynama süresi": 0.6545454545454545,
+"Oynama süresi": 0.65,
 "Performans": 1.0,
-"Seviye": 1.43
+"Seviye": 1.43,
+"Kulüp gücü": 1.799
 },
-"d": "2026-12-02",
-"r": "Formül v2: rol ağırlıklı kulüp gücü, ölçülü performans, bedel kanıtıyla seviye denetimi, yeni lig tabanları"
+"d": "2026-12-24",
+"r": "Transfer: Tottenham Hotspur → Trabzonspor"
 },
 "dominic-solanke": {
 "v": 44.0,

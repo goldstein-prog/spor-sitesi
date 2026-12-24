@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-24",
+   "player": "Richarlison",
+   "from": "Tottenham Hotspur",
+   "to": "Trabzonspor",
+   "type": "Bonservisli"
+  },
   {
    "date": "2026-12-01",
    "player": "Aleksandar Jovanović",

@@ -408,6 +408,19 @@
    "assists": 1,
    "minutes": null,
    "class": 6.5
+  },
+  {
+   "name": "Richarlison",
+   "num": null,
+   "pos": "FV",
+   "age": 29,
+   "nat": "Brezilya",
+   "apps": 1,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 6.0
   }
  ]
 }
