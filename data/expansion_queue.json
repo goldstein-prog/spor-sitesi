@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "careers": 601,
+ "updated": "2026-12-24",
+ "careers": 632,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -76,6 +76,16 @@
    ]
   },
   {
+   "club": "Bordeaux",
+   "links": 4,
+   "players": [
+    "aurelien-tchouameni",
+    "jules-kounde",
+    "amad-diallo",
+    "dilane-bakwa"
+   ]
+  },
+  {
    "club": "Mirandés",
    "links": 4,
    "players": [
@@ -96,21 +106,31 @@
    ]
   },
   {
+   "club": "Jong AZ",
+   "links": 4,
+   "players": [
+    "milos-kerkez",
+    "teun-koopmeiners",
+    "felix-correia",
+    "tijjani-reijnders"
+   ]
+  },
+  {
+   "club": "Bristol Rovers",
+   "links": 3,
+   "players": [
+    "elliot-anderson",
+    "jarell-quansah",
+    "lamare-bogarde"
+   ]
+  },
+  {
    "club": "Spezia",
    "links": 3,
    "players": [
     "pio-esposito",
     "ethan-ampadu",
     "lucien-agoume"
-   ]
-  },
-  {
-   "club": "Bordeaux",
-   "links": 3,
-   "players": [
-    "aurelien-tchouameni",
-    "jules-kounde",
-    "amad-diallo"
    ]
   },
   {
@@ -123,12 +143,12 @@
    ]
   },
   {
-   "club": "Jong AZ",
+   "club": "Real Zaragoza",
    "links": 3,
    "players": [
-    "milos-kerkez",
-    "teun-koopmeiners",
-    "felix-correia"
+    "giuliano-simeone",
+    "luis-suarez",
+    "santiago-mourino"
    ]
   },
   {
@@ -183,14 +203,6 @@
    ]
   },
   {
-   "club": "Bristol Rovers",
-   "links": 2,
-   "players": [
-    "elliot-anderson",
-    "jarell-quansah"
-   ]
-  },
-  {
    "club": "Red Star Belgrade",
    "links": 2,
    "players": [
@@ -223,14 +235,6 @@
    ]
   },
   {
-   "club": "Real Zaragoza",
-   "links": 2,
-   "players": [
-    "giuliano-simeone",
-    "luis-suarez"
-   ]
-  },
-  {
    "club": "Salernitana",
    "links": 2,
    "players": [
@@ -244,6 +248,14 @@
    "players": [
     "jacob-ramsey",
     "lewis-ferguson"
+   ]
+  },
+  {
+   "club": "ASEC Mimosas",
+   "links": 2,
+   "players": [
+    "bazoumana-toure",
+    "abdoul-ouattara"
    ]
   },
   {
@@ -656,13 +668,6 @@
    ]
   },
   {
-   "club": "ASEC Mimosas",
-   "links": 1,
-   "players": [
-    "bazoumana-toure"
-   ]
-  },
-  {
    "club": "Philadelphia Union II",
    "links": 1,
    "players": [
@@ -849,6 +854,48 @@
    "links": 1,
    "players": [
     "niklas-beste"
+   ]
+  },
+  {
+   "club": "Maccabi Haifa",
+   "links": 1,
+   "players": [
+    "anan-khalaili"
+   ]
+  },
+  {
+   "club": "Ferencvaros",
+   "links": 1,
+   "players": [
+    "alex-toth"
+   ]
+  },
+  {
+   "club": "RKC Waalwijk",
+   "links": 1,
+   "players": [
+    "tijjani-reijnders"
+   ]
+  },
+  {
+   "club": "Pordenone Calcio",
+   "links": 1,
+   "players": [
+    "nicolo-cambiaghi"
+   ]
+  },
+  {
+   "club": "Reggiana",
+   "links": 1,
+   "players": [
+    "nicolo-cambiaghi"
+   ]
+  },
+  {
+   "club": "Real Aviles Industrial",
+   "links": 1,
+   "players": [
+    "miguel-sierra"
    ]
   }
  ]
