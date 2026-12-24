@@ -24,6 +24,8 @@ CSS = """<style>
 .th-crowd{font-size:11.5px;color:var(--muted);margin-top:4px}
 .th-day{font-weight:700;margin:14px 0 2px}
 .th-lb{width:100%;border-collapse:collapse}.th-lb td{padding:7px 4px;border-bottom:1px solid var(--line)}.th-lb td.r{text-align:right;font-weight:700}
+.th-lb a.rp{font-size:11.5px;color:var(--muted);margin-left:6px;text-decoration:none}.th-lb a.rp:hover{text-decoration:underline}
+.th-cons{font-size:13.5px;margin:6px 0 10px}.th-cons label{display:flex;gap:8px;align-items:flex-start;margin:4px 0}.th-cons input{margin-top:3px}.th-cons .h{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);margin-top:8px}
 .th-res{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
 .th-res .p{font-weight:700}.th-res .p.z{color:var(--muted);font-weight:400}
 .th-stat{display:flex;gap:10px;flex-wrap:wrap}.th-stat div{flex:1;min-width:90px;background:var(--bg);border-radius:10px;padding:10px;text-align:center}
@@ -45,13 +47,21 @@ const DAYS=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumarte
 const dlab=d=>d.getDate()+' '+MON[d.getMonth()]+' '+DAYS[d.getDay()], hm=d=>d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
 const pts=p=>Math.max(1,Math.min(10,Math.round(1/Math.max(p||0.33,0.1))));
 let user=null, picks={};
+// Uygunsuz takma ad süzgeci (kaba ilk eleme; bildirilen adlar ayrıca elle incelenir).
+const BAD=['siktir','sikerim','sikik','amina','amına','aminı','amını','amcik','amcık','orospu','oruspu','yarrak','yarak','pezevenk','kahpe','ibne','gavat','yavşak','yavsak','şerefsiz','serefsiz','fuck','shit','bitch'];
+const BADW=['amk','aq','sik','göt','got','piç','pic','oç','oc','mk'];
+function badNick(n){const t=n.toLocaleLowerCase('tr').replace(/0/g,'o').replace(/1/g,'i').replace(/3/g,'e').replace(/4/g,'a').replace(/\$/g,'s');
+  const flat=t.replace(/[^a-zçğıöşü]/g,''); return BAD.some(w=>flat.includes(w))||t.split(/[^a-zçğıöşü]+/).some(w=>BADW.includes(w));}
 function err(m){$('#th-msg').innerHTML='<p class="th-err">'+esc(m)+'</p>';}
-async function login(){const ok=$('#th-ok'); if(!ok||!ok.checked){err('Giriş için önce onay kutusunu işaretle.'); if(ok) ok.scrollIntoView({block:'center'}); return;}
+async function login(){const rd=$('#th-read'), ok=$('#th-ok');
+  if(!rd||!rd.checked){err('Giriş için önce aydınlatma metnini okuduğunu işaretle.'); if(rd) rd.scrollIntoView({block:'center'}); return;}
+  if(!ok||!ok.checked){err('Tahmin oyunu verileri Almanya\'daki sunucuda tutulduğu için giriş yapmak bu aktarıma açık rızanı gerektiriyor.'); ok&&ok.scrollIntoView({block:'center'}); return;}
   const {error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}}); if(error) err('Giriş açılamadı: '+error.message);}
 async function logout(){await sb.auth.signOut(); location.reload();}
 async function delAcc(){ if(!confirm('Hesabın ve tüm tahminlerin kalıcı olarak silinecek. Emin misin?')) return;
   const {error}=await sb.rpc('delete_my_account'); if(error) return err('Silinemedi: '+error.message); await sb.auth.signOut(); location.reload();}
 async function saveNick(ev){ev.preventDefault(); const n=$('#th-nick').value.trim();
+  if(badNick(n)) return err('Bu takma ad uygun değil, başka bir tane seç.');
   const {error}=await sb.from('profiles').upsert({id:user.id,nickname:n});
   if(error) return err(/duplicate|unique/i.test(error.message)?'Bu takma ad alınmış, başka bir tane dene.':'Takma ad 3-20 karakter olmalı; harf, rakam, boşluk, nokta, tire ve alt çizgi kullanılabilir.');
   render();}
@@ -90,7 +100,7 @@ async function loadBoard(){
   const {data,error}=await sb.rpc('leaderboard',{lim:50});
   if(error) return '<p class="th-err">Sıralama yüklenemedi.</p>';
   if(!data.length) return '<p class="muted">Henüz puanlanan tahmin yok. İlk maçlar bitince sıralama burada görünecek.</p>';
-  return '<table class="th-lb">'+data.map(r=>'<tr><td>'+r.rank+'.</td><td>'+esc(r.nickname)+'</td><td class="muted">'+r.correct+'/'+r.total+'</td><td class="r">'+r.points+'</td></tr>').join('')+'</table>';}
+  return '<table class="th-lb">'+data.map(r=>'<tr><td>'+r.rank+'.</td><td>'+esc(r.nickname)+(C.report?'<a class="rp" href="'+esc(C.report+encodeURIComponent(r.nickname))+'" target="_blank" rel="noopener" title="Bu takma adı uygunsuz bulursan bize bildir">Bildir</a>':'')+'</td><td class="muted">'+r.correct+'/'+r.total+'</td><td class="r">'+r.points+'</td></tr>').join('')+'</table>';}
 async function render(){
   const {data:{session}}=await sb.auth.getSession(); user=session?session.user:null;
   let prof=null;
@@ -100,7 +110,7 @@ async function render(){
   if(user&&!prof){$('#th-main').innerHTML='<section class="card"><h2>Takma adını seç</h2><p class="muted">Sıralamada sadece takma adın görünür; adın ve e-postan gösterilmez.</p><form id="th-nf"><input id="th-nick" maxlength="20" minlength="3" required placeholder="ör. Krampon10" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;font:inherit;margin:6px 0 10px"><button class="th-btn">Kaydet</button></form></section>';
     $('#th-nf').onsubmit=saveNick;}
   else{
-    $('#th-main').innerHTML='<section class="card"><h2>Önümüzdeki maçlar</h2>'+(user?'':'<p class="muted">Tahmin yapmak için Google ile giriş yap.</p><label style="display:flex;gap:8px;align-items:flex-start;font-size:13.5px;margin:6px 0 10px"><input type="checkbox" id="th-ok" style="margin-top:3px"><span><a href="'+C.priv+'">Gizlilik politikasını</a> okudum; tahmin oyunu için Google hesap bilgilerimin (kimlik, e-posta, ad) ve tahminlerimin Supabase üzerinde AB\'de (Almanya) saklanmasına açık rıza veriyorum.</span></label><button class="th-btn g" id="th-in2">'+C.glogo+'Google ile giriş</button>')+'<div id="th-ms"><p class="muted">Yükleniyor…</p></div></section>'
+    $('#th-main').innerHTML='<section class="card"><h2>Önümüzdeki maçlar</h2>'+(user?'':'<p class="muted">Tahmin yapmak için Google ile giriş yap.</p><div class="th-cons"><div class="h">Aydınlatma</div><label><input type="checkbox" id="th-read"><span><a href="'+C.priv+'">Aydınlatma metnini (gizlilik politikası)</a> okudum ve anladım.</span></label><div class="h">Açık rıza</div><label><input type="checkbox" id="th-ok"><span>Tahmin oyunu için Google hesap bilgilerimin (kimlik, e-posta, ad) ve tahminlerimin yurt dışında, Supabase\'in Almanya\'daki sunucularında saklanmasına açık rıza veriyorum. Rızamı istediğim an hesabımı silerek geri alabilirim.</span></label></div><button class="th-btn g" id="th-in2">'+C.glogo+'Google ile giriş</button>')+'<div id="th-ms"><p class="muted">Yükleniyor…</p></div></section>'
       +(user?'<section class="card"><h2>Sonuçlarım</h2><div id="th-mine"><p class="muted">Yükleniyor…</p></div></section>':'')
       +'<section class="card"><h2>Sıralama</h2><div id="th-lb"><p class="muted">Yükleniyor…</p></div></section>'
       +(user?'<p class="muted" style="text-align:center"><button class="th-btn l" id="th-del">Hesabımı ve tahminlerimi sil</button></p>':'');
@@ -124,7 +134,10 @@ def render(ctx):
     clubs = {c["slug"]: c["name"] for lg in leagues for c in lg["clubs"]}
     lgs = {lg["id"]: [lg["flag"], lg["short"]] for lg in leagues}
     order = {lg["id"]: i for i, lg in enumerate(leagues)}
-    th = {"url": cfg["url"], "key": cfg["key"], "clubs": clubs, "leagues": lgs, "order": order, "glogo": GLOGO, "priv": link("gizlilik")}
+    fb = ctx.get("fb_link")
+    report = fb("Diğer", "Takma ad şikayeti: ") if fb else None  # takma ad sonuna JS'te eklenir (ilgili alanı son parametre)
+    th = {"url": cfg["url"], "key": cfg["key"], "clubs": clubs, "leagues": lgs, "order": order, "glogo": GLOGO, "priv": link("gizlilik"),
+          "report": report}
     body = (CSS + "<div class='th-top'><h1>Kim kazanır?</h1><div id='th-acct'></div></div>"
             "<p class='muted'>Maçların sonucunu tahmin et, doğru bildikçe puan topla. Sürprizi bilen daha çok kazanır: "
             "puan, Kramponomi modelinin o sonuca verdiği ihtimale göre 1 ile 10 arasında. Tahmin maç başlayana kadar değiştirilebilir. "
