@@ -25,3 +25,19 @@ kaynağıyla yeniden açmak için duruyor; Android tarafındaki FCM kodu git ge�
 - Secret: `FCM_SERVICE_ACCOUNT` = Firebase hizmet hesabı JSON'u (Supabase → Edge Functions → Secrets). Yoksa durum izlenir, bildirim gönderilmez.
 - Android: `mobile/android/app/google-services.json` (Firebase → Android uygulaması `app.kramponomi`). Yoksa takip düğmeleri uygulamada görünmez.
 - Test: `node --test supabase/functions/mac-bildirim/core.test.mjs`
+
+## Takma ad şikayetleri (tahmin oyunu)
+
+Sıralamadaki her takma adın yanında **Bildir** bağlantısı var. Geri bildirim formunu "Diğer" konusu ve
+"Takma ad şikayeti: <takma ad>" ilgili alanıyla açar. Giriş ekranı kaba bir küfür süzgecinden geçirir
+(`tahmin_page.py` → `badNick`); süzgeç tarayıcıda çalışır, asıl önlem şikayet + elle düzeltmedir.
+
+Uygunsuz bulunan bir takma adı değiştirmek (Supabase → SQL Editor):
+
+```sql
+update public.profiles
+   set nickname = 'oyuncu-' || left(replace(id::text, '-', ''), 6)
+ where nickname = 'UYGUNSUZ_AD';
+```
+
+Kişinin tahminleri ve puanı kalır; sıralamada yeni, nötr adla görünür.
