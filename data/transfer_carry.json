@@ -1,0 +1,4 @@
+{
+ "_not": "Lig değiştiren oyuncular: oran = eski lig/kulüp çarpanı / yeni lig/kulüp çarpanı (Lig tabanı x Kulüp gücü). Değere 'Geldiği lig' = oran^(1-0,40) olarak girer (valuation_v2.py). Yeni transferlerde build.py bunu revalue talebi işlenirken kendisi yazar; elle yazılmaz. Richarlison kaydı 25 Ara 2026'da 2 Ara değerlemesinin parçalarından (Tottenham: 20,97) ve 24 Ara değerlemesinden (Trabzonspor: 1,19 x 1,799) hesaplandı.",
+ "richarlison@trabzonspor": {"oran": 9.7954, "from": "tottenham-hotspur", "d": "2026-12-24"}
+}

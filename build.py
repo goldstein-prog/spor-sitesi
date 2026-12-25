@@ -12,6 +12,7 @@ import hashlib, json, os, re, shutil, sys, unicodedata, html
 from datetime import date
 from valuation import fmt, POS_NAME
 from valuation_v2 import value  # formül v2 (2 Ara 2026)
+import valuation_v2 as V2
 import kits
 import match_pages
 import tahmin_page
@@ -248,9 +249,29 @@ if REVALUE:
 _rq_path = os.path.join(ROOT, "data/revalue_requests.json")
 _requests = {r["slug"]: r.get("reason", "") for r in (json.load(open(_rq_path, encoding="utf-8")) if os.path.exists(_rq_path) else [])}
 _done_requests = set()
+
+
+def _carry_on_transfer(p, s):
+    """Lig değiştiren transfer (talep nedeni "Transfer" ile başlar): eski ve yeni lig/kulüp çarpanlarının oranı
+    data/transfer_carry.json'a bir kez yazılır; değer eski fiyattan kopmaz (valuation_v2.CARRY, "Geldiği lig")."""
+    if not _requests[p["slug"]].startswith("Transfer"):
+        return
+    k = f"{p['_key']}@{p['club']['slug']}"
+    h = hist.get(p["slug"]) or []
+    old = _cb.get(h[-1].get("club")) if h else None
+    if k in V2.CARRY or not old or old["league"]["id"] == p["club"]["league"]["id"] or "Lig tabanı" not in (s.get("parts") or {}):
+        return
+    V2.CARRY[k] = {"oran": round(V2.market_factor(s["parts"]) / V2.market_factor(p["parts"]), 4), "from": old["slug"], "d": TODAY}
+    _c = json.load(open(V2._CP, encoding="utf-8")) if os.path.exists(V2._CP) else {}
+    _c[k] = V2.CARRY[k]
+    json.dump(_c, open(V2._CP, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    p["value"], p["parts"], p["share"] = value(p, p["club"], p["club"]["league"]["base"])
+
+
 for p in all_players:
     s = snap["values"].get(p["slug"])
     if s and not REVALUE and p["slug"] in _requests:
+        _carry_on_transfer(p, s)
         _done_requests.add(p["slug"])
         snap["values"][p["slug"]] = {"v": p["value"], "parts": p["parts"], "d": TODAY, "r": _requests[p["slug"]]}
         p["valued"], p["vreason"] = TODAY, _requests[p["slug"]]
@@ -933,6 +954,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55). Etkisi ölçülüdür: sınırlar 0,80 - 1,30; defansta etkisi yarıya iner. En az 3 maç gerekir, veri yoksa nötr (1,00). Eski formülde üst sınır 1,60'tı; çok gol atan yıldızlarda çarpanlar üst üste binip değeri şişiriyordu.</li>
 <li><b>Milli oyuncu:</b> Bu sezon A milli takımda oynamış oyuncular ×1,11. Aynı lig içinde milli oyuncuların ödenmiş bedelleri formülün tahmininden ortalama %11 yüksek çıktığı için eklendi. Kaynak: ESPN (Dünya Kupası, Uluslar Ligi, hazırlık maçları); TFF alt liglerinde bu veri yoktur.</li>
 <li><b>Kulüp gücü:</b> Büyük kulüpler aynı oyuncuya daha fazla öder. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: güç = (kulübün limiti / lig ortancası)^0,92 (Galatasaray 8,1, ortadaki kulüpler 1 civarı, Alanyaspor 0,64; üs 41 Süper Lig bedeliyle test edildi, en iyisi 0,92). Bu güç <b>oyuncunun takımdaki rolüne göre</b> uygulanır: üs × (0,6 + 0,4 × süre payı). Düzenli oynayan tam prim alır; yedek ve gençler kısmen alır, hiç oynamayan genç bir oyuncu büyük kulüpte olduğu için değer kazanmaz. Resmî bütçe verisi olmayan liglerde büyüklük stat kapasitesi ve puan sırasıyla tahmin edilir ve yalnız görece küçük kulüpleri aşağı çeker.</li>
+<li><b>Geldiği lig:</b> Seviye, oyuncunun kendi liginin ortalamasına göre verilir. Bu yüzden başka bir lige transfer olan oyuncunun değeri sadece yeni ligin tabanıyla hesaplanırsa çöker ya da şişer. Ödenmiş bedeller, fiyatın lig değişince birden kopmadığını gösteriyor: aynı oyuncunun ligler arası ardışık 20 bedeli ve Richarlison'un Trabzonspor bedeli, yeni fiyat = eski fiyat × (yeni lig ve kulüp çarpanı / eskisi)^0,40 ile en iyi açıklanıyor. Lig değiştiren oyuncuya bu nedenle (eski çarpan / yeni çarpan)^0,60 kadar "Geldiği lig" çarpanı uygulanır.</li>
 <li><b>Üst sınır:</b> Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li></ul>
 <h2 id="mac">Maç kazanma ihtimali</h2>
 <p>Maç sayfalarındaki ihtimaller kendi modelimizle hesaplanır, bahis oranı kullanılmaz. Her takıma bir güç puanı verilir: <b>0,55 × ln(kadro değeri / lig ortalaması) + 0,45 × maç başı averaj</b>. İki takımın güç farkından beklenen goller bulunur (ev sahibi için ortalama 1,45, deplasman için 1,15 gol, güç farkına göre artar ya da azalır) ve ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti ihtimalleri Poisson dağılımıyla hesaplanır. Muhtemel 11, takımın son maçtaki ilk 11'idir; resmî 11 açıklanınca o kullanılır. Son 3 maçın en az 2'sinde ilk 11'de olup son maçın kadrosunda bulunmayan oyuncular ayrıca belirtilir.</p>
