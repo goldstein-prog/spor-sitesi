@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:29+00:00",
+ "updated": "2026-12-25T16:21+00:00",
  "matches": [
   {
    "id": "401892122",
@@ -1063,6 +1063,34 @@
    "hs": "0",
    "as": "0",
    "venue": "CommBank Stadium",
+   "light": true
+  },
+  {
+   "id": "401892107",
+   "league": "a-league",
+   "date": "2027-01-02T04:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "wellington-phoenix",
+   "away": "newcastle-jets",
+   "hs": "0",
+   "as": "0",
+   "venue": "Sky Stadium",
+   "light": true
+  },
+  {
+   "id": "401892106",
+   "league": "a-league",
+   "date": "2027-01-02T08:40Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "sydney-fc",
+   "away": "brisbane-roar-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Allianz Stadium",
    "light": true
   }
  ]

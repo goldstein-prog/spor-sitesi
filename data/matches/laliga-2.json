@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:28+00:00",
+ "updated": "2026-12-25T16:21+00:00",
  "matches": [
   {
    "id": "401883082",
@@ -2073,6 +2073,34 @@
     },
     "attendance": null
    }
+  },
+  {
+   "id": "401883077",
+   "league": "laliga-2",
+   "date": "2027-01-02T13:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "eibar",
+   "away": "real-sociedad-ii",
+   "hs": "0",
+   "as": "0",
+   "venue": "Ipurua",
+   "light": true
+  },
+  {
+   "id": "401883075",
+   "league": "laliga-2",
+   "date": "2027-01-02T15:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "girona",
+   "away": "cd-sabadell",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadi Montilivi",
+   "light": true
   }
  ]
 }

@@ -1,4 +1,180 @@
 {
- "updated": "2026-12-25T02:28+00:00",
- "matches": []
+ "updated": "2026-12-25T16:21+00:00",
+ "matches": [
+  {
+   "id": "401876367",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "brest",
+   "away": "marseille",
+   "hs": null,
+   "as": null,
+   "venue": "Stade Francis-Le Blé",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Egil Selvik",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Luc Zogbe",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Bradley Locko",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Hugo Magnetti",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Lucas Tousart",
+      "jersey": "29",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gautier Lloris",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Giovani Versini",
+      "jersey": "10",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Joris Chotard",
+      "jersey": "13",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Ludovic Ajorque",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Joseph Nonge",
+      "jersey": "7",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Mama Baldé",
+      "jersey": "17",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Jeffrey de Lange",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Timothy Weah",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Ulisses Garcia",
+      "jersey": "25",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Tochukwu Nnadi",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "CJ Egan-Riley",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Nayef Aguerd",
+      "jersey": "21",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Amine Harit",
+      "jersey": "77",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Pierre-Emile Højbjerg",
+      "jersey": "23",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Amine Gouiri",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Himad Abdelli",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Igor Paixão",
+      "jersey": "14",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "G"
+    ]
+   }
+  }
+ ]
 }

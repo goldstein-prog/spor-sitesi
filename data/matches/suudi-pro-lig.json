@@ -1,308 +1,6 @@
 {
- "updated": "2026-12-25T02:29+00:00",
+ "updated": "2026-12-25T16:21+00:00",
  "matches": [
-  {
-   "id": "401900848",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-17T14:45Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "al-riyadh",
-   "away": "al-ittihad",
-   "hs": "0",
-   "as": "2",
-   "venue": "Prince Faisal bin Fahd Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "11'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Youssef En-Nesyri",
-      "out": ""
-     },
-     {
-      "min": "15'",
-      "half": 1,
-      "k": "r",
-      "s": "home",
-      "who": "Trézéguet",
-      "out": ""
-     },
-     {
-      "min": "23'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Youssef En-Nesyri",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Sultan Alessa",
-      "out": "Awad Dahal"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ahmed Al-Julaydan",
-      "out": "Muhannad Al-Shanqiti"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "George Ilenikhena",
-      "out": "Youssef En-Nesyri"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Fahad Al Jayzani",
-      "out": "Teddy Okou"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Dion Lopy",
-      "out": ""
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "George Ilenikhena",
-      "out": ""
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ahmed Al Ghamdi",
-      "out": "Mukhtar Ali"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Suhaib Al Hawsawi",
-      "out": "Marwan Al-Sahafi"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Hussain Salem",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Saleh Al-Shehri",
-      "out": "Houssem Aouar"
-     },
-     {
-      "min": "87'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Battal Al Harthi",
-      "out": "Leandro Antunes"
-     },
-     {
-      "min": "87'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Sulaiman Hazazi",
-      "out": "Hussain Al Shurafaa"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Bernard Mensah",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "28.2",
-      "totalShots": "6",
-      "shotsOnTarget": "2",
-      "wonCorners": "1",
-      "foulsCommitted": "14",
-      "offsides": "2",
-      "saves": "3",
-      "yellowCards": "2",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "71.8",
-      "totalShots": "14",
-      "shotsOnTarget": "5",
-      "wonCorners": "5",
-      "foulsCommitted": "15",
-      "offsides": "2",
-      "saves": "3",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": 4359
-   }
-  },
-  {
-   "id": "401900850",
-   "league": "suudi-pro-lig",
-   "date": "2026-12-17T16:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "al-hilal",
-   "away": "abha",
-   "hs": "1",
-   "as": "0",
-   "venue": "Kingdom Arena",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "16'",
-      "half": 1,
-      "k": "pm",
-      "s": "home",
-      "who": "Ollie Watkins",
-      "out": ""
-     },
-     {
-      "min": "24'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Mateo Borrell",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Faisal Al Sibyani",
-      "out": "Mateo Borrell"
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Crysencio Summerville",
-      "out": "Salem Al-Dawsari"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Sultan Mandash",
-      "out": "Hassan Al-Tambakti"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Faisal Al Sibyani",
-      "out": ""
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Feras Al Ghamdi",
-      "out": "Abdullah Al Fahad"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdulkarim Darisi",
-      "out": "Alimani Gory"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mohamed Kanno",
-      "out": "Nasser Al-Dawsari"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Sergej Milinkovic-Savic",
-      "out": ""
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Amar Al Yuhaybi",
-      "out": "Michy Batshuayi"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "66",
-      "totalShots": "22",
-      "shotsOnTarget": "5",
-      "wonCorners": "4",
-      "foulsCommitted": "3",
-      "offsides": "3",
-      "saves": "0",
-      "yellowCards": "0",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "34",
-      "totalShots": "1",
-      "shotsOnTarget": "0",
-      "wonCorners": "1",
-      "foulsCommitted": "10",
-      "offsides": "6",
-      "saves": "4",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401900849",
    "league": "suudi-pro-lig",
@@ -1154,6 +852,34 @@
    "completed": false,
    "home": "al-nassr",
    "away": "al-hilal",
+   "hs": "0",
+   "as": "0",
+   "venue": "Al-Awwal Park",
+   "light": true
+  },
+  {
+   "id": "401900841",
+   "league": "suudi-pro-lig",
+   "date": "2027-01-02T13:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "al-faisaly",
+   "away": "al-riyadh",
+   "hs": "0",
+   "as": "0",
+   "venue": "Al Majma'a Sport City Stadium",
+   "light": true
+  },
+  {
+   "id": "401900438",
+   "league": "suudi-pro-lig",
+   "date": "2027-01-02T14:55Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "al-diriyah",
+   "away": "al-shabab",
    "hs": "0",
    "as": "0",
    "venue": "Al-Awwal Park",

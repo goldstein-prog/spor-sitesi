@@ -22337,6 +22337,12 @@
 "v": 2.1,
 "club": "trabzonspor",
 "r": "Transfer: Tottenham Hotspur → Trabzonspor"
+},
+{
+"d": "2026-12-25",
+"v": 21.0,
+"club": "trabzonspor",
+"r": "Transfer değeri düzeltmesi: Tottenham Hotspur → Trabzonspor, lig değişiminden önceki değere geri getirildi"
 }
 ],
 "mathys-tel": [

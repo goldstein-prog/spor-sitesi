@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:28+00:00",
+ "updated": "2026-12-25T16:21+00:00",
  "matches": [
   {
    "id": "401878307",
@@ -1193,6 +1193,62 @@
    "hs": "0",
    "as": "0",
    "venue": "McDiarmid Park",
+   "light": true
+  },
+  {
+   "id": "401878290",
+   "league": "iskocya-premiership",
+   "date": "2027-01-02T12:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "dundee",
+   "away": "dundee-united",
+   "hs": "0",
+   "as": "0",
+   "venue": "The Scot Foam Stadium at Dens Park",
+   "light": true
+  },
+  {
+   "id": "401878289",
+   "league": "iskocya-premiership",
+   "date": "2027-01-02T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "falkirk",
+   "away": "hibernian",
+   "hs": "0",
+   "as": "0",
+   "venue": "Falkirk Stadium",
+   "light": true
+  },
+  {
+   "id": "401878288",
+   "league": "iskocya-premiership",
+   "date": "2027-01-02T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "heart-of-midlothian",
+   "away": "kilmarnock",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tynecastle Park",
+   "light": true
+  },
+  {
+   "id": "401878287",
+   "league": "iskocya-premiership",
+   "date": "2027-01-02T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "motherwell",
+   "away": "st-johnstone",
+   "hs": "0",
+   "as": "0",
+   "venue": "Fir Park",
    "light": true
   }
  ]
