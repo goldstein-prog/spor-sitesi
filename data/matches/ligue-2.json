@@ -1,4 +1,89 @@
 {
- "updated": "2026-12-25T17:13+00:00",
- "matches": []
+ "updated": "2026-12-25T19:46+00:00",
+ "matches": [
+  {
+   "id": "401876663",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "clermont-foot",
+   "away": "pau",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Gabriel-Montpied",
+   "light": true
+  },
+  {
+   "id": "401876662",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "dijon-fco",
+   "away": "nantes",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Gaston-Gérard",
+   "light": true
+  },
+  {
+   "id": "401876661",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "dunkerque",
+   "away": "boulogne",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Marcel-Tribut",
+   "light": true
+  },
+  {
+   "id": "401876660",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "grenoble",
+   "away": "sochaux",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade des Alpes",
+   "light": true
+  },
+  {
+   "id": "401876658",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "montpellier",
+   "away": "guingamp",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade de la Mosson",
+   "light": true
+  },
+  {
+   "id": "401876656",
+   "league": "ligue-2",
+   "date": "2027-01-02T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "rodez-aveyron",
+   "away": "red-star-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Paul-Lignon",
+   "light": true
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:13+00:00",
+ "updated": "2026-12-25T19:46+00:00",
  "matches": [
   {
    "id": "401882758",
@@ -2226,6 +2226,177 @@
      "B",
      "G",
      "B",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401882748",
+   "league": "la-liga",
+   "date": "2027-01-02T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "real-sociedad",
+   "away": "osasuna",
+   "hs": null,
+   "as": null,
+   "venue": "Reale Arena",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Álex Remiro",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Héctor Fort",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Sergio Gómez",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Jon Gorrotxategi",
+      "jersey": "4",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Jon Martín",
+      "jersey": "6",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Mamadou Sarr",
+      "jersey": "19",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Takefusa Kubo",
+      "jersey": "14",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Beñat Turrientes",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Mikel Oyarzabal",
+      "jersey": "10",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Luka Sucic",
+      "jersey": "24",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Gonçalo Guedes",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Sergio Herrera",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Valentin Rosier",
+      "jersey": "19",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Diego Rico",
+      "jersey": "15",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Moi Gómez",
+      "jersey": "16",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Alejandro Catena",
+      "jersey": "24",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Rubén García",
+      "jersey": "14",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Jon Moncayola",
+      "jersey": "7",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Ante Budimir",
+      "jersey": "17",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Aimar Oroz",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Raúl Moro",
+      "jersey": "18",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [
+     "Enzo Boyomo"
+    ],
+    "form": [
+     "G",
+     "B",
+     "G",
+     "M",
      "M"
     ]
    }

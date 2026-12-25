@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:13+00:00",
+ "updated": "2026-12-25T19:46+00:00",
  "matches": [
   {
    "id": "401875016",
@@ -2531,6 +2531,181 @@
      "B",
      "G",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401874986",
+   "league": "serie-a",
+   "date": "2027-01-02T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "monza",
+   "away": "milan",
+   "hs": null,
+   "as": null,
+   "venue": "U-Power Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-5-1-1",
+    "xi": [
+     {
+      "name": "Demba Thiam",
+      "jersey": "20",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Idrissa Touré",
+      "jersey": "27",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Ricardo Mangas",
+      "jersey": "7",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Andrea Carboni",
+      "jersey": "44",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jan Ziólkowski",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Eddy Kouadio",
+      "jersey": "60",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ebenezer Akinsanmiro",
+      "jersey": "14",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Matteo Pessina",
+      "jersey": "32",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Gustavo Varela",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Jay Robinson",
+      "jersey": "46",
+      "place": 10,
+      "pos": "RCF"
+     },
+     {
+      "name": "Leonardo Colombo",
+      "jersey": "21",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Mike Maignan",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Diego Moreira",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Davide Bartesaghi",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Strahinja Pavlovic",
+      "jersey": "31",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Koni De Winter",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Mario Gila",
+      "jersey": "34",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Yunus Musah",
+      "jersey": "80",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Luka Modric",
+      "jersey": "14",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Gonçalo Ramos",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Christian Pulisic",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Alphadjo Cissè",
+      "jersey": "70",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "B",
+     "B"
     ]
    }
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:13+00:00",
+ "updated": "2026-12-25T19:46+00:00",
  "matches": [
   {
    "id": "401879203",
@@ -6549,6 +6549,179 @@
      "G",
      "G",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401878729",
+   "league": "premier-lig",
+   "date": "2027-01-02T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "bournemouth",
+   "away": "aston-villa",
+   "hs": null,
+   "as": null,
+   "venue": "Vitality Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Djordje Petrovic",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Adam Smith",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Adrien Truffert",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Alex Scott",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "James Hill",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "António Silva",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Amine Adli",
+      "jersey": "21",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Tyler Adams",
+      "jersey": "12",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Evanilson",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Justin Kluivert",
+      "jersey": "19",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Marcus Tavernier",
+      "jersey": "16",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "M",
+     "M",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Zion Suzuki",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Matty Cash",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Ian Maatsen",
+      "jersey": "22",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Taylor Harwood-Bellis",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pau Torres",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Alysson",
+      "jersey": "47",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Boubacar Kamara",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Nicolas Jackson",
+      "jersey": "11",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "John McGinn",
+      "jersey": "7",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Johan Manzambi",
+      "jersey": "44",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Victor Lindelöf"
+    ],
+    "banned": [
+     "João Gomes"
+    ],
+    "form": [
+     "B",
+     "G",
+     "B",
+     "G",
+     "G"
     ]
    }
   }
