@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "careers": 632,
+ "updated": "2026-12-25",
+ "careers": 664,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -42,7 +42,7 @@
   },
   {
    "club": "Jong PSV",
-   "links": 8,
+   "links": 9,
    "players": [
     "donyell-malen",
     "ismael-saibari",
@@ -51,7 +51,8 @@
     "noni-madueke",
     "jarrad-branthwaite",
     "malik-tillman",
-    "cj-egan-riley"
+    "cj-egan-riley",
+    "gianluca-scamacca"
    ]
   },
   {
@@ -240,6 +241,14 @@
    "players": [
     "antonio-raimondo",
     "ederson"
+   ]
+  },
+  {
+   "club": "Barcelona B",
+   "links": 2,
+   "players": [
+    "marc-cucurella",
+    "alejandro-grimaldo"
    ]
   },
   {
@@ -591,13 +600,6 @@
    ]
   },
   {
-   "club": "Barcelona B",
-   "links": 1,
-   "players": [
-    "marc-cucurella"
-   ]
-  },
-  {
    "club": "FC Halifax Town",
    "links": 1,
    "players": [
@@ -896,6 +898,34 @@
    "links": 1,
    "players": [
     "miguel-sierra"
+   ]
+  },
+  {
+   "club": "Rijeka",
+   "links": 1,
+   "players": [
+    "franjo-ivanovic"
+   ]
+  },
+  {
+   "club": "Plymouth Argyle",
+   "links": 1,
+   "players": [
+    "darko-gyabi"
+   ]
+  },
+  {
+   "club": "Sagan Tosu",
+   "links": 1,
+   "players": [
+    "daichi-kamada"
+   ]
+  },
+  {
+   "club": "SC Paderborn 07",
+   "links": 1,
+   "players": [
+    "chris-fuhrich"
    ]
   }
  ]
