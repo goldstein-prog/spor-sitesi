@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-25-iddia-arsenal-vinicius-kiralik",
+ "source_id": "50877559",
+ "date": "2026-12-25T11:27:00Z",
+ "league": "premier-lig",
+ "title": "İddia: Arsenal, Real Madrid'den Vinícius Júnior'u kiralamayı düşünüyor",
+ "lead": "Sky Sports'un iddiasına göre Real Madrid, yedek kulübesinde mutsuz olan Vinícius Júnior'un Ocak'ta kiralık gitmesine açık; Arsenal de Brezilyalı yıldızla yeniden ilgileniyor.",
+ "body": [
+  "Sky Sports'un haberine göre Arsenal, Real Madrid'in yıldız kanat oyuncusu Vinícius Júnior'u yeniden gündemine aldı. İddiaya göre İspanyol kulübü, ilk etapta kiralık bir transfere sıcak bakıyor. Arsenal sol kanat için öncelikle RB Leipzig'den Antonio Nusa'yı istiyordu, ancak oyuncu için biçilen 100 milyon euroluk değer kulübü geri adım atmaya itti. Londra ekibi yazın da Vinícius'u almaya çalışmış, fakat oyuncu Real Madrid'le altı yıllık yeni sözleşme imzalamıştı. Brezilya milli takımı oyuncusunun forma şansı bulmakta zorlanması üzerine çevresindekilerin onu farklı seçenekleri değerlendirmeye teşvik ettiği belirtiliyor.",
+  "The Sun'ın iddiasına göre Liverpool da Monaco'nun 22 yaşındaki orta sahası Lamine Camara'yı izliyor. Senegal milli takımında forma giyen Camara yazın Chelsea ile 55 milyon euroluk transferde anlaşmış, ancak transfer döneminin son günü bu iş yatmıştı. Habere göre teknik direktör Andoni Iraola o başarısız transferin ardından oyuncuyla temas kurdu; Chelsea ise artık Bournemouth'tan Alex Scott'a yöneldi.",
+  "Gazzetta dello Sport'a göre Roma, Chelsea'nin kanat oyuncusu Jamie Gittens'ı istiyor; Manchester United'ın Amad Diallo ve Patrick Dorgu ikilisini de takip ediyor. Fabrizio Romano ise Real Madrid'in, yaklaşık bir yıldır sakat olan ve Noel'den sonra sahalara dönmesi beklenen Rodrygo'nun Haziran 2028'de bitecek sözleşmesini uzatmak istediğini, Ocak'ta menajerleriyle masaya oturacağını yazdı. Bu haberlerin tamamı söylenti niteliğinde."
+ ],
+ "players": [
+  "vinicius-junior",
+  "antonio-nusa",
+  "lamine-camara",
+  "alex-scott",
+  "jamie-gittens",
+  "amad-diallo",
+  "patrick-dorgu",
+  "rodrygo"
+ ],
+ "clubs": [
+  "arsenal",
+  "real-madrid",
+  "rb-leipzig",
+  "liverpool",
+  "monaco",
+  "chelsea",
+  "roma",
+  "manchester-united"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid"
+ }
+}
