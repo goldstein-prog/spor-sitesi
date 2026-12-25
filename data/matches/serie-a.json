@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:21+00:00",
+ "updated": "2026-12-25T17:13+00:00",
  "matches": [
   {
    "id": "401875016",
@@ -2351,6 +2351,185 @@
      "B",
      "G",
      "B",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401875076",
+   "league": "serie-a",
+   "date": "2027-01-02T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "roma",
+   "away": "frosinone",
+   "hs": null,
+   "as": null,
+   "venue": "Olimpico",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Mile Svilar",
+      "jersey": "99",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Emanuele Lulli",
+      "jersey": "77",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Devyne Rensch",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Mario Hermoso",
+      "jersey": "22",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Evan Ndicka",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Leonardo Balerdi",
+      "jersey": "26",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Bryan Cristante",
+      "jersey": "4",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Marten de Roon",
+      "jersey": "15",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Donyell Malen",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Paulo Dybala",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Matìas Soulè",
+      "jersey": "18",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Nahuel Molina"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Lorenzo Palmisani",
+      "jersey": "22",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Anthony Oyono",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Gabriele Bracaglia",
+      "jersey": "79",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Giacomo Calo",
+      "jersey": "14",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Giorgio Cittadini",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gabriele Calvani",
+      "jersey": "3",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Farès Ghedjemis",
+      "jersey": "7",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Patrizio Masini",
+      "jersey": "73",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Tomas Bobcek",
+      "jersey": "89",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Romano Schmid",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Giorgi Kvernadze",
+      "jersey": "17",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Ilario Monterisi"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "B",
+     "G",
      "M"
     ]
    }
