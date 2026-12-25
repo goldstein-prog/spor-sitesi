@@ -1,0 +1,4 @@
+{
+ "_not": "Lig değiştiren oyuncunun değeri yeni ligin tabanıyla çökmesin diye 'Geldiği lig' çarpanı (valuation_v2.py). Richarlison: 25 Ara 2026'da kullanıcının kararıyla Tottenham'daki değerine (€21 mn) geri getirildi; çarpan = 2 Ara değerlemesindeki formül değeri (20,565) / 24 Ara Trabzonspor değerlemesindeki formül değeri (2,085). Sonraki toplu güncellemelerde değer bu düzeyden oyuncunun yaşı ve oynama süresiyle değişir.",
+ "richarlison@trabzonspor": {"carpan": 9.8639, "from": "tottenham-hotspur", "d": "2026-12-25"}
+}

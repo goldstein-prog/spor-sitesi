@@ -23,6 +23,12 @@ def level(p, club):
     wgt = .5 if p["age"] >= 25 else .25
     return round((p["class"] * (1 - wgt) + e["kanit"] * wgt) * 2) / 2
 
+# Geldiği lig (25 Ara 2026, kullanıcı kararı): seviye kendi liginin ortalamasına göredir (5 = ligin ortalama oyuncusu),
+# bu yüzden lig değiştiren oyuncunun eski seviyesi yeni ligin tabanıyla çarpılınca değer çöker (Richarlison €21 mn ->
+# €2,1 mn). data/transfer_carry.json'daki oyuncuya "Geldiği lig" çarpanı uygulanır: {"oyuncu@kulüp": {"carpan": x, ...}}.
+_CP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "transfer_carry.json")
+CARRY = {k: x for k, x in (json.load(open(_CP, encoding="utf-8")) if os.path.exists(_CP) else {}).items() if not k.startswith("_")}
+
 P = {
     "perf_slope": .30, "perf_lo": .80, "perf_hi": 1.30,   # v1: .45, .80, 1.60 (yıldızlarda aşırı katlanma)
     "role_a": .60, "role_b": .40,                         # kulüp gücü üssü ağırlığı = a + b x süre payı
@@ -62,6 +68,9 @@ def value(p, club, base):
     st = club.get("strength") or 1.0
     if st != 1.0:
         parts["Kulüp gücü"] = round(st ** (P["role_a"] + P["role_b"] * share), 3)
+    cr = CARRY.get(f"{p.get('_key', '')}@{club.get('slug', '')}")
+    if cr and cr.get("carpan"):
+        parts["Geldiği lig"] = cr["carpan"]
     v = 1.0
     for x in parts.values():
         v *= x
