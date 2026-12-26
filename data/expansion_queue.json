@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "careers": 664,
+ "updated": "2026-12-26",
+ "careers": 693,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -42,7 +42,7 @@
   },
   {
    "club": "Jong PSV",
-   "links": 9,
+   "links": 10,
    "players": [
     "donyell-malen",
     "ismael-saibari",
@@ -52,7 +52,8 @@
     "jarrad-branthwaite",
     "malik-tillman",
     "cj-egan-riley",
-    "gianluca-scamacca"
+    "gianluca-scamacca",
+    "johan-bakayoko"
    ]
   },
   {
@@ -64,6 +65,17 @@
     "dominic-solanke",
     "lois-openda",
     "mason-mount"
+   ]
+  },
+  {
+   "club": "Mirandés",
+   "links": 5,
+   "players": [
+    "nicolas-jackson",
+    "sergio-camello",
+    "javi-hernandez",
+    "joaquin-panichelli",
+    "juanlu-sanchez"
    ]
   },
   {
@@ -87,13 +99,13 @@
    ]
   },
   {
-   "club": "Mirandés",
+   "club": "Real Zaragoza",
    "links": 4,
    "players": [
-    "nicolas-jackson",
-    "sergio-camello",
-    "javi-hernandez",
-    "joaquin-panichelli"
+    "giuliano-simeone",
+    "luis-suarez",
+    "santiago-mourino",
+    "pep-chavarria"
    ]
   },
   {
@@ -114,6 +126,26 @@
     "teun-koopmeiners",
     "felix-correia",
     "tijjani-reijnders"
+   ]
+  },
+  {
+   "club": "Huddersfield Town",
+   "links": 4,
+   "players": [
+    "levi-colwill",
+    "jack-rudoni",
+    "trevoh-chalobah",
+    "emile-smith-rowe"
+   ]
+  },
+  {
+   "club": "Fortuna Düsseldorf",
+   "links": 4,
+   "players": [
+    "christos-tzolis",
+    "ao-tanaka",
+    "yannick-engelhardt",
+    "isak-johannesson"
    ]
   },
   {
@@ -141,33 +173,6 @@
     "jan-paul-van-hecke",
     "ezechiel-banzuzi",
     "bart-verbruggen"
-   ]
-  },
-  {
-   "club": "Real Zaragoza",
-   "links": 3,
-   "players": [
-    "giuliano-simeone",
-    "luis-suarez",
-    "santiago-mourino"
-   ]
-  },
-  {
-   "club": "Huddersfield Town",
-   "links": 3,
-   "players": [
-    "levi-colwill",
-    "jack-rudoni",
-    "trevoh-chalobah"
-   ]
-  },
-  {
-   "club": "Fortuna Düsseldorf",
-   "links": 3,
-   "players": [
-    "christos-tzolis",
-    "ao-tanaka",
-    "yannick-engelhardt"
    ]
   },
   {
@@ -926,6 +931,41 @@
    "links": 1,
    "players": [
     "chris-fuhrich"
+   ]
+  },
+  {
+   "club": "Swindon Town",
+   "links": 1,
+   "players": [
+    "jake-o-brien"
+   ]
+  },
+  {
+   "club": "Chorley",
+   "links": 1,
+   "players": [
+    "jake-o-brien"
+   ]
+  },
+  {
+   "club": "IFK Norrköping",
+   "links": 1,
+   "players": [
+    "isak-johannesson"
+   ]
+  },
+  {
+   "club": "Solihull Moors",
+   "links": 1,
+   "players": [
+    "cameron-archer"
+   ]
+  },
+  {
+   "club": "Olot",
+   "links": 1,
+   "players": [
+    "pep-chavarria"
    ]
   }
  ]
