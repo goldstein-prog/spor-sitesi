@@ -21,16 +21,16 @@
    "p": 33
   },
   {
+   "team": "US Avellino",
+   "o": 19,
+   "av": 14,
+   "p": 30
+  },
+  {
    "team": "Sudtirol",
    "o": 18,
    "av": 1,
    "p": 28
-  },
-  {
-   "team": "US Avellino",
-   "o": 18,
-   "av": 8,
-   "p": 27
   },
   {
    "team": "Ascoli",
@@ -100,8 +100,8 @@
   },
   {
    "team": "Juve Stabia",
-   "o": 18,
-   "av": -4,
+   "o": 19,
+   "av": -10,
    "p": 19
   },
   {

@@ -1,232 +1,6 @@
 {
- "updated": "2026-12-26T16:17+00:00",
+ "updated": "2026-12-26T18:48+00:00",
  "matches": [
-  {
-   "id": "401875016",
-   "league": "serie-a",
-   "date": "2026-12-18T17:30Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "frosinone",
-   "away": "lazio",
-   "hs": "2",
-   "as": "6",
-   "venue": "Stadio Benito Stirpe",
-   "detail": {
-    "events": [
-     {
-      "min": "8'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Tomas Bobcek",
-      "out": ""
-     },
-     {
-      "min": "10'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Mattia Zaccagni",
-      "out": ""
-     },
-     {
-      "min": "29'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Fisayo Dele-Bashiru",
-      "out": ""
-     },
-     {
-      "min": "37'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Romano Floriani",
-      "out": ""
-     },
-     {
-      "min": "44'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Gustav Isaksen",
-      "out": ""
-     },
-     {
-      "min": "46'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Nicolò Rovella",
-      "out": ""
-     },
-     {
-      "min": "48'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Davide Frattesi",
-      "out": "Fisayo Dele-Bashiru"
-     },
-     {
-      "min": "48'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Manuel Lazzari",
-      "out": "Romano Floriani"
-     },
-     {
-      "min": "55'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Nicolò Rovella",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Antonio Raimondo",
-      "out": "Giorgi Kvernadze"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Alessio Zerbin",
-      "out": "Gabriele Bracaglia"
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Manuel Lazzari",
-      "out": ""
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Giorgio Cittadini",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Mattia Zaccagni",
-      "out": ""
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Davide Frattesi",
-      "out": ""
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Andrea Pinamonti",
-      "out": "Mattia Zaccagni"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Matteo Cancellieri",
-      "out": "Gustav Isaksen"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Enzo Tchato",
-      "out": "Farès Ghedjemis"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Anouar El Azzouzi",
-      "out": "Giacomo Calo"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Aleksa Terzic",
-      "out": "Tomas Bobcek"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Albert Gudmundsson",
-      "out": "Tijjani Noslin"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "pg",
-      "s": "home",
-      "who": "Antonio Raimondo",
-      "out": ""
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Romano Schmid",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "48.9",
-      "totalShots": "21",
-      "shotsOnTarget": "8",
-      "wonCorners": "5",
-      "foulsCommitted": "13",
-      "offsides": "2",
-      "saves": "3",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "51.1",
-      "totalShots": "17",
-      "shotsOnTarget": "10",
-      "wonCorners": "4",
-      "foulsCommitted": "10",
-      "offsides": "0",
-      "saves": "6",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401874996",
    "league": "serie-a",
@@ -3231,6 +3005,184 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401875020",
+   "league": "serie-a",
+   "date": "2027-01-03T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "parma",
+   "away": "napoli",
+   "hs": null,
+   "as": null,
+   "venue": "Ennio Tardini",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Giovanni Daffara",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Pontus Almqvist",
+      "jersey": "11",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Emanuele Valeri",
+      "jersey": "14",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Abdoulaye Ndiaye",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Mariano Troilo",
+      "jersey": "37",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Enrico Del Prato",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Adrián Bernabé",
+      "jersey": "10",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Mandela Keita",
+      "jersey": "16",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Simone Lontani",
+      "jersey": "76",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Nesta Elphege",
+      "jersey": "23",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Hans Nicolussi Caviglia",
+      "jersey": "41",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Vanja Milinkovic-Savic",
+      "jersey": "32",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Giovanni Di Lorenzo",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Costantino Favasuli",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Mathías Olivera",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Benoît Badiashile",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Rafa Marín",
+      "jersey": "16",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Billy Gilmour",
+      "jersey": "6",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Scott McTominay",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Rasmus Højlund",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Matteo Politano",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Noa Lang",
+      "jersey": "70",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Amir Rrahmani",
+     "Sam Beukema"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "M",
+     "B",
+     "B"
     ]
    }
   }

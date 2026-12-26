@@ -51,6 +51,12 @@
    "p": 19
   },
   {
+   "team": "Cercle Brugge KSV",
+   "o": 16,
+   "av": -7,
+   "p": 19
+  },
+  {
    "team": "Waasland-Beveren",
    "o": 15,
    "av": -6,
@@ -87,12 +93,6 @@
    "p": 16
   },
   {
-   "team": "Cercle Brugge KSV",
-   "o": 15,
-   "av": -8,
-   "p": 16
-  },
-  {
    "team": "KV Mechelen",
    "o": 15,
    "av": -17,
@@ -106,8 +106,8 @@
   },
   {
    "team": "KV Kortrijk",
-   "o": 15,
-   "av": -24,
+   "o": 16,
+   "av": -25,
    "p": 6
   }
  ]

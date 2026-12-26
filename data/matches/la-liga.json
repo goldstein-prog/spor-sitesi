@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17+00:00",
+ "updated": "2026-12-26T18:48+00:00",
  "matches": [
   {
    "id": "401882758",
@@ -2921,6 +2921,356 @@
      "M",
      "M",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401882751",
+   "league": "la-liga",
+   "date": "2027-01-03T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "racing-santander",
+   "away": "athletic-club",
+   "hs": null,
+   "as": null,
+   "venue": "El Sardineros",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Julen Agirrezabala",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jorge Salinas",
+      "jersey": "17",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Jeanuël Belocian",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "André Almeida",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Pedro Felipe",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Facundo González",
+      "jersey": "16",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Iker Luque",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Iván Martín",
+      "jersey": "23",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Yassir Zabiri",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Sergio Canales",
+      "jersey": "20",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Iñigo Vicente",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Pedro Felipe "
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Unai Simón",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Hugo Rincón",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Yuri Berchiche",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Beñat Gerenabarrena",
+      "jersey": "24",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Dani Vivian",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Aymeric Laporte",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Robert Navarro",
+      "jersey": "23",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Iñigo Ruiz de Galarreta",
+      "jersey": "16",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Oihan Sancet",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Nico Williams",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [
+     "Iñaki Williams"
+    ],
+    "form": [
+     "G",
+     "B",
+     "G",
+     "B",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401882752",
+   "league": "la-liga",
+   "date": "2027-01-03T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "malaga",
+   "away": "elche",
+   "hs": null,
+   "as": null,
+   "venue": "La Rosaleda",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Alfonso Herrero",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Diego Murillo",
+      "jersey": "16",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Óscar González",
+      "jersey": "26",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Rafa Rodríguez",
+      "jersey": "14",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Fernando Calero",
+      "jersey": "20",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ángel Recio",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "David Larrubia",
+      "jersey": "10",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Pablo Martínez",
+      "jersey": "18",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Adrián Niño",
+      "jersey": "21",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Chupete",
+      "jersey": "9",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Joaquín Muñoz",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "Carlos Puga"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Matías Dituro",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Buba Sangaré",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Roy Revivo",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Marc Aguado",
+      "jersey": "8",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Víctor Chust",
+      "jersey": "23",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pedro Bigas",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Javier Morcillo",
+      "jersey": "47",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Martim Neto",
+      "jersey": "16",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Fer Niño",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "José Antonio Morente",
+      "jersey": "20",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Germán Valera",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "M",
+     "M",
+     "B",
+     "M"
     ]
    }
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17+00:00",
+ "updated": "2026-12-26T18:48+00:00",
  "matches": [
   {
    "id": "401899484",
@@ -1747,15 +1747,196 @@
    "id": "401899478",
    "league": "serie-b",
    "date": "2026-12-26T16:15Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "us-avellino",
    "away": "juve-stabia",
-   "hs": "0",
+   "hs": "6",
    "as": "0",
    "venue": "Partenio",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Raffaele Russo",
+      "out": ""
+     },
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Walid Cheddira",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Walid Cheddira",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Christian Pierobon",
+      "out": "Nermin Karic"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Leonardo Candellone",
+      "out": "Giuseppe Sibilli"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Federico Artioli",
+      "out": "Davide Buglio"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thomas Battistella",
+      "out": "Fabio Maistro"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Giulio Scuderi",
+      "out": ""
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca Di Maggio",
+      "out": "Martin Palumbo"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tommaso Cancellotti",
+      "out": "Emanuele Adamo"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Raffaele Russo",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sebastiano Di Paolo",
+      "out": "Patrick Enrici"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca Pandolfi",
+      "out": "Walid Cheddira"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Tommaso Cancellotti",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Brando Moruzzi",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Christian Pierobon",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca Palmiero",
+      "out": "Giacomo Faticanti"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kevin Piscopo",
+      "out": "Manuel Ricciardi"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Luca Pandolfi",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55.6",
+      "totalShots": "17",
+      "shotsOnTarget": "10",
+      "wonCorners": "3",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "44.4",
+      "totalShots": "18",
+      "shotsOnTarget": "4",
+      "wonCorners": "5",
+      "foulsCommitted": "11",
+      "offsides": "5",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899473",

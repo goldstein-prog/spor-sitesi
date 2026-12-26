@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17+00:00",
+ "updated": "2026-12-26T18:48+00:00",
  "matches": [
   {
    "id": "401883082",
@@ -2156,6 +2156,34 @@
    "hs": "0",
    "as": "0",
    "venue": "Nuevo Mirandilla",
+   "light": true
+  },
+  {
+   "id": "401883073",
+   "league": "laliga-2",
+   "date": "2027-01-03T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "las-palmas",
+   "away": "tenerife",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Gran Canaria",
+   "light": true
+  },
+  {
+   "id": "401883071",
+   "league": "laliga-2",
+   "date": "2027-01-03T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "real-oviedo",
+   "away": "castellon",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Carlos Tartiere",
    "light": true
   }
  ]

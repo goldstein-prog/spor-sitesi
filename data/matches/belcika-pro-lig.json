@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17+00:00",
+ "updated": "2026-12-26T18:48+00:00",
  "matches": [
   {
    "id": "401878914",
@@ -1739,22 +1739,179 @@
    "id": "401878903",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T15:00Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "kv-kortrijk",
    "away": "cercle-brugge-ksv",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Guldensporenstadion",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Geoffrey Kondo",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Lukas Mondele",
+      "out": "Hannes Van Der Bruggen"
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Gary Magnée",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Matthew Anderson",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Axel Drouhin",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Babatunde Akinsola",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Abdoulie Manneh",
+      "out": "Abdoul Ouattara"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lucas Michel",
+      "out": "Charles Herrmann"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Shandre Campbell",
+      "out": "Lenn De Smet"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Goduine Koyalipou",
+      "out": "Anthony Philips"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Boris Lambert",
+      "out": "Brecht Dejaegere"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Steve Ngoura",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jellert Van Landschoot",
+      "out": "Ken Masui"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Erick",
+      "out": "Gary Magnée"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tayo Adaramola",
+      "out": "Steve Ngoura"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Shandre Campbell",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "38.9",
+      "totalShots": "5",
+      "shotsOnTarget": "1",
+      "wonCorners": "2",
+      "foulsCommitted": "11",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "61.1",
+      "totalShots": "14",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "15",
+      "offsides": "0",
+      "saves": "1",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878902",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T17:15Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "oh-leuven",
    "away": "kvc-westerlo",
