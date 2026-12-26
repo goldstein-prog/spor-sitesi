@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:46+00:00",
+ "updated": "2026-12-26T02:16+00:00",
  "matches": [
   {
    "id": "401885366",
@@ -2885,6 +2885,185 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401885340",
+   "league": "liga-portugal",
+   "date": "2027-01-02T20:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "sporting-cp",
+   "away": "santa-clara",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio José Alvalade",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Kaique",
+      "jersey": "30",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Iván Fresneda",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Salvador Blopa",
+      "jersey": "70",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Silas Andersen",
+      "jersey": "4",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Eduardo Felicíssimo",
+      "jersey": "73",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gonçalo Inácio",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Luis Guilherme",
+      "jersey": "31",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Sergi Altimira",
+      "jersey": "5",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Luis Suárez",
+      "jersey": "97",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Rodrigo Zalazar",
+      "jersey": "17",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Flávio Gonçalves",
+      "jersey": "58",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Maxi Araújo"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Lucas França",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tiago Duarte",
+      "jersey": "80",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Guilherme Romão",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Djé",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Henrique Silva",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Emanuel Moreira",
+      "jersey": "21",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Brenner",
+      "jersey": "10",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Pedro Ferreira",
+      "jersey": "6",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Gonçalo Paciência",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "João Gonçalves",
+      "jersey": "17",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Sorriso",
+      "jersey": "99",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Pedro Pacheco"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "B",
+     "M",
+     "B"
     ]
    }
   }

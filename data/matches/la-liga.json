@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:46+00:00",
+ "updated": "2026-12-26T02:16+00:00",
  "matches": [
   {
    "id": "401882758",
@@ -2398,6 +2398,177 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401882754",
+   "league": "la-liga",
+   "date": "2027-01-02T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "espanyol",
+   "away": "barcelona",
+   "hs": null,
+   "as": null,
+   "venue": "RCDE Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Ángel Fortuño",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Omar El Hilali",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Roger Hinojo",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Quilindschy Hartman",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Vanja Drkusic",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Clemens Riedel",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pol Lozano",
+      "jersey": "10",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Edu Expósito",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Roberto Fernández",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Javi Hernandez",
+      "jersey": "28",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Bryan Zaragoza",
+      "jersey": "15",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "B",
+     "B",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Joan García",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jules Koundé",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Rodri",
+      "jersey": "16",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Pau Cubarsí",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Eric García",
+      "jersey": "24",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Fermín López",
+      "jersey": "7",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Dani Olmo",
+      "jersey": "20",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Raphinha",
+      "jersey": "11",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Karim Adeyemi",
+      "jersey": "14",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Anthony Gordon",
+      "jersey": "17",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [
+     "Gerard Martín"
+    ],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "G",
+     "G"
     ]
    }
   }

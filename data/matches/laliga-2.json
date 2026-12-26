@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:46+00:00",
+ "updated": "2026-12-26T02:16+00:00",
  "matches": [
   {
    "id": "401883082",
@@ -2114,6 +2114,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadio José Zorrilla",
+   "light": true
+  },
+  {
+   "id": "401883074",
+   "league": "laliga-2",
+   "date": "2027-01-02T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "granada",
+   "away": "almeria",
+   "hs": "0",
+   "as": "0",
+   "venue": "Nuevo Estadio de Los Cármenes",
    "light": true
   }
  ]
