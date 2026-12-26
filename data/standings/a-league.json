@@ -3,6 +3,12 @@
  "week": 8,
  "rows": [
   {
+   "team": "Western Sydney Wanderers FC",
+   "o": 9,
+   "av": 5,
+   "p": 17
+  },
+  {
    "team": "Wellington Phoenix",
    "o": 8,
    "av": 9,
@@ -13,12 +19,6 @@
    "o": 8,
    "av": 5,
    "p": 15
-  },
-  {
-   "team": "Western Sydney Wanderers FC",
-   "o": 8,
-   "av": 3,
-   "p": 14
   },
   {
    "team": "Macarthur FC",
@@ -64,8 +64,8 @@
   },
   {
    "team": "Newcastle Jets",
-   "o": 6,
-   "av": -5,
+   "o": 7,
+   "av": -7,
    "p": 3
   },
   {

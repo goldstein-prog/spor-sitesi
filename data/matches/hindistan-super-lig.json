@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:17+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401925383",
@@ -847,6 +847,34 @@
     },
     "attendance": null
    }
+  },
+  {
+   "id": "401925377",
+   "league": "hindistan-super-lig",
+   "date": "2027-01-03T11:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "east-bengal-fc",
+   "away": "odisha-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Vivekananda Yuba Bharati Krirangan Stadium",
+   "light": true
+  },
+  {
+   "id": "401925376",
+   "league": "hindistan-super-lig",
+   "date": "2027-01-03T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "bengaluru-fc",
+   "away": "kerala-blasters-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Sree Kanteerava Stadium",
+   "light": true
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401878914",
@@ -1568,22 +1568,179 @@
    "id": "401878906",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T12:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "club-brugge",
    "away": "royal-charleroi-sc",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Jan Breydel Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Cheveyo Tsawa",
+      "out": ""
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Freddie Potts",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Aurelien Scheidler",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Nicolo Tresoldi",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Amine Boukamir",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Joaquin Seys",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Aurelien Scheidler",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Antoine Bernier",
+      "out": "Patrick Pflücke"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hugo Vetlesen",
+      "out": "Cheveyo Tsawa"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Felix Lemarechal",
+      "out": "Jan Virgili"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Isaac Cissé",
+      "out": "Amine Boukamir"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Adama Bojang",
+      "out": "Jakob Romsaas"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Freddy Mbemba",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Antoine Colassin",
+      "out": "Aurelien Scheidler"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Nicolo Tresoldi",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Joaquin Seys",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "53.5",
+      "totalShots": "12",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "10",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "46.5",
+      "totalShots": "20",
+      "shotsOnTarget": "5",
+      "wonCorners": "0",
+      "foulsCommitted": "8",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878903",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "kv-kortrijk",
    "away": "cercle-brugge-ksv",

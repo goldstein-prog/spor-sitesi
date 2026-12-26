@@ -1,185 +1,6 @@
 {
- "updated": "2026-12-26T02:17+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
-  {
-   "id": "401892122",
-   "league": "a-league",
-   "date": "2026-12-18T08:40Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "sydney-fc",
-   "away": "perth-glory-fc",
-   "hs": "2",
-   "as": "1",
-   "venue": "Allianz Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "25'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Charbel Shamoon",
-      "out": ""
-     },
-     {
-      "min": "32'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Jacob Farrell",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Akol Akon",
-      "out": ""
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Stefan Colakovski",
-      "out": "Matthew Ellis"
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Henry Hore",
-      "out": "Pieter Jacobsz"
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Henry Hore",
-      "out": ""
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Rhyan Grant",
-      "out": ""
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gabriel Popovic",
-      "out": "Oriola Sunday"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Takahiro Sekine",
-      "out": "Jacob Farrell"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Tiago Quintal",
-      "out": "Akol Akon"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jake Hollman",
-      "out": "Wataru Kamijo"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Trent Ostler",
-      "out": "William Freney"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Gabriel Popovic",
-      "out": ""
-     },
-     {
-      "min": "90'+1'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Henry Hore",
-      "out": ""
-     },
-     {
-      "min": "90'+2'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Sebastian Kukucka",
-      "out": "Sebastian Despotovski"
-     },
-     {
-      "min": "90'+9'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Gabriel Popovic",
-      "out": ""
-     },
-     {
-      "min": "90'+10'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Gabriel Popovic",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "69.2",
-      "totalShots": "24",
-      "shotsOnTarget": "9",
-      "wonCorners": "11",
-      "foulsCommitted": "5",
-      "offsides": "2",
-      "saves": "5",
-      "yellowCards": "4",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "30.8",
-      "totalShots": "11",
-      "shotsOnTarget": "7",
-      "wonCorners": "3",
-      "foulsCommitted": "10",
-      "offsides": "0",
-      "saves": "5",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401892121",
    "league": "a-league",
@@ -943,15 +764,204 @@
    "id": "401892116",
    "league": "a-league",
    "date": "2026-12-26T08:40Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "western-sydney-wanderers-fc",
    "away": "newcastle-jets",
-   "hs": "0",
-   "as": "0",
+   "hs": "4",
+   "as": "2",
    "venue": "CommBank Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Brandon Borrello",
+      "out": ""
+     },
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "og",
+      "s": "away",
+      "who": "German Ferreyra",
+      "out": ""
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Miguel Di Pizio",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Joe Shaughnessy",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Brandon Borrello",
+      "out": ""
+     },
+     {
+      "min": "47'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alexander Badolato",
+      "out": ""
+     },
+     {
+      "min": "49'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Dylan Scicluna",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Joe Lolley",
+      "out": "Xavier Bertoncello"
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Zane Schreiber",
+      "out": "Will Dobson"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "William Gillion",
+      "out": "Atiya Waraga"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Awan Lual",
+      "out": "Brandon Borrello"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Patrick Wood",
+      "out": "Nikolaos Vergos"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Angus Benjamin Reid",
+      "out": "Max Cooper"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Joe Lolley",
+      "out": ""
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ethan Debono",
+      "out": "Zach Clough"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aydan Hammond",
+      "out": "Nicolas Milanovic"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nathan Barrie",
+      "out": "Dylan Scicluna"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "William Gillion",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Zane Schreiber",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Aydan Hammond",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "54.3",
+      "totalShots": "28",
+      "shotsOnTarget": "14",
+      "wonCorners": "8",
+      "foulsCommitted": "14",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "45.7",
+      "totalShots": "11",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "8",
+      "offsides": "4",
+      "saves": "10",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401892115",
@@ -1091,6 +1101,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Allianz Stadium",
+   "light": true
+  },
+  {
+   "id": "401892105",
+   "league": "a-league",
+   "date": "2027-01-03T06:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "melbourne-victory",
+   "away": "perth-glory-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Melbourne Rectangular Stadium",
    "light": true
   }
  ]

@@ -10,9 +10,9 @@
   },
   {
    "team": "Club Brugge",
-   "o": 15,
+   "o": 16,
    "av": 21,
-   "p": 35
+   "p": 36
   },
   {
    "team": "Anderlecht",
@@ -21,15 +21,15 @@
    "p": 31
   },
   {
+   "team": "Royal Charleroi SC",
+   "o": 16,
+   "av": 9,
+   "p": 30
+  },
+  {
    "team": "KAA Gent",
    "o": 15,
    "av": 10,
-   "p": 29
-  },
-  {
-   "team": "Royal Charleroi SC",
-   "o": 15,
-   "av": 9,
    "p": 29
   },
   {

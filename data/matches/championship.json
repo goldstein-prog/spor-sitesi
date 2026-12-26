@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401880078",
@@ -2025,41 +2025,267 @@
    "id": "401880075",
    "league": "championship",
    "date": "2026-12-26T12:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "bolton-wanderers",
    "away": "burnley",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "1",
    "venue": "Toughsheet Community Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "47'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Samuel Iling-Junior",
+      "out": ""
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ugo Raghouber",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dastan Satpaev",
+      "out": "Jamie Vardy"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Josh Laurent",
+      "out": "Ugo Raghouber"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Jaydon Banel",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Largie Ramazani",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Oliver Sonne",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Xavier Simons",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Max Lott",
+      "out": "Eoin Toal"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Atsuki Ito",
+      "out": "Xavier Simons"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Ryan Hardie",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Andreas Hountondji",
+      "out": "Max Alleyne"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thelonius Bair",
+      "out": "Ryan Hardie"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ethan Erhahon",
+      "out": "Ruben Rodrigues"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "48.6",
+      "totalShots": "22",
+      "shotsOnTarget": "8",
+      "wonCorners": "6",
+      "foulsCommitted": "4",
+      "offsides": "4",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "51.4",
+      "totalShots": "8",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "5",
+      "saves": "5",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": 26635
+   }
   },
   {
    "id": "401879681",
    "league": "championship",
    "date": "2026-12-26T12:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "sheffield-united",
    "away": "middlesbrough",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Bramall Lane",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Ben Brereton Díaz",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Max Arfsten",
+      "out": "Jeremy Sarmiento"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kyle Joseph",
+      "out": "Leo Castledine"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luke Ayling",
+      "out": "Sebastian Berhalter"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sam McCallum",
+      "out": "Harrison Burrows"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Callum Brittain",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Patrick Bamford",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "31.8",
+      "totalShots": "7",
+      "shotsOnTarget": "3",
+      "wonCorners": "4",
+      "foulsCommitted": "11",
+      "offsides": "4",
+      "saves": "0",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "68.2",
+      "totalShots": "10",
+      "shotsOnTarget": "0",
+      "wonCorners": "3",
+      "foulsCommitted": "15",
+      "offsides": "3",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 29862
+   }
   },
   {
    "id": "401880076",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "blackburn-rovers",
    "away": "birmingham-city",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Ewood Park",
    "light": true
   },
@@ -2067,13 +2293,13 @@
    "id": "401880074",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "cardiff-city",
    "away": "millwall",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Cardiff City Stadium",
    "light": true
   },
@@ -2081,13 +2307,13 @@
    "id": "401880073",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "charlton-athletic",
    "away": "southampton",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "The Valley",
    "light": true
   },
@@ -2095,8 +2321,8 @@
    "id": "401880072",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "lincoln-city",
    "away": "west-bromwich-albion",
@@ -2109,13 +2335,13 @@
    "id": "401880071",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "portsmouth",
    "away": "watford",
-   "hs": "0",
-   "as": "0",
+   "hs": "3",
+   "as": "2",
    "venue": "Fratton Park",
    "light": true
   },
@@ -2123,8 +2349,8 @@
    "id": "401880070",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "preston-north-end",
    "away": "derby-county",
@@ -2137,8 +2363,8 @@
    "id": "401880069",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "home": "queens-park-rangers",
    "away": "bristol-city",
@@ -2151,13 +2377,13 @@
    "id": "401879680",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "stoke-city",
    "away": "wrexham",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "venue": "bet365 Stadium",
    "light": true
   },
@@ -2165,13 +2391,13 @@
    "id": "401879679",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "west-ham-united",
    "away": "norwich-city",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "London Stadium",
    "light": true
   },
@@ -2179,12 +2405,12 @@
    "id": "401879678",
    "league": "championship",
    "date": "2026-12-26T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "wolves",
    "away": "swansea-city",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Molineux Stadium",
    "light": true

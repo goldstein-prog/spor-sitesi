@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401883082",
@@ -2128,6 +2128,34 @@
    "hs": "0",
    "as": "0",
    "venue": "Nuevo Estadio de Los Cármenes",
+   "light": true
+  },
+  {
+   "id": "401883078",
+   "league": "laliga-2",
+   "date": "2027-01-03T13:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "cordoba",
+   "away": "fc-andorra",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Municipal Nuevo El Arcángel",
+   "light": true
+  },
+  {
+   "id": "401883079",
+   "league": "laliga-2",
+   "date": "2027-01-03T15:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "cadiz",
+   "away": "albacete",
+   "hs": "0",
+   "as": "0",
+   "venue": "Nuevo Mirandilla",
    "light": true
   }
  ]

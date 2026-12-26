@@ -1,1 +1,1 @@
-{"id":"401892116","league":"a-league","date":"2026-12-26T08:40Z","completed":false,"home":"western-sydney-wanderers-fc","away":"newcastle-jets","score":null,"venue":"CommBank Stadium","referee":null,"prob":{"home":0.683,"draw":0.191,"away":0.126},"xg":[2.13,0.78]}
+{"id":"401892116","league":"a-league","date":"2026-12-26T08:40Z","completed":true,"home":"western-sydney-wanderers-fc","away":"newcastle-jets","score":["4","2"],"venue":"CommBank Stadium","referee":null,"prob":{"home":0.713,"draw":0.178,"away":0.11},"xg":[2.24,0.75]}

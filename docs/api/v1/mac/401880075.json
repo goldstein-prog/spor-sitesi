@@ -1,1 +1,1 @@
-{"id":"401880075","league":"championship","date":"2026-12-26T12:30Z","completed":false,"home":"bolton-wanderers","away":"burnley","score":null,"venue":"Toughsheet Community Stadium","referee":null,"prob":{"home":0.401,"draw":0.264,"away":0.335},"xg":[1.36,1.22]}
+{"id":"401880075","league":"championship","date":"2026-12-26T12:30Z","completed":true,"home":"bolton-wanderers","away":"burnley","score":["2","1"],"venue":"Toughsheet Community Stadium","referee":null,"prob":{"home":0.408,"draw":0.263,"away":0.329},"xg":[1.38,1.21]}

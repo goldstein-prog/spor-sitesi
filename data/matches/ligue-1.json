@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401876367",
@@ -879,6 +879,532 @@
      "M",
      "G",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401876366",
+   "league": "ligue-1",
+   "date": "2027-01-03T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "le-mans",
+   "away": "lyon",
+   "hs": null,
+   "as": null,
+   "venue": "Stade Marie-Marvingt",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-1-4-2",
+    "xi": [
+     {
+      "name": "Nicolas Kocik",
+      "jersey": "98",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Lucas Buades",
+      "jersey": "18",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Lucas Calodat",
+      "jersey": "22",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Samuel Yohou",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CD"
+     },
+     {
+      "name": "Rayan Bamba",
+      "jersey": "26",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Harold Voyer",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jean Vercruysse",
+      "jersey": "10",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Lucas Bretelle",
+      "jersey": "29",
+      "place": 8,
+      "pos": "SW"
+     },
+     {
+      "name": "Dame Guèye",
+      "jersey": "25",
+      "place": 9,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Louis Mafouta",
+      "jersey": "14",
+      "place": 10,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Daouda Traoré",
+      "jersey": "23",
+      "place": 11,
+      "pos": "CM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "G",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Dominik Greif",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Zachary Athekame",
+      "jersey": "13",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Abner",
+      "jersey": "16",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Nicolás Tagliafico",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Moussa Niakhaté",
+      "jersey": "19",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Felix Bacher",
+      "jersey": "20",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Tanner Tessmann",
+      "jersey": "6",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Corentin Tolisso",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Khalis Merah",
+      "jersey": "18",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Ernest Nuamah",
+      "jersey": "7",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Keito Nakamura",
+      "jersey": "11",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "M",
+     "G",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401876362",
+   "league": "ligue-1",
+   "date": "2027-01-03T16:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "paris-fc",
+   "away": "le-havre",
+   "hs": null,
+   "as": null,
+   "venue": "Stade Jean Bouin",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Kevin Trapp",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Adama Camara",
+      "jersey": "17",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Hamari Traoré",
+      "jersey": "14",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Pierre Lees-Melou",
+      "jersey": "33",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Diego Coppola",
+      "jersey": "42",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Otavio",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Ilan Kebbal",
+      "jersey": "10",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Maxime López",
+      "jersey": "20",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Lassine Sinayoko",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Rudy Matondo",
+      "jersey": "23",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Luca Koleosho",
+      "jersey": "15",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Samir Chergui",
+     "Pablo Pagis"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Arnaud Bodart",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Elias Jelert",
+      "jersey": "12",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Djibril Ouziad",
+      "jersey": "20",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Rassoul Ndiaye",
+      "jersey": "14",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Vincent Sasso",
+      "jersey": "23",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ahmed Touba",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Hakim Dongopandji",
+      "jersey": "11",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Ayumu Seko",
+      "jersey": "15",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Josh Maja",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Kaito Mizuta",
+      "jersey": "17",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Sota Nakamura",
+      "jersey": "30",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401876365",
+   "league": "ligue-1",
+   "date": "2027-01-03T16:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "lille",
+   "away": "strasbourg",
+   "hs": null,
+   "as": null,
+   "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-1-4-1",
+    "xi": [
+     {
+      "name": "Berke Özer",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Nathan Ngoy",
+      "jersey": "3",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Calvin Verdonk",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Nabil Bentaleb",
+      "jersey": "6",
+      "place": 4,
+      "pos": "DM"
+     },
+     {
+      "name": "Alexsandro",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Isaac Cossier",
+      "jersey": "26",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Hákon Haraldsson",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Ayase Ueda",
+      "jersey": "18",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Benjamin André",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Soriba Diaoune",
+      "jersey": "35",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "Ethan Mbappé"
+    ],
+    "banned": [
+     "Ngal'ayel Mukau"
+    ],
+    "form": [
+     "G",
+     "M",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Filip Jørgensen",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Lucas Høgsberg",
+      "jersey": "24",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Mateo Del Blanco",
+      "jersey": "15",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Pape Diop",
+      "jersey": "21",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Jeyland Mitchell",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Karim Coulibaly",
+      "jersey": "31",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Gessime Yassine",
+      "jersey": "80",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Samir El Mourabet",
+      "jersey": "29",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Conrad Harder",
+      "jersey": "40",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Giovanni Reyna",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Martial Godo",
+      "jersey": "20",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "G",
+     "M",
+     "M"
     ]
    }
   }

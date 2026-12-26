@@ -27,21 +27,21 @@
    "p": 29
   },
   {
+   "team": "Aston Villa",
+   "o": 17,
+   "av": 8,
+   "p": 28
+  },
+  {
    "team": "Leeds United",
-   "o": 16,
-   "av": 10,
+   "o": 17,
+   "av": 8,
    "p": 27
   },
   {
    "team": "Brentford",
    "o": 16,
    "av": 12,
-   "p": 25
-  },
-  {
-   "team": "Aston Villa",
-   "o": 16,
-   "av": 6,
    "p": 25
   },
   {

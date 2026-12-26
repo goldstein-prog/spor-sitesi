@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16+00:00",
+ "updated": "2026-12-26T16:17+00:00",
  "matches": [
   {
    "id": "401885366",
@@ -3064,6 +3064,183 @@
      "B",
      "M",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401885353",
+   "league": "liga-portugal",
+   "date": "2027-01-03T15:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "moreirense",
+   "away": "academico-de-viseu",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "André Ferreira",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Dinis Pinto",
+      "jersey": "76",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Álvaro Martínez",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Guilherme Liberato",
+      "jersey": "65",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Kevyn",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jóbson Maracás",
+      "jersey": "26",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Songa Chipyoka",
+      "jersey": "28",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Nile John",
+      "jersey": "23",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Leonardo Vonic",
+      "jersey": "79",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Rodri Alonso",
+      "jersey": "21",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Tiago Andrade",
+      "jersey": "19",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "B",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Ewerton",
+      "jersey": "98",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tomás Domingos",
+      "jersey": "21",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Gu Costa",
+      "jersey": "57",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "André Ceitil",
+      "jersey": "6",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Anthony Correia",
+      "jersey": "41",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Niklaos Michelis",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "João Guilherme",
+      "jersey": "31",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Cihan Kahraman",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "André Clóvis",
+      "jersey": "33",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Soufiane Messeguem",
+      "jersey": "14",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Álvaro Zamora",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Luís Silva"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "B",
+     "M"
     ]
    }
   }

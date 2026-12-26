@@ -4,8 +4,8 @@
  "rows": [
   {
    "team": "Middlesbrough",
-   "o": 22,
-   "av": 17,
+   "o": 23,
+   "av": 16,
    "p": 45
   },
   {
@@ -39,6 +39,12 @@
    "p": 35
   },
   {
+   "team": "Sheffield United",
+   "o": 23,
+   "av": 8,
+   "p": 35
+  },
+  {
    "team": "Swansea City",
    "o": 22,
    "av": 7,
@@ -51,15 +57,15 @@
    "p": 34
   },
   {
+   "team": "Bolton Wanderers",
+   "o": 23,
+   "av": -5,
+   "p": 33
+  },
+  {
    "team": "Norwich City",
    "o": 22,
    "av": 11,
-   "p": 32
-  },
-  {
-   "team": "Sheffield United",
-   "o": 22,
-   "av": 7,
    "p": 32
   },
   {
@@ -73,12 +79,6 @@
    "o": 22,
    "av": 2,
    "p": 32
-  },
-  {
-   "team": "Bolton Wanderers",
-   "o": 22,
-   "av": -6,
-   "p": 30
   },
   {
    "team": "Portsmouth",
@@ -136,8 +136,8 @@
   },
   {
    "team": "Burnley",
-   "o": 22,
-   "av": -13,
+   "o": 23,
+   "av": -14,
    "p": 17
   },
   {

@@ -1,1 +1,1 @@
-{"id":"401879681","league":"championship","date":"2026-12-26T12:30Z","completed":false,"home":"sheffield-united","away":"middlesbrough","score":null,"venue":"Bramall Lane","referee":null,"prob":{"home":0.351,"draw":0.265,"away":0.385},"xg":[1.26,1.33]}
+{"id":"401879681","league":"championship","date":"2026-12-26T12:30Z","completed":true,"home":"sheffield-united","away":"middlesbrough","score":["1","0"],"venue":"Bramall Lane","referee":null,"prob":{"home":0.36,"draw":0.265,"away":0.375},"xg":[1.28,1.31]}
