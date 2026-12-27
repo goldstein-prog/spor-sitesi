@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26",
- "week": 15,
+ "updated": "2026-12-27",
+ "week": 16,
  "rows": [
   {
    "team": "Union St.-Gilloise",
-   "o": 15,
-   "av": 30,
-   "p": 39
+   "o": 16,
+   "av": 33,
+   "p": 42
   },
   {
    "team": "Club Brugge",
@@ -40,8 +40,14 @@
   },
   {
    "team": "Standard Liege",
-   "o": 15,
-   "av": 1,
+   "o": 16,
+   "av": -2,
+   "p": 21
+  },
+  {
+   "team": "Waasland-Beveren",
+   "o": 16,
+   "av": -5,
    "p": 21
   },
   {
@@ -57,9 +63,9 @@
    "p": 19
   },
   {
-   "team": "Waasland-Beveren",
-   "o": 15,
-   "av": -6,
+   "team": "KVC Westerlo",
+   "o": 16,
+   "av": -7,
    "p": 18
   },
   {
@@ -69,12 +75,6 @@
    "p": 18
   },
   {
-   "team": "KVC Westerlo",
-   "o": 15,
-   "av": -7,
-   "p": 17
-  },
-  {
    "team": "Sint-Truidense",
    "o": 15,
    "av": 4,
@@ -82,9 +82,9 @@
   },
   {
    "team": "OH Leuven",
-   "o": 15,
+   "o": 16,
    "av": -5,
-   "p": 16
+   "p": 17
   },
   {
    "team": "Antwerp",
@@ -100,8 +100,8 @@
   },
   {
    "team": "RAAL La Louvière",
-   "o": 15,
-   "av": -12,
+   "o": 16,
+   "av": -13,
    "p": 12
   },
   {

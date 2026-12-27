@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
   {
    "id": "401876367",
@@ -1405,6 +1405,185 @@
      "G",
      "M",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401876359",
+   "league": "ligue-1",
+   "date": "2027-01-03T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "lens",
+   "away": "psg",
+   "hs": null,
+   "as": null,
+   "venue": "Stade Bollaert-Delelis",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Robin Risser",
+      "jersey": "40",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Saud Abdulhamid",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Matthieu Udol",
+      "jersey": "14",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Jean-Clair Todibo",
+      "jersey": "20",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Samson Baidoo",
+      "jersey": "6",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Pierre Ganiou",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Yassine Titraoui",
+      "jersey": "8",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Andrija Bulatovic",
+      "jersey": "5",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Florian Sotoca",
+      "jersey": "7",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Florian Thauvin",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Franjo Ivanovic",
+      "jersey": "29",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Jhoanner Chavez"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "G",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Matvei Safonov",
+      "jersey": "39",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Achraf Hakimi",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Lucas Hernández",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Vitinha",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Marquinhos",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Willian Pacho",
+      "jersey": "51",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Warren Zaïre-Emery",
+      "jersey": "33",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Dro Fernández",
+      "jersey": "27",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Ferran Torres",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Quentin Ndjantou",
+      "jersey": "47",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Mika Godts",
+      "jersey": "22",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [
+     "Senny Mayulu"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "G",
+     "G"
     ]
    }
   }

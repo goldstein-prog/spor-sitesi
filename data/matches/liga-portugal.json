@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
   {
    "id": "401885366",
@@ -3240,6 +3240,183 @@
      "M",
      "M",
      "B",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401885349",
+   "league": "liga-portugal",
+   "date": "2027-01-03T20:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "vitoria-guimaraes",
+   "away": "rio-ave",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio D. Afonso Henriques",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Oliwier Zych",
+      "jersey": "48",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tony Strata",
+      "jersey": "23",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Tomás Ferreira Rodrigues",
+      "jersey": "72",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Lohann Doucet",
+      "jersey": "44",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Toni Borevkovic",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ahmed Sidibé",
+      "jersey": "5",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Gustavo da Silva",
+      "jersey": "11",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Gonçalo Nogueira",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Alioune Ndoye",
+      "jersey": "24",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Samu",
+      "jersey": "20",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Oumar Camara",
+      "jersey": "7",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "B",
+     "G",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-1-4-1",
+    "xi": [
+     {
+      "name": "Ennio van der Gouw",
+      "jersey": "99",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "João Tomé",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Nelson Abbey",
+      "jersey": "6",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Georgios Liavas",
+      "jersey": "54",
+      "place": 4,
+      "pos": "DM"
+     },
+     {
+      "name": "Andreas Ntoi",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Gustavo Mancha",
+      "jersey": "39",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Sebastian Clemmensen",
+      "jersey": "80",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Brandon Aguilera",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Tamble",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Diogo Nascimento",
+      "jersey": "90",
+      "place": 10,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Diogo Bezerra",
+      "jersey": "7",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "Francisco Petrasso"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "B",
+     "G",
      "M"
     ]
    }

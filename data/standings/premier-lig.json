@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "week": 16,
+ "updated": "2026-12-27",
+ "week": 17,
  "rows": [
   {
    "team": "Arsenal",
@@ -9,22 +9,22 @@
    "p": 37
   },
   {
+   "team": "Manchester City",
+   "o": 17,
+   "av": 12,
+   "p": 34
+  },
+  {
    "team": "Brighton",
    "o": 17,
    "av": 25,
    "p": 33
   },
   {
-   "team": "Manchester City",
-   "o": 16,
-   "av": 11,
-   "p": 31
-  },
-  {
    "team": "Liverpool",
-   "o": 16,
+   "o": 17,
    "av": 7,
-   "p": 29
+   "p": 30
   },
   {
    "team": "Aston Villa",
@@ -45,16 +45,16 @@
    "p": 26
   },
   {
-   "team": "Newcastle United",
-   "o": 16,
-   "av": 4,
+   "team": "Hull City",
+   "o": 17,
+   "av": 6,
    "p": 25
   },
   {
-   "team": "Hull City",
-   "o": 16,
-   "av": 6,
-   "p": 24
+   "team": "Newcastle United",
+   "o": 17,
+   "av": 3,
+   "p": 25
   },
   {
    "team": "Chelsea",

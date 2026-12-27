@@ -1,168 +1,6 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
-  {
-   "id": "401874996",
-   "league": "serie-a",
-   "date": "2026-12-18T19:45Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "lecce",
-   "away": "inter",
-   "hs": "1",
-   "as": "5",
-   "venue": "Via Del Mare",
-   "detail": {
-    "events": [
-     {
-      "min": "15'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Pio Esposito",
-      "out": ""
-     },
-     {
-      "min": "17'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Nicolò Barella",
-      "out": ""
-     },
-     {
-      "min": "43'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Nicolò Barella",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Konan N’Dri",
-      "out": "Amar Ahmed"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Tiago Gabriel",
-      "out": "Ali Dembélé"
-     },
-     {
-      "min": "55'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Willem Geubbels",
-      "out": ""
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Curtis Jones",
-      "out": "Henrikh Mkhitaryan"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Marcus Thuram",
-      "out": "Lautaro Martínez"
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Marcus Thuram",
-      "out": ""
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Olaf Gorter",
-      "out": "Lassana Coulibaly"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ange-Yoan Bonny",
-      "out": "Pio Esposito"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Alessandro Bastoni",
-      "out": "Yann Bisseck"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Joel Monteiro",
-      "out": "Youssef Maleh"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Ange-Yoan Bonny",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Leonardo Bovio",
-      "out": "Djed Spence"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "31.9",
-      "totalShots": "18",
-      "shotsOnTarget": "8",
-      "wonCorners": "8",
-      "foulsCommitted": "14",
-      "offsides": "1",
-      "saves": "2",
-      "yellowCards": "0",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "68.1",
-      "totalShots": "8",
-      "shotsOnTarget": "7",
-      "wonCorners": "1",
-      "foulsCommitted": "8",
-      "offsides": "3",
-      "saves": "7",
-      "yellowCards": "0",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401874973",
    "league": "serie-a",
@@ -3183,6 +3021,185 @@
      "M",
      "B",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401875000",
+   "league": "serie-a",
+   "date": "2027-01-03T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "bologna",
+   "away": "juventus",
+   "hs": null,
+   "as": null,
+   "venue": "Renato Dall'Ara",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Lukasz Skorupski",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Nadir Zortea",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Juan Miranda",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Arthur Theate",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nicoló Casale",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Matteo Darmian",
+      "jersey": "36",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Oussama El Azzouzi",
+      "jersey": "17",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Nikola Moro",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jens Odgaard",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Samuel Mbangula",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Nicolò Cambiaghi",
+      "jersey": "28",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Tommaso Pobega",
+     "Lewis Ferguson",
+     "Riccardo Orsolini"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "B",
+     "G",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Guglielmo Vicario",
+      "jersey": "25",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Zeki Çelik",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Andrea Cambiaso",
+      "jersey": "20",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Jhon Lucumí",
+      "jersey": "26",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Bremer",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Pierre Kalulu",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Weston McKennie",
+      "jersey": "22",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Teun Koopmeiners",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Nick Woltemade",
+      "jersey": "27",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Nico González",
+      "jersey": "31",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Randal Kolo Muani",
+      "jersey": "9",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "M",
+     "G"
     ]
    }
   }

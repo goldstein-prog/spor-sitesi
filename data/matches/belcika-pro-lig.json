@@ -1,193 +1,6 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
-  {
-   "id": "401878914",
-   "league": "belcika-pro-lig",
-   "date": "2026-12-18T19:45Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "antwerp",
-   "away": "oh-leuven",
-   "hs": "1",
-   "as": "0",
-   "venue": "Bosuilstadion",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "18'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Roggerio Nyakossi",
-      "out": ""
-     },
-     {
-      "min": "39'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Luis Narh",
-      "out": ""
-     },
-     {
-      "min": "43'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Semm Renders",
-      "out": ""
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Shinji Yamada",
-      "out": "Robin Mirisola"
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jamie Lawrence",
-      "out": "Ewoud Pletinckx"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Luis Narh",
-      "out": ""
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Christopher Scott",
-      "out": "Carlos Daniel Mejia Klinger"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Luca Schelfhout",
-      "out": "Aaron Ibrahim"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Jamie Lawrence",
-      "out": ""
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Modibo Fofana",
-      "out": "Snayder Porozo"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Kyan Vaesen",
-      "out": "Takuya Ogiwara"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Abdoul Traoré",
-      "out": "William Balikwisha"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Michael Frey",
-      "out": "Luis Narh"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Xander Dierckx",
-      "out": "Ibrahim Salah"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Birger Verstraete",
-      "out": "Siebe Schrijvers"
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "r",
-      "s": "home",
-      "who": "Luca Schelfhout",
-      "out": ""
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Noe Dussenne",
-      "out": ""
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Arthur Vermeeren",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "45.2",
-      "totalShots": "14",
-      "shotsOnTarget": "2",
-      "wonCorners": "3",
-      "foulsCommitted": "19",
-      "offsides": "3",
-      "saves": "2",
-      "yellowCards": "3",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "54.8",
-      "totalShots": "14",
-      "shotsOnTarget": "3",
-      "wonCorners": "8",
-      "foulsCommitted": "15",
-      "offsides": "1",
-      "saves": "1",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401878915",
    "league": "belcika-pro-lig",
@@ -1910,43 +1723,458 @@
    "id": "401878902",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T17:15Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "oh-leuven",
    "away": "kvc-westerlo",
    "hs": "0",
    "as": "0",
    "venue": "King Power at Den Dreef Stadion",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Birger Verstraete",
+      "out": ""
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kyan Vaesen",
+      "out": "Shin Yamada"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Cisse Sandra",
+      "out": "Dogucan Haspolat"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bryang Kayo",
+      "out": "Birger Verstraete"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdoul Traoré",
+      "out": "Emmanuel Addai"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hasan Bulut",
+      "out": "William Balikwisha"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ewoud Pletinckx",
+      "out": "Roggerio Nyakossi"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "David Nicolas Amegnaglo",
+      "out": "Shunsuke Saito"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Pape Diong",
+      "out": "Issai Sakamoto"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Davis Opoku",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Botond Balogh",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Óscar Gil",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "47.7",
+      "totalShots": "17",
+      "shotsOnTarget": "2",
+      "wonCorners": "6",
+      "foulsCommitted": "12",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "52.3",
+      "totalShots": "11",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "14",
+      "offsides": "5",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878899",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T19:45Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "raal-la-louviere",
    "away": "waasland-beveren",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Easi Arena",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Chris Lokesa",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Yoni Gomis",
+      "out": "Laurent Jans"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Jearl Margaritha",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Anas Tajaouart",
+      "out": "Ismaila Coulibaly"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Elias Filet",
+      "out": "Léandro Rousseau"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bryan Soumaré",
+      "out": "Zsombor Gruber"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Nolan Gillot",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Cheick Oumar Conde",
+      "out": "Christian Brüls"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Victor Olatunji",
+      "out": "Elohim Kaboré"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Thierry Lutonda",
+      "out": "Nolan Gillot"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jannik Robatsch",
+      "out": "Viktor Boone"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Léandre Kuavita",
+      "out": "Jearl Margaritha"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Quentin Benaets",
+      "out": "Shaquil Delos"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Djibril Lamego",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "46.6",
+      "totalShots": "17",
+      "shotsOnTarget": "2",
+      "wonCorners": "5",
+      "foulsCommitted": "10",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "53.4",
+      "totalShots": "10",
+      "shotsOnTarget": "3",
+      "wonCorners": "4",
+      "foulsCommitted": "7",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878898",
    "league": "belcika-pro-lig",
    "date": "2026-12-26T19:45Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "standard-liege",
    "away": "union-st-gilloise",
    "hs": "0",
-   "as": "0",
+   "as": "3",
    "venue": "Stade Maurice Dufrasne",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Rayan Touzghar",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Relebohile Mofokeng",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Raul Florucz",
+      "out": "Relebohile Mofokeng"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dylan Aquino",
+      "out": "Guilherme Smith"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marco Ilaimaharitra",
+      "out": "Casper Nielsen"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Massiré Sylla",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daan Dierckx",
+      "out": "Henry Lawrence"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bruny Nsimba",
+      "out": "Bernard Nguene"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Rob Schoofs",
+      "out": "Besfort Zeneli"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ilan Henri Hurtevent",
+      "out": "Kevin Rodríguez"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tobias Mohr",
+      "out": "Gustav Julius Mortensen"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Sylvester Jasper",
+      "out": "Ryan Fosso"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Ilan Henri Hurtevent",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nohim Chibani",
+      "out": "Ondrej Kricfalusi"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Dylan Aquino",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "35",
+      "totalShots": "3",
+      "shotsOnTarget": "0",
+      "wonCorners": "2",
+      "foulsCommitted": "7",
+      "offsides": "1",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "65",
+      "totalShots": "30",
+      "shotsOnTarget": "9",
+      "wonCorners": "13",
+      "foulsCommitted": "9",
+      "offsides": "4",
+      "saves": "0",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878901",

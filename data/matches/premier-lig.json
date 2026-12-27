@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
   {
    "id": "401879203",
@@ -2611,216 +2611,300 @@
    "id": "401878733",
    "league": "premier-lig",
    "date": "2026-12-26T17:30Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "hull-city",
    "away": "liverpool",
-   "hs": "0",
+   "hs": "1",
    "as": "1",
    "venue": "The MKM Stadium",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Konstantinos Tzolakis",
-      "jersey": "19",
-      "place": 1,
-      "pos": "G"
+      "min": "38'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Brooke Norton-Cuffy",
+      "out": ""
      },
      {
-      "name": "Brooke Norton-Cuffy",
-      "jersey": "18",
-      "place": 2,
-      "pos": "RB"
+      "min": "45'+1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Alexis Mac Allister",
+      "out": ""
      },
      {
-      "name": "Nobel Mendy",
-      "jersey": "32",
-      "place": 3,
-      "pos": "LB"
+      "min": "54'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Paddy McNair",
+      "out": "Nobel Mendy"
      },
      {
-      "name": "Lucas Gourna-Douath",
-      "jersey": "29",
-      "place": 4,
-      "pos": "CM"
+      "min": "60'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "John Egan",
+      "out": ""
      },
      {
-      "name": "Semi Ajayi",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Florian Wirtz",
+      "out": "Jeremie Frimpong"
      },
      {
-      "name": "John Egan",
-      "jersey": "15",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jens Hjerto Dahl",
+      "out": "Matt Crooks"
      },
      {
-      "name": "Matt Crooks",
-      "jersey": "25",
-      "place": 7,
-      "pos": "RM"
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mohamed-Ali Cho",
+      "out": "Ilyas Ansah"
      },
      {
-      "name": "Regan Slater",
-      "jersey": "27",
-      "place": 8,
-      "pos": "LM"
+      "min": "77'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Regan Slater",
+      "out": ""
      },
      {
-      "name": "Ilyas Ansah",
-      "jersey": "28",
-      "place": 9,
-      "pos": "F"
+      "min": "82'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Milos Kerkez",
+      "out": ""
      },
      {
-      "name": "Mohamed Belloumi",
-      "jersey": "10",
-      "place": 10,
-      "pos": "RF"
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Federico Chiesa",
+      "out": "Rio Ngumoha"
      },
      {
-      "name": "Sorba Thomas",
-      "jersey": "7",
-      "place": 11,
-      "pos": "LF"
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kostas Tsimikas",
+      "out": "Milos Kerkez"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Christos Mouzakitis",
+      "out": "Regan Slater"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joe Gelhardt",
+      "out": "Mohamed Belloumi"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lewis Koumas",
+      "out": "Víctor Muñoz"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Lucas Gourna-Douath",
+      "out": ""
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "G",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
-     {
-      "name": "Alisson Becker",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "31.5",
+      "totalShots": "11",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "8",
+      "offsides": "5",
+      "saves": "6",
+      "yellowCards": "3",
+      "redCards": "0"
      },
-     {
-      "name": "Jeremie Frimpong",
-      "jersey": "30",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Milos Kerkez",
-      "jersey": "6",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Trey Nyoni",
-      "jersey": "42",
-      "place": 4,
-      "pos": "CM"
-     },
-     {
-      "name": "Joe Gomez",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jérémy Jacquet",
-      "jersey": "5",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Dominik Szoboszlai",
-      "jersey": "8",
-      "place": 7,
-      "pos": "RM"
-     },
-     {
-      "name": "Alexis Mac Allister",
-      "jersey": "10",
-      "place": 8,
-      "pos": "LM"
-     },
-     {
-      "name": "Alexander Isak",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Rio Ngumoha",
-      "jersey": "73",
-      "place": 10,
-      "pos": "RF"
-     },
-     {
-      "name": "Víctor Muñoz",
-      "jersey": "23",
-      "place": 11,
-      "pos": "LF"
+     "away": {
+      "possessionPct": "68.5",
+      "totalShots": "21",
+      "shotsOnTarget": "7",
+      "wonCorners": "8",
+      "foulsCommitted": "10",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "1",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "M",
-     "B",
-     "G"
-    ]
+    },
+    "attendance": 24470
    }
   },
   {
    "id": "401878732",
    "league": "premier-lig",
    "date": "2026-12-26T20:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "newcastle-united",
    "away": "manchester-city",
-   "hs": null,
-   "as": null,
+   "hs": "1",
+   "as": "2",
    "venue": "St. James' Park",
-   "home_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": null,
-    "xi": [],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "G",
-     "B",
-     "B",
-     "G"
-    ]
+   "detail": {
+    "events": [
+     {
+      "min": "17'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Erling Haaland",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Jacob Murphy",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Jérémy Doku",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Iliman Ndiaye",
+      "out": "Antoine Semenyo"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nico O'Reilly",
+      "out": "Enzo Fernández"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fabian Schär",
+      "out": "Malick Thiaw"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Anthony Elanga",
+      "out": "Jacob Murphy"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Amar Dedic",
+      "out": "Nico González"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joe Willock",
+      "out": "Joelinton"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Rayan Cherki",
+      "out": "Jérémy Doku"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "William Osula",
+      "out": "Harvey Barnes"
+     },
+     {
+      "min": "90'+8'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Rayan Cherki",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "50.3",
+      "totalShots": "12",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "14",
+      "offsides": "5",
+      "saves": "3",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "49.7",
+      "totalShots": "12",
+      "shotsOnTarget": "6",
+      "wonCorners": "4",
+      "foulsCommitted": "15",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 52473
    }
   },
   {
@@ -3541,7 +3625,7 @@
    "venue": "The MKM Stadium",
    "home_team": {
     "source": "son maç",
-    "formation": "5-3-2",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Konstantinos Tzolakis",
@@ -3556,70 +3640,70 @@
       "pos": "RB"
      },
      {
-      "name": "Lewie Coyle",
-      "jersey": "2",
+      "name": "Nobel Mendy",
+      "jersey": "32",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Nobel Mendy",
-      "jersey": "32",
+      "name": "Lucas Gourna-Douath",
+      "jersey": "29",
       "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "John Egan",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD"
+      "pos": "CM"
      },
      {
       "name": "Semi Ajayi",
       "jersey": "6",
-      "place": 6,
+      "place": 5,
       "pos": "CD-R"
+     },
+     {
+      "name": "John Egan",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
      },
      {
       "name": "Matt Crooks",
       "jersey": "25",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
-      "name": "Lucas Gourna-Douath",
-      "jersey": "29",
+      "name": "Regan Slater",
+      "jersey": "27",
       "place": 8,
-      "pos": "CM"
+      "pos": "LM"
      },
      {
-      "name": "Sorba Thomas",
-      "jersey": "7",
+      "name": "Ilyas Ansah",
+      "jersey": "28",
       "place": 9,
-      "pos": "CF-L"
+      "pos": "F"
      },
      {
       "name": "Mohamed Belloumi",
       "jersey": "10",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "RF"
      },
      {
-      "name": "Regan Slater",
-      "jersey": "27",
+      "name": "Sorba Thomas",
+      "jersey": "7",
       "place": 11,
-      "pos": "CM-L"
+      "pos": "LF"
      }
     ],
     "out": [
-     "Ryan Giles"
+     "Lewie Coyle"
     ],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "G",
-     "M"
+     "M",
+     "B"
     ]
    },
    "away_team": {
@@ -3843,14 +3927,14 @@
       "pos": "CD-L"
      },
      {
-      "name": "Iliman Ndiaye",
-      "jersey": "7",
+      "name": "Antoine Semenyo",
+      "jersey": "42",
       "place": 7,
       "pos": "AM-R"
      },
      {
-      "name": "Enzo Fernández",
-      "jersey": "17",
+      "name": "Ayyoub Bouaddi",
+      "jersey": "32",
       "place": 8,
       "pos": "RM"
      },
@@ -3861,8 +3945,8 @@
       "pos": "F"
      },
      {
-      "name": "Rayan Cherki",
-      "jersey": "10",
+      "name": "Enzo Fernández",
+      "jersey": "17",
       "place": 10,
       "pos": "AM"
      },
@@ -3876,10 +3960,10 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "G",
      "B",
      "B",
+     "G",
      "G"
     ]
    }
@@ -4605,7 +4689,7 @@
    "venue": "St. James' Park",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "xi": [
      {
       "name": "Lukás Hornícek",
@@ -4626,10 +4710,10 @@
       "pos": "LB"
      },
      {
-      "name": "Jacob Ramsey",
-      "jersey": "41",
+      "name": "Nico González",
+      "jersey": "6",
       "place": 4,
-      "pos": "LM"
+      "pos": "DM"
      },
      {
       "name": "Malick Thiaw",
@@ -4647,13 +4731,13 @@
       "name": "Jacob Murphy",
       "jersey": "23",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Nico González",
-      "jersey": "6",
+      "name": "Joelinton",
+      "jersey": "7",
       "place": 8,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "Matias Fernandez-Pardo",
@@ -4662,26 +4746,26 @@
       "pos": "F"
      },
      {
-      "name": "Joelinton",
-      "jersey": "7",
+      "name": "Jacob Ramsey",
+      "jersey": "41",
       "place": 10,
-      "pos": "AM"
+      "pos": "CM-L"
      },
      {
       "name": "Harvey Barnes",
       "jersey": "11",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LM"
      }
     ],
     "out": [],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
      "G",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {
@@ -4863,7 +4947,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Alisson Becker",
@@ -4872,8 +4956,8 @@
       "pos": "G"
      },
      {
-      "name": "Dominik Szoboszlai",
-      "jersey": "8",
+      "name": "Jeremie Frimpong",
+      "jersey": "30",
       "place": 2,
       "pos": "RB"
      },
@@ -4887,11 +4971,11 @@
       "name": "Trey Nyoni",
       "jersey": "42",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
-      "name": "Ronald Araujo",
-      "jersey": "33",
+      "name": "Joe Gomez",
+      "jersey": "2",
       "place": 5,
       "pos": "CD-R"
      },
@@ -4902,16 +4986,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "Bradley Barcola",
-      "jersey": "29",
+      "name": "Dominik Szoboszlai",
+      "jersey": "8",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
       "name": "Alexis Mac Allister",
       "jersey": "10",
       "place": 8,
-      "pos": "RM"
+      "pos": "LM"
      },
      {
       "name": "Alexander Isak",
@@ -4920,26 +5004,29 @@
       "pos": "F"
      },
      {
-      "name": "Florian Wirtz",
-      "jersey": "7",
+      "name": "Rio Ngumoha",
+      "jersey": "73",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
-      "name": "Cody Gakpo",
-      "jersey": "18",
+      "name": "Víctor Muñoz",
+      "jersey": "23",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
-    "out": [],
+    "out": [
+     "Ronald Araujo",
+     "Cody Gakpo"
+    ],
     "banned": [],
     "form": [
-     "B",
      "G",
      "M",
      "B",
-     "G"
+     "G",
+     "B"
     ]
    }
   },
@@ -5841,7 +5928,7 @@
    "venue": "Anfield",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Alisson Becker",
@@ -5850,8 +5937,8 @@
       "pos": "G"
      },
      {
-      "name": "Dominik Szoboszlai",
-      "jersey": "8",
+      "name": "Jeremie Frimpong",
+      "jersey": "30",
       "place": 2,
       "pos": "RB"
      },
@@ -5865,11 +5952,11 @@
       "name": "Trey Nyoni",
       "jersey": "42",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
-      "name": "Ronald Araujo",
-      "jersey": "33",
+      "name": "Joe Gomez",
+      "jersey": "2",
       "place": 5,
       "pos": "CD-R"
      },
@@ -5880,16 +5967,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "Bradley Barcola",
-      "jersey": "29",
+      "name": "Dominik Szoboszlai",
+      "jersey": "8",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
       "name": "Alexis Mac Allister",
       "jersey": "10",
       "place": 8,
-      "pos": "RM"
+      "pos": "LM"
      },
      {
       "name": "Alexander Isak",
@@ -5898,26 +5985,29 @@
       "pos": "F"
      },
      {
-      "name": "Florian Wirtz",
-      "jersey": "7",
+      "name": "Rio Ngumoha",
+      "jersey": "73",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
-      "name": "Cody Gakpo",
-      "jersey": "18",
+      "name": "Víctor Muñoz",
+      "jersey": "23",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
-    "out": [],
+    "out": [
+     "Ronald Araujo",
+     "Cody Gakpo"
+    ],
     "banned": [],
     "form": [
-     "B",
      "G",
      "M",
      "B",
-     "G"
+     "G",
+     "B"
     ]
    },
    "away_team": {
@@ -6277,7 +6367,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "5-3-2",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Konstantinos Tzolakis",
@@ -6292,70 +6382,70 @@
       "pos": "RB"
      },
      {
-      "name": "Lewie Coyle",
-      "jersey": "2",
+      "name": "Nobel Mendy",
+      "jersey": "32",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Nobel Mendy",
-      "jersey": "32",
+      "name": "Lucas Gourna-Douath",
+      "jersey": "29",
       "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "John Egan",
-      "jersey": "15",
-      "place": 5,
-      "pos": "CD"
+      "pos": "CM"
      },
      {
       "name": "Semi Ajayi",
       "jersey": "6",
-      "place": 6,
+      "place": 5,
       "pos": "CD-R"
+     },
+     {
+      "name": "John Egan",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
      },
      {
       "name": "Matt Crooks",
       "jersey": "25",
       "place": 7,
-      "pos": "CM-R"
+      "pos": "RM"
      },
      {
-      "name": "Lucas Gourna-Douath",
-      "jersey": "29",
+      "name": "Regan Slater",
+      "jersey": "27",
       "place": 8,
-      "pos": "CM"
+      "pos": "LM"
      },
      {
-      "name": "Sorba Thomas",
-      "jersey": "7",
+      "name": "Ilyas Ansah",
+      "jersey": "28",
       "place": 9,
-      "pos": "CF-L"
+      "pos": "F"
      },
      {
       "name": "Mohamed Belloumi",
       "jersey": "10",
       "place": 10,
-      "pos": "CF-R"
+      "pos": "RF"
      },
      {
-      "name": "Regan Slater",
-      "jersey": "27",
+      "name": "Sorba Thomas",
+      "jersey": "7",
       "place": 11,
-      "pos": "CM-L"
+      "pos": "LF"
      }
     ],
     "out": [
-     "Ryan Giles"
+     "Lewie Coyle"
     ],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "G",
-     "M"
+     "M",
+     "B"
     ]
    }
   },
@@ -6629,7 +6719,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "xi": [
      {
       "name": "Lukás Hornícek",
@@ -6650,10 +6740,10 @@
       "pos": "LB"
      },
      {
-      "name": "Jacob Ramsey",
-      "jersey": "41",
+      "name": "Nico González",
+      "jersey": "6",
       "place": 4,
-      "pos": "LM"
+      "pos": "DM"
      },
      {
       "name": "Malick Thiaw",
@@ -6671,13 +6761,13 @@
       "name": "Jacob Murphy",
       "jersey": "23",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Nico González",
-      "jersey": "6",
+      "name": "Joelinton",
+      "jersey": "7",
       "place": 8,
-      "pos": "RM"
+      "pos": "CM-R"
      },
      {
       "name": "Matias Fernandez-Pardo",
@@ -6686,26 +6776,26 @@
       "pos": "F"
      },
      {
-      "name": "Joelinton",
-      "jersey": "7",
+      "name": "Jacob Ramsey",
+      "jersey": "41",
       "place": 10,
-      "pos": "AM"
+      "pos": "CM-L"
      },
      {
       "name": "Harvey Barnes",
       "jersey": "11",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LM"
      }
     ],
     "out": [],
     "banned": [],
     "form": [
      "G",
-     "G",
      "M",
      "G",
-     "G"
+     "G",
+     "M"
     ]
    }
   },
@@ -6762,14 +6852,14 @@
       "pos": "CD-L"
      },
      {
-      "name": "Iliman Ndiaye",
-      "jersey": "7",
+      "name": "Antoine Semenyo",
+      "jersey": "42",
       "place": 7,
       "pos": "AM-R"
      },
      {
-      "name": "Enzo Fernández",
-      "jersey": "17",
+      "name": "Ayyoub Bouaddi",
+      "jersey": "32",
       "place": 8,
       "pos": "RM"
      },
@@ -6780,8 +6870,8 @@
       "pos": "F"
      },
      {
-      "name": "Rayan Cherki",
-      "jersey": "10",
+      "name": "Enzo Fernández",
+      "jersey": "17",
       "place": 10,
       "pos": "AM"
      },
@@ -6795,10 +6885,10 @@
     "out": [],
     "banned": [],
     "form": [
-     "B",
      "G",
      "B",
      "B",
+     "G",
      "G"
     ]
    },

@@ -1,1 +1,1 @@
-{"id":"401878298","league":"iskocya-premiership","date":"2026-12-26T17:45Z","completed":false,"home":"kilmarnock","away":"rangers","score":null,"venue":"The BBSP Stadium","referee":null,"prob":{"home":0.167,"draw":0.218,"away":0.615},"xg":[0.88,1.9]}
+{"id":"401878298","league":"iskocya-premiership","date":"2026-12-26T17:45Z","completed":true,"home":"kilmarnock","away":"rangers","score":["1","4"],"venue":"The BBSP Stadium","referee":null,"prob":{"home":0.155,"draw":0.211,"away":0.634},"xg":[0.85,1.96]}

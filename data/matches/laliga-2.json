@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
   {
    "id": "401883082",
@@ -2184,6 +2184,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadio Carlos Tartiere",
+   "light": true
+  },
+  {
+   "id": "401883072",
+   "league": "laliga-2",
+   "date": "2027-01-03T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "mallorca",
+   "away": "sporting-gijon",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadi Mallorca Son Moix",
    "light": true
   }
  ]

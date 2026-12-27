@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48+00:00",
+ "updated": "2026-12-27T01:26+00:00",
  "matches": [
   {
    "id": "401882758",
@@ -3269,6 +3269,183 @@
      "B",
      "M",
      "M",
+     "B",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401882755",
+   "league": "la-liga",
+   "date": "2027-01-03T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "celta-vigo",
+   "away": "deportivo",
+   "hs": null,
+   "as": null,
+   "venue": "Balaidos",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Andrei Radu",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Javi Rueda",
+      "jersey": "17",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Sergio Carreira",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Yoel Lago",
+      "jersey": "18",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Carl Starfelt",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Javi Rodríguez",
+      "jersey": "20",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Hugo Burcio",
+      "jersey": "30",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Ilaix Moriba",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Pablo Durán",
+      "jersey": "11",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Hugo Álvarez",
+      "jersey": "23",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Ángel Arcos",
+      "jersey": "31",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Leo Román",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Adrià Altimira",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Giacomo Quagliata",
+      "jersey": "12",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Mario Soriano Carreno",
+      "jersey": "21",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Lucas Noubi",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Miguel Loureiro",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "David Mella",
+      "jersey": "11",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Lorenzo Amatucci",
+      "jersey": "16",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Bil Nsongo",
+      "jersey": "32",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Pierre-Emerick Aubameyang",
+      "jersey": "7",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Diego Villares",
+      "jersey": "8",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "José María Giménez"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "G",
      "B",
      "M"
     ]

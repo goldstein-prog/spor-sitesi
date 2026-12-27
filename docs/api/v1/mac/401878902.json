@@ -1,1 +1,1 @@
-{"id":"401878902","league":"belcika-pro-lig","date":"2026-12-26T17:15Z","completed":false,"home":"oh-leuven","away":"kvc-westerlo","score":null,"venue":"King Power at Den Dreef Stadion","referee":null,"prob":{"home":0.421,"draw":0.262,"away":0.316},"xg":[1.41,1.18]}
+{"id":"401878902","league":"belcika-pro-lig","date":"2026-12-26T17:15Z","completed":true,"home":"oh-leuven","away":"kvc-westerlo","score":["0","0"],"venue":"King Power at Den Dreef Stadion","referee":null,"prob":{"home":0.421,"draw":0.262,"away":0.317},"xg":[1.41,1.19]}
