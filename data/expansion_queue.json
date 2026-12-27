@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "careers": 693,
+ "updated": "2026-12-27",
+ "careers": 721,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -57,6 +57,18 @@
    ]
   },
   {
+   "club": "Mirandés",
+   "links": 6,
+   "players": [
+    "nicolas-jackson",
+    "sergio-camello",
+    "javi-hernandez",
+    "joaquin-panichelli",
+    "juanlu-sanchez",
+    "jon-gorrotxategi"
+   ]
+  },
+  {
    "club": "Vitesse",
    "links": 5,
    "players": [
@@ -65,17 +77,6 @@
     "dominic-solanke",
     "lois-openda",
     "mason-mount"
-   ]
-  },
-  {
-   "club": "Mirandés",
-   "links": 5,
-   "players": [
-    "nicolas-jackson",
-    "sergio-camello",
-    "javi-hernandez",
-    "joaquin-panichelli",
-    "juanlu-sanchez"
    ]
   },
   {
@@ -176,6 +177,15 @@
    ]
   },
   {
+   "club": "Salernitana",
+   "links": 3,
+   "players": [
+    "antonio-raimondo",
+    "ederson",
+    "radu-dragusin"
+   ]
+  },
+  {
    "club": "Huesca",
    "links": 3,
    "players": [
@@ -241,11 +251,11 @@
    ]
   },
   {
-   "club": "Salernitana",
+   "club": "Perugia",
    "links": 2,
    "players": [
-    "antonio-raimondo",
-    "ederson"
+    "younes-ebnoutalib",
+    "guglielmo-vicario"
    ]
   },
   {
@@ -525,13 +535,6 @@
    "links": 1,
    "players": [
     "manuel-ugarte"
-   ]
-  },
-  {
-   "club": "Perugia",
-   "links": 1,
-   "players": [
-    "younes-ebnoutalib"
    ]
   },
   {
@@ -966,6 +969,34 @@
    "links": 1,
    "players": [
     "pep-chavarria"
+   ]
+  },
+  {
+   "club": "Buducnost Podgorica",
+   "links": 1,
+   "players": [
+    "vasilije-adzic"
+   ]
+  },
+  {
+   "club": "Linfield",
+   "links": 1,
+   "players": [
+    "trai-hume"
+   ]
+  },
+  {
+   "club": "Ballymena",
+   "links": 1,
+   "players": [
+    "trai-hume"
+   ]
+  },
+  {
+   "club": "SPAL",
+   "links": 1,
+   "players": [
+    "matteo-prati"
    ]
   }
  ]
