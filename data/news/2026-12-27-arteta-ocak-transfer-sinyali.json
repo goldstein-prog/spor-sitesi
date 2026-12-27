@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-27-arteta-ocak-transfer-sinyali",
+ "source_id": "50872589",
+ "date": "2026-12-27T09:19:00Z",
+ "league": "premier-lig",
+ "title": "Arteta Ocak transferine kapıyı araladı: Oyuncuların sağlıklı kalmasına güvenmek riskli",
+ "lead": "Lider Arsenal'in teknik direktörü Mikel Arteta, sezonun ikinci yarısında oyuncuların sakatlanmayacağına güvenmenin riskli olduğunu söyleyerek Ocak'ta takviye yapılabileceğinin sinyalini verdi.",
+ "body": [
+  "Bukayo Saka'nın hafta sonunda tam olarak takım antrenmanlarına dönmesi bekleniyor; böylece Arsenal yoğun yılbaşı fikstürüne nadir görülen şekilde eksiksiz bir kadroyla girecek. Arteta bu sezon zaman zaman Cristhian Mosquera, Myles Lewis-Skelly ve Martín Zubimendi gibi önemli isimleri maç kadrosuna bile alamamıştı. Howden'ın Avrupa futbolu sakatlık endeksine göre Arsenal geçen sezon 102 sakatlıkla Avrupa'da en çok sakatlık yaşayan takım olmuş, bu da yazın sağlık biriminin baştan yapılandırılmasına yol açmıştı.",
+  "Arteta, iki, dört ya da altı hafta sonra ne olacağını bilmediklerini, altı ay boyunca oyuncuların sağlıklı kalmasına güvenmenin biraz riskli olduğunu söyledi. Önce mevcut oyuncuları geliştirmek istediklerini, pencere açıldığında piyasadan da gelişebilirlerse bunun için hırslı olmaları gerektiğini, ardından bunun doğru adım olup olmadığına oturup karar vereceklerini belirtti.",
+  "ESPN'in kaynaklarına göre Arsenal, yazın Morgan Rogers, Vinícius Júnior ve Julián Álvarez için yaptığı girişimler sonuçsuz kaldıktan sonra Ocak'ta bir hücum oyuncusu almak istiyor. Rogers Chelsea'de, ancak Ağustos'ta altı yıllık yeni sözleşme imzalayan Vinícius Real Madrid'de düzenli forma şansı bulmakta zorlanıyor. RB Leipzig'in Antonio Nusa'sı da listede, fakat Alman kulübünün 100 milyon euro istemesi bekleniyor.",
+  "Premier Lig'de altı puan farkla zirvede bulunan Arsenal, yazın Leandro Trossard ve Gabriel Martinelli'nin gitmesine izin vermiş, onların yerine yalnızca Christos Tzolis'i transfer etmişti."
+ ],
+ "players": [
+  "bukayo-saka",
+  "cristhian-mosquera",
+  "myles-lewis-skelly",
+  "martin-zubimendi",
+  "morgan-rogers",
+  "vinicius-junior",
+  "antonio-nusa",
+  "leandro-trossard",
+  "gabriel-martinelli",
+  "christos-tzolis"
+ ],
+ "clubs": [
+  "arsenal",
+  "rb-leipzig",
+  "real-madrid"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
+ }
+}

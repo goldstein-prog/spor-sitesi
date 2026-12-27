@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-27-iddia-psg-kenan-yildiz-80-milyon",
+ "source_id": "50890201",
+ "date": "2026-12-27T11:26:00Z",
+ "league": "serie-a",
+ "title": "İddia: PSG, Kenan Yıldız için Juventus'a 80 milyon euro teklif etmeye hazır",
+ "lead": "Gazzetta dello Sport'un iddiasına göre Paris Saint-Germain, Kenan Yıldız için Juventus'a 80 milyon euro önermeye hazırlanıyor; İtalyan kulübü ise 100 milyon euro istiyor.",
+ "body": [
+  "Gazzetta dello Sport'a göre PSG, 21 yaşındaki Kenan Yıldız'ı sakatlıklarla boğuşan Khvicha Kvaratskhelia ve Désiré Doué'nun yerine düşünülen isim olarak belirledi ve Juventus ile temas kurdu. Fransız kulübünün 80 milyon euroluk teklife hazır olduğu, Juventus'un ise 100 milyon euro talep ettiği yazıldı. Habere göre Juventus'un yeni transferler yapabilmesi için önce gelir elde etmesi gerekiyor ve Yıldız kadrodaki en değerli oyuncu olarak görülüyor.",
+  "Diario Sport ise Real Madrid'in Vinícius Júnior'un ayrılması hâlinde Erling Haaland ya da Bayern Münih'in 25 yaşındaki kanadı Michael Olise'ye yönelebileceğini iddia etti. Haaland'ın gelmesi Kylian Mbappé'nin kanada kaymasını gerektireceği için olası görülmüyor; Olise daha doğal bir seçenek, ancak Bayern'in en az 160 milyon euro isteyeceği belirtiliyor. TEAMtalk'a göre aracılar Vinícius'un kiralanması için Arsenal'le temas kurdu.",
+  "The Athletic'e göre Bayern, Harry Kane'in sakatlığı nedeniyle hücumu güçlendirmek için Manchester United'dan Marcus Rashford'u izliyor. Bayern kiralığı tercih ederken United 30 milyon euronun üzerinde bonservisli satış istiyor. Gazzetta dello Sport ayrıca Inter'in gelecek sezon Manchester City kalecisi Gianluigi Donnarumma'yı almayı ciddi şekilde düşündüğünü yazdı.",
+  "The Telegraph'a göre stoper arayışındaki Manchester United'ın listesinde Juventus'tan 28 yaşındaki Lloyd Kelly de var. United'ın Al Nassr ile Mohamed Simakan için ön temas kurduğu, Fulham'dan Calvin Bassey'nin de adının geçtiği yazıldı."
+ ],
+ "players": [
+  "kenan-yildiz",
+  "khvicha-kvaratskhelia",
+  "desire-doue",
+  "vinicius-junior",
+  "erling-haaland",
+  "michael-olise",
+  "marcus-rashford",
+  "harry-kane",
+  "gianluigi-donnarumma",
+  "lloyd-kelly",
+  "mohamed-simakan",
+  "calvin-bassey"
+ ],
+ "clubs": [
+  "juventus",
+  "psg",
+  "real-madrid",
+  "bayern-munich",
+  "manchester-united",
+  "inter",
+  "manchester-city"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+ }
+}
