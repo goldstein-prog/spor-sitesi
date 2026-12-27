@@ -1,200 +1,6 @@
 {
- "updated": "2026-12-27T16:56+00:00",
+ "updated": "2026-12-27T18:51+00:00",
  "matches": [
-  {
-   "id": "401879200",
-   "league": "premier-lig",
-   "date": "2026-12-19T17:30Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "liverpool",
-   "away": "tottenham-hotspur",
-   "hs": "2",
-   "as": "1",
-   "venue": "Anfield",
-   "detail": {
-    "events": [
-     {
-      "min": "35'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Milos Kerkez",
-      "out": ""
-     },
-     {
-      "min": "37'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Cody Gakpo",
-      "out": ""
-     },
-     {
-      "min": "48'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Jérémy Jacquet",
-      "out": ""
-     },
-     {
-      "min": "55'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "James Maddison",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Mohammed Kudus",
-      "out": ""
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Mateus Fernandes",
-      "out": ""
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Mathys Tel",
-      "out": ""
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Omar Marmoush",
-      "out": "Mathys Tel"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Destiny Udogie",
-      "out": "Andy Robertson"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Alisson Becker",
-      "out": ""
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Ronald Araujo",
-      "out": ""
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Víctor Muñoz",
-      "out": "Alexander Isak"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jeremie Frimpong",
-      "out": "Dominik Szoboszlai"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Cody Gakpo",
-      "out": ""
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Rio Ngumoha",
-      "out": "Cody Gakpo"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Joe Gomez",
-      "out": "Bradley Barcola"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Dejan Kulusevski",
-      "out": "Dominic Solanke"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Lucas Bergvall",
-      "out": "Pedro Porro"
-     },
-     {
-      "min": "90'+6'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "James McConnell",
-      "out": "Florian Wirtz"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "47",
-      "totalShots": "21",
-      "shotsOnTarget": "7",
-      "wonCorners": "7",
-      "foulsCommitted": "13",
-      "offsides": "2",
-      "saves": "6",
-      "yellowCards": "4",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "53",
-      "totalShots": "18",
-      "shotsOnTarget": "7",
-      "wonCorners": "5",
-      "foulsCommitted": "13",
-      "offsides": "1",
-      "saves": "5",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401878739",
    "league": "premier-lig",
@@ -2361,175 +2167,162 @@
    "id": "401879195",
    "league": "premier-lig",
    "date": "2026-12-27T16:30Z",
-   "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "manchester-united",
    "away": "nottingham-forest",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
    "venue": "Old Trafford",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Senne Lammens",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+      "min": "28'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Bruno Fernandes",
+      "out": ""
      },
      {
-      "name": "Noussair Mazraoui",
-      "jersey": "3",
-      "place": 2,
-      "pos": "RB"
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Neco Williams",
+      "out": "Daniel Muñoz"
      },
      {
-      "name": "Patrick Dorgu",
-      "jersey": "13",
-      "place": 3,
-      "pos": "LB"
+      "min": "47'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Youri Tielemans",
+      "out": ""
      },
      {
-      "name": "Youri Tielemans",
-      "jersey": "18",
-      "place": 4,
-      "pos": "LM"
+      "min": "49'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Liam Delap",
+      "out": ""
      },
      {
-      "name": "Harry Maguire",
-      "jersey": "5",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Marcus Rashford",
+      "out": ""
      },
      {
-      "name": "Luke Shaw",
-      "jersey": "23",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Harry Maguire",
+      "out": ""
      },
      {
-      "name": "Bryan Mbeumo",
-      "jersey": "19",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ousmane Diomande",
+      "out": ""
      },
      {
-      "name": "Kobbie Mainoo",
-      "jersey": "37",
-      "place": 8,
-      "pos": "RM"
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Igor Jesus",
+      "out": "Dan Ndoye"
      },
      {
-      "name": "Marcus Rashford",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "James McAtee",
+      "out": "Xaver Schlager"
      },
      {
-      "name": "Bruno Fernandes",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nikola Milenkovic",
+      "out": "Jair Cunha"
      },
      {
-      "name": "Mason Mount",
-      "jersey": "7",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Diogo Dalot",
+      "out": "Patrick Dorgu"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ayden Heaven",
+      "out": "Noussair Mazraoui"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Andrey Santos",
+      "out": "Bryan Mbeumo"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Shea Lacey",
+      "out": "Marcus Rashford"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joshua Zirkzee",
+      "out": "Youri Tielemans"
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "G",
-     "M",
-     "M"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "Matz Sels",
-      "jersey": "26",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "55.1",
+      "totalShots": "16",
+      "shotsOnTarget": "3",
+      "wonCorners": "7",
+      "foulsCommitted": "9",
+      "offsides": "3",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
      },
-     {
-      "name": "Daniel Muñoz",
-      "jersey": "27",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "Luca Netz",
-      "jersey": "25",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Murillo",
-      "jersey": "5",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Ousmane Diomande",
-      "jersey": "2",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Jair Cunha",
-      "jersey": "23",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Ibrahim Sangaré",
-      "jersey": "6",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Xaver Schlager",
-      "jersey": "21",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Liam Delap",
-      "jersey": "19",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Dan Ndoye",
-      "jersey": "14",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Morgan Gibbs-White",
-      "jersey": "10",
-      "place": 11,
-      "pos": "CF-L"
+     "away": {
+      "possessionPct": "44.9",
+      "totalShots": "13",
+      "shotsOnTarget": "4",
+      "wonCorners": "2",
+      "foulsCommitted": "14",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "B",
-     "B",
-     "G"
-    ]
+    },
+    "attendance": 74118
    }
   },
   {
@@ -2546,8 +2339,75 @@
    "venue": "Selhurst Park",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Dean Henderson",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Anan Khalaili",
+      "jersey": "25",
+      "place": 2,
+      "pos": "M"
+     },
+     {
+      "name": "Tyrick Mitchell",
+      "jersey": "3",
+      "place": 3,
+      "pos": "M"
+     },
+     {
+      "name": "Jaydee Canvot",
+      "jersey": "6",
+      "place": 4,
+      "pos": "D"
+     },
+     {
+      "name": "Axel Disasi",
+      "jersey": "5",
+      "place": 5,
+      "pos": "D"
+     },
+     {
+      "name": "Chris Richards",
+      "jersey": "26",
+      "place": 6,
+      "pos": "D"
+     },
+     {
+      "name": "Adam Wharton",
+      "jersey": "20",
+      "place": 7,
+      "pos": "M"
+     },
+     {
+      "name": "Daichi Kamada",
+      "jersey": "18",
+      "place": 8,
+      "pos": "M"
+     },
+     {
+      "name": "Eddie Nketiah",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Darío Osorio",
+      "jersey": "24",
+      "place": 10,
+      "pos": "M"
+     },
+     {
+      "name": "Yéremy Pino",
+      "jersey": "10",
+      "place": 11,
+      "pos": "M"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -2560,8 +2420,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "David Raya",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ben White",
+      "jersey": "4",
+      "place": 2,
+      "pos": "D"
+     },
+     {
+      "name": "Riccardo Calafiori",
+      "jersey": "33",
+      "place": 3,
+      "pos": "D"
+     },
+     {
+      "name": "Mikel Merino",
+      "jersey": "23",
+      "place": 4,
+      "pos": "M"
+     },
+     {
+      "name": "William Saliba",
+      "jersey": "2",
+      "place": 5,
+      "pos": "D"
+     },
+     {
+      "name": "Gabriel Magalhães",
+      "jersey": "6",
+      "place": 6,
+      "pos": "D"
+     },
+     {
+      "name": "Max Dowman",
+      "jersey": "56",
+      "place": 7,
+      "pos": "M"
+     },
+     {
+      "name": "Declan Rice",
+      "jersey": "41",
+      "place": 8,
+      "pos": "M"
+     },
+     {
+      "name": "Kai Havertz",
+      "jersey": "29",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Martin Ødegaard",
+      "jersey": "8",
+      "place": 10,
+      "pos": "M"
+     },
+     {
+      "name": "Christos Tzolis",
+      "jersey": "17",
+      "place": 11,
+      "pos": "M"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -3666,14 +3593,14 @@
       "pos": "RB"
      },
      {
-      "name": "Diogo Dalot",
-      "jersey": "2",
+      "name": "Patrick Dorgu",
+      "jersey": "13",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Andrey Santos",
-      "jersey": "17",
+      "name": "Kobbie Mainoo",
+      "jersey": "37",
       "place": 4,
       "pos": "LM"
      },
@@ -3696,8 +3623,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Kobbie Mainoo",
-      "jersey": "37",
+      "name": "Youri Tielemans",
+      "jersey": "18",
       "place": 8,
       "pos": "RM"
      },
@@ -3724,10 +3651,10 @@
     "banned": [],
     "form": [
      "M",
-     "M",
      "G",
      "M",
-     "M"
+     "M",
+     "G"
     ]
    },
    "away_team": {
@@ -3928,14 +3855,14 @@
       "pos": "LM"
      },
      {
-      "name": "Ousmane Diomande",
-      "jersey": "2",
+      "name": "Murillo",
+      "jersey": "5",
       "place": 4,
       "pos": "CD-L"
      },
      {
-      "name": "Nikola Milenkovic",
-      "jersey": "31",
+      "name": "Ousmane Diomande",
+      "jersey": "2",
       "place": 5,
       "pos": "CD"
      },
@@ -3946,14 +3873,14 @@
       "pos": "CD-R"
      },
      {
-      "name": "Xaver Schlager",
-      "jersey": "21",
+      "name": "Ibrahim Sangaré",
+      "jersey": "6",
       "place": 7,
       "pos": "CM-R"
      },
      {
-      "name": "Ibrahim Sangaré",
-      "jersey": "6",
+      "name": "Xaver Schlager",
+      "jersey": "21",
       "place": 8,
       "pos": "CM-L"
      },
@@ -3976,16 +3903,14 @@
       "pos": "CF-L"
      }
     ],
-    "out": [
-     "Murillo"
-    ],
+    "out": [],
     "banned": [],
     "form": [
+     "B",
+     "B",
+     "B",
      "G",
-     "B",
-     "B",
-     "B",
-     "G"
+     "M"
     ]
    }
   },
@@ -4634,14 +4559,14 @@
       "pos": "RB"
      },
      {
-      "name": "Diogo Dalot",
-      "jersey": "2",
+      "name": "Patrick Dorgu",
+      "jersey": "13",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Andrey Santos",
-      "jersey": "17",
+      "name": "Kobbie Mainoo",
+      "jersey": "37",
       "place": 4,
       "pos": "LM"
      },
@@ -4664,8 +4589,8 @@
       "pos": "AM-R"
      },
      {
-      "name": "Kobbie Mainoo",
-      "jersey": "37",
+      "name": "Youri Tielemans",
+      "jersey": "18",
       "place": 8,
       "pos": "RM"
      },
@@ -4692,10 +4617,10 @@
     "banned": [],
     "form": [
      "M",
-     "M",
      "G",
      "M",
-     "M"
+     "M",
+     "G"
     ]
    }
   },
@@ -5266,14 +5191,14 @@
       "pos": "LM"
      },
      {
-      "name": "Ousmane Diomande",
-      "jersey": "2",
+      "name": "Murillo",
+      "jersey": "5",
       "place": 4,
       "pos": "CD-L"
      },
      {
-      "name": "Nikola Milenkovic",
-      "jersey": "31",
+      "name": "Ousmane Diomande",
+      "jersey": "2",
       "place": 5,
       "pos": "CD"
      },
@@ -5284,14 +5209,14 @@
       "pos": "CD-R"
      },
      {
-      "name": "Xaver Schlager",
-      "jersey": "21",
+      "name": "Ibrahim Sangaré",
+      "jersey": "6",
       "place": 7,
       "pos": "CM-R"
      },
      {
-      "name": "Ibrahim Sangaré",
-      "jersey": "6",
+      "name": "Xaver Schlager",
+      "jersey": "21",
       "place": 8,
       "pos": "CM-L"
      },
@@ -5314,16 +5239,14 @@
       "pos": "CF-L"
      }
     ],
-    "out": [
-     "Murillo"
-    ],
+    "out": [],
     "banned": [],
     "form": [
+     "B",
+     "B",
+     "B",
      "G",
-     "B",
-     "B",
-     "B",
-     "G"
+     "M"
     ]
    },
    "away_team": {

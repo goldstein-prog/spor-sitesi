@@ -1,177 +1,6 @@
 {
- "updated": "2026-12-27T16:56+00:00",
+ "updated": "2026-12-27T18:51+00:00",
  "matches": [
-  {
-   "id": "401899489",
-   "league": "serie-b",
-   "date": "2026-12-19T18:30Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "ascoli",
-   "away": "modena",
-   "hs": "0",
-   "as": "2",
-   "venue": "Stadio Cino e Lillo Del Duca",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "10'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Giuseppe Ambrosino",
-      "out": ""
-     },
-     {
-      "min": "24'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Daniel Tonoli",
-      "out": ""
-     },
-     {
-      "min": "38'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Simone Santoro",
-      "out": ""
-     },
-     {
-      "min": "50'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Marcos Curado",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Tommaso Milanese",
-      "out": "Lorenzo Venuti"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mohammed Amine Chakir",
-      "out": "Don Bolsius"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Andrea Oliveri",
-      "out": "Giovanni Corradini"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Antonio Imputato",
-      "out": "Kleis Bozhanaj"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Daniele Montevago",
-      "out": "Giuseppe Ambrosino"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gennaro Acampora",
-      "out": "Andrea Silipo"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Alessandro Bianco",
-      "out": ""
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "r",
-      "s": "home",
-      "who": "Nicholas Rizzo",
-      "out": ""
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Federico Gattoni",
-      "out": "Matteo Brunori Sandri"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Wisdom Acquah",
-      "out": "Simone Santoro"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Paulo Azzi",
-      "out": "Giacomo Olzer"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Luca Bacchin",
-      "out": "Andrea Belotti"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "56.6",
-      "totalShots": "6",
-      "shotsOnTarget": "1",
-      "wonCorners": "2",
-      "foulsCommitted": "14",
-      "offsides": "1",
-      "saves": "0",
-      "yellowCards": "1",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "43.4",
-      "totalShots": "14",
-      "shotsOnTarget": "2",
-      "wonCorners": "5",
-      "foulsCommitted": "16",
-      "offsides": "2",
-      "saves": "1",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401899486",
    "league": "serie-b",
@@ -1902,22 +1731,163 @@
    "id": "401899476",
    "league": "serie-b",
    "date": "2026-12-27T16:15Z",
-   "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "cesena",
    "away": "pisa",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
    "venue": "Estadio Dino Manuzzi",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Xavello Djave Lyam Druiventak",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "pm",
+      "s": "away",
+      "who": "Filippo Pittarello",
+      "out": ""
+     },
+     {
+      "min": "32'",
+      "half": 1,
+      "k": "pm",
+      "s": "home",
+      "who": "Alessandro Siano",
+      "out": ""
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Antonio Fiori",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mehdi Léris",
+      "out": "Isak Vural"
+     },
+     {
+      "min": "52'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Felipe Loyola",
+      "out": "Simone Zanon"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Andrea Petagna",
+      "out": "Giuseppe Leone"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Emanuele Rao",
+      "out": "Arturo Calabresi"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Matteo Francesconi",
+      "out": "Dimitri Bisoli"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Vittorio Magni",
+      "out": "Andrea Ciofi"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Felipe Loyola",
+      "out": ""
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Vittorio Magni",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca D'Andrea",
+      "out": "Xavello Djave Lyam Druiventak"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Maat Caprini",
+      "out": "Antonio Fiori"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "38.9",
+      "totalShots": "11",
+      "shotsOnTarget": "7",
+      "wonCorners": "4",
+      "foulsCommitted": "16",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "61.1",
+      "totalShots": "16",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "7",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899472",
    "league": "serie-b",
    "date": "2026-12-27T18:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
    "completed": false,
    "home": "sampdoria",
    "away": "hellas-verona",

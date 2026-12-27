@@ -76,8 +76,8 @@
   },
   {
    "team": "Nottingham Forest",
-   "o": 16,
-   "av": -4,
+   "o": 17,
+   "av": -6,
    "p": 18
   },
   {
@@ -99,6 +99,12 @@
    "p": 16
   },
   {
+   "team": "Manchester United",
+   "o": 17,
+   "av": -12,
+   "p": 14
+  },
+  {
    "team": "Fulham",
    "o": 17,
    "av": -12,
@@ -115,12 +121,6 @@
    "o": 16,
    "av": -16,
    "p": 12
-  },
-  {
-   "team": "Manchester United",
-   "o": 16,
-   "av": -14,
-   "p": 11
   }
  ]
 }

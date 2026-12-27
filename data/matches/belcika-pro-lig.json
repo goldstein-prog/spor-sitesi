@@ -1,193 +1,6 @@
 {
- "updated": "2026-12-27T16:56+00:00",
+ "updated": "2026-12-27T18:51+00:00",
  "matches": [
-  {
-   "id": "401878913",
-   "league": "belcika-pro-lig",
-   "date": "2026-12-19T17:15Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "cercle-brugge-ksv",
-   "away": "zulte-waregem",
-   "hs": "3",
-   "as": "3",
-   "venue": "Jan Breydel Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "14'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Yannick Cappelle",
-      "out": ""
-     },
-     {
-      "min": "21'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Dirk Asare",
-      "out": ""
-     },
-     {
-      "min": "32'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Abdoul Ouattara",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Marley Aké",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Laurent Lemoine",
-      "out": "Benoit De Jaegere"
-     },
-     {
-      "min": "48'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Babatunde Akinsola",
-      "out": ""
-     },
-     {
-      "min": "54'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Tobias Hedl",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Tobias Hedl",
-      "out": ""
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Abdoulie Manneh",
-      "out": "Abdoul Ouattara"
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Charles Herrmann",
-      "out": "Dante Vanzeir"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Gary Magnée",
-      "out": ""
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Wilguens Paugain",
-      "out": "Yannick Cappelle"
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Serxho Ujka",
-      "out": "Dirk Asare"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Lucas Michel",
-      "out": "Babatunde Akinsola"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Lukas Mondele",
-      "out": "Hannes Van Der Bruggen"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Yago Lincoln Rocha Santos",
-      "out": "Royer Caicedo"
-     },
-     {
-      "min": "90'+3'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Emmanuel Kakou",
-      "out": ""
-     },
-     {
-      "min": "90'+6'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Serxho Ujka",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "60.9",
-      "totalShots": "11",
-      "shotsOnTarget": "7",
-      "wonCorners": "6",
-      "foulsCommitted": "17",
-      "offsides": "4",
-      "saves": "10",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "39.1",
-      "totalShots": "18",
-      "shotsOnTarget": "13",
-      "wonCorners": "2",
-      "foulsCommitted": "14",
-      "offsides": "1",
-      "saves": "4",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401878911",
    "league": "belcika-pro-lig",
@@ -2220,26 +2033,167 @@
    "id": "401878905",
    "league": "belcika-pro-lig",
    "date": "2026-12-27T15:00Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "racing-genk",
    "away": "lommel-sk",
    "hs": "0",
    "as": "1",
    "venue": "Cegeka Arena",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Josué Ndenge",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tom Reyners",
+      "out": "Nicolas Rommens"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Daan Heymans",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Bryan Heynen",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "pg",
+      "s": "away",
+      "who": "Don-Angelo Konadu",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rafiu Durosinmi",
+      "out": "Daan Heymans"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Noah Adedeji-Sternberg",
+      "out": "Ayumu Yokoyama"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jesper Tolinsson",
+      "out": "Timothy Eyoma"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jason Van Duiven",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jeppe Erenbjerg",
+      "out": "Benjamin Tahirovic"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Yaimar Medina",
+      "out": "Joris Kayembe"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ralf Seuntjens",
+      "out": "Stredair Appuah"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alexander Reumers",
+      "out": "Don-Angelo Konadu"
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tristan Gooijer",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "55.1",
+      "totalShots": "22",
+      "shotsOnTarget": "5",
+      "wonCorners": "10",
+      "foulsCommitted": "16",
+      "offsides": "8",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "44.9",
+      "totalShots": "6",
+      "shotsOnTarget": "3",
+      "wonCorners": "1",
+      "foulsCommitted": "11",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878904",
    "league": "belcika-pro-lig",
    "date": "2026-12-27T17:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "kaa-gent",
    "away": "antwerp",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Ghelamco Arena",
    "light": true
@@ -2248,8 +2202,8 @@
    "id": "401878900",
    "league": "belcika-pro-lig",
    "date": "2026-12-27T18:15Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
    "completed": false,
    "home": "kv-mechelen",
    "away": "zulte-waregem",
