@@ -1,1 +1,1 @@
-{"id":"401899470","league":"serie-b","date":"2026-12-27T14:00Z","completed":false,"home":"virtus-entella","away":"benevento","score":null,"venue":"Comunale Aldo Gastaldi","referee":null,"prob":{"home":0.215,"draw":0.239,"away":0.546},"xg":[0.98,1.71]}
+{"id":"401899470","league":"serie-b","date":"2026-12-27T14:00Z","completed":true,"home":"virtus-entella","away":"benevento","score":["1","0"],"venue":"Comunale Aldo Gastaldi","referee":null,"prob":{"home":0.227,"draw":0.243,"away":0.53},"xg":[1.0,1.67]}

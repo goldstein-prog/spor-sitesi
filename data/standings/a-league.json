@@ -27,6 +27,12 @@
    "p": 14
   },
   {
+   "team": "Melbourne City FC",
+   "o": 8,
+   "av": 2,
+   "p": 14
+  },
+  {
    "team": "Brisbane Roar FC",
    "o": 7,
    "av": 1,
@@ -34,15 +40,9 @@
   },
   {
    "team": "Auckland FC",
-   "o": 8,
-   "av": 1,
+   "o": 9,
+   "av": -2,
    "p": 12
-  },
-  {
-   "team": "Melbourne City FC",
-   "o": 7,
-   "av": -1,
-   "p": 11
   },
   {
    "team": "Melbourne Victory",
@@ -58,21 +58,21 @@
   },
   {
    "team": "Central Coast Mariners FC",
-   "o": 8,
-   "av": -6,
+   "o": 9,
+   "av": -9,
    "p": 6
+  },
+  {
+   "team": "Adelaide United FC",
+   "o": 9,
+   "av": -7,
+   "p": 5
   },
   {
    "team": "Newcastle Jets",
    "o": 7,
    "av": -7,
    "p": 3
-  },
-  {
-   "team": "Adelaide United FC",
-   "o": 8,
-   "av": -10,
-   "p": 2
   }
  ]
 }

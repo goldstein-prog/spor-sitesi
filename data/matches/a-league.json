@@ -1,292 +1,6 @@
 {
- "updated": "2026-12-27T01:26+00:00",
+ "updated": "2026-12-27T16:56+00:00",
  "matches": [
-  {
-   "id": "401892120",
-   "league": "a-league",
-   "date": "2026-12-19T06:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "brisbane-roar-fc",
-   "away": "western-sydney-wanderers-fc",
-   "hs": "0",
-   "as": "3",
-   "venue": "Dolphin Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "5'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Sabit Ngor",
-      "out": ""
-     },
-     {
-      "min": "41'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Angus Thurgate",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Panashe Madanha",
-      "out": "Jarrod Carluccio"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Atiya Waraga",
-      "out": "Aydan Hammond"
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Panashe Madanha",
-      "out": ""
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Nathan Amanatidis",
-      "out": "Virgiliu Postolachi"
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Nicolas Milanovic",
-      "out": ""
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Marko Ilic",
-      "out": ""
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Brandon Borrello",
-      "out": ""
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Awan Lual",
-      "out": "Nicolas Milanovic"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Emin Durakovic",
-      "out": "Tyrese Francois"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jordan Lauton",
-      "out": "Marko Ilic"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Steven Ugarkovic",
-      "out": "Marcus Savic"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Emmett Shaw",
-      "out": "Nam Tae-Hee"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Panashe Madanha",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "53.8",
-      "totalShots": "11",
-      "shotsOnTarget": "4",
-      "wonCorners": "5",
-      "foulsCommitted": "11",
-      "offsides": "2",
-      "saves": "5",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "46.2",
-      "totalShots": "13",
-      "shotsOnTarget": "8",
-      "wonCorners": "2",
-      "foulsCommitted": "14",
-      "offsides": "1",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401892119",
-   "league": "a-league",
-   "date": "2026-12-19T08:40Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "melbourne-city-fc",
-   "away": "melbourne-victory",
-   "hs": "0",
-   "as": "0",
-   "venue": "Melbourne Rectangular Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Charles Nduka",
-      "out": ""
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Alessandro Lopane",
-      "out": "Mathew Leckie"
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Andrew Nabbout",
-      "out": "Awer Mabil"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Xavier Stella",
-      "out": "Charles Nduka"
-     },
-     {
-      "min": "75'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Michael Ghossaini",
-      "out": "Keegan Jelacic"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Besian Kutleshi",
-      "out": "Emiliano Marcondes"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Max Caputo",
-      "out": "Matheus Rossetto"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Roland Ballah",
-      "out": "Andrew Nabbout"
-     },
-     {
-      "min": "90'+1'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Malik Olukhale",
-      "out": "Clarismario Rodrigues"
-     },
-     {
-      "min": "90'+3'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Nathaniel Atkinson",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "61.5",
-      "totalShots": "13",
-      "shotsOnTarget": "1",
-      "wonCorners": "9",
-      "foulsCommitted": "9",
-      "offsides": "0",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "38.5",
-      "totalShots": "6",
-      "shotsOnTarget": "1",
-      "wonCorners": "2",
-      "foulsCommitted": "13",
-      "offsides": "0",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401892118",
    "league": "a-league",
@@ -804,29 +518,335 @@
    "id": "401892115",
    "league": "a-league",
    "date": "2026-12-27T07:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "melbourne-city-fc",
    "away": "auckland-fc",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
    "venue": "Melbourne Rectangular Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "7'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Harrison Delbridge",
+      "out": ""
+     },
+     {
+      "min": "16'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Aziz Behich",
+      "out": ""
+     },
+     {
+      "min": "44'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Roland Ballah",
+      "out": "Medin Memeti"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "og",
+      "s": "home",
+      "who": "Lachlan Bayliss",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Cameron Howieson",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Jonty Bidois",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Oliver Middleton",
+      "out": "Jonty Bidois"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mathew Leckie",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Besian Kutleshi",
+      "out": "Matheus Rossetto"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Max Caputo",
+      "out": "Awer Mabil"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alessandro Lopane",
+      "out": "Mathew Leckie"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lawrence Wong",
+      "out": "Emiliano Marcondes"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Max Caputo",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Isa Prins",
+      "out": "Marley Leuluai"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Kavian Rahmani",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Aaron Cartwright",
+      "out": "Lachlan Brook"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "54.8",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "5",
+      "foulsCommitted": "12",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "45.2",
+      "totalShots": "8",
+      "shotsOnTarget": "3",
+      "wonCorners": "2",
+      "foulsCommitted": "14",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 7295
+   }
   },
   {
    "id": "401892114",
    "league": "a-league",
    "date": "2026-12-27T09:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "adelaide-united-fc",
    "away": "central-coast-mariners-fc",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
    "venue": "Hindmarsh Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Ethan Alagich",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Harry Crawford",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Presley Lucien Ortiz",
+      "out": "Oliver Lavale"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luke Becvinovski",
+      "out": "Bailey Brandtman"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Arthur De Lima",
+      "out": "Ali Auglah"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joey Garuccio",
+      "out": "Ryan Kitto"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dylan Pierias",
+      "out": "Mitchell Robert Smith"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Panagiotis Kikianis",
+      "out": ""
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jesse Mantell",
+      "out": "Oliver O'Carroll"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Harrison Steele",
+      "out": "Haine Eames"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ajak Chol",
+      "out": "Harry Crawford"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Jonny Yull",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Amlani Tatu",
+      "out": "Anselmo"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luke Duzel",
+      "out": "Juan Muñiz"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Lucas Mauragis",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.2",
+      "totalShots": "21",
+      "shotsOnTarget": "11",
+      "wonCorners": "10",
+      "foulsCommitted": "9",
+      "offsides": "3",
+      "saves": "0",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.8",
+      "totalShots": "10",
+      "shotsOnTarget": "0",
+      "wonCorners": "6",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "8",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 10660
+   }
   },
   {
    "id": "401892113",

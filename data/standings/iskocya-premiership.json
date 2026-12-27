@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "week": 20,
+ "week": 19,
  "rows": [
   {
    "team": "Rangers",
@@ -16,9 +16,9 @@
   },
   {
    "team": "Heart of Midlothian",
-   "o": 18,
-   "av": 22,
-   "p": 35
+   "o": 19,
+   "av": 23,
+   "p": 38
   },
   {
    "team": "Dundee United",
@@ -64,8 +64,8 @@
   },
   {
    "team": "Hibernian",
-   "o": 18,
-   "av": -8,
+   "o": 19,
+   "av": -9,
    "p": 18
   },
   {

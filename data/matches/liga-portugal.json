@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:26+00:00",
+ "updated": "2026-12-27T16:56+00:00",
  "matches": [
   {
    "id": "401885366",
@@ -1647,16 +1647,16 @@
    "id": "401885351",
    "league": "liga-portugal",
    "date": "2026-12-27T15:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "santa-clara",
    "away": "estrela",
-   "hs": null,
-   "as": null,
+   "hs": "2",
+   "as": "0",
    "venue": "Estádio de São Miguel",
    "home_team": {
-    "source": "son maç",
+    "source": "resmî",
     "formation": "4-2-3-1",
     "xi": [
      {
@@ -1666,8 +1666,8 @@
       "pos": "G"
      },
      {
-      "name": "Tiago Duarte",
-      "jersey": "80",
+      "name": "Edgar Antunes",
+      "jersey": "98",
       "place": 2,
       "pos": "RB"
      },
@@ -1684,8 +1684,8 @@
       "pos": "LM"
      },
      {
-      "name": "Henrique Silva",
-      "jersey": "3",
+      "name": "Pedro Pacheco",
+      "jersey": "4",
       "place": 5,
       "pos": "CD-R"
      },
@@ -1708,8 +1708,8 @@
       "pos": "RM"
      },
      {
-      "name": "Gonçalo Paciência",
-      "jersey": "9",
+      "name": "Fernando",
+      "jersey": "7",
       "place": 9,
       "pos": "F"
      },
@@ -1726,9 +1726,7 @@
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Pedro Pacheco"
-    ],
+    "out": [],
     "banned": [],
     "form": [
      "M",
@@ -1739,8 +1737,8 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
+    "source": "resmî",
+    "formation": "3-4-3",
     "xi": [
      {
       "name": "Leo Linck",
@@ -1749,46 +1747,46 @@
       "pos": "G"
      },
      {
-      "name": "Luan Patrick",
-      "jersey": "30",
+      "name": "Tom Moustier",
+      "jersey": "28",
       "place": 2,
-      "pos": "RB"
+      "pos": "RM"
      },
      {
-      "name": "Lucas Mincarelli",
-      "jersey": "3",
+      "name": "Rafa Soares",
+      "jersey": "55",
       "place": 3,
-      "pos": "LB"
+      "pos": "LM"
      },
      {
-      "name": "Kevin Höög Jansson",
-      "jersey": "6",
+      "name": "Bernardo Schappo",
+      "jersey": "4",
       "place": 4,
-      "pos": "LM"
+      "pos": "CD-L"
      },
      {
       "name": "Stefan Lekovic",
       "jersey": "5",
       "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Luan Patrick",
+      "jersey": "30",
+      "place": 6,
       "pos": "CD-R"
      },
      {
-      "name": "Bernardo Schappo",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Alisson Souza",
-      "jersey": "80",
+      "name": "Kevin Höög Jansson",
+      "jersey": "6",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "CM-R"
      },
      {
       "name": "Joan Jordán",
       "jersey": "19",
       "place": 8,
-      "pos": "RM"
+      "pos": "CM-L"
      },
      {
       "name": "Leandro Antonetti",
@@ -1800,13 +1798,13 @@
       "name": "Lovro Zvonarek",
       "jersey": "14",
       "place": 10,
-      "pos": "AM"
+      "pos": "CF-R"
      },
      {
       "name": "Ianis Stoica",
       "jersey": "10",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "CF-L"
      }
     ],
     "out": [],

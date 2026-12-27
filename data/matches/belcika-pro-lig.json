@@ -1,129 +1,6 @@
 {
- "updated": "2026-12-27T01:26+00:00",
+ "updated": "2026-12-27T16:56+00:00",
  "matches": [
-  {
-   "id": "401878915",
-   "league": "belcika-pro-lig",
-   "date": "2026-12-19T15:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "waasland-beveren",
-   "away": "kv-mechelen",
-   "hs": "1",
-   "as": "1",
-   "venue": "Freethielstadion",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "21'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Elohim Kaboré",
-      "out": ""
-     },
-     {
-      "min": "29'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Simion Michez",
-      "out": ""
-     },
-     {
-      "min": "49'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Christophe Janssens",
-      "out": ""
-     },
-     {
-      "min": "49'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Dikeni-Rafid Salifou",
-      "out": ""
-     },
-     {
-      "min": "50'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Jearl Margaritha",
-      "out": ""
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Halil Özdemir",
-      "out": "Cedric Jan Van Meirvenne"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Kurt Abrahams",
-      "out": "Christian Brüls"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Lennart Mertens",
-      "out": "Elohim Kaboré"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Ferre Slegers",
-      "out": "Chris Lokesa"
-     },
-     {
-      "min": "90'+3'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ian Struyf",
-      "out": "Malcolm Bendele Lohunanu-Mbasi"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "62.2",
-      "totalShots": "16",
-      "shotsOnTarget": "6",
-      "wonCorners": "3",
-      "foulsCommitted": "11",
-      "offsides": "5",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "37.8",
-      "totalShots": "4",
-      "shotsOnTarget": "3",
-      "wonCorners": "1",
-      "foulsCommitted": "13",
-      "offsides": "2",
-      "saves": "5",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401878913",
    "league": "belcika-pro-lig",
@@ -2180,27 +2057,176 @@
    "id": "401878901",
    "league": "belcika-pro-lig",
    "date": "2026-12-27T12:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "anderlecht",
    "away": "sint-truidense",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Lotto Park",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Mihajlo Cvetkovic",
+      "out": ""
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Joederik Pupe",
+      "out": ""
+     },
+     {
+      "min": "24'",
+      "half": 1,
+      "k": "og",
+      "s": "away",
+      "who": "Colin Coosemans",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Adriano Bertaccini",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Oliver Antman",
+      "out": "Lukás Ambros"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Marten Winkler",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Robert-Jan Vanwesemael",
+      "out": "Taiga Hata"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ryan Merlen",
+      "out": "Kaito Matsuzawa"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jayden Onia-Seke",
+      "out": "Marten Winkler"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Enric Llansana",
+      "out": "Mihajlo Cvetkovic"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Kota Takai",
+      "out": "Shogo Taniguchi"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Arbnor Muja",
+      "out": "Nathanaël Mbuku"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Visar Musliu",
+      "out": ""
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ilias Koutsoupias",
+      "out": "Thelo Aasgaard"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Danylo Sikan",
+      "out": "Ali Maamar"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "53.4",
+      "totalShots": "16",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "46.6",
+      "totalShots": "20",
+      "shotsOnTarget": "7",
+      "wonCorners": "4",
+      "foulsCommitted": "13",
+      "offsides": "3",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878905",
    "league": "belcika-pro-lig",
    "date": "2026-12-27T15:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "racing-genk",
    "away": "lommel-sk",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Cegeka Arena",
    "light": true
   },

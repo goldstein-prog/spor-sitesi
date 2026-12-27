@@ -45,6 +45,12 @@
    "p": 26
   },
   {
+   "team": "Chelsea",
+   "o": 17,
+   "av": 3,
+   "p": 26
+  },
+  {
    "team": "Hull City",
    "o": 17,
    "av": 6,
@@ -55,12 +61,6 @@
    "o": 17,
    "av": 3,
    "p": 25
-  },
-  {
-   "team": "Chelsea",
-   "o": 16,
-   "av": 1,
-   "p": 23
   },
   {
    "team": "Tottenham Hotspur",
@@ -94,8 +94,8 @@
   },
   {
    "team": "Coventry City",
-   "o": 16,
-   "av": -17,
+   "o": 17,
+   "av": -19,
    "p": 16
   },
   {

@@ -1,1008 +1,6 @@
 {
- "updated": "2026-12-27T01:26+00:00",
+ "updated": "2026-12-27T16:56+00:00",
  "matches": [
-  {
-   "id": "401899488",
-   "league": "serie-b",
-   "date": "2026-12-19T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "benevento",
-   "away": "pisa",
-   "hs": "4",
-   "as": "1",
-   "venue": "Stadio Ciro Vigorito",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "21'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Francesco Salvemini",
-      "out": ""
-     },
-     {
-      "min": "34'",
-      "half": 1,
-      "k": "s",
-      "s": "away",
-      "who": "Alessandro Confente",
-      "out": "Simone Scuffet"
-     },
-     {
-      "min": "40'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "David Okereke",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Isak Vural",
-      "out": ""
-     },
-     {
-      "min": "45'+6'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "David Okereke",
-      "out": ""
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Mattia Maita",
-      "out": ""
-     },
-     {
-      "min": "57'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Christian Kouan",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Samuele Angori",
-      "out": "Filippo Pittarello"
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Gabriele Piccinini",
-      "out": "Tommaso Marras"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Antonis Siatounis",
-      "out": "Luigi Cherubini"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Christian Dalle Mura",
-      "out": "Raffaele Romano"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Giuseppe Leone",
-      "out": "Isak Vural"
-     },
-     {
-      "min": "70'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Andrea Petagna",
-      "out": "Emanuele Rao"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "David Okereke",
-      "out": ""
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Antonio Prisco",
-      "out": "Mattia Maita"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Stefano Scognamillo",
-      "out": "Pietro Saio"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Guglielmo Mignani",
-      "out": "Francesco Salvemini"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Pier Luigi Simonetti",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "39.7",
-      "totalShots": "18",
-      "shotsOnTarget": "7",
-      "wonCorners": "2",
-      "foulsCommitted": "17",
-      "offsides": "0",
-      "saves": "4",
-      "yellowCards": "3",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "60.3",
-      "totalShots": "25",
-      "shotsOnTarget": "6",
-      "wonCorners": "6",
-      "foulsCommitted": "8",
-      "offsides": "0",
-      "saves": "3",
-      "yellowCards": "0",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401899487",
-   "league": "serie-b",
-   "date": "2026-12-19T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "carrarese",
-   "away": "us-avellino",
-   "hs": "1",
-   "as": "1",
-   "venue": "Dei Marmi",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "9'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Fabio Abiuso",
-      "out": ""
-     },
-     {
-      "min": "26'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Emanuele Adamo",
-      "out": ""
-     },
-     {
-      "min": "26'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Patrick Enrici",
-      "out": ""
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Luka Topalovic",
-      "out": "Tommaso Rubino"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Sebastiano Di Paolo",
-      "out": "Tommaso Cancellotti"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Niccolò Belloni",
-      "out": ""
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jacopo Martini",
-      "out": "Nicholas Schiavi"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Giacomo Marconi",
-      "out": "Fabio Abiuso"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Dimitris Sounas",
-      "out": "Martin Palumbo"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Tommaso Biasci",
-      "out": "Luca Di Maggio"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Filippo Oliana",
-      "out": ""
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Luca Pandolfi",
-      "out": "Emanuele Adamo"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Lorenzo Romani",
-      "out": "Niccolò Belloni"
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "pg",
-      "s": "away",
-      "who": "Walid Cheddira",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "36.1",
-      "totalShots": "15",
-      "shotsOnTarget": "4",
-      "wonCorners": "3",
-      "foulsCommitted": "24",
-      "offsides": "0",
-      "saves": "5",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "63.9",
-      "totalShots": "16",
-      "shotsOnTarget": "6",
-      "wonCorners": "7",
-      "foulsCommitted": "12",
-      "offsides": "0",
-      "saves": "3",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401899483",
-   "league": "serie-b",
-   "date": "2026-12-19T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "juve-stabia",
-   "away": "mantova",
-   "hs": "1",
-   "as": "2",
-   "venue": "Romeo Menti di Castellammare",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "9'",
-      "half": 1,
-      "k": "pg",
-      "s": "home",
-      "who": "Antonio Di Nardo",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Francesco Ruocco",
-      "out": "Matteo Spinaccè"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Christian Pierobon",
-      "out": "Justin Kumi"
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Ettore Gliozzi",
-      "out": ""
-     },
-     {
-      "min": "57'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Bodin Tomasevic",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Matteo Baldi",
-      "out": "Davide Bettella"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Thomas Battistella",
-      "out": "Nermin Karic"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Leonardo Candellone",
-      "out": "Giuseppe Sibilli"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Rares Ilie",
-      "out": "Rachid Kouda"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Marco Bellich",
-      "out": ""
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Kevin Piscopo",
-      "out": "Giulio Scuderi"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Vanja Vlahovic",
-      "out": "Ettore Gliozzi"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Christian Pierobon",
-      "out": ""
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Jonathan Silva",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "36.4",
-      "totalShots": "9",
-      "shotsOnTarget": "2",
-      "wonCorners": "8",
-      "foulsCommitted": "17",
-      "offsides": "4",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "63.6",
-      "totalShots": "8",
-      "shotsOnTarget": "4",
-      "wonCorners": "7",
-      "foulsCommitted": "8",
-      "offsides": "2",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401899481",
-   "league": "serie-b",
-   "date": "2026-12-19T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "padova",
-   "away": "cesena",
-   "hs": "2",
-   "as": "0",
-   "venue": "Euganeo",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "7'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Alessandro Capelli",
-      "out": ""
-     },
-     {
-      "min": "14'",
-      "half": 1,
-      "k": "pg",
-      "s": "home",
-      "who": "Luca Moro",
-      "out": ""
-     },
-     {
-      "min": "33'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Marco Dalla Vecchia",
-      "out": ""
-     },
-     {
-      "min": "35'",
-      "half": 1,
-      "k": "s",
-      "s": "away",
-      "who": "Maat Caprini",
-      "out": "Marco Dalla Vecchia"
-     },
-     {
-      "min": "35'",
-      "half": 1,
-      "k": "s",
-      "s": "away",
-      "who": "Vittorio Magni",
-      "out": "Antonio David"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Dimitri Bisoli",
-      "out": "Matteo Francesconi"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gabriele Artistico",
-      "out": "Luca Moro"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Francesco Di Mariano",
-      "out": "Alessandro Seghetti"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Xavello Djave Lyam Druiventak",
-      "out": "Luca D'Andrea"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Matteo Guidi",
-      "out": "Alessandro Debenedetti"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Antonio Barreca",
-      "out": "Alessandro Capelli"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Kevin Varas Marcillo",
-      "out": ""
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Riccardo Pagano",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Matteo Lovato",
-      "out": "Filippo Sgarbi"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Diego Marcolini",
-      "out": "Luca Zanimacchia"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "37.9",
-      "totalShots": "6",
-      "shotsOnTarget": "4",
-      "wonCorners": "2",
-      "foulsCommitted": "11",
-      "offsides": "0",
-      "saves": "3",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "62.1",
-      "totalShots": "17",
-      "shotsOnTarget": "3",
-      "wonCorners": "1",
-      "foulsCommitted": "20",
-      "offsides": "5",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401899482",
-   "league": "serie-b",
-   "date": "2026-12-19T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "vicenza",
-   "away": "sudtirol",
-   "hs": "0",
-   "as": "1",
-   "venue": "Romeo Menti di Vicenza",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "14'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Davide Veroli",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Rares Burnete",
-      "out": "Lorenzo Anghelè"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Marco Carraro",
-      "out": "Loris Zonta"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Niklas Pyyhtia",
-      "out": "Vasco Lopes"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mattia Valoti",
-      "out": "Alessandro Pietrelli"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Maxime Leverbe",
-      "out": "Giuseppe Cuomo"
-     },
-     {
-      "min": "80'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Dhirar Brik",
-      "out": "Kenny Mixtur"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Giacomo Stabile",
-      "out": "Davide Veroli"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Simone Davi",
-      "out": "Aljosa Vasic"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Rares Burnete",
-      "out": ""
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Mattia Valoti",
-      "out": ""
-     },
-     {
-      "min": "87'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Filippo Costa",
-      "out": "Lorenzo Caferri"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Filippo Costa",
-      "out": ""
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Tommaso Corazza",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "29.5",
-      "totalShots": "8",
-      "shotsOnTarget": "2",
-      "wonCorners": "5",
-      "foulsCommitted": "11",
-      "offsides": "1",
-      "saves": "3",
-      "yellowCards": "3",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "70.5",
-      "totalShots": "19",
-      "shotsOnTarget": "4",
-      "wonCorners": "7",
-      "foulsCommitted": "13",
-      "offsides": "4",
-      "saves": "2",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401899485",
-   "league": "serie-b",
-   "date": "2026-12-19T16:15Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "empoli",
-   "away": "sampdoria",
-   "hs": "2",
-   "as": "0",
-   "venue": "Stadio Carlo Castellani - Computer Gross Arena",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "21'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Steven Shpendi",
-      "out": ""
-     },
-     {
-      "min": "34'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Dawid Bembnista",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Lorenzo Mezzotero",
-      "out": "Bjorn Meijer"
-     },
-     {
-      "min": "53'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Liam Henderson",
-      "out": ""
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Stefan Gartenmann",
-      "out": ""
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Stefan Amarandei",
-      "out": "Liam Henderson"
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "r",
-      "s": "away",
-      "who": "Stefan Gartenmann",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Lorenzo Mezzotero",
-      "out": ""
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Yann Karamoh",
-      "out": "Gennaro Tutino"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Fabio Depaoli",
-      "out": "Antoine Makoumbou"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Duccio Degli Innocenti",
-      "out": "Lapo Deli"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Steven Shpendi",
-      "out": ""
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Andrea Orlandi",
-      "out": "Filippo Distefano"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Matteo Egan",
-      "out": "Luca Belardinelli"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Edoardo Biondini",
-      "out": "Gerard Yepes"
-     },
-     {
-      "min": "84'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Edoardo Biondini",
-      "out": ""
-     },
-     {
-      "min": "89'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Salvatore Monaco",
-      "out": "Steven Shpendi"
-     },
-     {
-      "min": "90'+2'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Edoardo Biondini",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "44.4",
-      "totalShots": "12",
-      "shotsOnTarget": "5",
-      "wonCorners": "4",
-      "foulsCommitted": "15",
-      "offsides": "2",
-      "saves": "2",
-      "yellowCards": "3",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "55.6",
-      "totalShots": "13",
-      "shotsOnTarget": "3",
-      "wonCorners": "8",
-      "foulsCommitted": "12",
-      "offsides": "2",
-      "saves": "3",
-      "yellowCards": "2",
-      "redCards": "1"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401899489",
    "league": "serie-b",
@@ -1755,110 +753,1161 @@
    "id": "401899473",
    "league": "serie-b",
    "date": "2026-12-27T11:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "modena",
    "away": "palermo",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Alberto Braglia",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Hernani",
+      "out": "Dennis Johnsen"
+     },
+     {
+      "min": "36'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Dominic Vavassori",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Daniel Tonoli",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nahuel Estévez",
+      "out": "Antonio Palumbo"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Claudio Gomes",
+      "out": "Filippo Ranocchia"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gastón Brugman",
+      "out": "Simone Santoro"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daniele Montevago",
+      "out": "Andrea Belotti"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Pietro Ceccaroni",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Daniele Montevago",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Luca Bacchin",
+      "out": "Giacomo Olzer"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Giangiacomo Magnani",
+      "out": "Pietro Ceccaroni"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gabriel Strefezza",
+      "out": "Joel Pohjanpalo"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Paulo Azzi",
+      "out": "Kleis Bozhanaj"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Folly Nador",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "65.9",
+      "totalShots": "20",
+      "shotsOnTarget": "5",
+      "wonCorners": "3",
+      "foulsCommitted": "11",
+      "offsides": "5",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "34.1",
+      "totalShots": "10",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "17",
+      "offsides": "1",
+      "saves": "4",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899479",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "arezzo",
    "away": "vicenza",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Stadio Città di Arezzo",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Alessandro Bellemo",
+      "out": ""
+     },
+     {
+      "min": "41'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Riccardo Marchizza",
+      "out": ""
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Leonardo Mancuso",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mauro Coppolaro",
+      "out": "Matteo Gilli"
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tommaso Corazza",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gennaro Iaccarino",
+      "out": "Mattia Viviani"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alessandro Renzi",
+      "out": "Emiliano Pattarello"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thomas Sandon",
+      "out": "Tommaso Corazza"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Frank Tsadjout",
+      "out": "Gabriele Moncini"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Shaka Mawuli",
+      "out": "Artur Ionita"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Loris Zonta",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marco Olivieri",
+      "out": "Pietro Cianci"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Raul Talarico",
+      "out": "Nicola Rauti"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mauro Coppolaro",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Marco Carraro",
+      "out": "Alessandro Pietrelli"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.9",
+      "totalShots": "16",
+      "shotsOnTarget": "6",
+      "wonCorners": "5",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.1",
+      "totalShots": "18",
+      "shotsOnTarget": "5",
+      "wonCorners": "5",
+      "foulsCommitted": "17",
+      "offsides": "0",
+      "saves": "5",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899477",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "catanzaro",
    "away": "empoli",
    "hs": "0",
    "as": "0",
    "venue": "Stadio Nicola Ceravolo",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Dawid Bembnista",
+      "out": ""
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Samuel Giovane",
+      "out": "Nicola Mosti"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "N'Dri Koffi",
+      "out": "Emanuele Pecorino"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Steven Shpendi",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gabriele Alesi",
+      "out": "Federico Di Francesco"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Duccio Degli Innocenti",
+      "out": "Lapo Deli"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marco Ruggero",
+      "out": "Ruggero Frosinini"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Franck Tchaouna",
+      "out": "Pietro Iemmello"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Samuel Giovane",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Luca Belardinelli",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Jacopo Petriccione",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Salvatore Monaco",
+      "out": "Luca Belardinelli"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Salvatore Monaco",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Marco Ruggero",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "56.6",
+      "totalShots": "25",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "13",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "43.4",
+      "totalShots": "17",
+      "shotsOnTarget": "4",
+      "wonCorners": "8",
+      "foulsCommitted": "17",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899475",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "cremonese",
    "away": "ascoli",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "venue": "Stadio Giovanni Zini",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Federico Bonazzoli",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Giuseppe Pezzella",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marco Nasti",
+      "out": "Adrian Lickunas"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "David Stuckler",
+      "out": "Federico Bonazzoli"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tommaso Milanese",
+      "out": "Giovanni Corradini"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Giacomo De Pieri",
+      "out": "Andrea Silipo"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gennaro Acampora",
+      "out": "Don Bolsius"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Giacomo De Pieri",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fellipe Jack",
+      "out": "Giuseppe Pezzella"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Amine Chakir",
+      "out": "Matteo Brunori Sandri"
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Marcos Curado",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Lorenzo Venuti",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Marco Nasti",
+      "out": ""
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Simone Lottici Tessadri",
+      "out": "Adin Licina"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gabriel Herzuah",
+      "out": "Simone Pontisso"
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Abdoul Guiebre",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "38.1",
+      "totalShots": "18",
+      "shotsOnTarget": "2",
+      "wonCorners": "10",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "61.9",
+      "totalShots": "11",
+      "shotsOnTarget": "2",
+      "wonCorners": "5",
+      "foulsCommitted": "10",
+      "offsides": "5",
+      "saves": "1",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899474",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "mantova",
    "away": "padova",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Stadio Danilo Martelli",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Lorenzo Ignacchiti",
+      "out": ""
+     },
+     {
+      "min": "7'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Fahem Benaissa-Yahia",
+      "out": ""
+     },
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Marco Pompetti",
+      "out": ""
+     },
+     {
+      "min": "34'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Antonio Barreca",
+      "out": "Alessandro Capelli"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Lorenzo Ignacchiti",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Matteo Spinaccè",
+      "out": "Ettore Gliozzi"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Emanuele Zuelli",
+      "out": "Francesco Di Mariano"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Matteo Lovato",
+      "out": "Enrico Silletti"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gabriele Artistico",
+      "out": "Marco Pompetti"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rares Ilie",
+      "out": "Francesco Ruocco"
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "r",
+      "s": "home",
+      "who": "Simone Trimboli",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alessandro Seghetti",
+      "out": "Kevin Varas Marcillo"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "David Wieser",
+      "out": "Rares Ilie"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Pietro Fusi",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "50.4",
+      "totalShots": "13",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "16",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "49.6",
+      "totalShots": "7",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "16",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899471",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "sudtirol",
    "away": "carrarese",
    "hs": "0",
-   "as": "0",
+   "as": "3",
    "venue": "Stadio Druso",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Fabio Abiuso",
+      "out": ""
+     },
+     {
+      "min": "9'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Fabio Ruggeri",
+      "out": ""
+     },
+     {
+      "min": "12'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Rares Burnete",
+      "out": ""
+     },
+     {
+      "min": "16'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Riccardo Stivanello",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Gabriele Parlanti",
+      "out": ""
+     },
+     {
+      "min": "31'",
+      "half": 1,
+      "k": "r",
+      "s": "home",
+      "who": "Aljosa Vasic",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Giacomo Stabile",
+      "out": "Riccardo Stivanello"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Elias Schrott",
+      "out": "Rares Burnete"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Vasco Lopes",
+      "out": "Lorenzo Anghelè"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Okoro Obinna",
+      "out": "Federico Davi"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Tommaso Rubino",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Tommaso Rubino",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Davide Veroli",
+      "out": ""
+     },
+     {
+      "min": "77'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Niklas Pyyhtia",
+      "out": "Okoro Obinna"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jacopo Martini",
+      "out": "Niccolò Belloni"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luka Topalovic",
+      "out": "Tommaso Rubino"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mattia Finotto",
+      "out": "Fabio Abiuso"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Lorenzo Romani",
+      "out": "Fabio Ruggeri"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "43",
+      "totalShots": "15",
+      "shotsOnTarget": "1",
+      "wonCorners": "1",
+      "foulsCommitted": "8",
+      "offsides": "0",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "1"
+     },
+     "away": {
+      "possessionPct": "57",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "25",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899470",
    "league": "serie-b",
    "date": "2026-12-27T14:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "virtus-entella",
    "away": "benevento",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Comunale Aldo Gastaldi",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Andrea Franzoni",
+      "out": ""
+     },
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Andrea Tiritiello",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Antonio Prisco",
+      "out": ""
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Davide Lamesta",
+      "out": "Luigi Cherubini"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Stefano Di Mario",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Antonis Siatounis",
+      "out": "Antonio Prisco"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Emanuele Schimmenti",
+      "out": "Pier Luigi Simonetti"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Marco Tumminello",
+      "out": "David Okereke"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Giacomo Corona",
+      "out": "Bernat Guiu"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Marwane Kritta",
+      "out": "Stefano Di Mario"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Leonardo Sernicola",
+      "out": ""
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Guglielmo Mignani",
+      "out": "Leonardo Sernicola"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Luca Caldirola",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Gabriele Costa",
+      "out": "Tommaso Annoni"
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Francesco Forte",
+      "out": "Luigi Cuppone"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "36.5",
+      "totalShots": "10",
+      "shotsOnTarget": "3",
+      "wonCorners": "4",
+      "foulsCommitted": "13",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "63.5",
+      "totalShots": "11",
+      "shotsOnTarget": "3",
+      "wonCorners": "5",
+      "foulsCommitted": "10",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "3",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401899476",
    "league": "serie-b",
    "date": "2026-12-27T16:15Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
    "completed": false,
    "home": "cesena",
    "away": "pisa",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "venue": "Estadio Dino Manuzzi",
    "light": true
