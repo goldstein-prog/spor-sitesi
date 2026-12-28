@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:46+00:00",
+ "updated": "2026-12-28T23:46+00:00",
  "matches": [
   {
    "id": "401885360",
@@ -1363,175 +1363,162 @@
    "id": "401885352",
    "league": "liga-portugal",
    "date": "2026-12-28T20:45Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "porto",
    "away": "nacional",
-   "hs": null,
-   "as": null,
+   "hs": "3",
+   "as": "1",
    "venue": "Estádio do Dragão",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-3-3",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Diogo Costa",
-      "jersey": "99",
-      "place": 1,
-      "pos": "G"
+      "min": "12'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Samu Aghehowa",
+      "out": ""
      },
      {
-      "name": "Alberto Costa",
-      "jersey": "20",
-      "place": 2,
-      "pos": "D"
+      "min": "20'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Njoya Kader",
+      "out": ""
      },
      {
-      "name": "Zaidu Sanusi",
-      "jersey": "12",
-      "place": 3,
-      "pos": "D"
+      "min": "33'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Borja Sainz",
+      "out": ""
      },
      {
-      "name": "Pablo Rosario",
-      "jersey": "13",
-      "place": 4,
-      "pos": "M"
+      "min": "49'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Jan Bednarek",
+      "out": ""
      },
      {
-      "name": "Jan Bednarek",
-      "jersey": "5",
-      "place": 5,
-      "pos": "D"
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Allen Obando",
+      "out": "Njoya Kader"
      },
      {
-      "name": "Jakub Kiwior",
-      "jersey": "4",
-      "place": 6,
-      "pos": "D"
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Wesley Gasolina",
+      "out": "Markus Jensen"
      },
      {
-      "name": "Victor Froholdt",
-      "jersey": "8",
-      "place": 7,
-      "pos": "M"
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Martim Fernandes",
+      "out": "Zaidu Sanusi"
      },
      {
-      "name": "Gabri Veiga",
-      "jersey": "10",
-      "place": 8,
-      "pos": "M"
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hwang In-Beom",
+      "out": "Gabri Veiga"
      },
      {
-      "name": "Samu Aghehowa",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Filipe Soares",
+      "out": "Chiheb Labidi"
      },
      {
-      "name": "Pepê",
-      "jersey": "11",
-      "place": 10,
-      "pos": "F"
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Liziero",
+      "out": "Miguel Baeza"
      },
      {
-      "name": "Borja Sainz",
-      "jersey": "17",
-      "place": 11,
-      "pos": "F"
+      "min": "70'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Song Min-Kyu",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "William Kokolo",
+      "out": "José Gomes"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "André Silva",
+      "out": "Samu Aghehowa"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Oskar Pietuszewski",
+      "out": "Borja Sainz"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Seko Fofana",
+      "out": "Victor Froholdt"
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "B",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-1-4-1",
-    "xi": [
-     {
-      "name": "Renato Marin",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "70.7",
+      "totalShots": "13",
+      "shotsOnTarget": "4",
+      "wonCorners": "8",
+      "foulsCommitted": "8",
+      "offsides": "2",
+      "saves": "0",
+      "yellowCards": "0",
+      "redCards": "0"
      },
-     {
-      "name": "Deivison",
-      "jersey": "88",
-      "place": 2,
-      "pos": "D"
-     },
-     {
-      "name": "José Gomes",
-      "jersey": "5",
-      "place": 3,
-      "pos": "D"
-     },
-     {
-      "name": "Matheus Dias",
-      "jersey": "6",
-      "place": 4,
-      "pos": "M"
-     },
-     {
-      "name": "Francisco Gonçalves",
-      "jersey": "33",
-      "place": 5,
-      "pos": "D"
-     },
-     {
-      "name": "Zé Vitor",
-      "jersey": "38",
-      "place": 6,
-      "pos": "D"
-     },
-     {
-      "name": "Markus Jensen",
-      "jersey": "7",
-      "place": 7,
-      "pos": "M"
-     },
-     {
-      "name": "Miguel Baeza",
-      "jersey": "8",
-      "place": 8,
-      "pos": "M"
-     },
-     {
-      "name": "Njoya Kader",
-      "jersey": "29",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Chiheb Labidi",
-      "jersey": "15",
-      "place": 10,
-      "pos": "M"
-     },
-     {
-      "name": "Song Min-Kyu",
-      "jersey": "12",
-      "place": 11,
-      "pos": "M"
+     "away": {
+      "possessionPct": "29.3",
+      "totalShots": "7",
+      "shotsOnTarget": "2",
+      "wonCorners": "2",
+      "foulsCommitted": "7",
+      "offsides": "0",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "M",
-     "G",
-     "B"
-    ]
+    },
+    "attendance": null
    }
   },
   {
