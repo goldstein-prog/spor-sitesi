@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27",
- "careers": 721,
+ "updated": "2026-12-28",
+ "careers": 749,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 15,
+   "links": 16,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -20,7 +20,8 @@
     "sean-steur",
     "quinten-timber",
     "noa-lang",
-    "frenkie-de-jong"
+    "frenkie-de-jong",
+    "youri-regeer"
    ]
   },
   {
@@ -58,14 +59,15 @@
   },
   {
    "club": "Mirandés",
-   "links": 6,
+   "links": 7,
    "players": [
     "nicolas-jackson",
     "sergio-camello",
     "javi-hernandez",
     "joaquin-panichelli",
     "juanlu-sanchez",
-    "jon-gorrotxategi"
+    "jon-gorrotxategi",
+    "inigo-vicente"
    ]
   },
   {
@@ -80,6 +82,17 @@
    ]
   },
   {
+   "club": "Fortuna Düsseldorf",
+   "links": 5,
+   "players": [
+    "christos-tzolis",
+    "ao-tanaka",
+    "yannick-engelhardt",
+    "isak-johannesson",
+    "dzenan-pejcinovic"
+   ]
+  },
+  {
    "club": "Dinamo Zagreb",
    "links": 4,
    "players": [
@@ -87,6 +100,16 @@
     "martin-baturina",
     "dani-olmo",
     "petar-sucic"
+   ]
+  },
+  {
+   "club": "Spezia",
+   "links": 4,
+   "players": [
+    "pio-esposito",
+    "ethan-ampadu",
+    "lucien-agoume",
+    "tommaso-pobega"
    ]
   },
   {
@@ -140,31 +163,12 @@
    ]
   },
   {
-   "club": "Fortuna Düsseldorf",
-   "links": 4,
-   "players": [
-    "christos-tzolis",
-    "ao-tanaka",
-    "yannick-engelhardt",
-    "isak-johannesson"
-   ]
-  },
-  {
    "club": "Bristol Rovers",
    "links": 3,
    "players": [
     "elliot-anderson",
     "jarell-quansah",
     "lamare-bogarde"
-   ]
-  },
-  {
-   "club": "Spezia",
-   "links": 3,
-   "players": [
-    "pio-esposito",
-    "ethan-ampadu",
-    "lucien-agoume"
    ]
   },
   {
@@ -251,6 +255,14 @@
    ]
   },
   {
+   "club": "Wycombe Wanderers",
+   "links": 2,
+   "players": [
+    "eberechi-eze",
+    "anis-mehmeti"
+   ]
+  },
+  {
    "club": "Perugia",
    "links": 2,
    "players": [
@@ -304,6 +316,30 @@
    "players": [
     "nilson-angulo",
     "oscar-zambrano"
+   ]
+  },
+  {
+   "club": "SSV Jahn Regensburg",
+   "links": 2,
+   "players": [
+    "niklas-beste",
+    "jonas-urbig"
+   ]
+  },
+  {
+   "club": "Pordenone Calcio",
+   "links": 2,
+   "players": [
+    "nicolo-cambiaghi",
+    "tommaso-pobega"
+   ]
+  },
+  {
+   "club": "Reggiana",
+   "links": 2,
+   "players": [
+    "nicolo-cambiaghi",
+    "antonio-vergara"
    ]
   },
   {
@@ -402,13 +438,6 @@
    "links": 1,
    "players": [
     "igor-thiago"
-   ]
-  },
-  {
-   "club": "Wycombe Wanderers",
-   "links": 1,
-   "players": [
-    "eberechi-eze"
    ]
   },
   {
@@ -853,13 +882,6 @@
    ]
   },
   {
-   "club": "SSV Jahn Regensburg",
-   "links": 1,
-   "players": [
-    "niklas-beste"
-   ]
-  },
-  {
    "club": "FC Emmen",
    "links": 1,
    "players": [
@@ -885,20 +907,6 @@
    "links": 1,
    "players": [
     "tijjani-reijnders"
-   ]
-  },
-  {
-   "club": "Pordenone Calcio",
-   "links": 1,
-   "players": [
-    "nicolo-cambiaghi"
-   ]
-  },
-  {
-   "club": "Reggiana",
-   "links": 1,
-   "players": [
-    "nicolo-cambiaghi"
    ]
   },
   {
@@ -997,6 +1005,41 @@
    "links": 1,
    "players": [
     "matteo-prati"
+   ]
+  },
+  {
+   "club": "San Antonio FC",
+   "links": 1,
+   "players": [
+    "tani-oluwaseyi"
+   ]
+  },
+  {
+   "club": "Pontevedra",
+   "links": 1,
+   "players": [
+    "miguel-roman"
+   ]
+  },
+  {
+   "club": "Forest Green Rovers",
+   "links": 1,
+   "players": [
+    "maximillian-oyedele"
+   ]
+  },
+  {
+   "club": "Altrincham",
+   "links": 1,
+   "players": [
+    "maximillian-oyedele"
+   ]
+  },
+  {
+   "club": "Sport",
+   "links": 1,
+   "players": [
+    "joelinton"
    ]
   }
  ]
