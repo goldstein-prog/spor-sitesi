@@ -1,904 +1,6 @@
 {
- "updated": "2026-12-28T02:04+00:00",
+ "updated": "2026-12-28T20:46+00:00",
  "matches": [
-  {
-   "id": "401874836",
-   "league": "serie-a",
-   "date": "2026-12-20T11:30Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "fiorentina",
-   "away": "bologna",
-   "hs": "1",
-   "as": "3",
-   "venue": "Stadio Artemio Franchi",
-   "detail": {
-    "events": [
-     {
-      "min": "12'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Mateo Pellegrino",
-      "out": ""
-     },
-     {
-      "min": "13'",
-      "half": 1,
-      "k": "s",
-      "s": "home",
-      "who": "Joao Victor",
-      "out": "Pedro Gonçalves"
-     },
-     {
-      "min": "19'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Radu Dragusin",
-      "out": ""
-     },
-     {
-      "min": "34'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Oussama El Azzouzi",
-      "out": ""
-     },
-     {
-      "min": "37'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Viery",
-      "out": ""
-     },
-     {
-      "min": "41'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Nadir Zortea",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Christ Inao Oulaï",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Roberto Piccoli",
-      "out": "Oussama El Azzouzi"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Mikel Amondarain",
-      "out": "Nadir Zortea"
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Matteo Darmian",
-      "out": ""
-     },
-     {
-      "min": "54'",
-      "half": 2,
-      "k": "r",
-      "s": "home",
-      "who": "Christ Inao Oulaï",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Matteo Darmian",
-      "out": ""
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Beto",
-      "out": "Mateo Pellegrino"
-     },
-     {
-      "min": "60'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Cher Ndour",
-      "out": "Wilfried Gnonto"
-     },
-     {
-      "min": "62'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Torbjørn Heggem",
-      "out": "Matteo Darmian"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "pg",
-      "s": "away",
-      "who": "Roberto Piccoli",
-      "out": ""
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Nicolò Fagioli",
-      "out": "Álex Jiménez"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Franco Mastantuono",
-      "out": "Joao Victor"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Juan Miranda",
-      "out": ""
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Federico Bernardeschi",
-      "out": "Nikola Moro"
-     },
-     {
-      "min": "87'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Jens Odgaard",
-      "out": ""
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Eivind Helland",
-      "out": "Samuel Mbangula"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "47.5",
-      "totalShots": "13",
-      "shotsOnTarget": "7",
-      "wonCorners": "5",
-      "foulsCommitted": "13",
-      "offsides": "4",
-      "saves": "4",
-      "yellowCards": "2",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "52.5",
-      "totalShots": "12",
-      "shotsOnTarget": "7",
-      "wonCorners": "5",
-      "foulsCommitted": "13",
-      "offsides": "3",
-      "saves": "7",
-      "yellowCards": "4",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401874785",
-   "league": "serie-a",
-   "date": "2026-12-20T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "torino",
-   "away": "cagliari",
-   "hs": "1",
-   "as": "0",
-   "venue": "Stadio Olimpico Grande Torino",
-   "detail": {
-    "events": [
-     {
-      "min": "11'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Nathan Patterson",
-      "out": ""
-     },
-     {
-      "min": "30'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Yerry Mina",
-      "out": ""
-     },
-     {
-      "min": "31'",
-      "half": 1,
-      "k": "pg",
-      "s": "home",
-      "who": "Rolando Mandragora",
-      "out": ""
-     },
-     {
-      "min": "43'",
-      "half": 1,
-      "k": "s",
-      "s": "away",
-      "who": "Alessandro Romano",
-      "out": "Yerry Mina"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Alieu Fadera",
-      "out": "Yukinari Sugawara"
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Eray Cömert",
-      "out": "Adrian Ismajli"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Alessio Cacciamani",
-      "out": "Nathan Patterson"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Zakaria Aboukhlal",
-      "out": "Gaetano Oristanio"
-     },
-     {
-      "min": "66'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Yanis Massolin",
-      "out": "Harry Winks"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Pietro Pellegri",
-      "out": "Ché Adams"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Nikola Vlasic",
-      "out": "Daniel Bragança"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jacopo Fazzini",
-      "out": "Michel Adopo"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Alessandro Sugamele",
-      "out": "M'Bala Nzola"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Cesare Casadei",
-      "out": ""
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Zakaria Aboukhlal",
-      "out": ""
-     },
-     {
-      "min": "90'+1'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Lucas Perri",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "51.6",
-      "totalShots": "13",
-      "shotsOnTarget": "5",
-      "wonCorners": "6",
-      "foulsCommitted": "14",
-      "offsides": "4",
-      "saves": "5",
-      "yellowCards": "4",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "48.4",
-      "totalShots": "12",
-      "shotsOnTarget": "5",
-      "wonCorners": "6",
-      "foulsCommitted": "11",
-      "offsides": "5",
-      "saves": "4",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": 21602
-   }
-  },
-  {
-   "id": "401875118",
-   "league": "serie-a",
-   "date": "2026-12-20T14:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "venezia",
-   "away": "monza",
-   "hs": "1",
-   "as": "2",
-   "venue": "Stadio Pier Luigi Penzo",
-   "detail": {
-    "events": [
-     {
-      "min": "21'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Akor Adams",
-      "out": ""
-     },
-     {
-      "min": "27'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Antoine Hainaut",
-      "out": ""
-     },
-     {
-      "min": "28'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Ebenezer Akinsanmiro",
-      "out": ""
-     },
-     {
-      "min": "35'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "Leonardo Colombo",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 1,
-      "k": "y",
-      "s": "home",
-      "who": "Akor Adams",
-      "out": ""
-     },
-     {
-      "min": "52'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Andrea Adorante",
-      "out": "Toni Fernández"
-     },
-     {
-      "min": "53'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Dany Mota",
-      "out": "Ebenezer Akinsanmiro"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Gustavo Varela",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Gustavo Varela",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Filip Stankovic",
-      "out": ""
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Exequiel Zeballos",
-      "out": "Jay Robinson"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Manga Foe Ondoa",
-      "out": "Leonardo Colombo"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Pasquale Mazzocchi",
-      "out": "Antoine Hainaut"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Thorir Johann Helgason",
-      "out": "Matteo Dagasso"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Juan Jesus",
-      "out": ""
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Thierry Correia",
-      "out": "Matías Moreno"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Albion Rrahmani",
-      "out": "Gianluca Busio"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Adam Bakoune",
-      "out": "Gustavo Varela"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Saba Goglichidze",
-      "out": "Andrea Carboni"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "52.8",
-      "totalShots": "6",
-      "shotsOnTarget": "3",
-      "wonCorners": "2",
-      "foulsCommitted": "4",
-      "offsides": "4",
-      "saves": "2",
-      "yellowCards": "4",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "47.2",
-      "totalShots": "17",
-      "shotsOnTarget": "4",
-      "wonCorners": "3",
-      "foulsCommitted": "7",
-      "offsides": "1",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": 10400
-   }
-  },
-  {
-   "id": "401875045",
-   "league": "serie-a",
-   "date": "2026-12-20T17:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "genoa",
-   "away": "udinese",
-   "hs": "0",
-   "as": "2",
-   "venue": "Stadio Luigi Ferraris",
-   "detail": {
-    "events": [
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Tommaso Baldanzi",
-      "out": "Junior Messias"
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Oier Zarraga",
-      "out": "Sandi Lovric"
-     },
-     {
-      "min": "68'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Oier Zarraga",
-      "out": ""
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Stephan El Shaarawy",
-      "out": "Mikael Ellertsson"
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Lorenzo Venturino",
-      "out": "Djibril Sow"
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Idrissa Gueye",
-      "out": "Bayo Youssouf"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Idrissa Gueye",
-      "out": ""
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Vitinha",
-      "out": "Hamed Traoré"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Samuel Wiafe",
-      "out": "Morten Frendrup"
-     },
-     {
-      "min": "83'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Oier Zarraga",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "David Alaba",
-      "out": "Hassane Kamara"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Enzo Ebosse",
-      "out": "Nicolò Zaniolo"
-     },
-     {
-      "min": "90'+4'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Enzo Ebosse",
-      "out": ""
-     },
-     {
-      "min": "90'+4'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Vitinha",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "56.8",
-      "totalShots": "9",
-      "shotsOnTarget": "2",
-      "wonCorners": "3",
-      "foulsCommitted": "15",
-      "offsides": "3",
-      "saves": "6",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "43.2",
-      "totalShots": "13",
-      "shotsOnTarget": "8",
-      "wonCorners": "4",
-      "foulsCommitted": "12",
-      "offsides": "2",
-      "saves": "2",
-      "yellowCards": "2",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
-  {
-   "id": "401874777",
-   "league": "serie-a",
-   "date": "2026-12-20T19:45Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "atalanta",
-   "away": "napoli",
-   "hs": "2",
-   "as": "2",
-   "venue": "New Balance Arena",
-   "detail": {
-    "events": [
-     {
-      "min": "15'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Rasmus Højlund",
-      "out": ""
-     },
-     {
-      "min": "40'",
-      "half": 1,
-      "k": "pg",
-      "s": "home",
-      "who": "Franck Kessié",
-      "out": ""
-     },
-     {
-      "min": "45'+1'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Scott McTominay",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Leonardo Spinazzola",
-      "out": "Giovanni Di Lorenzo"
-     },
-     {
-      "min": "55'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Franck Kessié",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jon Rowe",
-      "out": "Eljif Elmas"
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Éderson",
-      "out": "Franck Kessié"
-     },
-     {
-      "min": "65'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "Nikola Krstovic",
-      "out": ""
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Stanislav Lobotka",
-      "out": "Billy Gilmour"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Alisson Santos",
-      "out": "Matteo Politano"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Frank Anguissa",
-      "out": "Noa Lang"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gianluca Gaetano",
-      "out": "Nicola Zalewski"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Sead Kolasinac",
-      "out": "Charles De Ketelaere"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gianluca Scamacca",
-      "out": "Nikola Krstovic"
-     },
-     {
-      "min": "87'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "David Neres",
-      "out": "Rasmus Højlund"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "54.3",
-      "totalShots": "11",
-      "shotsOnTarget": "4",
-      "wonCorners": "1",
-      "foulsCommitted": "7",
-      "offsides": "2",
-      "saves": "4",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "45.7",
-      "totalShots": "18",
-      "shotsOnTarget": "5",
-      "wonCorners": "7",
-      "foulsCommitted": "9",
-      "offsides": "1",
-      "saves": "2",
-      "yellowCards": "0",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401875057",
    "league": "serie-a",
@@ -2658,6 +1760,532 @@
      "G",
      "M",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401875126",
+   "league": "serie-a",
+   "date": "2027-01-05T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "genoa",
+   "away": "monza",
+   "hs": null,
+   "as": null,
+   "venue": "Stadio Luigi Ferraris",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Justin Bijlow",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Mikael Ellertsson",
+      "jersey": "77",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Mario Mitaj",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Johan Vásquez",
+      "jersey": "22",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Alessandro Marcandalli",
+      "jersey": "27",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Kingsley Ehizibue",
+      "jersey": "3",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Morten Frendrup",
+      "jersey": "32",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Djibril Sow",
+      "jersey": "97",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Milutin Osmajic",
+      "jersey": "18",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Junior Messias",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Hamed Traoré",
+      "jersey": "25",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "B",
+     "M",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-5-1-1",
+    "xi": [
+     {
+      "name": "Demba Thiam",
+      "jersey": "20",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Idrissa Touré",
+      "jersey": "27",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Ricardo Mangas",
+      "jersey": "7",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Andrea Carboni",
+      "jersey": "44",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Jan Ziólkowski",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Eddy Kouadio",
+      "jersey": "60",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ebenezer Akinsanmiro",
+      "jersey": "14",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Matteo Pessina",
+      "jersey": "32",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Gustavo Varela",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Jay Robinson",
+      "jersey": "46",
+      "place": 10,
+      "pos": "RCF"
+     },
+     {
+      "name": "Leonardo Colombo",
+      "jersey": "21",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401875099",
+   "league": "serie-a",
+   "date": "2027-01-05T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "venezia",
+   "away": "roma",
+   "hs": null,
+   "as": null,
+   "venue": "Stadio Pier Luigi Penzo",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Filip Stankovic",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Antoine Hainaut",
+      "jersey": "18",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Ridgeciano Haps",
+      "jersey": "5",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Juan Jesus",
+      "jersey": "15",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Matías Moreno",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Redouane Halhal",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Toma Basic",
+      "jersey": "26",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Matteo Dagasso",
+      "jersey": "30",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Akor Adams",
+      "jersey": "45",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Toni Fernández",
+      "jersey": "77",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Gianluca Busio",
+      "jersey": "6",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Simon Sohm",
+     "John Yeboah"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "G",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Mile Svilar",
+      "jersey": "99",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Emanuele Lulli",
+      "jersey": "77",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Devyne Rensch",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Mario Hermoso",
+      "jersey": "22",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Evan Ndicka",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Leonardo Balerdi",
+      "jersey": "26",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Bryan Cristante",
+      "jersey": "4",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Marten de Roon",
+      "jersey": "15",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Donyell Malen",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Paulo Dybala",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Matìas Soulè",
+      "jersey": "18",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Nahuel Molina"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "M",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401875034",
+   "league": "serie-a",
+   "date": "2027-01-05T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "milan",
+   "away": "fiorentina",
+   "hs": null,
+   "as": null,
+   "venue": "San Siro",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Mike Maignan",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Diego Moreira",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Davide Bartesaghi",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Strahinja Pavlovic",
+      "jersey": "31",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Koni De Winter",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Mario Gila",
+      "jersey": "34",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Yunus Musah",
+      "jersey": "80",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Luka Modric",
+      "jersey": "14",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Gonçalo Ramos",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Christian Pulisic",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Alphadjo Cissè",
+      "jersey": "70",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "G",
+     "B",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "David de Gea",
+      "jersey": "43",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Dodô",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Álex Jiménez",
+      "jersey": "20",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Radu Dragusin",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Viery",
+      "jersey": "33",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Marco Brescianini",
+      "jersey": "4",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Arthur Atta",
+      "jersey": "14",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Mateo Pellegrino",
+      "jersey": "32",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Wilfried Gnonto",
+      "jersey": "29",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Pedro Gonçalves",
+      "jersey": "28",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [
+     "Christ Inao Oulaï"
+    ],
+    "form": [
+     "M",
+     "M",
+     "G",
+     "M",
+     "M"
     ]
    }
   }
