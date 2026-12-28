@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
   {
    "id": "401899486",
@@ -1886,15 +1886,172 @@
    "id": "401899472",
    "league": "serie-b",
    "date": "2026-12-27T18:30Z",
-   "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "sampdoria",
    "away": "hellas-verona",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "3",
    "venue": "Stadio Luigi Ferraris",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Gennaro Tutino",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Samuele Mulattieri",
+      "out": "Abdou Harroui"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dailon Livramento",
+      "out": "Kacper Sezonienko"
+     },
+     {
+      "min": "48'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Samuele Mulattieri",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Gabriele Zappa",
+      "out": "Nicolò Calabrese"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Gennaro Tutino",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Gennaro Tutino",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Amin Sarr",
+      "out": "Salvatore Cerbone"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Samuele Mulattieri",
+      "out": ""
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Amin Sarr",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lorenzo Insigne",
+      "out": "Gennaro Tutino"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Salvatore Esposito",
+      "out": "Liam Henderson"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Stefan Amarandei",
+      "out": "Antoine Makoumbou"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Fabio Depaoli",
+      "out": "Bjorn Meijer"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tobias Lauritsen",
+      "out": "Kevin Mbabu"
+     },
+     {
+      "min": "90'+2'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nunzio Lella",
+      "out": "Suat Serdar"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "56.4",
+      "totalShots": "17",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "43.6",
+      "totalShots": "20",
+      "shotsOnTarget": "8",
+      "wonCorners": "8",
+      "foulsCommitted": "14",
+      "offsides": "0",
+      "saves": "3",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   }
  ]
 }

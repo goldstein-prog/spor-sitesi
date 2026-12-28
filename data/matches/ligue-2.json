@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
   {
    "id": "401876663",
@@ -83,6 +83,48 @@
    "hs": "0",
    "as": "0",
    "venue": "Stade Paul-Lignon",
+   "light": true
+  },
+  {
+   "id": "401876664",
+   "league": "ligue-2",
+   "date": "2027-01-04T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "annecy",
+   "away": "saint-etienne",
+   "hs": "0",
+   "as": "0",
+   "venue": "Parc des Sports",
+   "light": true
+  },
+  {
+   "id": "401876659",
+   "league": "ligue-2",
+   "date": "2027-01-04T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "metz",
+   "away": "as-nancy-lorraine",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Saint-Symphorien",
+   "light": true
+  },
+  {
+   "id": "401876657",
+   "league": "ligue-2",
+   "date": "2027-01-04T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "stade-de-reims",
+   "away": "stade-laval",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stade Auguste Delaune",
    "light": true
   }
  ]

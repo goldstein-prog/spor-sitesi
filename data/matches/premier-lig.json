@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
   {
    "id": "401878739",
@@ -2329,175 +2329,170 @@
    "id": "401878735",
    "league": "premier-lig",
    "date": "2026-12-27T19:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "crystal-palace",
    "away": "arsenal",
-   "hs": null,
-   "as": null,
+   "hs": "1",
+   "as": "1",
    "venue": "Selhurst Park",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-4-2-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Dean Henderson",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+      "min": "9'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Chris Richards",
+      "out": ""
      },
      {
-      "name": "Anan Khalaili",
-      "jersey": "25",
-      "place": 2,
-      "pos": "M"
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Darío Osorio",
+      "out": ""
      },
      {
-      "name": "Tyrick Mitchell",
-      "jersey": "3",
-      "place": 3,
-      "pos": "M"
+      "min": "48'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Ben White",
+      "out": ""
      },
      {
-      "name": "Jaydee Canvot",
-      "jersey": "6",
-      "place": 4,
-      "pos": "D"
+      "min": "50'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Riccardo Calafiori",
+      "out": ""
      },
      {
-      "name": "Axel Disasi",
-      "jersey": "5",
-      "place": 5,
-      "pos": "D"
+      "min": "54'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Max Dowman",
+      "out": ""
      },
      {
-      "name": "Chris Richards",
-      "jersey": "26",
-      "place": 6,
-      "pos": "D"
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jurriën Timber",
+      "out": "Ben White"
      },
      {
-      "name": "Adam Wharton",
-      "jersey": "20",
-      "place": 7,
-      "pos": "M"
+      "min": "56'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Piero Hincapié",
+      "out": "Riccardo Calafiori"
      },
      {
-      "name": "Daichi Kamada",
-      "jersey": "18",
-      "place": 8,
-      "pos": "M"
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Noni Madueke",
+      "out": "Max Dowman"
      },
      {
-      "name": "Eddie Nketiah",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jørgen Strand Larsen",
+      "out": "Eddie Nketiah"
      },
      {
-      "name": "Darío Osorio",
-      "jersey": "24",
-      "place": 10,
-      "pos": "M"
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Eberechi Eze",
+      "out": "Christos Tzolis"
      },
      {
-      "name": "Yéremy Pino",
-      "jersey": "10",
-      "place": 11,
-      "pos": "M"
+      "min": "71'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Kai Havertz",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Axel Disasi",
+      "out": ""
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Viktor Gyökeres",
+      "out": "Kai Havertz"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Zavier Gozo",
+      "out": "Darío Osorio"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jefferson Lerma",
+      "out": "Jaydee Canvot"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Evann Guessand",
+      "out": "Yéremy Pino"
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "M",
-     "M",
-     "B",
-     "G",
-     "B"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "David Raya",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "33.5",
+      "totalShots": "6",
+      "shotsOnTarget": "1",
+      "wonCorners": "1",
+      "foulsCommitted": "14",
+      "offsides": "3",
+      "saves": "6",
+      "yellowCards": "2",
+      "redCards": "0"
      },
-     {
-      "name": "Ben White",
-      "jersey": "4",
-      "place": 2,
-      "pos": "D"
-     },
-     {
-      "name": "Riccardo Calafiori",
-      "jersey": "33",
-      "place": 3,
-      "pos": "D"
-     },
-     {
-      "name": "Mikel Merino",
-      "jersey": "23",
-      "place": 4,
-      "pos": "M"
-     },
-     {
-      "name": "William Saliba",
-      "jersey": "2",
-      "place": 5,
-      "pos": "D"
-     },
-     {
-      "name": "Gabriel Magalhães",
-      "jersey": "6",
-      "place": 6,
-      "pos": "D"
-     },
-     {
-      "name": "Max Dowman",
-      "jersey": "56",
-      "place": 7,
-      "pos": "M"
-     },
-     {
-      "name": "Declan Rice",
-      "jersey": "41",
-      "place": 8,
-      "pos": "M"
-     },
-     {
-      "name": "Kai Havertz",
-      "jersey": "29",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Martin Ødegaard",
-      "jersey": "8",
-      "place": 10,
-      "pos": "M"
-     },
-     {
-      "name": "Christos Tzolis",
-      "jersey": "17",
-      "place": 11,
-      "pos": "M"
+     "away": {
+      "possessionPct": "66.5",
+      "totalShots": "9",
+      "shotsOnTarget": "7",
+      "wonCorners": "9",
+      "foulsCommitted": "13",
+      "offsides": "2",
+      "saves": "0",
+      "yellowCards": "3",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "B",
-     "B",
-     "G",
-     "G"
-    ]
+    },
+    "attendance": null
    }
   },
   {
@@ -3130,7 +3125,7 @@
    },
    "away_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "David Raya",
@@ -3145,20 +3140,20 @@
       "pos": "RB"
      },
      {
-      "name": "Piero Hincapié",
-      "jersey": "5",
+      "name": "Riccardo Calafiori",
+      "jersey": "33",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Bruno Guimarães",
-      "jersey": "39",
+      "name": "Declan Rice",
+      "jersey": "41",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
-      "name": "Ezri Konsa",
-      "jersey": "15",
+      "name": "William Saliba",
+      "jersey": "2",
       "place": 5,
       "pos": "CD-R"
      },
@@ -3169,16 +3164,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "Noni Madueke",
-      "jersey": "20",
+      "name": "Martin Ødegaard",
+      "jersey": "8",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Declan Rice",
-      "jersey": "41",
+      "name": "Mikel Merino",
+      "jersey": "23",
       "place": 8,
-      "pos": "RM"
+      "pos": "LM"
      },
      {
       "name": "Kai Havertz",
@@ -3187,16 +3182,16 @@
       "pos": "F"
      },
      {
-      "name": "Martin Ødegaard",
-      "jersey": "8",
+      "name": "Max Dowman",
+      "jersey": "56",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
       "name": "Christos Tzolis",
       "jersey": "17",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
     "out": [],
@@ -3204,9 +3199,9 @@
     "form": [
      "B",
      "B",
-     "B",
      "G",
-     "G"
+     "G",
+     "B"
     ]
    }
   },
@@ -3233,20 +3228,20 @@
       "pos": "G"
      },
      {
-      "name": "Óscar Mingueza",
-      "jersey": "30",
+      "name": "Anan Khalaili",
+      "jersey": "25",
       "place": 2,
       "pos": "RM"
      },
      {
-      "name": "Ben Chilwell",
-      "jersey": "33",
+      "name": "Tyrick Mitchell",
+      "jersey": "3",
       "place": 3,
       "pos": "LM"
      },
      {
-      "name": "Jefferson Lerma",
-      "jersey": "8",
+      "name": "Jaydee Canvot",
+      "jersey": "6",
       "place": 4,
       "pos": "CD-L"
      },
@@ -3275,8 +3270,8 @@
       "pos": "CM-L"
      },
      {
-      "name": "Jean-Philippe Mateta",
-      "jersey": "14",
+      "name": "Eddie Nketiah",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
@@ -3294,14 +3289,15 @@
      }
     ],
     "out": [
-     "Jaydee Canvot"
+     "Ben Chilwell",
+     "Jean-Philippe Mateta"
     ],
     "banned": [],
     "form": [
      "M",
-     "M",
      "B",
      "G",
+     "B",
      "B"
     ]
    },
@@ -4638,7 +4634,7 @@
    "venue": "Emirates Stadium",
    "home_team": {
     "source": "son maç",
-    "formation": "4-2-3-1",
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "David Raya",
@@ -4653,20 +4649,20 @@
       "pos": "RB"
      },
      {
-      "name": "Piero Hincapié",
-      "jersey": "5",
+      "name": "Riccardo Calafiori",
+      "jersey": "33",
       "place": 3,
       "pos": "LB"
      },
      {
-      "name": "Bruno Guimarães",
-      "jersey": "39",
+      "name": "Declan Rice",
+      "jersey": "41",
       "place": 4,
-      "pos": "LM"
+      "pos": "CM"
      },
      {
-      "name": "Ezri Konsa",
-      "jersey": "15",
+      "name": "William Saliba",
+      "jersey": "2",
       "place": 5,
       "pos": "CD-R"
      },
@@ -4677,16 +4673,16 @@
       "pos": "CD-L"
      },
      {
-      "name": "Noni Madueke",
-      "jersey": "20",
+      "name": "Martin Ødegaard",
+      "jersey": "8",
       "place": 7,
-      "pos": "AM-R"
+      "pos": "RM"
      },
      {
-      "name": "Declan Rice",
-      "jersey": "41",
+      "name": "Mikel Merino",
+      "jersey": "23",
       "place": 8,
-      "pos": "RM"
+      "pos": "LM"
      },
      {
       "name": "Kai Havertz",
@@ -4695,16 +4691,16 @@
       "pos": "F"
      },
      {
-      "name": "Martin Ødegaard",
-      "jersey": "8",
+      "name": "Max Dowman",
+      "jersey": "56",
       "place": 10,
-      "pos": "AM"
+      "pos": "RF"
      },
      {
       "name": "Christos Tzolis",
       "jersey": "17",
       "place": 11,
-      "pos": "AM-L"
+      "pos": "LF"
      }
     ],
     "out": [],
@@ -4712,9 +4708,9 @@
     "form": [
      "B",
      "B",
-     "B",
      "G",
-     "G"
+     "G",
+     "B"
     ]
    },
    "away_team": {
@@ -4905,20 +4901,20 @@
       "pos": "G"
      },
      {
-      "name": "Óscar Mingueza",
-      "jersey": "30",
+      "name": "Anan Khalaili",
+      "jersey": "25",
       "place": 2,
       "pos": "RM"
      },
      {
-      "name": "Ben Chilwell",
-      "jersey": "33",
+      "name": "Tyrick Mitchell",
+      "jersey": "3",
       "place": 3,
       "pos": "LM"
      },
      {
-      "name": "Jefferson Lerma",
-      "jersey": "8",
+      "name": "Jaydee Canvot",
+      "jersey": "6",
       "place": 4,
       "pos": "CD-L"
      },
@@ -4947,8 +4943,8 @@
       "pos": "CM-L"
      },
      {
-      "name": "Jean-Philippe Mateta",
-      "jersey": "14",
+      "name": "Eddie Nketiah",
+      "jersey": "9",
       "place": 9,
       "pos": "F"
      },
@@ -4966,14 +4962,15 @@
      }
     ],
     "out": [
-     "Jaydee Canvot"
+     "Ben Chilwell",
+     "Jean-Philippe Mateta"
     ],
     "banned": [],
     "form": [
      "M",
-     "M",
      "B",
      "G",
+     "B",
      "B"
     ]
    }

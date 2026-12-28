@@ -1,184 +1,6 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
-  {
-   "id": "401882762",
-   "league": "la-liga",
-   "date": "2026-12-19T20:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "barcelona",
-   "away": "real-sociedad",
-   "hs": "3",
-   "as": "0",
-   "venue": "Spotify Camp Nou",
-   "detail": {
-    "events": [
-     {
-      "min": "1'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Raphinha",
-      "out": ""
-     },
-     {
-      "min": "5'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Raphinha",
-      "out": ""
-     },
-     {
-      "min": "38'",
-      "half": 1,
-      "k": "r",
-      "s": "home",
-      "who": "Gerard Martín",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "João Cancelo",
-      "out": "Karim Adeyemi"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Yangel Herrera",
-      "out": "Jon Gorrotxategi"
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "g",
-      "s": "home",
-      "who": "João Cancelo",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Orri Óskarsson",
-      "out": "Takefusa Kubo"
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Dominik Livakovic",
-      "out": "Joan García"
-     },
-     {
-      "min": "67'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Jon Martín",
-      "out": ""
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Xavi Espart",
-      "out": "Raphinha"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Pedri",
-      "out": "Dani Olmo"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Arsen Zakharyan",
-      "out": "Beñat Turrientes"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Daniel Díaz",
-      "out": "Gonçalo Guedes"
-     },
-     {
-      "min": "82'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gabriel Jesus",
-      "out": "Fermín López"
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Ibai Aguirre",
-      "out": "Mikel Oyarzabal"
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gavi",
-      "out": "Anthony Gordon"
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jon Aramburu",
-      "out": "Héctor Fort"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "61.3",
-      "totalShots": "20",
-      "shotsOnTarget": "7",
-      "wonCorners": "6",
-      "foulsCommitted": "8",
-      "offsides": "0",
-      "saves": "4",
-      "yellowCards": "0",
-      "redCards": "1"
-     },
-     "away": {
-      "possessionPct": "38.7",
-      "totalShots": "11",
-      "shotsOnTarget": "4",
-      "wonCorners": "4",
-      "foulsCommitted": "12",
-      "offsides": "5",
-      "saves": "4",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401882759",
    "league": "la-liga",
@@ -2834,6 +2656,183 @@
      "G",
      "B",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401882756",
+   "league": "la-liga",
+   "date": "2027-01-04T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "real-betis",
+   "away": "alaves",
+   "hs": null,
+   "as": null,
+   "venue": "Estadio La Cartuja",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Álvaro Valles",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Héctor Bellerín",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Junior Firpo",
+      "jersey": "23",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Marc Roca",
+      "jersey": "21",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Marc Bartra",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Natan",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Aitor Ruibal",
+      "jersey": "24",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Nelson Deossa",
+      "jersey": "18",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Cucho Hernández",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Isco",
+      "jersey": "22",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Abde Ezzalzouli",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "M",
+     "G",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Adrián Rodríguez",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ángel Pérez",
+      "jersey": "7",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Abde Rebbach",
+      "jersey": "21",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Jonny",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Ville Koski",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Nahuel Tenaglia",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pablo Ibáñez",
+      "jersey": "19",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Denis Suárez",
+      "jersey": "4",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Lucas Boyé",
+      "jersey": "15",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Toni Martínez",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Antonio Blanco",
+      "jersey": "8",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [
+     "Antonio Sivera"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "B",
+     "B",
+     "G"
     ]
    }
   }

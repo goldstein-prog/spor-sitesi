@@ -1,193 +1,6 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
-  {
-   "id": "401883086",
-   "league": "laliga-2",
-   "date": "2026-12-19T20:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "almeria",
-   "away": "real-valladolid",
-   "hs": "1",
-   "as": "3",
-   "venue": "Power Horse Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "7'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Adrián Arnun",
-      "out": ""
-     },
-     {
-      "min": "9'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Adrián Arnun",
-      "out": ""
-     },
-     {
-      "min": "11'",
-      "half": 1,
-      "k": "s",
-      "s": "home",
-      "who": "Marcos Luna Marcos Ruiz",
-      "out": "Daijiro Chirino"
-     },
-     {
-      "min": "17'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Adrián Arnun",
-      "out": ""
-     },
-     {
-      "min": "45'+3'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "David Torres",
-      "out": ""
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Brian Cipenga",
-      "out": "Jon Morcillo"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Miguel de la Fuente",
-      "out": "Léo Baptistão"
-     },
-     {
-      "min": "45'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Stefan Dzodic",
-      "out": "Mikel Vesga"
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Tai Abed",
-      "out": "Juan Latasa"
-     },
-     {
-      "min": "58'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Stefan Dzodic",
-      "out": ""
-     },
-     {
-      "min": "59'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Jorge Pulido",
-      "out": ""
-     },
-     {
-      "min": "61'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Tai Abed",
-      "out": ""
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Nicolás Melamed",
-      "out": "Quim Junyent"
-     },
-     {
-      "min": "73'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Luis Rodriguez",
-      "out": "Víctor Fernández"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Iván Alejo",
-      "out": ""
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "pg",
-      "s": "home",
-      "who": "Sergio Arribas",
-      "out": ""
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Victor Barberà",
-      "out": "Adrián Arnun"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Álex Balboa",
-      "out": "Thiago Ojeda"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "65.1",
-      "totalShots": "29",
-      "shotsOnTarget": "9",
-      "wonCorners": "10",
-      "foulsCommitted": "12",
-      "offsides": "2",
-      "saves": "0",
-      "yellowCards": "2",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "34.9",
-      "totalShots": "8",
-      "shotsOnTarget": "3",
-      "wonCorners": "1",
-      "foulsCommitted": "26",
-      "offsides": "1",
-      "saves": "7",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401882287",
    "league": "laliga-2",
@@ -1360,6 +1173,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadio Municipal de Butarque",
+   "light": true
+  },
+  {
+   "id": "401883076",
+   "league": "laliga-2",
+   "date": "2027-01-04T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "eldense",
+   "away": "ceuta",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Municipal Nuevo Pepico Amat",
    "light": true
   }
  ]

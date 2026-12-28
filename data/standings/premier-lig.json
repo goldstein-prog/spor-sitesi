@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "week": 17,
  "rows": [
   {
    "team": "Arsenal",
-   "o": 16,
+   "o": 17,
    "av": 14,
-   "p": 37
+   "p": 38
   },
   {
    "team": "Manchester City",
@@ -111,16 +111,16 @@
    "p": 13
   },
   {
+   "team": "Crystal Palace",
+   "o": 17,
+   "av": -16,
+   "p": 13
+  },
+  {
    "team": "Ipswich Town",
    "o": 17,
    "av": -17,
    "p": 13
-  },
-  {
-   "team": "Crystal Palace",
-   "o": 16,
-   "av": -16,
-   "p": 12
   }
  ]
 }

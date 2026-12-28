@@ -1,168 +1,6 @@
 {
- "updated": "2026-12-27T18:51+00:00",
+ "updated": "2026-12-28T02:04+00:00",
  "matches": [
-  {
-   "id": "401885364",
-   "league": "liga-portugal",
-   "date": "2026-12-19T20:30Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "arouca",
-   "away": "casa-pia",
-   "hs": "1",
-   "as": "1",
-   "venue": "Estádio Municipal de Arouca",
-   "detail": {
-    "events": [
-     {
-      "min": "4'",
-      "half": 1,
-      "k": "pg",
-      "s": "away",
-      "who": "Jeremy Livolant",
-      "out": ""
-     },
-     {
-      "min": "14'",
-      "half": 1,
-      "k": "pg",
-      "s": "home",
-      "who": "Barbero",
-      "out": ""
-     },
-     {
-      "min": "28'",
-      "half": 1,
-      "k": "y",
-      "s": "away",
-      "who": "André Geraldes",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "David Sousa",
-      "out": ""
-     },
-     {
-      "min": "63'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Näis Djouahra",
-      "out": "Gabrijel Rukavina"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Aymen Zouin",
-      "out": "Mohamed Salah El Boukammiri"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Henrique Araújo",
-      "out": "Cassiano"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Dylan Nandín",
-      "out": "Lee Hyun-Ju"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Brian Mansilla",
-      "out": "Alfonso Trezza"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Gabi Pereira",
-      "out": "Lawrence Ofori"
-     },
-     {
-      "min": "77'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Benjamin Pauwels",
-      "out": "Jeremy Livolant"
-     },
-     {
-      "min": "81'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Aymen Zouin",
-      "out": ""
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Fally Mayulu",
-      "out": "Barbero"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mateo Flores",
-      "out": "Taichi Fukui"
-     },
-     {
-      "min": "85'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Joao Goulart",
-      "out": "Kaly"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "70.5",
-      "totalShots": "23",
-      "shotsOnTarget": "4",
-      "wonCorners": "9",
-      "foulsCommitted": "17",
-      "offsides": "2",
-      "saves": "4",
-      "yellowCards": "0",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "29.5",
-      "totalShots": "13",
-      "shotsOnTarget": "5",
-      "wonCorners": "3",
-      "foulsCommitted": "11",
-      "offsides": "3",
-      "saves": "3",
-      "yellowCards": "3",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401885361",
    "league": "liga-portugal",
@@ -3281,6 +3119,183 @@
      "B",
      "G",
      "M"
+    ]
+   }
+  },
+  {
+   "id": "401885400",
+   "league": "liga-portugal",
+   "date": "2027-01-04T20:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "estoril",
+   "away": "maritimo",
+   "hs": null,
+   "as": null,
+   "venue": "Estádio António Coimbra da Mota",
+   "home_team": {
+    "source": "son maç",
+    "formation": "5-4-1",
+    "xi": [
+     {
+      "name": "Martin Turk",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ricard Sánchez",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Axel Camblan",
+      "jersey": "9",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Samuel Amissah",
+      "jersey": "35",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Ferro",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Stelios Andreou",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Rafik Guitane",
+      "jersey": "99",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Jordan Holsgrove",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Yanis Begraoui",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Antef Tsoungui",
+      "jersey": "5",
+      "place": 10,
+      "pos": "CM-L"
+     },
+     {
+      "name": "João Carvalho",
+      "jersey": "12",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "B",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Gonçalo Tabuaço",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Tomas Tavares",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Paulo Henrique",
+      "jersey": "23",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Vladan Danilovic",
+      "jersey": "18",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Rafael Fernandes",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Romain Correia",
+      "jersey": "44",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Simo",
+      "jersey": "11",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Maxime Dominguez",
+      "jersey": "8",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Adrián Butzke",
+      "jersey": "17",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Martín Tejón",
+      "jersey": "10",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Samuel Bamba",
+      "jersey": "27",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Rodrigo Andrade"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "M",
+     "B"
     ]
    }
   }
