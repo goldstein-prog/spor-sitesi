@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-29-liverpool-aston-villa-oncesi-eksikler",
+ "source_id": "50910487",
+ "date": "2026-12-29T17:34:00Z",
+ "league": "premier-lig",
+ "title": "Liverpool'da Aston Villa maçı öncesi eksik listesi uzun: Van Dijk büyük şüphe",
+ "lead": "Liverpool teknik direktörü Andoni Iraola, takımdaki hastalık salgını ve sakatlıklar nedeniyle Aston Villa deplasmanında hangi oyunculara sahip olacağını henüz bilmediğini söyledi.",
+ "body": [
+  "Kaptan Virgil van Dijk dizindeki sakatlık nedeniyle Villa Park'taki maç için büyük şüphe. Bradley Barcola, Cody Gakpo ve Ryan Gravenberch de Boxing Day'deki Hull maçında forma giyememişti. Hugo Ekitike, Wataru Endo ve Conor Bradley ise uzun süreli sakatlar listesinde. Hull maçı öncesi durumu belirsiz olan Florian Wirtz ikinci yarının ortasında oyuna girmişti. Hull deplasmanında simülasyon nedeniyle sezonun beşinci sarı kartını gören Milos Kerkez ise bir maç ceza alarak Villa karşısında oynayamayacak.",
+  "Iraola, zor bir hafta geçirdiklerini, Hull maçında ilk 11'de başlayan bazı oyuncuların bile hastalık nedeniyle hafta boyunca antrenman yapamadığını söyledi. Wirtz'in Noel günü çalışmadığını, doğrudan maça geldiğini anlattı. Bazı oyuncuların bir sonraki maça yetişeceğini düşündüğünü, ancak neredeyse her gün yeni bir oyuncunun ateşlendiğini, bu yüzden net bir şey söyleyemeyeceğini ekledi.",
+  "Ön çapraz bağ sakatlığından dönen Giovanni Leoni ise Hull maçında yedek kulübesinde yer aldı ama oyuna girmedi. Iraola, takımının pozisyonlarda daha etkili olmasını umuyor. Hull karşısında erken bir net fırsatı kaçıran, 125 milyon sterline transfer edilen Alexander Isak, 8 Kasım'dan bu yana Premier Lig'de gol atamıyor. Iraola, son maçlarda yaratılan fırsatlara oranla yeterince gol atamadıklarını, hücum oyuncularına güvendiğini ve ceza sahasına girişte bazı yaklaşımları değiştirmeleri gerektiğini söyledi."
+ ],
+ "players": [
+  "virgil-van-dijk",
+  "bradley-barcola",
+  "cody-gakpo",
+  "ryan-gravenberch",
+  "hugo-ekitike",
+  "wataru-endo",
+  "conor-bradley",
+  "florian-wirtz",
+  "milos-kerkez",
+  "giovanni-leoni",
+  "alexander-isak"
+ ],
+ "clubs": [
+  "liverpool",
+  "aston-villa",
+  "hull-city"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries"
+ }
+}
