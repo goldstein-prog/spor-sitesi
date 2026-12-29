@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "week": 15,
+ "week": 16,
  "rows": [
   {
    "team": "FC Porto",
@@ -58,9 +58,9 @@
   },
   {
    "team": "Famalicão",
-   "o": 15,
+   "o": 16,
    "av": -2,
-   "p": 17
+   "p": 18
   },
   {
    "team": "Nacional",
@@ -87,16 +87,16 @@
    "p": 15
   },
   {
+   "team": "Casa Pia",
+   "o": 16,
+   "av": -15,
+   "p": 12
+  },
+  {
    "team": "Rio Ave",
    "o": 15,
    "av": -17,
    "p": 12
-  },
-  {
-   "team": "Casa Pia",
-   "o": 15,
-   "av": -15,
-   "p": 11
   },
   {
    "team": "Marítimo",

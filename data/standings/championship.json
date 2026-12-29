@@ -58,8 +58,8 @@
   },
   {
    "team": "Wrexham",
-   "o": 23,
-   "av": 3,
+   "o": 24,
+   "av": 2,
    "p": 35
   },
   {
@@ -81,16 +81,16 @@
    "p": 33
   },
   {
+   "team": "Blackburn Rovers",
+   "o": 24,
+   "av": -4,
+   "p": 32
+  },
+  {
    "team": "Portsmouth",
    "o": 23,
    "av": -1,
    "p": 30
-  },
-  {
-   "team": "Blackburn Rovers",
-   "o": 23,
-   "av": -5,
-   "p": 29
   },
   {
    "team": "Cardiff City",
