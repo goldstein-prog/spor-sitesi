@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "careers": 749,
+ "updated": "2026-12-29",
+ "careers": 780,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -103,6 +103,16 @@
    ]
   },
   {
+   "club": "Bristol Rovers",
+   "links": 4,
+   "players": [
+    "elliot-anderson",
+    "jarell-quansah",
+    "lamare-bogarde",
+    "oliver-mcburnie"
+   ]
+  },
+  {
    "club": "Spezia",
    "links": 4,
    "players": [
@@ -120,6 +130,16 @@
     "jules-kounde",
     "amad-diallo",
     "dilane-bakwa"
+   ]
+  },
+  {
+   "club": "NAC Breda",
+   "links": 4,
+   "players": [
+    "jan-paul-van-hecke",
+    "ezechiel-banzuzi",
+    "bart-verbruggen",
+    "leo-sauer"
    ]
   },
   {
@@ -163,21 +183,12 @@
    ]
   },
   {
-   "club": "Bristol Rovers",
+   "club": "Newport County",
    "links": 3,
    "players": [
-    "elliot-anderson",
-    "jarell-quansah",
-    "lamare-bogarde"
-   ]
-  },
-  {
-   "club": "NAC Breda",
-   "links": 3,
-   "players": [
-    "jan-paul-van-hecke",
-    "ezechiel-banzuzi",
-    "bart-verbruggen"
+    "antoine-semenyo",
+    "ben-white",
+    "oliver-mcburnie"
    ]
   },
   {
@@ -223,19 +234,19 @@
    ]
   },
   {
+   "club": "Queen's Park",
+   "links": 2,
+   "players": [
+    "elliot-anderson",
+    "andy-robertson"
+   ]
+  },
+  {
    "club": "Red Star Belgrade",
    "links": 2,
    "players": [
     "nikola-krstovic",
     "andrija-maksimovic"
-   ]
-  },
-  {
-   "club": "Newport County",
-   "links": 2,
-   "players": [
-    "antoine-semenyo",
-    "ben-white"
    ]
   },
   {
@@ -260,6 +271,14 @@
    "players": [
     "eberechi-eze",
     "anis-mehmeti"
+   ]
+  },
+  {
+   "club": "Barnsley",
+   "links": 2,
+   "players": [
+    "harvey-barnes",
+    "oliver-mcburnie"
    ]
   },
   {
@@ -303,6 +322,14 @@
    ]
   },
   {
+   "club": "Villarreal B",
+   "links": 2,
+   "players": [
+    "ilias-akhomach",
+    "filip-jrgensen"
+   ]
+  },
+  {
    "club": "Istanbul Basaksehir",
    "links": 2,
    "players": [
@@ -311,11 +338,27 @@
    ]
   },
   {
+   "club": "Trapani",
+   "links": 2,
+   "players": [
+    "marco-carnesecchi",
+    "alessandro-buongiorno"
+   ]
+  },
+  {
    "club": "Liga de Quito",
    "links": 2,
    "players": [
     "nilson-angulo",
     "oscar-zambrano"
+   ]
+  },
+  {
+   "club": "Chateauroux",
+   "links": 2,
+   "players": [
+    "ange-yoan-bonny",
+    "jean-philippe-mateta"
    ]
   },
   {
@@ -340,6 +383,14 @@
    "players": [
     "nicolo-cambiaghi",
     "antonio-vergara"
+   ]
+  },
+  {
+   "club": "SC Paderborn 07",
+   "links": 2,
+   "players": [
+    "chris-fuhrich",
+    "ilyas-ansah"
    ]
   },
   {
@@ -403,13 +454,6 @@
    "links": 1,
    "players": [
     "antonio-nusa"
-   ]
-  },
-  {
-   "club": "Queen's Park",
-   "links": 1,
-   "players": [
-    "elliot-anderson"
    ]
   },
   {
@@ -501,13 +545,6 @@
    "links": 1,
    "players": [
     "diego-gomez"
-   ]
-  },
-  {
-   "club": "Barnsley",
-   "links": 1,
-   "players": [
-    "harvey-barnes"
    ]
   },
   {
@@ -756,13 +793,6 @@
    ]
   },
   {
-   "club": "Villarreal B",
-   "links": 1,
-   "players": [
-    "ilias-akhomach"
-   ]
-  },
-  {
    "club": "New York Red Bulls II",
    "links": 1,
    "players": [
@@ -781,13 +811,6 @@
    "links": 1,
    "players": [
     "aleix-garcia"
-   ]
-  },
-  {
-   "club": "Trapani",
-   "links": 1,
-   "players": [
-    "marco-carnesecchi"
    ]
   },
   {
@@ -868,13 +891,6 @@
    ]
   },
   {
-   "club": "Chateauroux",
-   "links": 1,
-   "players": [
-    "ange-yoan-bonny"
-   ]
-  },
-  {
    "club": "Athletic Club B",
    "links": 1,
    "players": [
@@ -935,13 +951,6 @@
    "links": 1,
    "players": [
     "daichi-kamada"
-   ]
-  },
-  {
-   "club": "SC Paderborn 07",
-   "links": 1,
-   "players": [
-    "chris-fuhrich"
    ]
   },
   {
@@ -1040,6 +1049,34 @@
    "links": 1,
    "players": [
     "joelinton"
+   ]
+  },
+  {
+   "club": "Chester FC",
+   "links": 1,
+   "players": [
+    "oliver-mcburnie"
+   ]
+  },
+  {
+   "club": "Bradford City",
+   "links": 1,
+   "players": [
+    "oliver-mcburnie"
+   ]
+  },
+  {
+   "club": "UD Logroñés",
+   "links": 1,
+   "players": [
+    "juan-iglesias"
+   ]
+  },
+  {
+   "club": "Carpi",
+   "links": 1,
+   "players": [
+    "alessandro-buongiorno"
    ]
   }
  ]
