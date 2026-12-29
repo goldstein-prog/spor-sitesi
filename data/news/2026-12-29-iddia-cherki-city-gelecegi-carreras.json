@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-29-iddia-cherki-city-gelecegi-carreras",
+ "source_id": "50908013",
+ "date": "2026-12-29T11:14:00Z",
+ "league": "premier-lig",
+ "title": "İddia: Rayan Cherki Manchester City'deki geleceğini düşünüyor",
+ "lead": "L'Equipe'in iddiasına göre bu ay dördüncü kez yedek kulübesinde başlayan Rayan Cherki, Manchester City'den ayrılmayı değerlendiriyor.",
+ "body": [
+  "L'Equipe'e göre 23 yaşındaki Rayan Cherki, cumartesi günü City'nin Newcastle'ı 2-1 yendiği maçta bu ay dördüncü kez yedek kulübesinde başladı. Habere göre oyuncunun son performanslarına rağmen teknik direktör Enzo Maresca ile ilişkisi düzelmedi ve Cherki Etihad'daki geleceğini sorguluyor.",
+  "Daily Mail'e göre Manchester United, Benjamin Šeško'nun sakatlığının ardından Ocak'ta forvet transferi için harekete geçecek ve Al Hilal'den Ollie Watkins listede bulunuyor; Crystal Palace'ın Jean-Philippe Mateta'sı ise hedefler arasında görülmüyor. Aynı gazeteye göre Atlético Madrid ve Milan, 24 yaşındaki Amad Diallo ile ilgileniyor; ancak United yalnızca yerine bir oyuncu bulursa satışa onay verecek.",
+  "Diario Sport, Liverpool ve Chelsea'nin Real Madrid'in 23 yaşındaki sol beki Álvaro Carreras ile ilgilendiğini yazdı. Real Madrid'in 50 milyon euroluk teklife açık olduğu, ancak José Mourinho'nun kadro derinliğini korumak için transferin yazın yapılmasını istediği belirtiliyor. Calciomercato'ya göre Milan, Monaco'dan 25 yaşındaki Folarin Balogun'u Real Madrid'in Endrick'ine alternatif olarak görüyor. Sky Sports da Nottingham Forest'ın Atalanta'nın 27 yaşındaki orta sahası Éderson için ilk adımları attığını, görüşmelerin ise henüz başlangıç aşamasında olduğunu bildirdi.",
+  "Fabrizio Romano'ya göre Manchester United, Tottenham'ın orta sahası Conor Gallagher'ı öncelikli hedef olarak görmüyor. Daily Mail ise Arsenal, Tottenham ve Everton'ın Espanyol forveti Roberto Fernández ile ilgilendiğini yazdı."
+ ],
+ "players": [
+  "rayan-cherki",
+  "benjamin-sesko",
+  "ollie-watkins",
+  "jean-philippe-mateta",
+  "amad-diallo",
+  "alvaro-carreras",
+  "folarin-balogun",
+  "endrick",
+  "ederson",
+  "conor-gallagher"
+ ],
+ "clubs": [
+  "manchester-city",
+  "manchester-united",
+  "real-madrid",
+  "liverpool",
+  "chelsea",
+  "milan",
+  "monaco",
+  "nottingham-forest",
+  "atalanta",
+  "tottenham-hotspur",
+  "everton"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace"
+ }
+}
