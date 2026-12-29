@@ -1,1 +1,1 @@
-{"id":"401892112","league":"a-league","date":"2026-12-29T08:45Z","completed":false,"home":"melbourne-victory","away":"wellington-phoenix","score":null,"venue":"Melbourne Rectangular Stadium","referee":null,"prob":{"home":0.316,"draw":0.262,"away":0.421},"xg":[1.18,1.41]}
+{"id":"401892112","league":"a-league","date":"2026-12-29T08:45Z","completed":true,"home":"melbourne-victory","away":"wellington-phoenix","score":["1","2"],"venue":"Melbourne Rectangular Stadium","referee":null,"prob":{"home":0.308,"draw":0.261,"away":0.43},"xg":[1.17,1.43]}

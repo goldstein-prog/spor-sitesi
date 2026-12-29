@@ -1,153 +1,6 @@
 {
- "updated": "2026-12-29T04:12+00:00",
+ "updated": "2026-12-29T17:55+00:00",
  "matches": [
-  {
-   "id": "401892117",
-   "league": "a-league",
-   "date": "2026-12-21T08:00Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "macarthur-fc",
-   "away": "central-coast-mariners-fc",
-   "hs": "2",
-   "as": "3",
-   "venue": "Campbelltown Sports Stadium",
-   "light": true,
-   "detail": {
-    "events": [
-     {
-      "min": "14'",
-      "half": 1,
-      "k": "g",
-      "s": "away",
-      "who": "Oliver Lavale",
-      "out": ""
-     },
-     {
-      "min": "20'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Kai Kennedy",
-      "out": ""
-     },
-     {
-      "min": "25'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Jonathan Aspropotamitis",
-      "out": ""
-     },
-     {
-      "min": "52'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Noah Mccann",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Oliver Lavale",
-      "out": ""
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Ben Gibson",
-      "out": "Connor Pain"
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Harrison Steele",
-      "out": "Oliver O'Carroll"
-     },
-     {
-      "min": "64'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Kosta Grozos",
-      "out": "Jing Lual"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Luke Becvinovski",
-      "out": "Haine Eames"
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Arthur De Lima",
-      "out": "Ali Auglah"
-     },
-     {
-      "min": "79'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Luke Vickery",
-      "out": "Kai Kennedy"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Jesse Mantell",
-      "out": "Bailey Brandtman"
-     },
-     {
-      "min": "86'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Presley Lucien Ortiz",
-      "out": "Oliver Lavale"
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "57.5",
-      "totalShots": "27",
-      "shotsOnTarget": "8",
-      "wonCorners": "11",
-      "foulsCommitted": "6",
-      "offsides": "1",
-      "saves": "3",
-      "yellowCards": "0",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "42.5",
-      "totalShots": "14",
-      "shotsOnTarget": "6",
-      "wonCorners": "4",
-      "foulsCommitted": "4",
-      "offsides": "3",
-      "saves": "5",
-      "yellowCards": "0",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401892116",
    "league": "a-league",
@@ -836,15 +689,140 @@
    "id": "401892112",
    "league": "a-league",
    "date": "2026-12-29T08:45Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "melbourne-victory",
    "away": "wellington-phoenix",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "2",
    "venue": "Melbourne Rectangular Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "James McGarry",
+      "out": ""
+     },
+     {
+      "min": "13'",
+      "half": 1,
+      "k": "pg",
+      "s": "away",
+      "who": "Bryce Duke",
+      "out": ""
+     },
+     {
+      "min": "18'",
+      "half": 1,
+      "k": "r",
+      "s": "away",
+      "who": "Kazuki Nagasawa",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Alex Rufer",
+      "out": ""
+     },
+     {
+      "min": "37'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Bryce Duke",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Walter Scott",
+      "out": "Rafael Durán"
+     },
+     {
+      "min": "55'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Denis Genreau",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Charles Nduka",
+      "out": "Xavier Stella"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Riley Bidois",
+      "out": "Corban Piper"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jack",
+      "out": "Keegan Jelacic"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Tom Lockyer",
+      "out": "Joshua Inserra"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Michael Ghossaini",
+      "out": "Clarismario Rodrigues"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "77.1",
+      "totalShots": "31",
+      "shotsOnTarget": "7",
+      "wonCorners": "12",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "22.9",
+      "totalShots": "8",
+      "shotsOnTarget": "3",
+      "wonCorners": "1",
+      "foulsCommitted": "13",
+      "offsides": "0",
+      "saves": "7",
+      "yellowCards": "2",
+      "redCards": "1"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401892111",
