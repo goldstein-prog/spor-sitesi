@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-30-chelsea-fantasy-premier-league-yasagi",
+ "source_id": "50919438",
+ "date": "2026-12-30T17:25:00Z",
+ "league": "premier-lig",
+ "title": "Chelsea, oyuncu ve çalışanlarına Fantasy Premier League'i yasakladı",
+ "lead": "ESPN'in kaynaklarına göre Chelsea, takım haberlerinin sızması endişesiyle oyuncu ve çalışanlarının Fantasy Premier League (FPL) oynamasını yasakladı.",
+ "body": [
+  "Karar, Morgan Rogers'ın geçen hafta sonu Coventry'yi 3-1 yendikleri maç öncesi FPL takımına João Pedro'yu alıp kaptan yapmasının ardından geldi. Bu hamle, João Pedro'nun Ekim'den bu yana ilk kez ilk 11'de başlayacağının dolaylı bir işareti oldu; Brezilyalı forvet o maçta hat-trick yaptı. Sezonun başında da Chelsea ile bağlantılı olduğu düşünülen bazı hesaplar, Ekim'deki Tottenham maçı öncesinde João Pedro'yu takımlarından çıkarmış, oyuncu ardından sakatlık nedeniyle maçta forma giyememişti.",
+  "Teknik direktör Xabi Alonso her iki olayda da konudan haberdar olmadığını söylemişti. 11 milyondan fazla kişinin oynadığı FPL'de, kulüp çalışanlarına ait olduğu düşünülen takımları takip eden çok sayıda hesap bulunuyor. Takımlar ortak bir son tarihten önce seçildiği için içeriden bilgiyle hareket eden biri, maçlardan saatler hatta günler önce kadro bilgisini sızdırmış olabiliyor.",
+  "Premier Lig'de oyuncu ve çalışanların FPL oynamasını engelleyen resmî bir kural yok, ancak kaynaklara göre başka kulüpler de benzer önlemler aldı. Arsenal teknik direktörü Mikel Arteta da geçen ay, arka adale sakatlığı nedeniyle bir ay forma giyemeyen Christos Tzolis'in Liverpool maçı öncesi kendini takımına alıp kaptan yapmasının ardından kulüpte bazı kişilerle konuştuğunu açıklamıştı. Arteta, gizliliğin güvenle ilgili kritik bir konu olduğunu ve önlem alacaklarını söylemişti."
+ ],
+ "players": [
+  "morgan-rogers",
+  "joao-pedro",
+  "christos-tzolis"
+ ],
+ "clubs": [
+  "chelsea",
+  "coventry-city",
+  "arsenal"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers"
+ }
+}
