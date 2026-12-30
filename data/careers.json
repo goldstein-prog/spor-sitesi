@@ -16982,5 +16982,733 @@
     1
    ]
   ]
+ },
+ "waldemar-anton": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Borussia Dortmund",
+    3
+   ],
+   [
+    "VfB Stuttgart",
+    4
+   ],
+   [
+    "Hannover 96",
+    5
+   ]
+  ]
+ },
+ "virgil-van-dijk": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Liverpool",
+    10
+   ],
+   [
+    "Southampton",
+    3
+   ],
+   [
+    "Celtic",
+    3
+   ],
+   [
+    "FC Groningen",
+    3
+   ]
+  ]
+ },
+ "sergio-gomez": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Real Sociedad",
+    3
+   ],
+   [
+    "Manchester City",
+    2
+   ],
+   [
+    "Anderlecht",
+    2
+   ],
+   [
+    "Huesca",
+    2
+   ],
+   [
+    "Borussia Dortmund",
+    2
+   ],
+   [
+    "Barcelona B",
+    1
+   ]
+  ]
+ },
+ "ryan-giles": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Hull City",
+    4
+   ],
+   [
+    "Middlesbrough",
+    2
+   ],
+   [
+    "Luton Town",
+    1
+   ],
+   [
+    "Cardiff City",
+    1
+   ],
+   [
+    "Blackburn Rovers",
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    3
+   ],
+   [
+    "Rotherham United",
+    1
+   ],
+   [
+    "Coventry City",
+    2
+   ],
+   [
+    "Shrewsbury Town",
+    1
+   ],
+   [
+    "Wolverhampton Wanderers U21",
+    1
+   ]
+  ]
+ },
+ "robin-fellhauer": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "FC Augsburg",
+    2
+   ],
+   [
+    "SV Elversberg",
+    5
+   ]
+  ]
+ },
+ "pathe-mboup": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brest",
+    2
+   ],
+   [
+    "Pau",
+    2
+   ],
+   [
+    "RWDM",
+    1
+   ]
+  ]
+ },
+ "pascal-struijk": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brighton & Hove Albion",
+    1
+   ],
+   [
+    "Leeds United",
+    9
+   ],
+   [
+    "Leeds United U21",
+    1
+   ],
+   [
+    "Jong Ajax",
+    1
+   ]
+  ]
+ },
+ "mio-backhaus": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "SC Freiburg",
+    1
+   ],
+   [
+    "Werder Bremen",
+    3
+   ],
+   [
+    "FC Volendam",
+    1
+   ]
+  ]
+ },
+ "mikael-ellertsson": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Genoa",
+    2
+   ],
+   [
+    "Venezia",
+    3
+   ],
+   [
+    "Spezia",
+    1
+   ],
+   [
+    "SPAL",
+    1
+   ]
+  ]
+ },
+ "matteo-ruggeri": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Aston Villa",
+    1
+   ],
+   [
+    "Atlético de Madrid",
+    1
+   ],
+   [
+    "Atalanta",
+    4
+   ],
+   [
+    "Salernitana",
+    1
+   ]
+  ]
+ },
+ "marcos-llorente": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Atlético de Madrid",
+    8
+   ],
+   [
+    "Real Madrid",
+    5
+   ],
+   [
+    "Alavés",
+    1
+   ]
+  ]
+ },
+ "lucas-gourna-douath": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Hull City",
+    1
+   ],
+   [
+    "Le Havre AC",
+    1
+   ],
+   [
+    "RB Salzburg",
+    4
+   ],
+   [
+    "AS Roma",
+    1
+   ],
+   [
+    "Saint-Étienne",
+    3
+   ]
+  ]
+ },
+ "lilian-brassier": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Eintracht Frankfurt",
+    1
+   ],
+   [
+    "Stade Rennais",
+    3
+   ],
+   [
+    "Marseille",
+    1
+   ],
+   [
+    "Brest",
+    4
+   ],
+   [
+    "Valenciennes",
+    1
+   ]
+  ]
+ },
+ "kamaldeen-sulemana": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Atalanta",
+    2
+   ],
+   [
+    "Southampton",
+    3
+   ],
+   [
+    "Stade Rennais",
+    2
+   ],
+   [
+    "FC Nordsjælland",
+    2
+   ]
+  ]
+ },
+ "juma-bah": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "FC Augsburg",
+    1
+   ],
+   [
+    "Nice",
+    1
+   ],
+   [
+    "Lens",
+    1
+   ],
+   [
+    "Real Valladolid",
+    1
+   ]
+  ]
+ },
+ "jordan-pickford": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Everton",
+    10
+   ],
+   [
+    "Sunderland",
+    4
+   ],
+   [
+    "Preston North End",
+    1
+   ],
+   [
+    "Bradford City",
+    1
+   ],
+   [
+    "Carlisle United",
+    1
+   ],
+   [
+    "Burton Albion",
+    1
+   ],
+   [
+    "Alfreton Town",
+    1
+   ],
+   [
+    "Darlington",
+    1
+   ]
+  ]
+ },
+ "jean-matteo-bahoya": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Leeds United",
+    1
+   ],
+   [
+    "Eintracht Frankfurt",
+    4
+   ],
+   [
+    "Angers",
+    2
+   ]
+  ]
+ },
+ "jaden-philogene": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Ipswich Town",
+    3
+   ],
+   [
+    "Aston Villa",
+    4
+   ],
+   [
+    "Hull City",
+    1
+   ],
+   [
+    "Cardiff City",
+    1
+   ],
+   [
+    "Stoke City",
+    1
+   ],
+   [
+    "Aston Villa U21",
+    2
+   ]
+  ]
+ },
+ "harvey-elliott": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Valencia",
+    1
+   ],
+   [
+    "Aston Villa",
+    1
+   ],
+   [
+    "Liverpool",
+    7
+   ],
+   [
+    "Blackburn Rovers",
+    1
+   ],
+   [
+    "Liverpool U21",
+    2
+   ],
+   [
+    "Fulham",
+    1
+   ],
+   [
+    "Fulham U21",
+    1
+   ]
+  ]
+ },
+ "guillaume-restes": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Toulouse",
+    5
+   ]
+  ]
+ },
+ "giorgi-kochorashvili": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Sevilla",
+    1
+   ],
+   [
+    "Sporting CP",
+    1
+   ],
+   [
+    "Levante",
+    5
+   ],
+   [
+    "Girona",
+    1
+   ]
+  ]
+ },
+ "giannis-konstantelias": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Borussia Dortmund",
+    1
+   ],
+   [
+    "PAOK",
+    6
+   ],
+   [
+    "Eupen",
+    1
+   ]
+  ]
+ },
+ "francisco-trincao": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Al Ahli",
+    1
+   ],
+   [
+    "Sporting CP",
+    4
+   ],
+   [
+    "Wolverhampton Wanderers",
+    1
+   ],
+   [
+    "Barcelona",
+    1
+   ],
+   [
+    "Braga",
+    2
+   ]
+  ]
+ },
+ "femi-azeez": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brighton & Hove Albion",
+    1
+   ],
+   [
+    "Millwall",
+    3
+   ],
+   [
+    "Reading",
+    5
+   ]
+  ]
+ },
+ "dermot-mee": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Manchester United",
+    3
+   ],
+   [
+    "Manchester United U21",
+    1
+   ],
+   [
+    "Altrincham",
+    1
+   ]
+  ]
+ },
+ "carlos-romero": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Villarreal",
+    3
+   ],
+   [
+    "Espanyol",
+    2
+   ],
+   [
+    "Villarreal B",
+    2
+   ]
+  ]
+ },
+ "andrea-pinamonti": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Lazio",
+    1
+   ],
+   [
+    "Sassuolo",
+    3
+   ],
+   [
+    "Genoa",
+    2
+   ],
+   [
+    "Empoli",
+    1
+   ],
+   [
+    "Internazionale",
+    4
+   ],
+   [
+    "Frosinone",
+    1
+   ]
+  ]
+ },
+ "zavier-gozo": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Crystal Palace",
+    1
+   ],
+   [
+    "Crystal Palace U21",
+    1
+   ],
+   [
+    "Real Salt Lake",
+    3
+   ]
+  ]
+ },
+ "zadok-yohanna": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Brighton & Hove Albion",
+    1
+   ],
+   [
+    "AIK",
+    2
+   ]
+  ]
+ },
+ "tyler-morton": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Lyon",
+    2
+   ],
+   [
+    "Liverpool",
+    2
+   ],
+   [
+    "Liverpool U21",
+    3
+   ],
+   [
+    "Hull City",
+    1
+   ],
+   [
+    "Blackburn Rovers",
+    1
+   ]
+  ]
+ },
+ "salis-abdul-samed": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Nice",
+    2
+   ],
+   [
+    "Sunderland",
+    1
+   ],
+   [
+    "Lens",
+    2
+   ],
+   [
+    "Clermont Foot",
+    3
+   ]
+  ]
+ },
+ "romano-floriani": {
+  "d": "2026-12-30",
+  "src": "ESPN",
+  "clubs": [
+   [
+    "Lazio",
+    3
+   ],
+   [
+    "Cremonese",
+    1
+   ],
+   [
+    "Juve Stabia",
+    1
+   ],
+   [
+    "Pescara",
+    1
+   ]
+  ]
  }
 }
