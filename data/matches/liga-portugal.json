@@ -1,184 +1,6 @@
 {
- "updated": "2026-12-30T17:39+00:00",
+ "updated": "2026-12-30T20:44+00:00",
  "matches": [
-  {
-   "id": "401885363",
-   "league": "liga-portugal",
-   "date": "2026-12-22T18:45Z",
-   "state": "post",
-   "status": "STATUS_FULL_TIME",
-   "completed": true,
-   "home": "braga",
-   "away": "academico-de-viseu",
-   "hs": "3",
-   "as": "2",
-   "venue": "Estádio Municipal de Braga",
-   "detail": {
-    "events": [
-     {
-      "min": "44'",
-      "half": 1,
-      "k": "g",
-      "s": "home",
-      "who": "Gabriel Silva",
-      "out": ""
-     },
-     {
-      "min": "51'",
-      "half": 2,
-      "k": "y",
-      "s": "home",
-      "who": "Pau Víctor",
-      "out": ""
-     },
-     {
-      "min": "56'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Nils Mortimer",
-      "out": "Álvaro Zamora"
-     },
-     {
-      "min": "69'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "Nils Mortimer",
-      "out": ""
-     },
-     {
-      "min": "71'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Gabri Martínez",
-      "out": "Gabriel Silva"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Alejandro Mestanza",
-      "out": "Cihan Kahraman"
-     },
-     {
-      "min": "72'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Valery Fernández",
-      "out": "João Guilherme"
-     },
-     {
-      "min": "74'",
-      "half": 2,
-      "k": "y",
-      "s": "away",
-      "who": "Ewerton",
-      "out": ""
-     },
-     {
-      "min": "76'",
-      "half": 2,
-      "k": "pg",
-      "s": "home",
-      "who": "Pau Víctor",
-      "out": ""
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Jovan Milosevic",
-      "out": "Fran Navarro"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Diego Rodrigues",
-      "out": "Gorby"
-     },
-     {
-      "min": "78'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Mario Dorgeles",
-      "out": "Pau Víctor"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Paulinho",
-      "out": "Tomás Domingos"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "away",
-      "who": "Robinho",
-      "out": "Anthony Correia"
-     },
-     {
-      "min": "88'",
-      "half": 2,
-      "k": "s",
-      "s": "home",
-      "who": "Demir Ege Tiknaz",
-      "out": "João Moutinho"
-     },
-     {
-      "min": "90'",
-      "half": 2,
-      "k": "g",
-      "s": "away",
-      "who": "André Clóvis",
-      "out": ""
-     },
-     {
-      "min": "90'+4'",
-      "half": 2,
-      "k": "pg",
-      "s": "home",
-      "who": "Ricardo Horta",
-      "out": ""
-     }
-    ],
-    "stats": {
-     "home": {
-      "possessionPct": "55.5",
-      "totalShots": "23",
-      "shotsOnTarget": "8",
-      "wonCorners": "10",
-      "foulsCommitted": "10",
-      "offsides": "1",
-      "saves": "1",
-      "yellowCards": "1",
-      "redCards": "0"
-     },
-     "away": {
-      "possessionPct": "44.5",
-      "totalShots": "7",
-      "shotsOnTarget": "3",
-      "wonCorners": "5",
-      "foulsCommitted": "8",
-      "offsides": "1",
-      "saves": "5",
-      "yellowCards": "1",
-      "redCards": "0"
-     }
-    },
-    "attendance": null
-   }
-  },
   {
    "id": "401885358",
    "league": "liga-portugal",
@@ -1469,18 +1291,85 @@
    "id": "401885356",
    "league": "liga-portugal",
    "date": "2026-12-30T20:15Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
    "completed": false,
    "home": "estoril",
    "away": "alverca",
-   "hs": null,
-   "as": null,
+   "hs": "1",
+   "as": "0",
    "venue": "Estádio António Coimbra da Mota",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Martin Turk",
+      "jersey": "16",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ricard Sánchez",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Axel Camblan",
+      "jersey": "9",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Samuel Amissah",
+      "jersey": "35",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Xavier Sintes",
+      "jersey": "6",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Stelios Andreou",
+      "jersey": "25",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Antef Tsoungui",
+      "jersey": "5",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Jordan Holsgrove",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Yanis Begraoui",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Rafik Guitane",
+      "jersey": "99",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "João Carvalho",
+      "jersey": "12",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -1493,8 +1382,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Matheus Mendes",
+      "jersey": "31",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Diogo Spencer",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Isaac James",
+      "jersey": "12",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Julián Martinez",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Sergi Gómez",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Steven Baseya",
+      "jersey": "14",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ian Luccas",
+      "jersey": "25",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Rayan Lucas",
+      "jersey": "35",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Dawda Camara",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Chiquinho",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Figueiredo",
+      "jersey": "22",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [

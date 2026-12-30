@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:39+00:00",
+ "updated": "2026-12-30T20:43+00:00",
  "matches": [
   {
    "id": "401875057",
@@ -3344,6 +3344,184 @@
      "M",
      "M",
      "G"
+    ]
+   }
+  },
+  {
+   "id": "401874787",
+   "league": "serie-a",
+   "date": "2027-01-07T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "napoli",
+   "away": "cagliari",
+   "hs": null,
+   "as": null,
+   "venue": "Stadio Diego Armando Maradona",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Vanja Milinkovic-Savic",
+      "jersey": "32",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Giovanni Di Lorenzo",
+      "jersey": "22",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Costantino Favasuli",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Mathías Olivera",
+      "jersey": "17",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Benoît Badiashile",
+      "jersey": "5",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Rafa Marín",
+      "jersey": "16",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Billy Gilmour",
+      "jersey": "6",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Scott McTominay",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Rasmus Højlund",
+      "jersey": "19",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Matteo Politano",
+      "jersey": "21",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Noa Lang",
+      "jersey": "70",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Amir Rrahmani",
+     "Sam Beukema"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "B",
+     "M",
+     "B",
+     "B"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Elia Caprile",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Yukinari Sugawara",
+      "jersey": "28",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Adam Obert",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Juan Rodríguez",
+      "jersey": "15",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Yerry Mina",
+      "jersey": "26",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Zé Pedro",
+      "jersey": "2",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Michel Adopo",
+      "jersey": "8",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Alessandro Deiola",
+      "jersey": "14",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Daniel Maldini",
+      "jersey": "70",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "M'Bala Nzola",
+      "jersey": "18",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Harry Winks",
+      "jersey": "6",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "M",
+     "B",
+     "M"
     ]
    }
   }
