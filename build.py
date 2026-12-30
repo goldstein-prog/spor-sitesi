@@ -12,6 +12,7 @@ import hashlib, json, os, re, shutil, sys, unicodedata, html
 from datetime import date
 from valuation import fmt, POS_NAME
 from valuation_v2 import value  # formül v2 (2 Ara 2026)
+import transfer_blend as TB  # lig değiştiren oyuncu: çapa + karışım + %25 sınır (30 Ara 2026)
 import kits
 import match_pages
 import tahmin_page
@@ -248,9 +249,23 @@ if REVALUE:
 _rq_path = os.path.join(ROOT, "data/revalue_requests.json")
 _requests = {r["slug"]: r.get("reason", "") for r in (json.load(open(_rq_path, encoding="utf-8")) if os.path.exists(_rq_path) else [])}
 _done_requests = set()
+
+
+def _league_move(p, s):
+    """"Transfer" nedenli talepte oyuncu başka ligden geldiyse transferden önceki değer çapa olur."""
+    if not _requests[p["slug"]].startswith("Transfer"):
+        return
+    h = hist.get(p["slug"]) or []
+    old = _cb.get(h[-1].get("club")) if h else None
+    if old and old["league"]["id"] != p["club"]["league"]["id"]:
+        TB.open_entry(p, s["v"], old["slug"], TODAY)
+
+
 for p in all_players:
     s = snap["values"].get(p["slug"])
     if s and not REVALUE and p["slug"] in _requests:
+        _league_move(p, s)
+        TB.blend(p, TODAY)
         _done_requests.add(p["slug"])
         snap["values"][p["slug"]] = {"v": p["value"], "parts": p["parts"], "d": TODAY, "r": _requests[p["slug"]]}
         p["valued"], p["vreason"] = TODAY, _requests[p["slug"]]
@@ -266,6 +281,7 @@ for p in all_players:
         p["valued"] = s.get("d", snap["date"])
         p["vreason"] = s.get("r")
     else:  # yeniden değerleme ya da yeni eklenen oyuncu
+        TB.blend(p, TODAY)
         snap["values"][p["slug"]] = {"v": p["value"], "parts": p["parts"], "d": TODAY}
         p["valued"] = TODAY
         h = hist.setdefault(p["slug"], [])
@@ -274,6 +290,7 @@ for p in all_players:
         else:
             h[-1]["v"] = p["value"]
 json.dump(snap, open(snap_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+TB.save()
 # Serbest oyuncular (data/free_agents.json): son kulübündeki kaydıyla formülden bir kez değerlenir ve dondurulur.
 # Sitedeki bir kulübün kadrosunda yeniden görünen oyuncu (imza attı) listeden kendiliğinden çıkar.
 _fa_path = os.path.join(ROOT, "data", "free_agents.json")
@@ -933,7 +950,7 @@ METHOD = """<h1>Piyasa değerlerini nasıl hesaplıyoruz?</h1>
 <li><b>Performans:</b> Maç başına gol ve asist katkısının, mevkisinden beklenene oranı (forvet için maç başı 0,55). Etkisi ölçülüdür: sınırlar 0,80 - 1,30; defansta etkisi yarıya iner. En az 3 maç gerekir, veri yoksa nötr (1,00). Eski formülde üst sınır 1,60'tı; çok gol atan yıldızlarda çarpanlar üst üste binip değeri şişiriyordu.</li>
 <li><b>Milli oyuncu:</b> Bu sezon A milli takımda oynamış oyuncular ×1,11. Aynı lig içinde milli oyuncuların ödenmiş bedelleri formülün tahmininden ortalama %11 yüksek çıktığı için eklendi. Kaynak: ESPN (Dünya Kupası, Uluslar Ligi, hazırlık maçları); TFF alt liglerinde bu veri yoktur.</li>
 <li><b>Kulüp gücü:</b> Büyük kulüpler aynı oyuncuya daha fazla öder. Süper Lig'de bunu TFF'nin resmî harcama limitleriyle ölçüyoruz: güç = (kulübün limiti / lig ortancası)^0,92 (Galatasaray 8,1, ortadaki kulüpler 1 civarı, Alanyaspor 0,64; üs 41 Süper Lig bedeliyle test edildi, en iyisi 0,92). Bu güç <b>oyuncunun takımdaki rolüne göre</b> uygulanır: üs × (0,6 + 0,4 × süre payı). Düzenli oynayan tam prim alır; yedek ve gençler kısmen alır, hiç oynamayan genç bir oyuncu büyük kulüpte olduğu için değer kazanmaz. Resmî bütçe verisi olmayan liglerde büyüklük stat kapasitesi ve puan sırasıyla tahmin edilir ve yalnız görece küçük kulüpleri aşağı çeker.</li>
-<li><b>Geldiği lig:</b> Seviye, oyuncunun kendi liginin ortalamasına göre verilir. Başka bir lige transfer olan oyuncunun değeri yalnızca yeni ligin tabanıyla hesaplanırsa çöker; bu yüzden böyle bir oyuncuya editör kararıyla "Geldiği lig" çarpanı uygulanabilir (şu an: Richarlison, Tottenham'daki değeri korunur).</li>
+<li><b>Geldiği lig:</b> Seviye, oyuncunun kendi liginin ortalamasına göre verilir. Bu yüzden başka bir lige transfer olan oyuncunun değeri yalnızca yeni ligin formülüyle hesaplanırsa çöker ya da şişer. Lig değiştiren oyuncuda transferden önceki değer başlangıç noktasıdır: transferden sonraki ilk değerlemede değerin %70'i bu eski değerden, %30'u yeni ligdeki formülden gelir; sonraki her değerlemede formülün payı 20 puan artar (%50, %70, %90, %100). Bir değerlemede değer en fazla %25 değişir. Formülün payı %100'e ulaşınca oyuncu normal formüle döner.</li>
 <li><b>Üst sınır:</b> Hesaplanan değer €150 milyonu aşarsa aşan kısmın yarısı yansıtılır.</li></ul>
 <h2 id="mac">Maç kazanma ihtimali</h2>
 <p>Maç sayfalarındaki ihtimaller kendi modelimizle hesaplanır, bahis oranı kullanılmaz. Her takıma bir güç puanı verilir: <b>0,55 × ln(kadro değeri / lig ortalaması) + 0,45 × maç başı averaj</b>. İki takımın güç farkından beklenen goller bulunur (ev sahibi için ortalama 1,45, deplasman için 1,15 gol, güç farkına göre artar ya da azalır) ve ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti ihtimalleri Poisson dağılımıyla hesaplanır. Muhtemel 11, takımın son maçtaki ilk 11'idir; resmî 11 açıklanınca o kullanılır. Son 3 maçın en az 2'sinde ilk 11'de olup son maçın kadrosunda bulunmayan oyuncular ayrıca belirtilir.</p>
