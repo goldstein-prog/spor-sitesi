@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:50+00:00",
+ "updated": "2026-12-30T17:39+00:00",
  "matches": [
   {
    "id": "401875057",
@@ -3168,6 +3168,181 @@
      "G",
      "B",
      "B",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401874999",
+   "league": "serie-a",
+   "date": "2027-01-07T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "sassuolo",
+   "away": "udinese",
+   "hs": null,
+   "as": null,
+   "venue": "Mapei Stadium",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Arijanet Muric",
+      "jersey": "49",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Ignace van der Brempt",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Rafael Obrador",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Nemanja Matic",
+      "jersey": "18",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Jay Idzes",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Duje Caleta-Car",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Sulemana",
+      "jersey": "55",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Kristian Thorstvedt",
+      "jersey": "42",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Sebastiano Esposito",
+      "jersey": "94",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Domenico Berardi",
+      "jersey": "10",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Armand Laurienté",
+      "jersey": "45",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "M",
+     "G",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Maduka Okoye",
+      "jersey": "40",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "James Abankwah",
+      "jersey": "14",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Hassane Kamara",
+      "jersey": "11",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Oumar Solet",
+      "jersey": "28",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Christian Kabasele",
+      "jersey": "27",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Matteo Palma",
+      "jersey": "16",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Sandi Lovric",
+      "jersey": "4",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Jurgen Ekkelenkamp",
+      "jersey": "32",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Bayo Youssouf",
+      "jersey": "15",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Nicolò Zaniolo",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Jesper Karlström",
+      "jersey": "8",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "G",
+     "M",
+     "M",
      "G"
     ]
    }
