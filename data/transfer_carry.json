@@ -1,4 +1,10 @@
 {
  "_not": "Lig değiştiren oyuncular (transfer_blend.py): capa = transferden önceki değer, n = transferden sonra yapılan değerleme sayısı, son = en son gösterilen değer. build.py yazar; elle yazılmaz. Richarlison kaydı 30 Ara 2026'da açıldı (kullanıcı kararı): çapa Tottenham'daki €21 mn; 25 Ara'daki geri alma karışım adımı sayılmadı.",
- "richarlison@trabzonspor": {"capa": 21.0, "from": "tottenham-hotspur", "d": "2026-12-24", "n": 0, "son": 21.0}
+ "richarlison@trabzonspor": {
+  "capa": 21.0,
+  "from": "tottenham-hotspur",
+  "d": "2026-12-24",
+  "n": 0,
+  "son": 21.0
+ }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:39+00:00",
+ "updated": "2026-12-30T10:50+00:00",
  "matches": [
   {
    "id": "401892116",
@@ -828,15 +828,180 @@
    "id": "401892111",
    "league": "a-league",
    "date": "2026-12-30T08:40Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "brisbane-roar-fc",
    "away": "perth-glory-fc",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "venue": "Dolphin Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "4'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Giovanni De Abreu",
+      "out": ""
+     },
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Joel King",
+      "out": ""
+     },
+     {
+      "min": "38'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Giovanni De Abreu",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "William Freney",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "William Freney",
+      "out": ""
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jordan Lauton",
+      "out": "Nam Tae-Hee"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Virgiliu Postolachi",
+      "out": "Nathan Amanatidis"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Henry Hore",
+      "out": ""
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Emin Durakovic",
+      "out": "Marko Ilic"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tom Lawrence",
+      "out": "Pieter Jacobsz"
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Matthew Ellis",
+      "out": "Giovanni De Abreu"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Noah Maieroni",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Sabit Ngor",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dimitrios Valkanis",
+      "out": "Milorad Stajic"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Max Court",
+      "out": "Tyrese Francois"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Max Court",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Andriano Lebib",
+      "out": "Charbel Shamoon"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "57.1",
+      "totalShots": "18",
+      "shotsOnTarget": "5",
+      "wonCorners": "6",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "4",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "42.9",
+      "totalShots": "14",
+      "shotsOnTarget": "7",
+      "wonCorners": "0",
+      "foulsCommitted": "12",
+      "offsides": "0",
+      "saves": "4",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401892110",

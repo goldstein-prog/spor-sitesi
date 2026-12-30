@@ -34,8 +34,8 @@
   },
   {
    "team": "Brisbane Roar FC",
-   "o": 7,
-   "av": 1,
+   "o": 8,
+   "av": -1,
    "p": 14
   },
   {
@@ -45,16 +45,16 @@
    "p": 12
   },
   {
+   "team": "Perth Glory FC",
+   "o": 9,
+   "av": 2,
+   "p": 10
+  },
+  {
    "team": "Melbourne Victory",
    "o": 9,
    "av": -1,
    "p": 9
-  },
-  {
-   "team": "Perth Glory FC",
-   "o": 8,
-   "av": 0,
-   "p": 7
   },
   {
    "team": "Central Coast Mariners FC",
