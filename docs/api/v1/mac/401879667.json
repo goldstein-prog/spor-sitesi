@@ -1,1 +1,1 @@
-{"id":"401879667","league":"championship","date":"2026-12-29T19:45Z","completed":false,"home":"west-bromwich-albion","away":"preston-north-end","score":null,"venue":"The Hawthorns","referee":null,"prob":{"home":0.667,"draw":0.198,"away":0.135},"xg":[2.07,0.81]}
+{"id":"401879667","league":"championship","date":"2026-12-29T19:45Z","completed":true,"home":"west-bromwich-albion","away":"preston-north-end","score":["0","6"],"venue":"The Hawthorns","referee":null,"prob":{"home":0.618,"draw":0.217,"away":0.165},"xg":[1.91,0.87]}

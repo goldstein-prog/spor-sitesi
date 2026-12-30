@@ -1,1 +1,1 @@
-{"id":"401879677","league":"championship","date":"2026-12-29T20:00Z","completed":false,"home":"birmingham-city","away":"cardiff-city","score":null,"venue":"St. Andrew's Stadium","referee":null,"prob":{"home":0.56,"draw":0.235,"away":0.205},"xg":[1.75,0.95]}
+{"id":"401879677","league":"championship","date":"2026-12-29T20:00Z","completed":true,"home":"birmingham-city","away":"cardiff-city","score":["3","4"],"venue":"St. Andrew's Stadium","referee":null,"prob":{"home":0.55,"draw":0.238,"away":0.212},"xg":[1.72,0.97]}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "week": 17,
  "rows": [
   {
@@ -10,15 +10,21 @@
   },
   {
    "team": "Manchester City",
-   "o": 17,
+   "o": 18,
    "av": 12,
-   "p": 34
+   "p": 35
   },
   {
    "team": "Brighton",
-   "o": 17,
+   "o": 18,
    "av": 25,
-   "p": 33
+   "p": 34
+  },
+  {
+   "team": "Leeds United",
+   "o": 18,
+   "av": 13,
+   "p": 30
   },
   {
    "team": "Liverpool",
@@ -33,12 +39,6 @@
    "p": 28
   },
   {
-   "team": "Leeds United",
-   "o": 17,
-   "av": 8,
-   "p": 27
-  },
-  {
    "team": "Brentford",
    "o": 17,
    "av": 12,
@@ -51,22 +51,22 @@
    "p": 26
   },
   {
-   "team": "Hull City",
-   "o": 17,
-   "av": 6,
-   "p": 25
-  },
-  {
    "team": "Newcastle United",
    "o": 17,
    "av": 3,
    "p": 25
   },
   {
-   "team": "Tottenham Hotspur",
-   "o": 17,
+   "team": "Hull City",
+   "o": 18,
    "av": 1,
-   "p": 23
+   "p": 25
+  },
+  {
+   "team": "Tottenham Hotspur",
+   "o": 18,
+   "av": 1,
+   "p": 24
   },
   {
    "team": "Bournemouth",
@@ -75,15 +75,15 @@
    "p": 23
   },
   {
+   "team": "Everton",
+   "o": 18,
+   "av": -7,
+   "p": 19
+  },
+  {
    "team": "Nottingham Forest",
    "o": 17,
    "av": -6,
-   "p": 18
-  },
-  {
-   "team": "Everton",
-   "o": 17,
-   "av": -7,
    "p": 18
   },
   {

@@ -1,1 +1,1 @@
-{"id":"401879676","league":"championship","date":"2026-12-29T19:45Z","completed":false,"home":"bristol-city","away":"stoke-city","score":null,"venue":"Ashton Gate","referee":null,"prob":{"home":0.274,"draw":0.256,"away":0.47},"xg":[1.1,1.52]}
+{"id":"401879676","league":"championship","date":"2026-12-29T19:45Z","completed":true,"home":"bristol-city","away":"stoke-city","score":["0","3"],"venue":"Ashton Gate","referee":null,"prob":{"home":0.259,"draw":0.253,"away":0.489},"xg":[1.07,1.56]}

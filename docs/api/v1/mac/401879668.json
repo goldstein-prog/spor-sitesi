@@ -1,1 +1,1 @@
-{"id":"401879668","league":"championship","date":"2026-12-29T19:45Z","completed":false,"home":"watford","away":"wolves","score":null,"venue":"Vicarage Road","referee":null,"prob":{"home":0.283,"draw":0.258,"away":0.46},"xg":[1.11,1.5]}
+{"id":"401879668","league":"championship","date":"2026-12-29T19:45Z","completed":true,"home":"watford","away":"wolves","score":["0","0"],"venue":"Vicarage Road","referee":null,"prob":{"home":0.287,"draw":0.258,"away":0.455},"xg":[1.12,1.48]}

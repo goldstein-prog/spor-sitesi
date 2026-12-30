@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:10+00:00",
+ "updated": "2026-12-30T02:39+00:00",
  "matches": [
   {
    "id": "401885363",
@@ -1259,175 +1259,210 @@
    "id": "401885350",
    "league": "liga-portugal",
    "date": "2026-12-29T20:45Z",
-   "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "benfica",
    "away": "sporting-cp",
-   "hs": "0",
+   "hs": "3",
    "as": "1",
    "venue": "Estádio da Luz",
-   "home_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "Anatoliy Trubin",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+      "min": "5'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Rodrigo Zalazar",
+      "out": ""
      },
      {
-      "name": "Alexander Bah",
-      "jersey": "6",
-      "place": 2,
-      "pos": "RB"
+      "min": "13'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Luis Suárez",
+      "out": ""
      },
      {
-      "name": "Samuel Dahl",
-      "jersey": "26",
-      "place": 3,
-      "pos": "LB"
+      "min": "23'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Rodrigo Zalazar",
+      "out": ""
      },
      {
-      "name": "João Palhinha",
-      "jersey": "36",
-      "place": 4,
-      "pos": "LM"
+      "min": "25'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Vangelis Pavlidis",
+      "out": ""
      },
      {
-      "name": "Tomás Araújo",
-      "jersey": "44",
-      "place": 5,
-      "pos": "CD-R"
+      "min": "28'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Enzo Barrenechea",
+      "out": ""
      },
      {
-      "name": "Clément Lenglet",
-      "jersey": "2",
-      "place": 6,
-      "pos": "CD-L"
+      "min": "34'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Gianluca Prestianni",
+      "out": ""
      },
      {
-      "name": "Andreas Schjelderup",
-      "jersey": "21",
-      "place": 7,
-      "pos": "AM-R"
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Gianluca Prestianni",
+      "out": ""
      },
      {
-      "name": "Fredrik Aursnes",
-      "jersey": "8",
-      "place": 8,
-      "pos": "RM"
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Sergi Altimira",
+      "out": ""
      },
      {
-      "name": "Vangelis Pavlidis",
-      "jersey": "14",
-      "place": 9,
-      "pos": "F"
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rafa Silva",
+      "out": "Claudio Echeverri"
      },
      {
-      "name": "Claudio Echeverri",
-      "jersey": "30",
-      "place": 10,
-      "pos": "AM"
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Pedro Lima",
+      "out": "Rodrigo Zalazar"
      },
      {
-      "name": "Gianluca Prestianni",
-      "jersey": "25",
-      "place": 11,
-      "pos": "AM-L"
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Nestory Irankunda",
+      "out": "Issa Doumbia"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Pedro Lima",
+      "out": ""
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Dodi Lukébakio",
+      "out": "Andreas Schjelderup"
+     },
+     {
+      "min": "73'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daniel Banjaqui",
+      "out": "Alexander Bah"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jhon Durán",
+      "out": "Vangelis Pavlidis"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Georgiy Sudakov",
+      "out": "Fredrik Aursnes"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Geny Catamo",
+      "out": "Luis Guilherme"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Fotis Ioannidis",
+      "out": "Silas Andersen"
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Maxi Araújo",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "João Palhinha",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "og",
+      "s": "home",
+      "who": "Gonçalo Inácio",
+      "out": ""
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "G",
-     "G",
-     "G",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Kaique",
-      "jersey": "30",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "39.2",
+      "totalShots": "18",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "14",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
      },
-     {
-      "name": "Iván Fresneda",
-      "jersey": "22",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Maxi Araújo",
-      "jersey": "20",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "Silas Andersen",
-      "jersey": "4",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "Eduardo Felicíssimo",
-      "jersey": "73",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Gonçalo Inácio",
-      "jersey": "25",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Luis Guilherme",
-      "jersey": "31",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Sergi Altimira",
-      "jersey": "5",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Luis Suárez",
-      "jersey": "97",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Rodrigo Zalazar",
-      "jersey": "17",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Issa Doumbia",
-      "jersey": "77",
-      "place": 11,
-      "pos": "AM-L"
+     "away": {
+      "possessionPct": "60.8",
+      "totalShots": "13",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "24",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "5",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "M",
-     "G",
-     "G",
-     "G"
-    ]
+    },
+    "attendance": null
    }
   },
   {
@@ -1634,8 +1669,8 @@
       "pos": "RB"
      },
      {
-      "name": "Salvador Blopa",
-      "jersey": "70",
+      "name": "Maxi Araújo",
+      "jersey": "20",
       "place": 3,
       "pos": "LB"
      },
@@ -1682,22 +1717,20 @@
       "pos": "AM"
      },
      {
-      "name": "Flávio Gonçalves",
-      "jersey": "58",
+      "name": "Issa Doumbia",
+      "jersey": "77",
       "place": 11,
       "pos": "AM-L"
      }
     ],
-    "out": [
-     "Maxi Araújo"
-    ],
+    "out": [],
     "banned": [],
     "form": [
-     "G",
      "M",
      "G",
      "G",
-     "G"
+     "G",
+     "M"
     ]
    },
    "away_team": {
