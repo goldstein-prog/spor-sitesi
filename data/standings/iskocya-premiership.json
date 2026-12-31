@@ -1,78 +1,78 @@
 {
- "updated": "2026-12-30",
- "week": 19,
+ "updated": "2026-12-31",
+ "week": 20,
  "rows": [
   {
    "team": "Rangers",
-   "o": 19,
-   "av": 25,
-   "p": 48
+   "o": 20,
+   "av": 28,
+   "p": 51
   },
   {
    "team": "Celtic",
-   "o": 19,
-   "av": 28,
-   "p": 44
+   "o": 20,
+   "av": 29,
+   "p": 47
   },
   {
    "team": "Heart of Midlothian",
-   "o": 19,
+   "o": 20,
    "av": 23,
-   "p": 38
+   "p": 39
   },
   {
    "team": "Dundee United",
-   "o": 19,
-   "av": -3,
+   "o": 20,
+   "av": -4,
    "p": 29
   },
   {
    "team": "Falkirk",
-   "o": 20,
-   "av": 4,
+   "o": 21,
+   "av": 3,
    "p": 27
   },
   {
    "team": "Dundee",
-   "o": 20,
-   "av": -12,
+   "o": 21,
+   "av": -15,
    "p": 23
   },
   {
    "team": "Motherwell",
-   "o": 20,
+   "o": 21,
    "av": -6,
-   "p": 21
+   "p": 22
   },
   {
    "team": "St Johnstone",
-   "o": 19,
+   "o": 20,
    "av": -7,
-   "p": 21
+   "p": 22
   },
   {
    "team": "Aberdeen",
-   "o": 20,
+   "o": 21,
    "av": -9,
+   "p": 22
+  },
+  {
+   "team": "Hibernian",
+   "o": 20,
+   "av": -8,
+   "p": 21
+  },
+  {
+   "team": "Kilmarnock",
+   "o": 21,
+   "av": -16,
    "p": 21
   },
   {
    "team": "St Mirren",
-   "o": 20,
-   "av": -17,
+   "o": 21,
+   "av": -18,
    "p": 21
-  },
-  {
-   "team": "Hibernian",
-   "o": 19,
-   "av": -9,
-   "p": 18
-  },
-  {
-   "team": "Kilmarnock",
-   "o": 20,
-   "av": -17,
-   "p": 18
   }
  ]
 }

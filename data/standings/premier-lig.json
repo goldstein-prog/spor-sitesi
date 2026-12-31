@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30",
- "week": 17,
+ "updated": "2026-12-31",
+ "week": 18,
  "rows": [
   {
    "team": "Arsenal",
-   "o": 17,
-   "av": 14,
-   "p": 38
+   "o": 18,
+   "av": 15,
+   "p": 41
   },
   {
    "team": "Manchester City",
@@ -21,40 +21,46 @@
    "p": 34
   },
   {
+   "team": "Liverpool",
+   "o": 18,
+   "av": 10,
+   "p": 33
+  },
+  {
    "team": "Leeds United",
    "o": 18,
    "av": 13,
    "p": 30
   },
   {
-   "team": "Liverpool",
-   "o": 17,
-   "av": 7,
-   "p": 30
-  },
-  {
-   "team": "Aston Villa",
-   "o": 17,
-   "av": 8,
-   "p": 28
-  },
-  {
    "team": "Brentford",
-   "o": 17,
-   "av": 12,
-   "p": 26
+   "o": 18,
+   "av": 14,
+   "p": 29
   },
   {
    "team": "Chelsea",
-   "o": 17,
+   "o": 18,
+   "av": 7,
+   "p": 29
+  },
+  {
+   "team": "Aston Villa",
+   "o": 18,
+   "av": 5,
+   "p": 28
+  },
+  {
+   "team": "Newcastle United",
+   "o": 18,
    "av": 3,
    "p": 26
   },
   {
-   "team": "Newcastle United",
-   "o": 17,
-   "av": 3,
-   "p": 25
+   "team": "Bournemouth",
+   "o": 18,
+   "av": 1,
+   "p": 26
   },
   {
    "team": "Hull City",
@@ -69,10 +75,10 @@
    "p": 24
   },
   {
-   "team": "Bournemouth",
-   "o": 17,
-   "av": -1,
-   "p": 23
+   "team": "Nottingham Forest",
+   "o": 18,
+   "av": -6,
+   "p": 19
   },
   {
    "team": "Everton",
@@ -81,45 +87,39 @@
    "p": 19
   },
   {
-   "team": "Nottingham Forest",
-   "o": 17,
-   "av": -6,
-   "p": 18
+   "team": "Manchester United",
+   "o": 18,
+   "av": -10,
+   "p": 17
   },
   {
    "team": "Sunderland",
-   "o": 17,
-   "av": -9,
+   "o": 18,
+   "av": -11,
    "p": 17
   },
   {
    "team": "Coventry City",
-   "o": 17,
-   "av": -19,
+   "o": 18,
+   "av": -21,
    "p": 16
   },
   {
-   "team": "Manchester United",
-   "o": 17,
-   "av": -12,
-   "p": 14
-  },
-  {
    "team": "Fulham",
-   "o": 17,
-   "av": -12,
+   "o": 18,
+   "av": -13,
    "p": 13
   },
   {
    "team": "Crystal Palace",
-   "o": 17,
-   "av": -16,
+   "o": 18,
+   "av": -18,
    "p": 13
   },
   {
    "team": "Ipswich Town",
-   "o": 17,
-   "av": -17,
+   "o": 18,
+   "av": -21,
    "p": 13
   }
  ]

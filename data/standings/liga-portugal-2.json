@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "week": 16,
  "rows": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "team": "Lusitânia Lourosa",
-   "o": 15,
+   "o": 16,
    "w": 8,
-   "d": 5,
+   "d": 6,
    "l": 2,
    "av": 11,
-   "p": 29
+   "p": 30
   },
   {
    "team": "Benfica B",
@@ -76,12 +76,12 @@
   },
   {
    "team": "União de Leiria",
-   "o": 14,
+   "o": 15,
    "w": 5,
-   "d": 4,
+   "d": 5,
    "l": 5,
    "av": 0,
-   "p": 19
+   "p": 20
   },
   {
    "team": "Torreense",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:44+00:00",
+ "updated": "2026-12-31T02:33+00:00",
  "matches": [
   {
    "id": "401878302",
@@ -1015,85 +1015,987 @@
    "id": "401878296",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "aberdeen",
    "away": "motherwell",
    "hs": "1",
    "as": "1",
    "venue": "Pittodrie Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "8'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Lukas Fadinger",
+      "out": ""
+     },
+     {
+      "min": "20'",
+      "half": 1,
+      "k": "r",
+      "s": "away",
+      "who": "Lukas Fadinger",
+      "out": ""
+     },
+     {
+      "min": "21'",
+      "half": 1,
+      "k": "pg",
+      "s": "home",
+      "who": "Kevin Nisbet",
+      "out": ""
+     },
+     {
+      "min": "25'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Dylan Levitt",
+      "out": "Tom Sparrow"
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Jack Milne",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Regan Charles-Cook",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nesta Guinness-Walker",
+      "out": "Nicky Devlin"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ayoub Mouloua",
+      "out": "Tony Yogane"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jordan McGhee",
+      "out": "Regan Charles-Cook"
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Stuart Armstrong",
+      "out": "Gavin Molloy"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jardell Kanga",
+      "out": "Alexander Lowry"
+     },
+     {
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Andrew Fasanya",
+      "out": "Hicham Mahou"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Seb Palmer-Houlden",
+      "out": "Tawanda Maswanhise"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ante Palaversa",
+      "out": "Alexander Briedl"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "69.2",
+      "totalShots": "14",
+      "shotsOnTarget": "4",
+      "wonCorners": "7",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "30.8",
+      "totalShots": "12",
+      "shotsOnTarget": "2",
+      "wonCorners": "4",
+      "foulsCommitted": "9",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "1"
+     }
+    },
+    "attendance": 17125
+   }
   },
   {
    "id": "401878295",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "dundee-united",
    "away": "celtic",
    "hs": "1",
-   "as": "1",
+   "as": "2",
    "venue": "Tannadice Park",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "19'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Camilo Durán",
+      "out": ""
+     },
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Luke McCowan",
+      "out": "Benjamin Nygren"
+     },
+     {
+      "min": "42'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Bert Esselink",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "pm",
+      "s": "away",
+      "who": "Camilo Durán",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "pm",
+      "s": "home",
+      "who": "Jack Walton",
+      "out": ""
+     },
+     {
+      "min": "61'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Camilo Durán",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Dylan Tait",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Mehdi Merghem",
+      "out": "Emmanuel Agyei"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Haissem Hassan",
+      "out": "James Forrest"
+     },
+     {
+      "min": "72'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Shim Mheuka",
+      "out": "Camilo Durán"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jota",
+      "out": "Yang Hyun-Jun"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Dane Murray",
+      "out": "Kieran Tierney"
+     },
+     {
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lachlan Rose",
+      "out": "Daniel Bennie"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Idjessi Metoko",
+      "out": "Zachary Sapsford"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Panutche Camara",
+      "out": "Abdoulaye Yoro"
+     },
+     {
+      "min": "86'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Luke McCowan",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Joel Van Den Berg",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.8",
+      "totalShots": "12",
+      "shotsOnTarget": "7",
+      "wonCorners": "5",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.2",
+      "totalShots": "24",
+      "shotsOnTarget": "7",
+      "wonCorners": "7",
+      "foulsCommitted": "8",
+      "offsides": "2",
+      "saves": "6",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": 13515
+   }
   },
   {
    "id": "401878294",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "hibernian",
    "away": "st-mirren",
    "hs": "1",
    "as": "0",
    "venue": "Easter Road",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Thibault Klidje",
+      "out": ""
+     },
+     {
+      "min": "39'",
+      "half": 1,
+      "k": "s",
+      "s": "home",
+      "who": "Jacob Devaney",
+      "out": "Miguel Chaiwa"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Alex Williams",
+      "out": "Callum Wright"
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Samuel Ramos",
+      "out": "Fraser Taylor"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Nicky Cadden",
+      "out": "Martin Boyle"
+     },
+     {
+      "min": "66'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jack Iredale",
+      "out": "Adam Major"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Eseosa Sule",
+      "out": "Nikolas Agrafiotis"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jake Young",
+      "out": "Calvin Ramsay"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Henry Fieldson",
+      "out": ""
+     },
+     {
+      "min": "87'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Luke Douglas",
+      "out": "Ryan Carr"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Alexander Gogic",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "52.5",
+      "totalShots": "7",
+      "shotsOnTarget": "1",
+      "wonCorners": "3",
+      "foulsCommitted": "11",
+      "offsides": "1",
+      "saves": "6",
+      "yellowCards": "0",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "47.5",
+      "totalShots": "22",
+      "shotsOnTarget": "7",
+      "wonCorners": "9",
+      "foulsCommitted": "13",
+      "offsides": "0",
+      "saves": "0",
+      "yellowCards": "2",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401878293",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "kilmarnock",
    "away": "falkirk",
    "hs": "2",
-   "as": "0",
+   "as": "1",
    "venue": "The BBSP Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Joe Hugill",
+      "out": ""
+     },
+     {
+      "min": "27'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Tom Lowery",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Cathal McCarthy",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Jacob Murrell",
+      "out": ""
+     },
+     {
+      "min": "45'+3'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Joe Hugill",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Craig Sibbald",
+      "out": "Owen Eames"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Finn Yeats",
+      "out": "Ben Krauhaus"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Rory McKenzie",
+      "out": "Greg Kiltie"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Erik Ring",
+      "out": "Jamie Brandon"
+     },
+     {
+      "min": "68'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ethan Laidlaw",
+      "out": "Coll Donaldson"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Connor Allan",
+      "out": "Jack Mcmillan"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ieuan Owen",
+      "out": "Djenario Daniels"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Aaron Tshibola",
+      "out": "Tom Lowery"
+     },
+     {
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Rory McKenzie",
+      "out": ""
+     },
+     {
+      "min": "81'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Ben Parkinson",
+      "out": "Ross Maciver"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mark O'Hara",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Ben Parkinson",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "46",
+      "totalShots": "10",
+      "shotsOnTarget": "5",
+      "wonCorners": "4",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "3",
+      "yellowCards": "4",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "54",
+      "totalShots": "10",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "3",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 5101
+   }
   },
   {
    "id": "401878292",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "rangers",
    "away": "dundee",
-   "hs": "2",
+   "hs": "3",
    "as": "0",
    "venue": "Ibrox Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "11'",
+      "half": 1,
+      "k": "r",
+      "s": "away",
+      "who": "Owen Goodman",
+      "out": ""
+     },
+     {
+      "min": "14'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Kieran O'Hara",
+      "out": "Bradley Fink"
+     },
+     {
+      "min": "15'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Kim Min-Su",
+      "out": ""
+     },
+     {
+      "min": "22'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Emmanuel Fernandez",
+      "out": ""
+     },
+     {
+      "min": "28'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Kim Min-Su",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Joe Westley",
+      "out": "Ashley Hay"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ben Godfrey",
+      "out": "Emmanuel Fernandez"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Bojan Miovski",
+      "out": "Tochi Phil Chukwuani"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "James Penrice",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Joe Wright",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Zan Besir",
+      "out": "Ryan Finnigan"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Matai Akinmboni",
+      "out": "Imari Samuels"
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "James Penrice",
+      "out": ""
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Findlay Curtis",
+      "out": "Badredine Bouanani"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Vanja Dragojevic",
+      "out": "Kim Min-Su"
+     },
+     {
+      "min": "79'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Alan Forrest",
+      "out": "Callum Jones"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lawrence Shankland",
+      "out": "Ryan Naderi"
+     },
+     {
+      "min": "89'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Drey Wright",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "79.3",
+      "totalShots": "23",
+      "shotsOnTarget": "5",
+      "wonCorners": "13",
+      "foulsCommitted": "9",
+      "offsides": "1",
+      "saves": "0",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "20.7",
+      "totalShots": "1",
+      "shotsOnTarget": "0",
+      "wonCorners": "1",
+      "foulsCommitted": "10",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "1"
+     }
+    },
+    "attendance": 50990
+   }
   },
   {
    "id": "401878291",
    "league": "iskocya-premiership",
    "date": "2026-12-30T19:45Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "st-johnstone",
    "away": "heart-of-midlothian",
    "hs": "0",
    "as": "0",
    "venue": "McDiarmid Park",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "5'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Cheick Diabaté",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Jason Holt",
+      "out": "Macauley Tait"
+     },
+     {
+      "min": "58'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kai Fotheringham",
+      "out": "Taylor Steven"
+     },
+     {
+      "min": "59'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Pierre Landry Kabore",
+      "out": ""
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "James Wilson",
+      "out": "Pierre Landry Kabore"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tom Renaud",
+      "out": "Laurent Mendy"
+     },
+     {
+      "min": "60'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Josh Fowler",
+      "out": ""
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Liam Smith",
+      "out": "Joel Cotterill"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Danny Schmidt",
+      "out": "Josh Fowler"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tómas Magnússon",
+      "out": "Oisin McEntee"
+     },
+     {
+      "min": "67'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Christian Borchgrevink",
+      "out": "Stephen Kingsley"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "pm",
+      "s": "home",
+      "who": "Josh Campbell",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "pm",
+      "s": "away",
+      "who": "Beau Reus",
+      "out": ""
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Amadou Ba-Sy",
+      "out": "Severin Sabri Guendouz"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "44.8",
+      "totalShots": "10",
+      "shotsOnTarget": "5",
+      "wonCorners": "2",
+      "foulsCommitted": "8",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "55.2",
+      "totalShots": "14",
+      "shotsOnTarget": "5",
+      "wonCorners": "7",
+      "foulsCommitted": "15",
+      "offsides": "1",
+      "saves": "5",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 7192
+   }
   },
   {
    "id": "401878290",

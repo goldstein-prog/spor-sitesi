@@ -1,1 +1,1 @@
-{"id":"401878296","league":"iskocya-premiership","date":"2026-12-30T19:45Z","completed":false,"home":"aberdeen","away":"motherwell","score":null,"venue":"Pittodrie Stadium","referee":null,"prob":{"home":0.418,"draw":0.263,"away":0.32},"xg":[1.4,1.19]}
+{"id":"401878296","league":"iskocya-premiership","date":"2026-12-30T19:45Z","completed":true,"home":"aberdeen","away":"motherwell","score":["1","1"],"venue":"Pittodrie Stadium","referee":null,"prob":{"home":0.418,"draw":0.263,"away":0.319},"xg":[1.4,1.19]}
