@@ -33,6 +33,12 @@
    "p": 33
   },
   {
+   "team": "Al Ettifaq",
+   "o": 17,
+   "av": -2,
+   "p": 25
+  },
+  {
    "team": "Al Shabab",
    "o": 16,
    "av": 8,
@@ -46,21 +52,21 @@
   },
   {
    "team": "Al Kholood",
-   "o": 16,
-   "av": -5,
+   "o": 17,
+   "av": -7,
    "p": 23
-  },
-  {
-   "team": "Al Ettifaq",
-   "o": 16,
-   "av": -3,
-   "p": 22
   },
   {
    "team": "Al Diriyah",
    "o": 16,
    "av": -2,
    "p": 20
+  },
+  {
+   "team": "Al Hazem",
+   "o": 17,
+   "av": -7,
+   "p": 16
   },
   {
    "team": "Al Khaleej",
@@ -70,8 +76,8 @@
   },
   {
    "team": "Al Fayha",
-   "o": 16,
-   "av": -6,
+   "o": 17,
+   "av": -7,
    "p": 15
   },
   {
@@ -79,12 +85,6 @@
    "o": 16,
    "av": -12,
    "p": 14
-  },
-  {
-   "team": "Al Hazem",
-   "o": 16,
-   "av": -9,
-   "p": 13
   },
   {
    "team": "Al Riyadh",

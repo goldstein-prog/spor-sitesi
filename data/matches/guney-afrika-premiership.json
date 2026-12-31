@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-31T02:33+00:00",
+ "updated": "2026-12-31T17:52+00:00",
  "matches": [
-  {
-   "id": "401901977",
-   "league": "guney-afrika-premiership",
-   "date": "2026-12-23T17:30Z",
-   "state": "post",
-   "status": "STATUS_POSTPONED",
-   "completed": false,
-   "home": "durban-city",
-   "away": "chippa-united",
-   "hs": "0",
-   "as": "0",
-   "venue": "Chatsworth Stadium",
-   "light": true
-  },
   {
    "id": "401901969",
    "league": "guney-afrika-premiership",
@@ -41,6 +27,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Loftus Versfeld Stadium",
+   "light": true
+  },
+  {
+   "id": "401901976",
+   "league": "guney-afrika-premiership",
+   "date": "2027-01-08T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "milford-fc",
+   "away": "marumo-gallants",
+   "hs": "0",
+   "as": "0",
+   "venue": "Princess Magogo Stadium",
    "light": true
   }
  ]

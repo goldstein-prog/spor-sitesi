@@ -15,6 +15,12 @@
    "p": 17
   },
   {
+   "team": "Melbourne City FC",
+   "o": 9,
+   "av": 5,
+   "p": 17
+  },
+  {
    "team": "Sydney FC",
    "o": 9,
    "av": 5,
@@ -25,12 +31,6 @@
    "o": 9,
    "av": 3,
    "p": 15
-  },
-  {
-   "team": "Melbourne City FC",
-   "o": 8,
-   "av": 2,
-   "p": 14
   },
   {
    "team": "Brisbane Roar FC",
@@ -58,8 +58,8 @@
   },
   {
    "team": "Central Coast Mariners FC",
-   "o": 9,
-   "av": -9,
+   "o": 10,
+   "av": -12,
    "p": 6
   },
   {
