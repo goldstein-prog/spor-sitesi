@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Zack Steffen",
@@ -75,7 +75,7 @@
    "name": "Keegan Rosenberry",
    "num": 2,
    "pos": "DF",
-   "age": 32,
+   "age": 33,
    "nat": "ABD",
    "apps": 19,
    "sub": 13,
@@ -134,7 +134,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Loic Williams",
@@ -256,9 +256,9 @@
   {
    "name": "Alex Harris",
    "num": 16,
-   "pos": "FV",
-   "age": 21,
-   "nat": "ABD",
+   "pos": "OS",
+   "age": 32,
+   "nat": "İskoçya",
    "apps": 9,
    "sub": 8,
    "goals": 0,

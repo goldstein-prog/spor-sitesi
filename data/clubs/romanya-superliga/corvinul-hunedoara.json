@@ -4,7 +4,7 @@
  "city": "Hunedoara",
  "stadium": "Corvinul",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Ionut Alexandru Neacsa",
@@ -12,11 +12,11 @@
    "pos": "OS",
    "age": 35,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1410,
+   "minutes": 1552,
    "class": 4.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 8,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 424,
+   "minutes": 603,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1553,
+   "minutes": 1717,
    "class": 4.0
   },
   {
@@ -51,12 +51,12 @@
    "pos": "OS",
    "age": 20,
    "nat": "-",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 165,
-   "class": 4.0
+   "minutes": 170,
+   "class": 4.25
   },
   {
    "name": "Florin Ionut Ilie",
@@ -77,11 +77,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 1407,
+   "minutes": 1501,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1011,
+   "minutes": 1072,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1271,
+   "minutes": 1445,
    "class": 4.0
   },
   {
@@ -129,25 +129,25 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1192,
+   "minutes": 1346,
    "class": 4.0
   },
   {
    "name": "Emmanuel Onoriode Okoro",
    "num": 29,
    "pos": "FV",
-   "age": 19,
+   "age": 20,
    "nat": "-",
    "apps": 1,
    "sub": 0,
    "goals": 0,
    "assists": null,
    "minutes": 12,
-   "class": 3.5
+   "class": 4.0
   },
   {
    "name": "Stefanita Antoniu Manolache",
@@ -155,12 +155,12 @@
    "pos": "DF",
    "age": 26,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": null,
-   "minutes": 1425,
-   "class": 4.0
+   "minutes": 1519,
+   "class": 4.25
   },
   {
    "name": "George Mario Bratu",
@@ -168,11 +168,11 @@
    "pos": "FV",
    "age": 24,
    "nat": "-",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 507,
+   "minutes": 573,
    "class": 4.0
   },
   {
@@ -181,12 +181,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "-",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 268,
-   "class": 4.0
+   "minutes": 275,
+   "class": 4.25
   },
   {
    "name": "Octavian Ronaldo Andrei Deaconu",
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 562,
+   "minutes": 620,
    "class": 4.0
   }
  ],

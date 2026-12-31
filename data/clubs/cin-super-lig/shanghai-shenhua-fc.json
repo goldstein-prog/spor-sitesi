@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Ma Zhen",
@@ -49,7 +49,7 @@
    "name": "Yang Zexiang",
    "num": 16,
    "pos": "DF",
-   "age": 31,
+   "age": 32,
    "nat": "-",
    "apps": 24,
    "sub": 16,
@@ -88,7 +88,7 @@
    "name": "Jiang Shenglong",
    "num": 4,
    "pos": "DF",
-   "age": 25,
+   "age": 26,
    "nat": "Çin",
    "apps": 2,
    "sub": 1,
@@ -108,7 +108,7 @@
    "goals": 4,
    "assists": 2,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Shilong Wang",
@@ -134,7 +134,7 @@
    "goals": 3,
    "assists": 2,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Zhu Yue",
@@ -277,7 +277,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Han Jiawen",
@@ -309,7 +309,7 @@
    "name": "Makhtar Gueye",
    "num": 29,
    "pos": "FV",
-   "age": 28,
+   "age": 29,
    "nat": "Senegal",
    "apps": 7,
    "sub": 0,

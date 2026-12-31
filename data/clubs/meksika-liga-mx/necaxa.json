@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Javier Orantes",
@@ -125,7 +125,7 @@
   },
   {
    "name": "Francisco Méndez",
-   "num": 20,
+   "num": null,
    "pos": "DF",
    "age": 21,
    "nat": "Meksika",
@@ -185,19 +185,6 @@
    "sub": 8,
    "goals": 0,
    "assists": 1,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
-   "name": "Juan Torres",
-   "num": 11,
-   "pos": "OS",
-   "age": 22,
-   "nat": "Kolombiya",
-   "apps": 10,
-   "sub": 7,
-   "goals": 0,
-   "assists": 0,
    "minutes": null,
    "class": 4.0
   },
@@ -270,8 +257,8 @@
    "name": "Joshua Palacios",
    "num": 210,
    "pos": "OS",
-   "age": 18,
-   "nat": "Honduras",
+   "age": 19,
+   "nat": "Meksika",
    "apps": 4,
    "sub": 3,
    "goals": 0,
@@ -296,7 +283,7 @@
    "name": "Kevin Rosero",
    "num": 7,
    "pos": "FV",
-   "age": 27,
+   "age": 28,
    "nat": "Kolombiya",
    "apps": 6,
    "sub": 5,

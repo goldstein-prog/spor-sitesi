@@ -1,30 +1,30 @@
-Ørjan Nyland|1|G|36|Norway|1|0|0|0
+Ørjan Nyland|1|G|36|Norway|2|0|0|0
 Leopold Zingerle|25|G|32|Germany|0|0|0|0
-Maarten Vandevoordt|26|G|24|Belgium|9|0|0|0
-Willi Orbán|4|D|34|Hungary|10|0|1|0
+Maarten Vandevoordt|26|G|24|Belgium|12|0|0|0
+Willi Orbán|4|D|34|Hungary|14|0|1|0
 Lukas Klostermann|16|D|30|Germany|1|0|0|0
-Benjamin Henrichs|39|D|29|Germany|8|5|0|1
-David Raum|22|D|28|Germany|9|0|1|1
-Ridle Baku|17|D|28|Germany|8|2|3|0
-Maxime Estève|3|D|24|France|5|2|0|0
-Castello Lukeba|23|D|23|France|7|0|0|0
-Max Finkgrafe|35|D|22|Germany|3|2|0|0
-Abdoul Koné|2|D|21|France|2|2|0|1
-Christoph Baumgartner|14|M|27|Austria|4|3|2|0
-Nicolas Seiwald|13|M|25|Austria|8|6|0|0
-Rocco Reitz|20|M|24|Germany|6|2|2|0
-Antonio Nusa|7|M|21|Norway|10|1|5|7
-Neil El Aynaoui|21|M|25|Morocco|9|0|0|1
-Ezechiel Banzuzi|6|M|21|Netherlands|10|0|2|2
+Benjamin Henrichs|39|D|29|Germany|11|5|0|1
+David Raum|22|D|28|Germany|12|0|1|1
+Ridle Baku|17|D|28|Germany|10|3|3|0
+Maxime Estève|3|D|24|France|8|3|0|0
+Castello Lukeba|23|D|24|France|9|1|0|0
+Max Finkgrafe|35|D|22|Germany|4|2|0|0
+Abdoul Koné|2|D|21|France|3|2|0|1
+Christoph Baumgartner|14|M|27|Austria|8|5|4|1
+Nicolas Seiwald|13|M|25|Austria|10|7|0|0
+Rocco Reitz|20|M|24|Germany|10|5|3|0
+Antonio Nusa|7|M|21|Norway|14|2|5|8
+Neil El Aynaoui|21|M|25|Morocco|13|1|0|1
+Ezechiel Banzuzi|6|M|21|Netherlands|13|0|2|2
 Assan Ouédraogo|8|M|20|Germany|1|0|0|0
-Andrija Maksimovic|30|M|19|Serbia|6|4|1|1
+Andrija Maksimovic|30|M|19|Serbia|7|4|1|2
 Viggo Gebel|47|M|19|Germany||||
 Benno Kaltefleiter|37|M|18|Germany||||
-Toni Stefan Langsteiner|31|M||||||
-Christopher Nkunku|28|F|29|France|8|3|5|3
+Toni Stefan Langsteiner|8|M||||||
+Christopher Nkunku|28|F|29|France|12|4|8|3
 Johan Bakayoko|11|F|23|Belgium|3|2|0|0
-Rômulo|40|F|24|Brazil|8|3|6|0
-Brajan Gruda|10|F|22|Germany|8|1|1|5
+Rômulo|40|F|24|Brazil|12|4|6|0
+Brajan Gruda|10|F|22|Germany|12|2|1|5
 Marc Guiu|9|F|20|Spain|1|1|0|0
-Tidiam Gomis|27|F|20|France|10|6|3|3
+Tidiam Gomis|27|F|20|France|14|9|3|4
 Samba Konate|45|F|17|France|2|2|0|0

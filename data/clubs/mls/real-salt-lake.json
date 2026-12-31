@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Rafael",
@@ -23,7 +23,7 @@
    "name": "Mason Stajduhar",
    "num": 31,
    "pos": "KL",
-   "age": 28,
+   "age": 29,
    "nat": "ABD",
    "apps": 1,
    "sub": 0,
@@ -127,7 +127,7 @@
    "name": "Lukas Engel",
    "num": 4,
    "pos": "DF",
-   "age": 27,
+   "age": 28,
    "nat": "Danimarka",
    "apps": 18,
    "sub": 2,
@@ -309,7 +309,7 @@
    "name": "Saba Lobjanidze",
    "num": 12,
    "pos": "FV",
-   "age": 31,
+   "age": 32,
    "nat": "Gürcistan",
    "apps": 22,
    "sub": 10,
@@ -407,7 +407,7 @@
    "goals": 3,
    "assists": 1,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Lineker Rodrigues",

@@ -23,6 +23,6 @@ Zang Yifeng|14|F|33||16|12|1|2
 Guy Mbenza|9|F|26|Congo|24|3|11|1
 Chen Binbin|11|F|28|China PR|28|11|1|4
 Liu Guobo|22|F|27|China PR|0|0|0|0
-Jeffinho|47|F|26|Brazil|27|1|12|2
+Jeffinho|47|F|27|Brazil|27|1|12|2
 Tian Yuda|17|F|25||14|14|2|1
-Ange Kouamé|7|F|29|Chinese Taipei|29|6|5|3
+Ange Kouamé|7|F|30|Chinese Taipei|29|6|5|3

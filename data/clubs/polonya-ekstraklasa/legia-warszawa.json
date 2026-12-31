@@ -4,7 +4,7 @@
  "city": "Varşova",
  "stadium": "Stadion Wojska Polskiego",
  "source": "Ekstraklasa resmî sitesi (ekstraklasa.org)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Mateusz Szczepaniak",
@@ -43,7 +43,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": 344,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Henrique Arreiol",
@@ -56,7 +56,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": 274,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Rafał Augustyniak",
@@ -69,7 +69,7 @@
    "goals": 4,
    "assists": 3,
    "minutes": 1620,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Franciszek Stępniewski",
@@ -199,7 +199,7 @@
    "goals": 1,
    "assists": 5,
    "minutes": 1120,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Eryk Mikanowicz",
@@ -225,7 +225,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": 1421,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Wahan Biczachczjan",
@@ -303,13 +303,13 @@
    "goals": 0,
    "assists": 0,
    "minutes": 1103,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Bartosz Kapustka",
    "num": 67,
    "pos": "OS",
-   "age": 29,
+   "age": 30,
    "nat": "Polonya",
    "apps": 17,
    "sub": 1,

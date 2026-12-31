@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Drake Callender",
@@ -75,14 +75,14 @@
    "name": "Anthony Markanich",
    "num": 13,
    "pos": "DF",
-   "age": 26,
+   "age": 27,
    "nat": "ABD",
    "apps": 33,
    "sub": 1,
    "goals": 9,
    "assists": 2,
    "minutes": null,
-   "class": 4.0
+   "class": 4.5
   },
   {
    "name": "Nicolás Romero",
@@ -127,7 +127,7 @@
    "name": "Jefferson Díaz",
    "num": 28,
    "pos": "DF",
-   "age": 25,
+   "age": 26,
    "nat": "Kolombiya",
    "apps": 31,
    "sub": 3,
@@ -178,7 +178,7 @@
   {
    "name": "Joaquín Pereyra",
    "num": 26,
-   "pos": "OS",
+   "pos": "DF",
    "age": 28,
    "nat": "Arjantin",
    "apps": 32,
@@ -186,13 +186,13 @@
    "goals": 5,
    "assists": 16,
    "minutes": null,
-   "class": 4.0
+   "class": 4.5
   },
   {
    "name": "Julian Gressel",
    "num": 24,
    "pos": "OS",
-   "age": 32,
+   "age": 33,
    "nat": "ABD",
    "apps": 4,
    "sub": 4,

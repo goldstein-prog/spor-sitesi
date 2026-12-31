@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Yuxi Qi",
@@ -192,7 +192,7 @@
    "name": "Bruno Xadas",
    "num": 8,
    "pos": "OS",
-   "age": 28,
+   "age": 29,
    "nat": "Portekiz",
    "apps": 29,
    "sub": 0,

@@ -4,7 +4,7 @@
  "city": "Lviv",
  "stadium": "Ukraina Stadium, Lviv",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Xeber Alkain Mitxelena",
@@ -12,11 +12,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "İspanya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1186,
+   "minutes": 1230,
    "class": 4.0
   },
   {
@@ -43,7 +43,7 @@
    "goals": 2,
    "assists": null,
    "minutes": 1205,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Andrii Buleza",
@@ -64,11 +64,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Brezilya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 578,
+   "minutes": 668,
    "class": 4.0
   },
   {
@@ -77,11 +77,11 @@
    "pos": "OS",
    "age": 32,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1280,
+   "minutes": 1370,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "İspanya",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 339,
+   "minutes": 384,
    "class": 4.0
   },
   {
@@ -103,12 +103,12 @@
    "pos": "FV",
    "age": 18,
    "nat": "Ukrayna",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 84,
-   "class": 3.5
+   "minutes": 96,
+   "class": 3.75
   },
   {
    "name": "Yurii-Volodymyr Hereta",
@@ -129,11 +129,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "İspanya",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 135,
+   "minutes": 169,
    "class": 4.0
   },
   {
@@ -168,12 +168,12 @@
    "pos": "OS",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 7,
    "assists": null,
-   "minutes": 702,
-   "class": 4.0
+   "minutes": 792,
+   "class": 5.0
   },
   {
    "name": "Rostyslav Liakh",
@@ -181,11 +181,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 918,
+   "minutes": 1008,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "DF",
    "age": 32,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 400,
+   "minutes": 434,
    "class": 4.0
   },
   {
@@ -233,11 +233,11 @@
    "pos": "KL",
    "age": 35,
    "nat": "Ukrayna",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 900,
+   "minutes": 990,
    "class": 4.0
   },
   {
@@ -246,12 +246,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Brezilya",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 191,
-   "class": 4.0
+   "minutes": 281,
+   "class": 4.25
   },
   {
    "name": "Nazarii Rusyn",
@@ -259,11 +259,11 @@
    "pos": "FV",
    "age": 28,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1016,
+   "minutes": 1093,
    "class": 4.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "Ukrayna",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 889,
+   "minutes": 944,
    "class": 4.0
   },
   {
@@ -311,11 +311,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1025,
+   "minutes": 1070,
    "class": 4.0
   },
   {
@@ -324,12 +324,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Brezilya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
-   "goals": 4,
+   "goals": 5,
    "assists": null,
-   "minutes": 693,
-   "class": 4.0
+   "minutes": 737,
+   "class": 4.25
   },
   {
    "name": "Anton Zhylkin",
@@ -350,11 +350,11 @@
    "pos": "DF",
    "age": 31,
    "nat": "İspanya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1053,
+   "minutes": 1108,
    "class": 4.0
   },
   {

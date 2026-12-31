@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Yeerjieti Yeerzhati",
@@ -134,7 +134,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Yue Ruijie",
@@ -179,7 +179,7 @@
    "name": "Chen Chunxin",
    "num": 15,
    "pos": "OS",
-   "age": 28,
+   "age": 29,
    "nat": "Çin",
    "apps": 18,
    "sub": 6,
@@ -192,7 +192,7 @@
    "name": "Li Zhenquan",
    "num": 8,
    "pos": "OS",
-   "age": 22,
+   "age": 23,
    "nat": "-",
    "apps": 14,
    "sub": 1,
@@ -212,7 +212,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Zhang Zhixiong",
@@ -225,7 +225,7 @@
    "goals": 2,
    "assists": 3,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Liu Jiale",
@@ -277,7 +277,7 @@
    "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Ng Yu Hei",
@@ -290,7 +290,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Liang Weipeng",
@@ -309,7 +309,7 @@
    "name": "Xiang Yuwang",
    "num": 7,
    "pos": "FV",
-   "age": 22,
+   "age": 23,
    "nat": "-",
    "apps": 26,
    "sub": 7,
@@ -322,14 +322,14 @@
    "name": "Bai Yutao",
    "num": 30,
    "pos": "FV",
-   "age": 19,
+   "age": 20,
    "nat": "-",
    "apps": 1,
    "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.5
   }
  ]
 }

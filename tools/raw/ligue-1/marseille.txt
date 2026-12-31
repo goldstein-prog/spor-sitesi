@@ -1,33 +1,33 @@
-Jeffrey de Lange|12|G|28|Netherlands|11|0|0|0
+Jeffrey de Lange|1|G|28|Netherlands|14|0|0|0
 Théo Vermot|92|G|29|France|0|0|0|0
 Jelle Van Neck|40|G|22|Belgium||||
 Ibrahim Gomis|41|G|21|Morocco||||
 Emerson|33|D|32|Italy|9|0|0|3
-Ulisses Garcia|25|D|30|Switzerland|7|5|0|0
+Ulisses Garcia|25|D|30|Switzerland|10|5|0|0
 Derek Cornelius|13|D|29|Canada|3|3|0|0
-Nayef Aguerd|21|D|30|Morocco|11|3|0|0
-CJ Egan-Riley|4|D|23|England|11|0|1|1
-Bamo Meïté|18|D|24|Ivory Coast|0|0|0|0
-Alexi Koum|46|D|20|France|1|1|0|0
+Nayef Aguerd|21|D|30|Morocco|14|3|0|0
+CJ Egan-Riley|4|D|23|England|14|0|1|1
+Bamo Meïté|18|D|25|Ivory Coast|0|0|0|0
+Alexi Koum|46|D|20|France|2|2|0|0
 Mathis Clement|80|D|20|France||||
 Rayan Bang Na|61|D|19|France||||
 Anis Doubal|66|D|20|Tunisia||||
 Hilan Slimani|76|D|20|France||||
-Kelyann Bezahaf|74|D|20|Algeria|3|2|0|0
-Mohamed Lamine Baradji||D||||||
+Kelyann Bezahaf|74|D|20|Algeria|6|5|0|0
+Mohamed Lamine Baradji|45|D||||||
 Geoffrey Kondogbia|19|M|33|Central African Republic|7|3|0|0
-Pierre-Emile Højbjerg|23|M|31|Denmark|8|0|1|0
-Amine Harit|77|M|29|Morocco|11|0|3|1
-Angel Gomes|7|M|26|England|11|6|1|1
-Himad Abdelli|8|M|27|Algeria|11|0|3|0
-Tochukwu Nnadi|6|M|23|Nigeria|8|3|0|1
-Nouhoum Kamissoko|42|M|21|Mali|4|2|1|0
-Neal Maupay|11|F|30|France|8|7|0|0
-Amine Gouiri|9|F|26|Algeria|11|0|8|4
-Timothy Weah|22|F|26|USA|10|0|1|2
+Pierre-Emile Højbjerg|23|M|31|Denmark|11|0|2|1
+Amine Harit|77|M|29|Morocco|14|0|3|2
+Angel Gomes|7|M|26|England|13|8|1|1
+Himad Abdelli|8|M|27|Algeria|14|0|3|0
+Tochukwu Nnadi|6|M|23|Nigeria|11|3|0|1
+Nouhoum Kamissoko|42|M|22|Mali|5|3|1|0
+Neal Maupay|11|F|30|France|9|8|0|0
+Amine Gouiri|9|F|26|Algeria|14|0|11|4
+Timothy Weah|22|F|26|USA|13|0|1|2
 Faris Moumbagna|29|F|26|Cameroon|5|5|0|0
-Igor Paixão|14|F|26|Brazil|10|0|3|1
-Keyliane Abdallah|48|F|20|France|10|10|2|0
+Igor Paixão|14|F|26|Brazil|13|0|4|1
+Keyliane Abdallah|48|F|20|France|12|12|2|0
 Tadjidine Mmadi|43|F|19|France|2|2|0|0
-Ugo El Kadmiri|84|F|19|Sweden||||
+Ugo El Kadmiri|84|F|19|Sweden|0|0|0|0
 Antoine Dominique Henri Valero|44|F||||||

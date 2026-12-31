@@ -1,15 +1,15 @@
 Wang Dalei|14|G|37|China PR|20|0|0|0
 Qihang Sun|32|G|25||0|0|0|0
 Yu Jinyong|1|G|22||8|0|0|0
-Liu Qiwei|36|G|20||2|0|0|0
+Liu Qiwei|36|G|21||2|0|0|0
 Zheng|5|D|37|China PR|12|6|0|0
 Wang Tong|6|D|33|China PR|15|9|0|0
 Gao Zhunyi|33|D|31|China PR|22|1|0|0
-Liu Yang|11|D|31|China PR|26|0|2|4
+Liu Yang|11|D|35|China PR|26|0|2|4
 Huang Zhengyu|35|D|29|China PR|27|6|0|0
 Pedro Álvaro|23|D|26|Portugal|21|1|0|0
 Yang Ruiqi|2|D|22||7|3|0|0
-Shi Songchen|15|D|20||14|12|0|1
+Shi Songchen|15|D|21||14|12|0|1
 Peng Xiao|3|D|21||25|13|0|0
 Hao Fubo|60|D|19||0|0|0|0
 Qi Qiancheng|44|D|20|||||

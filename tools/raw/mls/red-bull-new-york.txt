@@ -22,12 +22,12 @@ Tanner Rosborough|66|M|18|USA|5|5|0|0
 Adri Mehmeti|15|M|17|USA|32|0|2|6
 Pedro Castro|88|M|||2|2|0|0
 Eric Maxim Choupo-Moting|13|F|37|Cameroon|22|19|5|1
-Cameron Harper|17|F|25|USA|13|9|1|2
+Cameron Harper|17|D|25|Scotland|13|9|1|2
 Cade Cowell|7|F|23|USA|32|1|4|8
 Julian Hall|16|F|18|USA|33|1|13|3
 Jorge Ruvalcaba|11|F|25|Mexico|33|6|8|1
 Rafael Mosquera|79|F|21|Panama|13|12|1|1
-Andy Rojas|70|F|20|Costa Rica|4|4|0|0
+Andy Rojas|70|F|21|Costa Rica|4|4|0|0
 Mohammed Sofo|37|F|22|Ghana|25|13|1|1
 Mijahir Ameth Jiménez Murillo|91|F|||8|5|2|0
 Dennis Nelich|92|F|||2|1|0|0

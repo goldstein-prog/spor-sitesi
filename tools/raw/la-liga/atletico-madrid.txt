@@ -1,30 +1,31 @@
-Jan Oblak|13|G|33|Slovenia|13|0|0|0
+Jan Oblak|13|G|33|Slovenia|18|0|0|0
 Juan Musso|1|G|32|Argentina|0|0|0|0
 Salvi Esquivel|25|G|21|Spain|0|0|0|0
-Cristian Romero|21|D|28|Argentina|6|1|1|0
-Alejandro Grimaldo|22|D|31|Spain|12|1|5|2
-Robin Le Normand|24|D|30|Spain|8|3|1|0
-Dávid Hancko|17|D|28|Slovakia|13|2|0|2
-Marc Pubill|18|D|23|Spain|10|1|1|0
+Cristian Romero|21|D|28|Argentina|8|1|1|1
+Alejandro Grimaldo|22|D|31|Spain|17|2|8|2
+Robin Le Normand|24|D|30|Spain|12|6|1|0
+Dávid Hancko|17|D|29|Slovakia|18|2|1|2
+Marc Pubill|18|D|23|Spain|14|3|2|0
 Arnau Solà|32|D|23|Spain||||
-Jorge Domínguez|27|D|16|Spain|1|0|0|0
-Daniel Martinez|30|D|22|Spain|2|0|0|0
+Jorge Domínguez|27|D|17|Spain|1|0|0|0
+Daniel Martinez|30|D|22|Spain|4|1|0|0
 Javier Gil|45|D|20|Spain|0|0|0|0
 Romeo Hueso Moya|26|D|||0|0|0|0
-Rodrigo Mendoza|4|M|21|Spain|6|4|0|0
-Koke|6|M|34|Spain|10|4|0|0
+Rodrigo Mendoza|4|M|21|Spain|10|8|0|0
+Koke|6|M|34|Spain|15|6|0|0
 Jorge Castillo|46|D|20|Uruguay|0|0|0|0
-Marcos Llorente|14|M|31|Spain|13|3|0|1
-Lee Kang-In|7|M|25|South Korea|13|3|2|1
-Morten Hjulmand|23|M|27|Denmark|11|4|0|0
-Johnny Cardoso|5|M|25|USA|8|4|1|1
-Álex Baena|10|M|25|Spain|13|4|6|3
+Marcos Llorente|14|M|31|Spain|18|3|1|1
+Lee Kang-In|7|M|25|South Korea|18|3|3|2
+Morten Hjulmand|23|M|27|Denmark|13|5|0|0
+Johnny Cardoso|5|M|25|USA|13|6|1|1
+Álex Baena|10|M|25|Spain|16|4|7|4
 Obed Vargas|3|M|21|Mexico|0|0|0|0
-Pablo Barrios|8|M|23|Spain|10|1|0|1
-Alexander Sørloth|9|F|30|Norway|5|5|0|0
+Pablo Barrios|8|M|23|Spain|15|1|0|1
+Alexander Sørloth|9|F|31|Norway|5|5|0|0
 Ademola Lookman|11|F|29|Nigeria|11|2|1|0
-Jonathan David|15|F|26|Canada|7|3|3|2
-Julián Álvarez|19|F|26|Argentina|9|5|1|4
-Giuliano Simeone|20|F|23|Argentina|13|3|4|2
-Arnau Ortiz|16|F|25|Spain|5|4|0|0
+Jonathan David|15|F|26|Canada|12|6|5|4
+Julián Álvarez|19|F|26|Argentina|12|6|2|6
+Giuliano Simeone|20|F|24|Argentina|18|3|5|3
+Arnau Ortiz|16|F|25|Spain|9|7|0|0
+Marc Domenech|43|F|20|Spain|0|0|0|0
 Miguel Cubo|29|F|18|Spain|0|0|0|0

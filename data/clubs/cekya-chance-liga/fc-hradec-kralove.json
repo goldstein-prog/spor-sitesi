@@ -4,7 +4,7 @@
  "city": "Hradec Králové",
  "stadium": "Malšovická aréna",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Matyáš Vágner",
@@ -38,11 +38,11 @@
    "pos": "KL",
    "age": 26,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1530,
+   "minutes": 1620,
    "class": 4.0
   },
   {
@@ -64,11 +64,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "Çekya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 1270,
+   "minutes": 1331,
    "class": 4.0
   },
   {
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": 0,
-   "minutes": 1250,
+   "minutes": 1340,
    "class": 4.0
   },
   {
@@ -90,12 +90,12 @@
    "pos": "DF",
    "age": 26,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": 5,
-   "minutes": 1133,
-   "class": 4.0
+   "minutes": 1223,
+   "class": 4.25
   },
   {
    "name": "David Ludvíček",
@@ -103,11 +103,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Çekya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 553,
+   "minutes": 598,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 21,
    "nat": "Slovakya",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 425,
+   "minutes": 515,
    "class": 4.0
   },
   {
@@ -181,11 +181,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "Slovakya",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 68,
+   "minutes": 113,
    "class": 4.0
   },
   {
@@ -233,24 +233,24 @@
    "pos": "OS",
    "age": 29,
    "nat": "Çekya",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 610,
+   "minutes": 700,
    "class": 4.0
   },
   {
    "name": "Tom Slončík",
    "num": 19,
    "pos": "OS",
-   "age": 21,
+   "age": 22,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 5,
    "assists": 1,
-   "minutes": 1150,
+   "minutes": 1240,
    "class": 4.0
   },
   {
@@ -259,11 +259,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 989,
+   "minutes": 1011,
    "class": 4.0
   },
   {
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Çekya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 447,
+   "minutes": 515,
    "class": 4.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "FV",
    "age": 26,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 6,
    "assists": 1,
-   "minutes": 920,
+   "minutes": 1010,
    "class": 4.0
   },
   {
@@ -311,11 +311,11 @@
    "pos": "FV",
    "age": 29,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": 1,
-   "minutes": 458,
+   "minutes": 487,
    "class": 4.0
   },
   {
@@ -324,12 +324,12 @@
    "pos": "FV",
    "age": 19,
    "nat": "Nijerya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
-   "minutes": 508,
-   "class": 3.5
+   "assists": 1,
+   "minutes": 553,
+   "class": 3.75
   },
   {
    "name": "Mick Van Buren",
@@ -337,11 +337,11 @@
    "pos": "FV",
    "age": 34,
    "nat": "Hollanda",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 3,
    "assists": 1,
-   "minutes": 1037,
+   "minutes": 1082,
    "class": 4.0
   }
  ]

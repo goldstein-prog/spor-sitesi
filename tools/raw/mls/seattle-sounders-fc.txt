@@ -17,6 +17,7 @@ Hassani Dotson|31|M|29|USA|27|8|3|2
 Peter Kingston|45|M|25|USA|26|16|0|1
 Caden Clark|8|M|23|USA|7|5|1|0
 Kalani Kossa-Rienzi|85|M|24|USA|33|10|3|1
+Nikola Petkovic|44|M|23|Serbia|4|2|0|0
 Snyder Brunell|37|M|19|USA|34|15|0|1
 Sebastian Gomez|90|M|20|USA|22|13|4|3
 Charlie Gaffney|84|M|23|USA|1|1|0|0
@@ -24,9 +25,9 @@ Edson Carli|30|M|19|USA|1|0|0|0
 Paul Arriola|17|F|31|USA|26|18|3|3
 Jordan Morris|13|F|32|USA|25|8|3|4
 Dejan Joveljic|9|F|27|Serbia|12|0|5|0
-Jesús Ferreira|27|F|25|USA|26|7|2|5
+Jesús Ferreira|27|F|26|USA|26|7|2|5
 Paul Rothrock|14|F|27|USA|24|5|5|1
 Daniel Musovski|19|F|31|USA|22|9|2|1
 Pedro de la Vega|10|F|25|Argentina||||
-Rafael Jauregui|42|F|21|USA|1|1|0|0
+Rafael Jauregui|42|F|22|USA|1|1|0|0
 Mark Bronnik|81|F|20|USA|1|1|0|0

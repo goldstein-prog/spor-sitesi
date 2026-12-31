@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Liu Wei",
@@ -61,8 +61,8 @@
   {
    "name": "Mamadou Traore",
    "num": 2,
-   "pos": "FV",
-   "age": 24,
+   "pos": "DF",
+   "age": 32,
    "nat": "Mali",
    "apps": 25,
    "sub": 1,
@@ -277,7 +277,7 @@
    "goals": 2,
    "assists": 3,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Yang Mingrui",
@@ -290,7 +290,7 @@
    "goals": 1,
    "assists": 2,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Huang Shan",

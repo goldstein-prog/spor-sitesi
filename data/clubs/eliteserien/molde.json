@@ -238,7 +238,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Sondre Granaas",
@@ -251,7 +251,7 @@
    "goals": 4,
    "assists": 6,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Viktor Larsen",
@@ -290,7 +290,7 @@
    "goals": 6,
    "assists": 1,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Oskar Spiten-Nysæter",
@@ -303,7 +303,7 @@
    "goals": 5,
    "assists": 2,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Sander Kilen",
@@ -329,7 +329,7 @@
    "goals": 3,
    "assists": 3,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Igor Gosik",

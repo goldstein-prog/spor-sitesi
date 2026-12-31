@@ -67,14 +67,50 @@ STARS = {
 }
 
 
+# Kurala dayalı yıldız seviyesi (31 Ara 2026, değer güncellemesi görevi): editörün tek tek seviye vermediği oyuncular için
+# kişisel ek veriden belirlenir. Ligin oynanan haftalarının en az %50'sinde oynamış (KL hariç) oyuncular arasında
+# maç başı (gol + 0,7 x asist) / mevki beklentisi oranı ligin en iyi %5'indeyse +0,5, en iyi %1'indeyse +1,0
+# (defans yarı etkili); bu düzenli oynayanlardan 21 yaş ve altı olanlara +0,25. Asist verisi olmayan liglerde yalnız gol.
+STAR_RULE = True
+EXPECTED_GA = {"FV": .55, "OS": .3, "DF": .08, "KL": 0}
+
+
+def star_bonus(clubs, week):
+    rows = []
+    for c in clubs:
+        na = bool(c.get("no_assists"))
+        for p in c["players"]:
+            apps = p.get("apps")
+            if p.get("pos") == "KL" or not apps or week <= 0 or apps < .5 * week or p.get("goals") is None:
+                continue
+            exp = EXPECTED_GA[p["pos"]] * (.7 if na else 1)
+            ga = (p["goals"] or 0) + (0 if na else .7 * (p.get("assists") or 0))
+            rows.append((ga / apps / exp, c["slug"], p["name"], p["pos"], p.get("age") or 99))
+    rows.sort(reverse=True)
+    n = len(rows)
+    top1, top5 = max(1, round(n * .01)), max(1, round(n * .05))
+    out = {}
+    for i, (r, cs, nm, pos, age) in enumerate(rows):
+        b = 1.0 if i < top1 else .5 if i < top5 else 0.0
+        if pos == "DF":
+            b /= 2
+        if age <= 21:
+            b += .25
+        if b:
+            out[(cs, nm)] = b
+    return out
+
+
 def apply():
     for lg, bonus in CLUB_BONUS.items():
         default, youth = DEFAULTS[lg]
         sp = os.path.join(ROOT, "data", "standings", f"{lg}.json")
         week = json.load(open(sp, encoding="utf-8")).get("week", 0) if os.path.exists(sp) else 0
         d = os.path.join(ROOT, "data", "clubs", lg)
-        for f in sorted(os.listdir(d)):
-            c = json.load(open(os.path.join(d, f), encoding="utf-8"))
+        files = sorted(os.listdir(d))
+        allc = [json.load(open(os.path.join(d, f), encoding="utf-8")) for f in files]
+        sb = star_bonus(allc, week) if STAR_RULE else {}
+        for f, c in zip(files, allc):
             b = bonus.get(c["slug"], 0.0)
             own = PLAYERS.get(lg, {}).get(c["slug"], {})
             stars = {key(n): v for n, v in STARS.get(lg, {}).items()}
@@ -87,9 +123,10 @@ def apply():
                 c["stats_note"] = "ESPN istatistikleri eksik"
                 print(f"  {c['slug']}: istatistik eksik (en çok {mx} maç / {week} hafta)")
             for p in c["players"]:
-                p["class"] = own.get(p["name"], stars.get(key(p["name"]), (youth if (p.get("age") or 99) <= 19 else default) + b))
+                base = (youth if (p.get("age") or 99) <= 19 else default) + b + sb.get((c["slug"], p["name"]), 0.0)
+                p["class"] = own.get(p["name"], stars.get(key(p["name"]), base))
             json.dump(c, open(os.path.join(d, f), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(lg, "tamam")
+        print(lg, "tamam", f"(yıldız kuralı: {len(sb)} oyuncu)" if sb else "")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@
  "city": "Harkiv",
  "stadium": "",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Denys Antiukh",
@@ -12,11 +12,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 134,
+   "minutes": 201,
    "class": 4.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Kolombiya",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 54,
+   "minutes": 76,
    "class": 4.0
   },
   {
@@ -38,12 +38,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Venezuela",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 341,
-   "class": 4.0
+   "minutes": 352,
+   "class": 4.25
   },
   {
    "name": "Valerii Dubko",
@@ -64,12 +64,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1024,
-   "class": 4.0
+   "minutes": 1060,
+   "class": 4.25
   },
   {
    "name": "Peter Mandela Itodo",
@@ -77,11 +77,11 @@
    "pos": "FV",
    "age": 23,
    "nat": "Nijerya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 705,
+   "minutes": 716,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1165,
+   "minutes": 1255,
    "class": 4.0
   },
   {
@@ -116,12 +116,12 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1260,
-   "class": 4.0
+   "minutes": 1350,
+   "class": 4.25
   },
   {
    "name": "Oleksandr Martyniuk",
@@ -142,11 +142,11 @@
    "pos": "FV",
    "age": 23,
    "nat": "Venezuela",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 1058,
+   "minutes": 1148,
    "class": 4.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1167,
+   "minutes": 1234,
    "class": 4.0
   },
   {
@@ -194,11 +194,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Arnavutluk",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 396,
+   "minutes": 474,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 721,
+   "minutes": 811,
    "class": 4.0
   },
   {
@@ -220,11 +220,11 @@
    "pos": "DF",
    "age": 34,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1013,
+   "minutes": 1103,
    "class": 4.0
   },
   {
@@ -233,11 +233,11 @@
    "pos": "DF",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1005,
+   "minutes": 1083,
    "class": 4.0
   },
   {
@@ -259,11 +259,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 798,
+   "minutes": 820,
    "class": 4.0
   },
   {
@@ -272,11 +272,11 @@
    "pos": "KL",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1260,
+   "minutes": 1350,
    "class": 4.0
   },
   {
@@ -285,12 +285,12 @@
    "pos": "OS",
    "age": 25,
    "nat": "Kosova",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 6,
    "assists": null,
-   "minutes": 942,
-   "class": 4.0
+   "minutes": 995,
+   "class": 4.5
   }
  ],
  "no_assists": true

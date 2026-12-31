@@ -4,7 +4,7 @@
  "city": "Donetsk",
  "stadium": "",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Irakli Azarov",
@@ -134,7 +134,7 @@
    "goals": 3,
    "assists": null,
    "minutes": 379,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Kiril Fesiun",
@@ -166,7 +166,7 @@
    "name": "Marlon Gomes Klaudino",
    "num": 6,
    "pos": "OS",
-   "age": 22,
+   "age": 23,
    "nat": "Brezilya",
    "apps": 10,
    "sub": 0,
@@ -212,7 +212,7 @@
    "goals": 2,
    "assists": null,
    "minutes": 908,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Alan Agustin Matturro Romero",
@@ -303,7 +303,7 @@
    "goals": 3,
    "assists": null,
    "minutes": 417,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Dmytro Riznyk",
@@ -329,7 +329,7 @@
    "goals": 5,
    "assists": null,
    "minutes": 861,
-   "class": 5.0
+   "class": 5.75
   },
   {
    "name": "Marlon Santos Da Silva Barbosa",
@@ -355,7 +355,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 671,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Vinisius Auhustu Tobias Da Silva",
@@ -368,7 +368,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 722,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Lassina Shamste Sudine Frank Traore",

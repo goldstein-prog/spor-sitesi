@@ -1,151 +1,162 @@
 {
 "table": [
 {
-"kulup": "4212",
-"rank": 1,
-"tff": "ETİMESGUT SPOR KULÜBÜ",
-"o": 13,
-"av": 20,
-"p": 29
-},
-{
 "kulup": "3",
-"rank": 2,
+"rank": 1,
 "tff": "ESKİŞEHİRSPOR KULÜBÜ",
-"o": 13,
-"av": 23,
-"p": 28
+"o": 17,
+"av": 34,
+"p": 40
 },
 {
-"kulup": "8486",
-"rank": 3,
-"tff": "GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.",
-"o": 14,
-"av": 23,
-"p": 28
-},
-{
-"kulup": "135",
-"rank": 4,
-"tff": "BALIKESİRSPOR",
-"o": 13,
-"av": 16,
-"p": 27
+"kulup": "4212",
+"rank": 2,
+"tff": "ETİMESGUT SPOR KULÜBÜ",
+"o": 17,
+"av": 34,
+"p": 39
 },
 {
 "kulup": "3598",
-"rank": 5,
+"rank": 3,
 "tff": "KARŞIYAKA",
-"o": 13,
-"av": 14,
-"p": 27
+"o": 17,
+"av": 20,
+"p": 36
+},
+{
+"kulup": "8486",
+"rank": 4,
+"tff": "GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.",
+"o": 17,
+"av": 28,
+"p": 34
+},
+{
+"kulup": "135",
+"rank": 5,
+"tff": "BALIKESİRSPOR",
+"o": 17,
+"av": 17,
+"p": 33
 },
 {
 "kulup": "8550",
 "rank": 6,
 "tff": "BURSA YILDIRIM SPOR KULÜBÜ",
-"o": 13,
-"av": 5,
-"p": 23
+"o": 17,
+"av": 7,
+"p": 29
 },
 {
 "kulup": "136",
 "rank": 7,
 "tff": "BİGASPOR",
-"o": 13,
-"av": 4,
-"p": 23
-},
-{
-"kulup": "4152",
-"rank": 8,
-"tff": "ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.",
-"o": 13,
-"av": 8,
-"p": 22
+"o": 17,
+"av": 6,
+"p": 29
 },
 {
 "kulup": "105",
-"rank": 9,
+"rank": 8,
 "tff": "AYVALIKGÜCÜ BELEDİYESPOR",
-"o": 13,
-"av": 1,
-"p": 22
+"o": 17,
+"av": 2,
+"p": 29
+},
+{
+"kulup": "4152",
+"rank": 9,
+"tff": "ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.",
+"o": 17,
+"av": 3,
+"p": 26
 },
 {
 "kulup": "3095",
 "rank": 10,
 "tff": "GAZİEMİR G.O.G. SPOR YAT. A.Ş.",
-"o": 13,
-"av": -10,
-"p": 16
-},
-{
-"kulup": "3808",
-"rank": 11,
-"tff": "ALANYA 1221 FUTBOL SPOR KULÜBÜ",
-"o": 14,
-"av": -15,
-"p": 14
-},
-{
-"kulup": "5155",
-"rank": 12,
-"tff": "UŞAK SPOR A.Ş.",
-"o": 13,
-"av": -3,
-"p": 13
+"o": 17,
+"av": -5,
+"p": 24
 },
 {
 "kulup": "1841",
-"rank": 13,
+"rank": 11,
 "tff": "KEPEZ SPOR FUTBOL A.Ş.",
-"o": 13,
-"av": -8,
+"o": 17,
+"av": -7,
+"p": 18
+},
+{
+"kulup": "3808",
+"rank": 12,
+"tff": "ALANYA 1221 FUTBOL SPOR KULÜBÜ",
+"o": 17,
+"av": -16,
+"p": 18
+},
+{
+"kulup": "5155",
+"rank": 13,
+"tff": "UŞAK SPOR A.Ş.",
+"o": 17,
+"av": -10,
+"p": 17
+},
+{
+"kulup": "6176",
+"rank": 14,
+"tff": "SÖKE 1970 SPOR KULÜBÜ",
+"o": 17,
+"av": -22,
+"p": 13
+},
+{
+"kulup": "6835",
+"rank": 15,
+"tff": "1922 AKŞEHİR SPOR KULÜBÜ",
+"o": 17,
+"av": -22,
+"p": 11
+},
+{
+"kulup": "384",
+"rank": 16,
+"tff": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
+"o": 17,
+"av": -26,
 "p": 11
 },
 {
 "kulup": "3591",
-"rank": 14,
+"rank": 17,
 "tff": "ALTAY",
-"o": 13,
-"av": -14,
+"o": 17,
+"av": -18,
 "p": 10
 },
 {
-"kulup": "6176",
-"rank": 15,
-"tff": "SÖKE 1970 SPOR KULÜBÜ",
-"o": 13,
-"av": -10,
-"p": 9
-},
-{
 "kulup": "4274",
-"rank": 16,
-"tff": "BUCASPOR 1928",
-"o": 13,
-"av": -16,
-"p": 8
-},
-{
-"kulup": "384",
-"rank": 17,
-"tff": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
-"o": 13,
-"av": -18,
-"p": 8
-},
-{
-"kulup": "6835",
 "rank": 18,
-"tff": "1922 AKŞEHİR SPOR KULÜBÜ",
-"o": 13,
-"av": -20,
-"p": 7
+"tff": "BUCASPOR 1928",
+"o": 17,
+"av": -25,
+"p": 8
 }
 ],
 "squads": {
+"3": {
+"2128618": "ARDA KARAKAYA",
+"1605903": "ARDA OKUMUŞ",
+"2106916": "ARDA PEHLİVAN",
+"1837919": "BORA GÖYMEN",
+"2043331": "EMİR ÇELEBİ",
+"1710563": "İSMAİL KULET",
+"2880188": "MERT BAŞER",
+"1588008": "OZAN İSMAİL KOÇ",
+"1577377": "TAYFUN TATLI"
+},
 "4212": {
 "1829557": "AHMET ŞAHİN",
 "2618604": "ARDA TEMUR",
@@ -153,7 +164,6 @@
 "1598084": "BORA ULU",
 "1851268": "BURHAN TUZUN",
 "1743671": "EFECAN MIZRAKCI",
-"2560650": "EMRE ZAHİD SAĞLAM",
 "2001861": "EREN EMRE AYDIN",
 "1800885": "FURKAN CEYLAN",
 "1511638": "FURKAN ELİAÇIK",
@@ -177,16 +187,20 @@
 "1620442": "YUSUF TEKİN",
 "1778974": "ZEKERİYA BERK BULUT"
 },
-"3": {
-"2128618": "ARDA KARAKAYA",
-"1605903": "ARDA OKUMUŞ",
-"2106916": "ARDA PEHLİVAN",
-"1837919": "BORA GÖYMEN",
-"2043331": "EMİR ÇELEBİ",
-"1710563": "İSMAİL KULET",
-"2880188": "MERT BAŞER",
-"1588008": "OZAN İSMAİL KOÇ",
-"1577377": "TAYFUN TATLI"
+"3598": {
+"1538579": "ALPAY EROĞLU",
+"1785787": "ARDA BARAN EREN",
+"1872453": "BERAT ŞAHİN",
+"1872987": "ERHAN ÖZTÜRK",
+"1594933": "EROL ZÖNGÜR",
+"2027726": "ERSEN BATIN GÜLER",
+"1829514": "HIDIR AYTEKİN",
+"1432608": "MUHAMMET ENSAR AKGÜN",
+"1450297": "MÜCAHİT ASLAN",
+"1074903": "ÖMER FARUK SEZGİN",
+"1937500": "SADRİ EGE DİPCİ",
+"1846201": "SAMET SEYMEN SARGIN",
+"2009377": "SELİM DEMİRCİ"
 },
 "8486": {
 "1640052": "ABDULCEBRAİL AKBULUT",
@@ -230,21 +244,6 @@
 "1569202": "YASİN YİĞİT BERBER",
 "2063980": "YİĞİT DÖNMEZ"
 },
-"3598": {
-"1538579": "ALPAY EROĞLU",
-"1785787": "ARDA BARAN EREN",
-"1872453": "BERAT ŞAHİN",
-"1872987": "ERHAN ÖZTÜRK",
-"1594933": "EROL ZÖNGÜR",
-"2027726": "ERSEN BATIN GÜLER",
-"1829514": "HIDIR AYTEKİN",
-"1432608": "MUHAMMET ENSAR AKGÜN",
-"1450297": "MÜCAHİT ASLAN",
-"1074903": "ÖMER FARUK SEZGİN",
-"1937500": "SADRİ EGE DİPCİ",
-"1846201": "SAMET SEYMEN SARGIN",
-"2009377": "SELİM DEMİRCİ"
-},
 "8550": {
 "1919826": "ARDA KESKİN",
 "2454531": "AREL POLAT",
@@ -266,7 +265,6 @@
 "1874161": "MUHAMMET MUSTAFA AŞKAR",
 "1815851": "MUHAMMET TALHA ÇAT",
 "1719250": "MUSTAFA KOCABAŞ",
-"2190259": "OZAN BAĞÇA",
 "1952863": "RECEP TAYİP KAYA",
 "1548564": "SEMİH GÖRER",
 "2005058": "TAHA KARATAŞ",
@@ -301,18 +299,7 @@
 "1147273": "UMUT KORAY ÖZ",
 "1981481": "YAĞIZ YOLCU"
 },
-"4152": {
-"1827358": "ABDULLAH KAAN KARACA",
-"1934117": "ARDA İBRAHİM AKGÜN",
-"1878721": "BEDİRHAN AKÇAY",
-"2419676": "MERT YUSUF TORLAK",
-"1655759": "MUHAMMED DÜZGÜNER",
-"1510923": "MUSTAFA ACAR",
-"1154492": "RIDVAN COŞKUN",
-"2483427": "YAĞIZ SAYIN"
-},
 "105": {
-"1887448": "ABDÜLKADİR ÇELİK",
 "1699749": "ADNAN DEMİR",
 "1398829": "AHMET BATUHAN AKYÜZ",
 "2058413": "ALİ ALİ",
@@ -328,12 +315,21 @@
 "1457990": "HÜSEYİN ERKAN",
 "1760300": "MELİH TURĞUT",
 "1636268": "MUSTAFA EMİRHAN ÖZYAŞAR",
-"1748654": "SARP YAVRUCU",
 "2879189": "TAHA BERK AKSU",
 "1048578": "UFUK ÖZCAN",
 "1826248": "YAĞIZ HAYDAR DOĞAN",
 "1530672": "YAVUZ SELİM TAŞER",
 "2328303": "ZEKİCAN KELEŞOĞLU"
+},
+"4152": {
+"1827358": "ABDULLAH KAAN KARACA",
+"1934117": "ARDA İBRAHİM AKGÜN",
+"1878721": "BEDİRHAN AKÇAY",
+"2419676": "MERT YUSUF TORLAK",
+"1655759": "MUHAMMED DÜZGÜNER",
+"1510923": "MUSTAFA ACAR",
+"1154492": "RIDVAN COŞKUN",
+"2483427": "YAĞIZ SAYIN"
 },
 "3095": {
 "1516778": "ANIL DOYURAN",
@@ -352,10 +348,16 @@
 "892503": "ONUR ŞİRİN",
 "1297802": "SEDAT YAHŞİ"
 },
+"1841": {
+"1905027": "CAN TOKSOY",
+"2031949": "KUTAY YALÇIN",
+"1991114": "MUHAMMED AGİT DOĞAN",
+"2155050": "SEMİH NAZIM KÜÇÜK",
+"2131191": "YAKUP AKBABA"
+},
 "3808": {
 "1696873": "ALAATTİN MUMCİ",
 "1841303": "ALPER DEMİR",
-"1581810": "DOĞUKAN DELİMEHMET",
 "1960611": "EDİZ GÜROL",
 "2882261": "EMİRHAN GÜCENOĞLU",
 "1526789": "EMRE KOSKOR",
@@ -365,7 +367,6 @@
 "2222914": "MERT EFE NİZAM",
 "2015877": "MİKDAT ÇİL",
 "1942792": "MUSA KOÇ",
-"2038836": "NEJDET NEZİR BİLİN",
 "1404203": "SALİH POLATDEMİR",
 "1738951": "SAMET ÇOLAK",
 "1353450": "SEDAT KOMİ",
@@ -389,19 +390,57 @@
 "1470387": "ERCAN ÇİFCİ",
 "1782827": "FATİH KARADİREK",
 "2148446": "HALİL ERTÜRK",
-"1999906": "MEHMET YILANCI",
 "1638377": "MERT CAN SALIK",
 "2294708": "MUHAMMED ARİF AKBAŞ",
-"1999909": "SADIK YILANCI",
 "1016014": "TAHSİN HACIMUSTAFAOĞLU",
 "1529311": "YAKUP ANIL KARADAĞ"
 },
-"1841": {
-"1905027": "CAN TOKSOY",
-"2031949": "KUTAY YALÇIN",
-"1991114": "MUHAMMED AGİT DOĞAN",
-"2155050": "SEMİH NAZIM KÜÇÜK",
-"2131191": "YAKUP AKBABA"
+"6176": {
+"2057057": "ALAADDİN TALHA EFE TEMİZ",
+"1738594": "BERHAN DENİZ",
+"1740636": "CENGİZHAN ŞEN",
+"1993369": "ÇINAR ÇAĞDA SESLİ",
+"1720164": "EREN GÜLER",
+"1469893": "İBRAHİM BAĞCI",
+"2071816": "SELİM EMRE ÖN",
+"2822330": "TALHA EMİR ÖZEN",
+"2178238": "TUNAHAN DEMİR",
+"1995772": "ÜMİT ÖZBAY",
+"1705977": "YİĞİTHAN TURHAN"
+},
+"6835": {
+"914768": "AKIN ARICAN",
+"1585039": "ALİ CAN ÖZER",
+"2001678": "ARİF ASAF GÜLTEKİN"
+},
+"384": {
+"1682735": "ALPEREN KAHRAMAN",
+"1332346": "BORA TAŞDEMİR",
+"2144945": "EKİN ÇİFTÇİ",
+"1493993": "EMİRHAN KAHRAMAN",
+"1467331": "EMRE IŞIK",
+"2071232": "ENES BALCIOĞLU",
+"1709402": "ERTUĞRUL BAĞ",
+"2384529": "FEHİM MERT ÖZDEMİR",
+"2365828": "HACI KEREM ÖZDEMİR",
+"2109433": "İMRAN KAÇMAZ",
+"1599727": "KEMAL BAYRAK",
+"2107908": "MAHMUT ER",
+"1605163": "MEHMET DEVECİ",
+"2253397": "METİN ARDA YENİCE",
+"1784749": "MİKAİL EFE KARTAL",
+"2251358": "NASUH AYDOĞDU",
+"322487": "NAZMİ CANDOĞAN",
+"2352097": "OKTAY ERGUN",
+"2258939": "ÖMER ARDA BİLİCİ",
+"1967748": "RAMAZAN ARDA ŞAHİN",
+"2108767": "ŞEVKET YILDIZ",
+"1648905": "TAHA TUNÇ",
+"1445875": "TOLGA YAKUT",
+"1608582": "UMUTCAN YENİSOY",
+"2210948": "YAVUZ SELİM TATAR",
+"1823036": "YUNUS EMRE BİLGİN",
+"1569264": "YUNUS EMRE DUYAN"
 },
 "3591": {
 "1670613": "ALİ KIZILKUYU",
@@ -424,20 +463,6 @@
 "1959494": "ÜNAL ALİHAN KAVLAK",
 "2012196": "YUNUS EFE SARIKAYA"
 },
-"6176": {
-"2057057": "ALAADDİN TALHA EFE TEMİZ",
-"1738594": "BERHAN DENİZ",
-"1740636": "CENGİZHAN ŞEN",
-"1993369": "ÇINAR ÇAĞDA SESLİ",
-"2357380": "EREN ÇAKIR",
-"1720164": "EREN GÜLER",
-"1469893": "İBRAHİM BAĞCI",
-"2071816": "SELİM EMRE ÖN",
-"2822330": "TALHA EMİR ÖZEN",
-"2178238": "TUNAHAN DEMİR",
-"1995772": "ÜMİT ÖZBAY",
-"1705977": "YİĞİTHAN TURHAN"
-},
 "4274": {
 "1870377": "AHMET YUSUF GEÇGEL",
 "1857924": "AYBARS GÖK",
@@ -451,47 +476,6 @@
 "2101064": "OĞUZ TAYLAN CANER",
 "2092414": "TAHA ÖZKAN DAĞ",
 "1941628": "UMUT HEPDEMİRGİL"
-},
-"384": {
-"1682735": "ALPEREN KAHRAMAN",
-"2005861": "ARDA FURKAN CİRİT",
-"1332346": "BORA TAŞDEMİR",
-"2144945": "EKİN ÇİFTÇİ",
-"1493993": "EMİRHAN KAHRAMAN",
-"1467331": "EMRE IŞIK",
-"2071232": "ENES BALCIOĞLU",
-"1709402": "ERTUĞRUL BAĞ",
-"2384529": "FEHİM MERT ÖZDEMİR",
-"2365828": "HACI KEREM ÖZDEMİR",
-"1799795": "HAKAN KAPUKIRAN",
-"2109433": "İMRAN KAÇMAZ",
-"1599727": "KEMAL BAYRAK",
-"2107908": "MAHMUT ER",
-"1605163": "MEHMET DEVECİ",
-"2253397": "METİN ARDA YENİCE",
-"1784749": "MİKAİL EFE KARTAL",
-"1717270": "MUSTAFA ARDA MUTLU",
-"2251358": "NASUH AYDOĞDU",
-"322487": "NAZMİ CANDOĞAN",
-"2352097": "OKTAY ERGUN",
-"2258939": "ÖMER ARDA BİLİCİ",
-"1967748": "RAMAZAN ARDA ŞAHİN",
-"2108767": "ŞEVKET YILDIZ",
-"1648905": "TAHA TUNÇ",
-"1445875": "TOLGA YAKUT",
-"1608582": "UMUTCAN YENİSOY",
-"2210948": "YAVUZ SELİM TATAR",
-"1823036": "YUNUS EMRE BİLGİN",
-"1569264": "YUNUS EMRE DUYAN"
-},
-"6835": {
-"914768": "AKIN ARICAN",
-"1585039": "ALİ CAN ÖZER",
-"2001678": "ARİF ASAF GÜLTEKİN",
-"2043548": "FURKAN KOYUNCU",
-"901124": "FURKAN MEHMET TUNCER",
-"658439": "SAMET DAĞLI",
-"1459140": "UĞUR AHMET ÖZDER"
 }
 }
 }

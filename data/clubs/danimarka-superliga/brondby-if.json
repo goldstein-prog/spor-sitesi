@@ -4,7 +4,7 @@
  "city": "Brøndby",
  "stadium": "Brøndby Stadion",
  "source": "ESPN kadro istatistikleri (den.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Patrick Pentz",
@@ -12,7 +12,7 @@
    "pos": "KL",
    "age": 29,
    "nat": "Avusturya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -51,7 +51,7 @@
    "pos": "DF",
    "age": 28,
    "nat": "Almanya",
-   "apps": 8,
+   "apps": 9,
    "sub": 2,
    "goals": 0,
    "assists": 1,
@@ -64,7 +64,7 @@
    "pos": "DF",
    "age": 30,
    "nat": "Belçika",
-   "apps": 10,
+   "apps": 11,
    "sub": 1,
    "goals": 1,
    "assists": 0,
@@ -77,12 +77,12 @@
    "pos": "DF",
    "age": 27,
    "nat": "Hırvatistan",
-   "apps": 13,
+   "apps": 14,
    "sub": 3,
    "goals": 1,
    "assists": 2,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Luis Binks",
@@ -95,7 +95,7 @@
    "goals": 1,
    "assists": 2,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Oliver Villadsen",
@@ -103,8 +103,8 @@
    "pos": "DF",
    "age": 25,
    "nat": "Danimarka",
-   "apps": 16,
-   "sub": 4,
+   "apps": 17,
+   "sub": 5,
    "goals": 0,
    "assists": 1,
    "minutes": null,
@@ -116,7 +116,7 @@
    "pos": "DF",
    "age": 27,
    "nat": "Danimarka",
-   "apps": 11,
+   "apps": 12,
    "sub": 2,
    "goals": 0,
    "assists": 0,
@@ -129,12 +129,12 @@
    "pos": "DF",
    "age": 20,
    "nat": "Avusturya",
-   "apps": 9,
+   "apps": 10,
    "sub": 5,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Raphael Canut",
@@ -142,8 +142,8 @@
    "pos": "DF",
    "age": 17,
    "nat": "Danimarka",
-   "apps": 6,
-   "sub": 3,
+   "apps": 7,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -168,9 +168,9 @@
    "pos": "OS",
    "age": 27,
    "nat": "Danimarka",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
-   "goals": 5,
+   "goals": 6,
    "assists": 1,
    "minutes": null,
    "class": 4.5
@@ -181,7 +181,7 @@
    "pos": "OS",
    "age": 27,
    "nat": "Polonya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": 1,
@@ -207,7 +207,7 @@
    "pos": "OS",
    "age": 22,
    "nat": "Danimarka",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 2,
    "assists": 3,
@@ -220,7 +220,7 @@
    "pos": "FV",
    "age": 37,
    "nat": "Danimarka",
-   "apps": 11,
+   "apps": 12,
    "sub": 9,
    "goals": 2,
    "assists": 0,
@@ -246,9 +246,9 @@
    "pos": "FV",
    "age": 22,
    "nat": "Danimarka",
-   "apps": 15,
+   "apps": 16,
    "sub": 7,
-   "goals": 0,
+   "goals": 1,
    "assists": 1,
    "minutes": null,
    "class": 4.5
@@ -259,12 +259,12 @@
    "pos": "FV",
    "age": 21,
    "nat": "Avustralya",
-   "apps": 15,
-   "sub": 1,
+   "apps": 16,
+   "sub": 2,
    "goals": 1,
    "assists": 3,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Sho Fukuda",
@@ -272,8 +272,8 @@
    "pos": "FV",
    "age": 25,
    "nat": "Japonya",
-   "apps": 11,
-   "sub": 8,
+   "apps": 12,
+   "sub": 9,
    "goals": 0,
    "assists": 2,
    "minutes": null,
@@ -290,7 +290,7 @@
    "goals": 4,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Jacob Ambæk",
@@ -298,12 +298,12 @@
    "pos": "FV",
    "age": 18,
    "nat": "Danimarka",
-   "apps": 12,
-   "sub": 6,
+   "apps": 13,
+   "sub": 7,
    "goals": 3,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Oskar Fenger",
@@ -316,7 +316,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   }
  ]
 }

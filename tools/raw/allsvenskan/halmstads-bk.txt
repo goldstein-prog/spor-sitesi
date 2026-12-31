@@ -19,7 +19,7 @@ Vincent Johansson|13|M|20|Sweden|2|2|0|0
 Daniel Koffi|7|M|19|Sweden||||
 Jesper Westermark|23|F|33|Sweden|0|0|0|0
 Omar Faraj|9|F|24|Palestine|27|6|6|1
-Malte Persson|18|F|20|Sweden|29|24|1|1
-Ajdin Zeljkovic|23|F|28|Sweden|9|4|0|0
+Malte Persson|18|D|26|Sweden|29|24|1|1
+Ajdin Zeljkovic|23|F|29|Sweden|9|4|0|0
 Erik Arvidsson|11|F|18|Sweden|27|3|2|2
 Oliver Kapsimalis|22|F|19|Sweden|23|11|0|0

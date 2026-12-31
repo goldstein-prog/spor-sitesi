@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Ethan Horvath",
@@ -160,7 +160,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Matthew Dos Santos",
@@ -173,7 +173,7 @@
    "goals": 0,
    "assists": 2,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Emil Forsberg",
@@ -277,7 +277,7 @@
    "goals": 2,
    "assists": 6,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Eric Maxim Choupo-Moting",
@@ -295,9 +295,9 @@
   {
    "name": "Cameron Harper",
    "num": 17,
-   "pos": "FV",
+   "pos": "DF",
    "age": 25,
-   "nat": "ABD",
+   "nat": "İskoçya",
    "apps": 13,
    "sub": 9,
    "goals": 1,
@@ -329,7 +329,7 @@
    "goals": 13,
    "assists": 3,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Jorge Ruvalcaba",
@@ -361,7 +361,7 @@
    "name": "Andy Rojas",
    "num": 70,
    "pos": "FV",
-   "age": 20,
+   "age": 21,
    "nat": "Kosta Rika",
    "apps": 4,
    "sub": 4,

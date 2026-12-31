@@ -134,7 +134,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Hakon Volden",
@@ -225,7 +225,7 @@
    "goals": 3,
    "assists": 7,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Dino Islamovic",
@@ -277,7 +277,7 @@
    "goals": 6,
    "assists": 1,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Jesper Reitan-Sunde",
@@ -303,7 +303,7 @@
    "goals": 20,
    "assists": 4,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   }
  ]
 }

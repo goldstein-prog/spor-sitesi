@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Trey Muse",
@@ -348,7 +348,7 @@
    "name": "Gage Guerra",
    "num": 88,
    "pos": "FV",
-   "age": 23,
+   "age": 24,
    "nat": "ABD",
    "apps": 12,
    "sub": 8,

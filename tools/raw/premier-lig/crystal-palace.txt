@@ -1,35 +1,35 @@
 Walter Benítez|44|G|33|Argentina|5|0|0|0
 Remi Matthews|31|G|32|England|0|0|0|0
-Dean Henderson|1|G|29|England|6|0|0|0
-Lucca Benetton|81|G||||||
-Ben Chilwell|33|D|29|England|2|2|1|0
-Axel Disasi|5|D|28|France|7|1|0|0
+Dean Henderson|1|G|29|England|13|0|0|0
+Lucca Benetton|81|G|||0|0|0|0
+Ben Chilwell|33|D|30|England|6|3|1|0
+Axel Disasi|5|D|28|France|13|1|1|1
 Takehiro Tomiyasu|17|D|28|Japan|4|2|0|0
-Chris Richards|26|D|26|USA|11|0|0|0
-Óscar Mingueza|30|D|27|Spain|4|2|0|0
-Tyrick Mitchell|3|D|27|England|11|0|2|0
+Chris Richards|26|D|26|USA|18|0|0|0
+Óscar Mingueza|30|D|27|Spain|8|2|0|0
+Tyrick Mitchell|3|D|27|England|15|1|2|0
 Chadi Riad|4|D|23|Morocco|1|0|0|0
-Anan Khalaili|25|D|22|Israel|11|3|1|0
+Anan Khalaili|25|D|22|Israel|18|7|1|0
 Caleb Kporha||D|20|England||||
-Jaydee Canvot|6|D|20|France|9|1|0|0
+Jaydee Canvot|6|D|20|France|14|1|0|0
 Honest Ahanor|21|D|18|Italy|3|1|0|0
 George King|60|D|19|England||||
-Dean Benamar|54|D|18|England||||
+Dean Benamar|54|D|18|England|0|0|0|0
 Charlie Walker-Smith|56|D|19|Wales||||
 Nathanael James Kalembo|65|D||||||
-Will Hughes|19|M|31|England|4|4|0|0
-Jefferson Lerma|8|M|32|Colombia|7|5|1|0
-Daichi Kamada|18|M|30|Japan|11|0|1|3
+Will Hughes|19|M|31|England|6|6|0|0
+Jefferson Lerma|8|M|32|Colombia|13|8|1|1
+Daichi Kamada|18|M|30|Japan|18|0|1|4
 Cheick Doucouré|28|M|26|Mali|0|0|0|0
-Quinten Timber|23|M|25|Netherlands|7|0|0|1
-Yéremy Pino|10|M|24|Spain|11|1|2|1
-Darío Osorio|24|M|22|Chile|5|5|0|0
-Adam Wharton|20|M|22|England|11|0|0|1
+Quinten Timber|23|M|25|Netherlands|10|3|0|2
+Yéremy Pino|10|M|24|Spain|17|1|3|3
+Darío Osorio|24|M|22|Chile|11|6|2|3
+Adam Wharton|20|M|22|England|18|0|1|1
 Sebastian Williams|43|M|19|England||||
 Ismaïla Sarr|7|F|28|Senegal|2|2|0|0
-Jean-Philippe Mateta|14|F|29|France|4|1|0|0
-Jørgen Strand Larsen|22|F|26|Norway|9|2|2|1
-Eddie Nketiah|9|F|27|England|10|7|1|1
-Dwight McNeil|11|F|27|England|8|4|0|0
-Evann Guessand|29|F|25|Ivory Coast|3|3|0|0
-Zavier Gozo|12|F|19|USA|2|2|0|0
+Jean-Philippe Mateta|14|F|29|France|8|1|5|0
+Jørgen Strand Larsen|22|F|26|Norway|14|5|3|1
+Eddie Nketiah|9|F|27|England|14|10|1|1
+Dwight McNeil|11|F|27|England|14|7|0|0
+Evann Guessand|29|F|25|Ivory Coast|7|6|0|0
+Zavier Gozo|12|F|19|USA|5|5|0|0

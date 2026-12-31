@@ -4,7 +4,7 @@
  "city": "Szczecin",
  "stadium": "Stadion Miejski im. Floriana Krygiera",
  "source": "Ekstraklasa resmî sitesi (ekstraklasa.org)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Kellyn Acosta",
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 23,
    "nat": "Belçika",
-   "apps": 11,
-   "sub": 3,
+   "apps": 12,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
-   "minutes": 782,
+   "minutes": 794,
    "class": 4.5
   },
   {
@@ -56,6 +56,19 @@
    "goals": 13,
    "assists": 2,
    "minutes": 1528,
+   "class": 4.5
+  },
+  {
+   "name": "Patryk Paryzek",
+   "num": 42,
+   "pos": "FV",
+   "age": 20,
+   "nat": "Polonya",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": 12,
    "class": 4.5
   },
   {
@@ -90,11 +103,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "Macaristan",
-   "apps": 16,
+   "apps": 17,
    "sub": 4,
    "goals": 1,
    "assists": 1,
-   "minutes": 1104,
+   "minutes": 1194,
    "class": 4.5
   },
   {
@@ -103,11 +116,11 @@
    "pos": "OS",
    "age": 20,
    "nat": "Polonya",
-   "apps": 3,
-   "sub": 3,
+   "apps": 4,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
-   "minutes": 26,
+   "minutes": 50,
    "class": 4.5
   },
   {
@@ -129,12 +142,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Polonya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 1272,
-   "class": 4.0
+   "minutes": 1362,
+   "class": 4.25
   },
   {
    "name": "Dimitris Keramitsis",
@@ -142,11 +155,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Yunanistan",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 1440,
+   "minutes": 1525,
    "class": 4.5
   },
   {
@@ -168,11 +181,11 @@
    "pos": "OS",
    "age": 38,
    "nat": "Polonya",
-   "apps": 9,
-   "sub": 9,
+   "apps": 10,
+   "sub": 10,
    "goals": 2,
    "assists": 1,
-   "minutes": 179,
+   "minutes": 203,
    "class": 4.5
   },
   {
@@ -181,11 +194,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Nijerya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": 5,
-   "minutes": 1434,
+   "minutes": 1500,
    "class": 4.5
   },
   {
@@ -194,18 +207,18 @@
    "pos": "DF",
    "age": 24,
    "nat": "İrak",
-   "apps": 13,
+   "apps": 14,
    "sub": 7,
    "goals": 0,
    "assists": 0,
-   "minutes": 687,
+   "minutes": 765,
    "class": 4.5
   },
   {
    "name": "Musa Juwara",
    "num": 7,
    "pos": "OS",
-   "age": 24,
+   "age": 25,
    "nat": "Gambiya",
    "apps": 9,
    "sub": 6,
@@ -220,11 +233,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Polonya",
-   "apps": 14,
+   "apps": 15,
    "sub": 4,
    "goals": 1,
    "assists": 1,
-   "minutes": 754,
+   "minutes": 820,
    "class": 4.5
   },
   {
@@ -259,11 +272,11 @@
    "pos": "FV",
    "age": 23,
    "nat": "Bosna-Hersek",
-   "apps": 10,
+   "apps": 11,
    "sub": 8,
    "goals": 0,
    "assists": 1,
-   "minutes": 242,
+   "minutes": 320,
    "class": 4.5
   },
   {
@@ -272,11 +285,11 @@
    "pos": "KL",
    "age": 31,
    "nat": "Romanya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1440,
+   "minutes": 1530,
    "class": 4.5
   },
   {
@@ -298,11 +311,11 @@
    "pos": "OS",
    "age": 17,
    "nat": "Polonya",
-   "apps": 7,
-   "sub": 4,
+   "apps": 8,
+   "sub": 5,
    "goals": 0,
    "assists": 0,
-   "minutes": 232,
+   "minutes": 237,
    "class": 4.0
   },
   {
@@ -311,11 +324,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "Polonya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 0,
    "assists": 3,
-   "minutes": 1440,
+   "minutes": 1530,
    "class": 4.5
   },
   {
@@ -337,11 +350,11 @@
    "pos": "FV",
    "age": 26,
    "nat": "Kuzey Makedonya",
-   "apps": 16,
+   "apps": 17,
    "sub": 1,
    "goals": 5,
    "assists": 1,
-   "minutes": 1148,
+   "minutes": 1238,
    "class": 4.5
   }
  ]

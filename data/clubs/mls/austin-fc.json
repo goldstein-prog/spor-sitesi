@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Brad Stuver",
@@ -72,6 +72,19 @@
    "class": 4.0
   },
   {
+   "name": "Brendan Hines-Ike",
+   "num": 4,
+   "pos": "DF",
+   "age": 32,
+   "nat": "ABD",
+   "apps": 26,
+   "sub": 7,
+   "goals": 2,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.0
+  },
+  {
    "name": "Jon Bell",
    "num": 15,
    "pos": "DF",
@@ -111,6 +124,19 @@
    "class": 4.0
   },
   {
+   "name": "Riley Thomas",
+   "num": 2,
+   "pos": "DF",
+   "age": 24,
+   "nat": "ABD",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.0
+  },
+  {
    "name": "Mateja Djordjevic",
    "num": 35,
    "pos": "DF",
@@ -120,6 +146,19 @@
    "sub": 5,
    "goals": 0,
    "assists": 0,
+   "minutes": null,
+   "class": 4.0
+  },
+  {
+   "name": "Ilie Sánchez",
+   "num": 6,
+   "pos": "OS",
+   "age": 36,
+   "nat": "İspanya",
+   "apps": 28,
+   "sub": 7,
+   "goals": 1,
+   "assists": 1,
    "minutes": null,
    "class": 4.0
   },
@@ -212,7 +251,7 @@
    "goals": 2,
    "assists": 4,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Facundo Torres",

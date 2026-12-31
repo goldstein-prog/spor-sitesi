@@ -4,7 +4,7 @@
  "city": "Miercurea Ciuc",
  "stadium": "Municipal",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Raul Ioan Palmes",
@@ -12,11 +12,11 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 1627,
+   "minutes": 1813,
    "class": 4.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1722,
+   "minutes": 1908,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1111,
+   "minutes": 1297,
    "class": 4.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 31,
    "nat": "-",
-   "apps": 3,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 119,
+   "minutes": 280,
    "class": 4.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 31,
    "nat": "-",
-   "apps": 15,
+   "apps": 17,
    "sub": 0,
-   "goals": 0,
+   "goals": 2,
    "assists": null,
-   "minutes": 1245,
-   "class": 4.0
+   "minutes": 1431,
+   "class": 4.25
   },
   {
    "name": "Luca Antonio Noveli",
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "-",
-   "apps": 0,
+   "apps": 1,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 0,
+   "minutes": 9,
    "class": 4.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "FV",
    "age": 19,
    "nat": "-",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 289,
+   "minutes": 292,
    "class": 3.5
   },
   {
@@ -116,11 +116,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 264,
+   "minutes": 280,
    "class": 4.0
   },
   {
@@ -129,11 +129,11 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1235,
+   "minutes": 1328,
    "class": 4.0
   },
   {
@@ -142,11 +142,11 @@
    "pos": "FV",
    "age": 35,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 5,
    "assists": null,
-   "minutes": 1284,
+   "minutes": 1470,
    "class": 4.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 971,
+   "minutes": 1157,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 722,
+   "minutes": 806,
    "class": 4.0
   },
   {
@@ -233,12 +233,12 @@
    "pos": "OS",
    "age": 18,
    "nat": "-",
-   "apps": 10,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 839,
-   "class": 3.5
+   "minutes": 992,
+   "class": 3.75
   },
   {
    "name": "Eduard Adrian Pap",
@@ -246,11 +246,11 @@
    "pos": "KL",
    "age": 32,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1722,
+   "minutes": 1908,
    "class": 4.0
   }
  ],

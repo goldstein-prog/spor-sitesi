@@ -4,7 +4,7 @@
  "city": "Prag",
  "stadium": "Ďolíček",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Tomáš Frühwald",
@@ -199,7 +199,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": 301,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Jan Kovařík",
@@ -218,7 +218,7 @@
    "name": "Roman Květ",
    "num": 16,
    "pos": "OS",
-   "age": 28,
+   "age": 29,
    "nat": "Çekya",
    "apps": 16,
    "sub": 0,
@@ -251,7 +251,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": 556,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Václav Pilař",

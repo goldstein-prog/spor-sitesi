@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (aus.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Andrew Redmayne",
@@ -12,7 +12,7 @@
    "pos": "KL",
    "age": 37,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -38,7 +38,7 @@
    "pos": "DF",
    "age": 33,
    "nat": "Yeni Zelanda",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": 1,
@@ -51,10 +51,10 @@
    "pos": "DF",
    "age": 25,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
    "class": 3.0
   },
@@ -64,7 +64,7 @@
    "pos": "DF",
    "age": 22,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -77,12 +77,12 @@
    "pos": "DF",
    "age": 21,
    "nat": "İskoçya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Shumba Mutokoyi",
@@ -103,7 +103,7 @@
    "pos": "OS",
    "age": 22,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -129,10 +129,10 @@
    "pos": "OS",
    "age": 24,
    "nat": "Avustralya",
-   "apps": null,
-   "sub": null,
-   "goals": null,
-   "assists": null,
+   "apps": 3,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 3.0
   },
@@ -142,12 +142,12 @@
    "pos": "OS",
    "age": 18,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
-   "class": 2.5
+   "class": 2.75
   },
   {
    "name": "Arthur De Lima",
@@ -155,12 +155,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Avustralya",
-   "apps": 5,
-   "sub": 3,
+   "apps": 9,
+   "sub": 5,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 2.5
+   "class": 2.75
   },
   {
    "name": "Jesse Mantell",
@@ -168,8 +168,21 @@
    "pos": "OS",
    "age": 19,
    "nat": "Avustralya",
-   "apps": 6,
-   "sub": 6,
+   "apps": 8,
+   "sub": 8,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 2.75
+  },
+  {
+   "name": "Oliver O'Carroll",
+   "num": 44,
+   "pos": "OS",
+   "age": 17,
+   "nat": "Avustralya",
+   "apps": 3,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -181,7 +194,7 @@
    "pos": "FV",
    "age": 24,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": 1,
@@ -194,8 +207,8 @@
    "pos": "FV",
    "age": 23,
    "nat": "İngiltere",
-   "apps": 3,
-   "sub": 3,
+   "apps": 4,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -207,12 +220,12 @@
    "pos": "FV",
    "age": 21,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": 1,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Oliver Lavale",
@@ -220,12 +233,12 @@
    "pos": "FV",
    "age": 21,
    "nat": "Avustralya",
-   "apps": 6,
+   "apps": 10,
    "sub": 0,
-   "goals": 4,
+   "goals": 6,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Luke Becvinovski",
@@ -233,12 +246,12 @@
    "pos": "FV",
    "age": 17,
    "nat": "Avustralya",
-   "apps": 3,
-   "sub": 3,
+   "apps": 5,
+   "sub": 5,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 2.5
+   "class": 2.75
   }
  ]
 }

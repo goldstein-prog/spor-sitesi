@@ -1,7 +1,7 @@
 Nahuel Guzmán|1|G|40|Argentina|17|0|0|0
 Carlos Rodríguez|25|G|37|Mexico|0|0|0|0
 Antonio Carrera|13|G|22|USA||||
-Diego Ramírez|200|M|34|Argentina|1|1|0|0
+Diego Ramírez|200|M|32|Peru|1|1|0|0
 Francisco Reyes|2|D|28|Mexico|3|2|0|0
 Osvaldo Rodríguez|35|D|30|Mexico||||
 Alan Franco|15|D|30|Argentina|14|1|0|0
@@ -10,7 +10,7 @@ Marco Farfan|3|D|28|USA||||
 Vladimir Loroña|32|D|28|Mexico|13|6|0|0
 Rafael Guerrero|33|D|23|Mexico|11|3|0|0
 Jesús Garza|14|D|26|Mexico|15|3|0|0
-Joaquim|28|D|27|Brazil|14|2|0|2
+Joaquim|28|D|28|Brazil|14|2|0|2
 Fernando Ordóñez|26|D|25|Mexico|3|2|0|0
 Israel Aceves|184|D|21|Mexico|0|0|0|0
 Marcelo Salinas Villarreal|193|D|||0|0|0|0

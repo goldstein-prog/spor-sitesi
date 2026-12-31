@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Jesus Rodriguez",
@@ -47,7 +47,7 @@
   },
   {
    "name": "Jair Díaz",
-   "num": 6,
+   "num": null,
    "pos": "DF",
    "age": 28,
    "nat": "Meksika",
@@ -205,7 +205,7 @@
    "name": "Eduardo Armenta",
    "num": 14,
    "pos": "OS",
-   "age": 24,
+   "age": 25,
    "nat": "Meksika",
    "apps": 7,
    "sub": 3,
@@ -283,8 +283,8 @@
    "name": "Kevin Velasco",
    "num": 26,
    "pos": "FV",
-   "age": 27,
-   "nat": "Ekvador",
+   "age": 29,
+   "nat": "Kolombiya",
    "apps": 11,
    "sub": 2,
    "goals": 2,
@@ -307,7 +307,7 @@
   },
   {
    "name": "Ignacio Maestro Puch",
-   "num": 19,
+   "num": null,
    "pos": "FV",
    "age": 23,
    "nat": "Arjantin",

@@ -4,7 +4,7 @@
  "city": "Plzeň",
  "stadium": "Doosan Arena",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Dominik Ťapaj",
@@ -82,7 +82,7 @@
    "goals": 2,
    "assists": 2,
    "minutes": 882,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Václav Jemelka",
@@ -108,7 +108,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": 699,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Filip Prebsl",

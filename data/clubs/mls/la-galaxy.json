@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "JT Marcinkowski",
@@ -160,7 +160,7 @@
    "goals": 0,
    "assists": 5,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Marco Reus",
@@ -205,7 +205,7 @@
    "name": "Pablo Ruiz",
    "num": 17,
    "pos": "OS",
-   "age": 27,
+   "age": 28,
    "nat": "Arjantin",
    "apps": 11,
    "sub": 2,
@@ -218,7 +218,7 @@
    "name": "Lucas Sanabria",
    "num": 8,
    "pos": "OS",
-   "age": 22,
+   "age": 23,
    "nat": "Uruguay",
    "apps": 31,
    "sub": 14,
@@ -289,19 +289,6 @@
    "sub": 6,
    "goals": 1,
    "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "João Klauss",
-   "num": 99,
-   "pos": "FV",
-   "age": 29,
-   "nat": "Brezilya",
-   "apps": 17,
-   "sub": 4,
-   "goals": 10,
-   "assists": 1,
    "minutes": null,
    "class": 4.5
   },

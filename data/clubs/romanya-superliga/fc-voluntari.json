@@ -4,7 +4,7 @@
  "city": "Voluntari",
  "stadium": "Anghel Iordănescu",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Daniel Dumbravanu",
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1423,
+   "minutes": 1511,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "FV",
    "age": 34,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 985,
+   "minutes": 1084,
    "class": 4.0
   },
   {
@@ -77,11 +77,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 726,
+   "minutes": 813,
    "class": 4.0
   },
   {
@@ -90,12 +90,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 6,
    "assists": null,
-   "minutes": 1566,
-   "class": 4.0
+   "minutes": 1661,
+   "class": 4.25
   },
   {
    "name": "Eduard Alexandru Chioveanu",
@@ -129,11 +129,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 868,
+   "minutes": 958,
    "class": 4.0
   },
   {
@@ -142,11 +142,11 @@
    "pos": "FV",
    "age": 19,
    "nat": "-",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 40,
+   "minutes": 69,
    "class": 3.5
   },
   {
@@ -155,11 +155,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 955,
+   "minutes": 1054,
    "class": 4.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 33,
    "nat": "-",
-   "apps": 4,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 110,
+   "minutes": 268,
    "class": 4.0
   },
   {
@@ -181,12 +181,25 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 15,
+   "apps": 17,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1356,
+   "minutes": 1545,
    "class": 4.0
+  },
+  {
+   "name": "Mario Ionut Stefan",
+   "num": 28,
+   "pos": "DF",
+   "age": 17,
+   "nat": "-",
+   "apps": 1,
+   "sub": 0,
+   "goals": 0,
+   "assists": null,
+   "minutes": 6,
+   "class": 3.5
   },
   {
    "name": "Adi Marian Chica Rosa",
@@ -194,11 +207,11 @@
    "pos": "FV",
    "age": 28,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": null,
-   "minutes": 568,
+   "minutes": 658,
    "class": 4.0
   },
   {
@@ -207,11 +220,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1561,
+   "minutes": 1657,
    "class": 4.0
   },
   {
@@ -220,11 +233,11 @@
    "pos": "KL",
    "age": 29,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1574,
+   "minutes": 1763,
    "class": 4.0
   },
   {
@@ -233,11 +246,11 @@
    "pos": "DF",
    "age": 31,
    "nat": "-",
-   "apps": 11,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 817,
+   "minutes": 936,
    "class": 4.0
   },
   {
@@ -246,11 +259,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1080,
+   "minutes": 1252,
    "class": 4.0
   },
   {

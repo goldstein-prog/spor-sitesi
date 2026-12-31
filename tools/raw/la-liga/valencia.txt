@@ -1,34 +1,35 @@
 Cristian Rivero|13|G|28|Spain|0|0|0|0
-Stole Dimitrievski|1|G|32|North Macedonia|13|0|0|0
+Stole Dimitrievski|1|G|33|North Macedonia|17|0|0|0
 Kayne Van Oevelen|25|G|23|Netherlands|0|0|0|0
-Dimitri Foulquier|20|D|33|Guadeloupe|0|0|0|0
-José Gayà|14|D|31|Spain|10|1|0|0
-Jesús Vázquez|21|D|23|Spain|10|6|0|0
-Pablo Maffeo|24|D|29|Argentina|12|2|0|0
-Mouctar Diakhaby|4|D|29|Guinea|7|3|0|0
+Dimitri Foulquier|20|D|33|Guadeloupe|1|1|0|0
+José Gayà|14|D|31|Spain|14|1|0|0
+Jesús Vázquez|21|D|23|Spain|11|7|0|0
+Pablo Maffeo|24|D|29|Argentina|15|3|0|0
+Mouctar Diakhaby|4|D|30|Guinea|7|3|0|0
 Justin de Haas|12|D|26|Netherlands|7|0|0|1
-Copete|3|D|27|Spain|1|0|1|0
-Arnau Martínez|22|D|23|Spain|9|4|0|0
-César Tárrega|5|D|24|Spain|10|1|0|0
+Copete|3|D|27|Spain|5|0|1|0
+Arnau Martínez|22|D|23|Spain|13|5|0|0
+César Tárrega|5|D|24|Spain|14|1|0|0
 Marcos Navarro|41|D|22|Spain|0|0|0|0
 Iker Córdoba|36|D|21|Spain|3|3|0|0
 Alex Panach|29|D|20|Spain|0|0|0|0
 Rodrigo Gamón Martín|31|D|||0|0|0|0
-Javier Guerra|8|D|22|Bolivia|13|0|0|3
-Guido Rodríguez|2|M|32|Argentina|10|0|0|0
-Pepelu|18|M|28|Spain|13|0|1|0
+Javi Guerra|8|M|23|Spain|17|0|0|5
+Guido Rodríguez|2|M|32|Argentina|13|0|0|0
+Pepelu|18|M|28|Spain|17|2|2|0
 Aliou Dieng|15|M|29|Mali|7|5|0|0
-Filip Ugrinic|23|M|27|Switzerland|13|6|0|0
-Harvey Elliott|10|M|23|England|6|6|0|0
+Filip Ugrinic|23|M|27|Switzerland|16|6|0|0
+Harvey Elliott|10|M|23|England|7|7|0|0
 Ryunosuke Sato|39|M|20|Japan|5|1|0|0
-Aaron Mayol|33|M|18|Spain|5|1|1|0
+Aaron Mayol|33|M|18|Spain|7|3|1|0
 Jaume Durá I Soler|38|M|||0|0|0|0
-Umar Sadiq|6|F|29|Nigeria|6|3|2|0
+Hugo Guijarro Parreño|46|M||||||
+Umar Sadiq|6|F|29|Nigeria|10|3|3|0
 Sergi Canós||F|29|Spain||||
-Arnaut Danjuma|7|F|29|Netherlands|12|2|0|1
-Dani Raba|19|F|31|Spain|6|3|1|0
-Luis Rioja|11|F|33|Spain|9|5|1|0
-Hugo Duro|9|F|27|Spain|11|6|0|1
+Arnaut Danjuma|7|F|29|Netherlands|16|3|3|1
+Dani Raba|19|F|31|Spain|8|4|1|0
+Luis Rioja|11|F|33|Spain|13|6|1|1
+Hugo Duro|9|F|27|Spain|14|9|1|1
 Diego López|16|F|24|Spain||||
-David Otorbi|27|F|19|Spain|9|6|1|0
-Aimar Blázquez|37|F|20|Spain|2|2|0|0
+David Otorbi|27|F|19|Spain|11|8|1|1
+Aimar Blázquez|37|F|20|Spain|3|3|0|0

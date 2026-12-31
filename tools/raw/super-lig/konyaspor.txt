@@ -1,28 +1,35 @@
-Bahadir Han Güngördü|13|G|30|Türkiye|10|0|0|0
+Bahadir Han Güngördü|13|G|30|Türkiye|13|0|0|0
 Deniz Ertas|1|G|21|Türkiye|5|2|0|0
 Egemen Aydin|29|G|19|Türkiye|0|0|0|0
-Emir Gündogdu|66|G|17|||||
-Arthur Masuaku|26|D|33|Congo DR|12|2|0|0
-Ahmet Oguz|2|D|33|Türkiye|2|0|0|0
-Yhoan Andzouana|17|D|29|Congo|10|3|0|1
+Emir Gündogdu|65|G|17|||||
+Arthur Masuaku|26|D|33|Congo DR|15|2|0|1
+Ahmet Oguz|2|D|33|Türkiye|5|0|0|0
+Yhoan Andzouana|17|D|30|Congo|13|6|0|1
 Chidozie Awaziem|15|D|29|Nigeria|9|2|2|0
-Adil Demirbag|4|D|28|Türkiye|7|0|0|0
-Ugurcan Yazgili|5|D|27|Türkiye|11|2|0|0
-Rayyan Baniya|22|D|27|Türkiye|11|2|0|0
-Arif Bosluk|3|D|23|Türkiye|2|0|0|0
+Adil Demirbag|4|D|29|Türkiye|7|0|0|0
+Ugurcan Yazgili|5|D|27|Türkiye|14|2|0|0
+Rayyan Baniya|22|D|27|Türkiye|13|2|0|0
+Arif Bosluk|3|D|23|Türkiye|4|1|0|0
 Da Mata|41|D|20|Brazil|0|0|0|0
-Ata Yanik|16|D|17|Türkiye|0|0|0|0
-Enis Bardhi|10|M|31|North Macedonia|11|10|0|0
-Marko Jevtovic|8|M|33|Serbia|12|4|0|0
-Diogo Gonçalves|7|M|29|Portugal|11|2|0|1
-Melih Ibrahimoglu|77|M|26|Türkiye|13|0|0|0
-Rajmund Tóth|66|M|22|Hungary|12|3|1|0
-Mücahit Ibrahimoglu|24|M|21|Austria||||
+Ata Yanik|16|D|17|Türkiye|1|1|0|0
+Alpha Kabinet Fofana|88|D|||0|0|0|0
+Ramazan Özkan|34|D||||||
+Enis Bardhi|10|M|31|North Macedonia|14|13|0|0
+Marko Jevtovic|8|M|33|Serbia|15|5|1|0
+Diogo Gonçalves|7|M|29|Portugal|13|4|0|1
+Melih Ibrahimoglu|77|M|26|Türkiye|15|0|1|0
+Efe Seçil||M|17|Türkiye||||
+Rajmund Tóth|66|M|22|Hungary|15|4|1|0
+Mücahit Ibrahimoglu|24|M|21|Austria|0|0|0|0
 Omer Çobanoglu|25|M|19|Türkiye|0|0|0|0
-Deniz Turuc|9|F|33|Türkiye|12|1|1|3
-Jean-Luc Dompé|91|F|31|France|9|4|1|1
-Mostafa Mohamed|42|F|29|Egypt|10|9|1|0
-Jackson Muleka|11|F|27|Congo DR|13|1|1|0
+Eren Dogan||M|18|Türkiye||||
+Deniz Turuc|9|F|33|Türkiye|15|1|1|5
+Jean-Luc Dompé|91|F|31|France|10|4|1|1
+Mostafa Mohamed|42|F|29|Egypt|12|11|1|0
+Jackson Muleka|11|F|27|Congo DR|16|1|2|0
 Ebrima Colley|19|F|26|Gambia|10|5|1|0
-Enis Destan|94|F|24|Türkiye|7|4|1|0
-Emir Bars|45|F|21||3|3|0|0
+Enis Destan|94|F|24|Türkiye|10|4|1|0
+Emir Bars|45|F|21||6|4|1|1
+Muhammed Var||F|18|Türkiye||||
+Tuncay Elgün||F|19|Türkiye||||
+Ayberk Bayramoğlu|32|F||||||

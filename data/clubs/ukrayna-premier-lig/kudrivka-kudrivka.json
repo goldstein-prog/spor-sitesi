@@ -4,7 +4,7 @@
  "city": "Kudrivka",
  "stadium": "",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Adeyinka Victor Adeoye",
@@ -147,19 +147,6 @@
    "goals": 0,
    "assists": null,
    "minutes": 1124,
-   "class": 4.0
-  },
-  {
-   "name": "Ivan Petriak",
-   "num": 7,
-   "pos": "OS",
-   "age": 32,
-   "nat": "Ukrayna",
-   "apps": 8,
-   "sub": 0,
-   "goals": 1,
-   "assists": null,
-   "minutes": 584,
    "class": 4.0
   },
   {
@@ -368,7 +355,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 144,
-   "class": 4.0
+   "class": 4.25
   }
  ],
  "no_assists": true

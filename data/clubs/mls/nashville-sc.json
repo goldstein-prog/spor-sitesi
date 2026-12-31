@@ -4,18 +4,18 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Joe Willis",
-   "num": 1,
-   "pos": "KL",
-   "age": 38,
-   "nat": "ABD",
+   "num": null,
+   "pos": "OS",
+   "age": 25,
+   "nat": "İngiltere",
    "apps": 1,
    "sub": 0,
-   "goals": null,
-   "assists": null,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.0
   },
@@ -56,7 +56,7 @@
    "goals": 3,
    "assists": 9,
    "minutes": null,
-   "class": 4.0
+   "class": 4.5
   },
   {
    "name": "Jeisson Palacios",
@@ -85,21 +85,8 @@
    "class": 4.0
   },
   {
-   "name": "Jack Maher",
-   "num": 5,
-   "pos": "DF",
-   "age": 27,
-   "nat": "ABD",
-   "apps": 13,
-   "sub": 4,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Josh Bauer",
-   "num": 22,
+   "num": null,
    "pos": "DF",
    "age": 28,
    "nat": "ABD",
@@ -147,13 +134,13 @@
    "goals": 2,
    "assists": 4,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Isaiah LeFlore",
-   "num": 18,
+   "num": null,
    "pos": "DF",
-   "age": 23,
+   "age": 24,
    "nat": "ABD",
    "apps": null,
    "sub": null,
@@ -177,7 +164,7 @@
   },
   {
    "name": "Jordan Knight",
-   "num": 23,
+   "num": null,
    "pos": "DF",
    "age": 24,
    "nat": "Kanada",
@@ -255,7 +242,7 @@
   },
   {
    "name": "Matthew Corcoran",
-   "num": 16,
+   "num": null,
    "pos": "OS",
    "age": 20,
    "nat": "ABD",
@@ -264,7 +251,7 @@
    "goals": 0,
    "assists": 3,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Shakur Mohammed",
@@ -333,9 +320,9 @@
   },
   {
    "name": "Elias Saad",
-   "num": 11,
+   "num": null,
    "pos": "FV",
-   "age": 26,
+   "age": 27,
    "nat": "Tunus",
    "apps": 19,
    "sub": 5,

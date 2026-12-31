@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chi.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Fernando de Paul",
@@ -12,7 +12,7 @@
    "pos": "KL",
    "age": 35,
    "nat": "Şili",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -62,9 +62,9 @@
    "name": "Javier Méndez",
    "num": 20,
    "pos": "DF",
-   "age": 31,
+   "age": 32,
    "nat": "Uruguay",
-   "apps": 8,
+   "apps": 9,
    "sub": 7,
    "goals": 0,
    "assists": 0,
@@ -77,7 +77,7 @@
    "pos": "OS",
    "age": 25,
    "nat": "Arjantin",
-   "apps": 5,
+   "apps": 6,
    "sub": 3,
    "goals": 0,
    "assists": 0,
@@ -100,15 +100,15 @@
   {
    "name": "Matías Moya",
    "num": 36,
-   "pos": "FV",
-   "age": 28,
-   "nat": "Arjantin",
-   "apps": 0,
-   "sub": 0,
+   "pos": "DF",
+   "age": 19,
+   "nat": "Şili",
+   "apps": 1,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.0
   },
   {
    "name": "Joaquín Sosa",
@@ -121,7 +121,7 @@
    "goals": 4,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Jeyson Rojas",
@@ -134,7 +134,7 @@
    "goals": 2,
    "assists": 4,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Diego Ulloa",
@@ -142,7 +142,7 @@
    "pos": "DF",
    "age": 23,
    "nat": "Şili",
-   "apps": 24,
+   "apps": 25,
    "sub": 1,
    "goals": 0,
    "assists": 1,
@@ -155,7 +155,7 @@
    "pos": "DF",
    "age": 20,
    "nat": "Şili",
-   "apps": 10,
+   "apps": 11,
    "sub": 6,
    "goals": 0,
    "assists": 0,
@@ -168,7 +168,7 @@
    "pos": "DF",
    "age": 18,
    "nat": "Şili",
-   "apps": 3,
+   "apps": 4,
    "sub": 3,
    "goals": 0,
    "assists": 0,
@@ -277,7 +277,7 @@
    "goals": 0,
    "assists": 2,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Leandro Hernández",
@@ -285,10 +285,23 @@
    "pos": "OS",
    "age": 21,
    "nat": "Şili",
-   "apps": 25,
+   "apps": 26,
    "sub": 8,
    "goals": 7,
    "assists": 4,
+   "minutes": null,
+   "class": 4.75
+  },
+  {
+   "name": "Sebastian Vega",
+   "num": 16,
+   "pos": "OS",
+   "age": 20,
+   "nat": "Şili",
+   "apps": 1,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.5
   },
@@ -311,7 +324,7 @@
    "pos": "OS",
    "age": 17,
    "nat": "Şili",
-   "apps": 2,
+   "apps": 3,
    "sub": 2,
    "goals": 0,
    "assists": 0,
@@ -329,7 +342,7 @@
    "goals": 18,
    "assists": 5,
    "minutes": null,
-   "class": 4.5
+   "class": 5.0
   },
   {
    "name": "Marco Bolados",
@@ -337,7 +350,7 @@
    "pos": "FV",
    "age": 30,
    "nat": "Şili",
-   "apps": 6,
+   "apps": 7,
    "sub": 5,
    "goals": 1,
    "assists": 0,
@@ -363,7 +376,7 @@
    "pos": "FV",
    "age": 24,
    "nat": "Şili",
-   "apps": 22,
+   "apps": 23,
    "sub": 10,
    "goals": 4,
    "assists": 2,
@@ -380,6 +393,19 @@
    "sub": 10,
    "goals": 1,
    "assists": 1,
+   "minutes": null,
+   "class": 4.0
+  },
+  {
+   "name": "Vicente Martínez",
+   "num": 32,
+   "pos": "FV",
+   "age": 18,
+   "nat": "Şili",
+   "apps": 1,
+   "sub": 1,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.0
   }

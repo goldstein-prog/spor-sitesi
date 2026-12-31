@@ -4,7 +4,7 @@
  "city": "Bükreş",
  "stadium": "Arcul de Triumf",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Devis Rogers Epassy Mboka",
@@ -25,11 +25,11 @@
    "pos": "FV",
    "age": 22,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
-   "goals": 3,
+   "goals": 4,
    "assists": null,
-   "minutes": 624,
+   "minutes": 685,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "-",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 866,
+   "minutes": 893,
    "class": 4.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
-   "goals": 4,
+   "goals": 5,
    "assists": null,
-   "minutes": 1383,
+   "minutes": 1444,
    "class": 4.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 21,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1454,
-   "class": 4.0
+   "minutes": 1645,
+   "class": 4.25
   },
   {
    "name": "Andrei Razvan Radu",
@@ -95,7 +95,7 @@
    "goals": 0,
    "assists": null,
    "minutes": 1258,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Cristian Petrisor Mihai",
@@ -116,12 +116,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "-",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 336,
-   "class": 4.0
+   "minutes": 466,
+   "class": 4.25
   },
   {
    "name": "Adrian Mazilu",
@@ -142,11 +142,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 1464,
+   "minutes": 1655,
    "class": 4.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1473,
+   "minutes": 1664,
    "class": 4.0
   },
   {
@@ -181,11 +181,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
-   "goals": 4,
+   "goals": 5,
    "assists": null,
-   "minutes": 1444,
+   "minutes": 1635,
    "class": 4.0
   },
   {
@@ -220,11 +220,11 @@
    "pos": "KL",
    "age": 23,
    "nat": "-",
-   "apps": 2,
+   "apps": 4,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 127,
+   "minutes": 318,
    "class": 4.0
   },
   {
@@ -233,11 +233,11 @@
    "pos": "FV",
    "age": 29,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 6,
    "assists": null,
-   "minutes": 1330,
+   "minutes": 1485,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1299,
+   "minutes": 1463,
    "class": 4.0
   }
  ],

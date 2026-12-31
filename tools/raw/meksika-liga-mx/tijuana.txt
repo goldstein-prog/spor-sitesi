@@ -1,6 +1,6 @@
 José Corona|230|G|16|Mexico||||
 Antonio Rodríguez|2|G|34|Mexico|17|0|0|0
-Jorge Hernández|29|G|27|Mexico|0|0|0|0
+Jorge Hernández|29|G|28|Mexico|0|0|0|0
 Rafael Fernández|3|D|26|Mexico|14|0|0|2
 Jesus Vega|16|F|41|Mexico|15|6|0|3
 Jesús Gómez|6|D|24|Mexico|16|1|1|1
@@ -23,5 +23,5 @@ Mourad El Ghezouani|9|F|28|Morocco|15|4|4|0
 Elias Manoel|13|F|25|Brazil|8|6|4|0
 Diego Abreu|19|F|23|Uruguay|12|8|0|0
 Ramiro Árciga|17|F|22|Mexico|17|4|1|0
-Jonathan Padilla|31|F|20|Mexico|15|8|1|2
+Jonathan Padilla|31|F|21|Mexico|15|8|1|2
 Joban González|202|F|21|Mexico|5|3|0|0

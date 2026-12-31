@@ -1,36 +1,37 @@
-David Soria|13|G|33|Spain|13|0|0|0
+David Soria|13|G|33|Spain|17|0|0|0
 Jirí Letácek|1|G|27|Czechia|0|0|0|0
 Diego Ferrer|35|G|19|Spain|0|0|0|0
 Kiko Femenía|17|D|35|Spain|9|3|0|0
-Dani Carvajal|14|D|34|Spain|4|0|0|0
-Johan Mojica|22|D|34|Colombia|11|1|0|0
-Djené|2|D|34|Togo|12|0|0|0
-Abdel Abqar|5|D|27|Morocco|4|3|0|0
-Zaid Romero|24|D|26|Argentina|8|0|0|0
+Dani Carvajal|14|D|34|Spain|5|0|0|0
+Johan Mojica|22|D|34|Colombia|15|1|0|0
+Djené|2|D|35|Togo|13|0|0|0
+Abdel Abqar|5|D|27|Morocco|5|4|0|0
+Zaid Romero|24|D|27|Argentina|12|0|0|0
 Saba Sazonov|4|D|24|Georgia|6|5|0|0
-Andrés García|21|D|23|Spain|12|3|0|1
-Sebastián Boselli|15|D|22|Uruguay|9|6|0|0
+Andrés García|21|D|23|Spain|16|3|0|1
+Sebastián Boselli|15|D|23|Uruguay|12|6|0|0
 Mohamed Hamdoune|31|D|22|Morocco|0|0|0|0
 Curro Burgos|29|D|22|Spain|0|0|0|0
-Jean Ives Valou|26|D|20|Ivory Coast|5|1|0|0
-Davinchi|3|D|19|Spain|8|6|0|0
+Jean Ives Valou|26|D|21|Ivory Coast|5|1|0|0
+Davinchi|3|D|19|Spain|10|8|0|0
 Vladyslav Kysil|38|D|21|Ukraine||||
 Bafode Gassama Gassama|40|D|||0|0|0|0
-Nemanja Gudelj|8|M|35|Serbia|10|1|0|0
-Orel Mangala|23|M|28|Belgium|10|2|1|0
-Francho Serrano|16|M|25|Spain|11|3|0|1
-Ramón Terrats|11|M|26|Spain|12|1|1|0
-Mario Martín|6|M|22|Spain|9|1|0|0
-Alberto Risco|28|M|21|Spain|4|4|0|0
+Nemanja Gudelj|8|M|35|Serbia|14|1|0|0
+Orel Mangala|23|M|28|Belgium|12|2|1|0
+Francho Serrano|16|M|25|Spain|15|6|0|1
+Ramón Terrats|11|M|26|Spain|16|2|1|0
+Mario Martín|6|M|22|Spain|13|1|0|0
+Alberto Risco|28|M|21|Spain|5|5|0|0
 Jesús Martínez|34|M|22|Spain|0|0|0|0
 Christantus Uche|18|M|23|Nigeria||||
 Óscar López|30|M|20|Bolivia|2|2|0|0
+Adrián Riquelme|43|M|20|Spain||||
 Mady Macalou Soumano|39|M|||0|0|0|0
 Juanmi|7|F|33|Spain||||
-Enes Ünal|19|F|29|Türkiye|12|3|2|1
-Borja Mayoral|9|F|29|Spain|5|5|0|0
-Martín Satriano|10|F|25|Uruguay|13|2|3|2
-Ivan Azón|20|F|23|Spain|9|3|1|1
+Enes Ünal|19|F|29|Türkiye|16|4|3|1
+Borja Mayoral|9|F|29|Spain|6|6|0|0
+Martín Satriano|10|F|25|Uruguay|17|2|3|2
+Ivan Azón|20|F|24|Spain|13|5|1|1
 Joselu Pérez|32|F|22|Spain|1|1|0|0
 Sebastián Salazar Trujillo|37|F||||||
 Marcos Pachón Sánchez|29|F||||||

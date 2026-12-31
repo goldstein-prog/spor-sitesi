@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Guillermo Allison",
@@ -72,23 +72,10 @@
    "class": 4.0
   },
   {
-   "name": "Daniel Parra",
-   "num": 27,
-   "pos": "DF",
-   "age": 27,
-   "nat": "Meksika",
-   "apps": 16,
-   "sub": 0,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Lucas Abascia",
    "num": 2,
    "pos": "DF",
-   "age": 30,
+   "age": 31,
    "nat": "Arjantin",
    "apps": 16,
    "sub": 0,
@@ -176,19 +163,6 @@
    "class": 4.0
   },
   {
-   "name": "Waldo Madrid",
-   "num": 29,
-   "pos": "OS",
-   "age": 23,
-   "nat": "Meksika",
-   "apps": 9,
-   "sub": 9,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Juan Eduardo Robles",
    "num": 23,
    "pos": "OS",
@@ -218,7 +192,7 @@
    "name": "Jesús Arellano",
    "num": 28,
    "pos": "OS",
-   "age": 21,
+   "age": 22,
    "nat": "Meksika",
    "apps": 5,
    "sub": 3,

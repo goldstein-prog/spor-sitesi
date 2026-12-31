@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "César López",
@@ -23,7 +23,7 @@
    "name": "Gibrán Lajud",
    "num": 25,
    "pos": "KL",
-   "age": 32,
+   "age": 33,
    "nat": "Meksika",
    "apps": 11,
    "sub": 1,
@@ -127,7 +127,7 @@
    "name": "Román Torres",
    "num": 2,
    "pos": "DF",
-   "age": 21,
+   "age": 22,
    "nat": "Meksika",
    "apps": 17,
    "sub": 4,
@@ -231,7 +231,7 @@
    "name": "Rafa Llorente",
    "num": 22,
    "pos": "OS",
-   "age": 23,
+   "age": 24,
    "nat": "İspanya",
    "apps": 17,
    "sub": 1,
@@ -295,9 +295,9 @@
   {
    "name": "Leonardo Flores",
    "num": 20,
-   "pos": "DF",
-   "age": 29,
-   "nat": "Arjantin",
+   "pos": "OS",
+   "age": 31,
+   "nat": "Venezuela",
    "apps": 15,
    "sub": 12,
    "goals": 0,
@@ -328,19 +328,6 @@
    "sub": 7,
    "goals": 0,
    "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
-   "name": "Anderson Duarte",
-   "num": 17,
-   "pos": "FV",
-   "age": 22,
-   "nat": "Uruguay",
-   "apps": 16,
-   "sub": 3,
-   "goals": 0,
-   "assists": 2,
    "minutes": null,
    "class": 4.0
   }

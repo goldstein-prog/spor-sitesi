@@ -95,7 +95,7 @@
    "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Jordy Monroy",
@@ -108,7 +108,7 @@
    "goals": 5,
    "assists": 2,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Fabio Delgado",
@@ -186,7 +186,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Sebastian Acosta",
@@ -251,7 +251,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Josseph Mosquera",
@@ -446,7 +446,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   }
  ]
 }

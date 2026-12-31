@@ -1,24 +1,21 @@
-Mustafa Gürbüz|44|G|32|Türkiye|13|0|0||1218713
+Mustafa Gürbüz|44|G|32|Türkiye|17|0|0||1218713
 Erdem Çakaltarla|1|G|23|Türkiye|0|0|0||1613808
-Yasin Ayan|4|D|23|Türkiye|13|0|0||1615360
-Alp Huy|20|D|31|Türkiye|13|0|7||935303
-Oruç Yılmaz|11|D|22|Türkiye|13|0|1||1718483
-Emre Tosun|5|D|31|Türkiye|12|0|1||1172263
-Can Muhammet Vural|23|D|27|Türkiye|8|0|3||1417070
-Fatih Onay|25|D|22|Türkiye|1|1|0||1993621
-Muhammet Fatih Karasu|18|D|20|Türkiye|1|1|0||1840476
-İbrahim Topaloğlu|53|D|25|Türkiye|0|0|0||1555905
-Halil İbrahim Pekşen|7|M|33|Türkiye|13|1|4||972775
-Ali Ayberk Selvili|99|M|19|Türkiye|13|2|0||1928959
-Erdem Çalık|8|M|20|Türkiye|13|8|0||2009282
-Berat Satır|14|M|22|Türkiye|12|0|2||1657485
-Ulaş Şimşek|77|M|24|Türkiye|8|7|0||1558239
-Hasan Alp Altınoluk|26|M|22|Türkiye|7|7|0||1724239
-Serkan Yeşilyurt|88|F|24|Türkiye|13|0|0||1764287
-Kayra Elmalı|28|F|22|Türkiye|13|4|0||2719184
-Alperen Gündoğdu|97|F|22|Türkiye|11|6|1||1744476
-Osman Işıklı|61|F|30|Türkiye|9|8|0||1155199
+Yasin Ayan|4|D|23|Türkiye|17|0|0||1615360
+Oruç Yılmaz|11|D|22|Türkiye|17|0|1||1718483
+Halil İbrahim Pekşen|7|D|33|Türkiye|17|1|4||972775
+Arda Köksal|10|D|25|Türkiye|8|7|1||1562491
+Erdem Çalık|8|M|20|Türkiye|17|8|0||2009282
+Ali Ayberk Selvili|99|M|19|Türkiye|16|3|1||1928959
+Berat Satır|14|M|22|Türkiye|16|2|2||1657485
+Alperen Gündoğdu|97|M|22|Türkiye|14|8|1||1744476
+Can Muhammet Vural|23|M|27|Türkiye|12|0|7||1417070
+Ulaş Şimşek|77|M|24|Türkiye|11|10|0||1558239
+Hasan Alp Altınoluk|26|M|22|Türkiye|11|10|0||1724239
+Sebahattin Göktuğ Zengin|9|M|19|Türkiye|0|0|0||2015864
+Ömer Temurcan|6|M|19|Türkiye|0|0|0||1986297
+Selim Kaan Altunkaynak|34|M|18|Türkiye|0|0|0||2088255
+Serkan Yeşilyurt|88|F|24|Türkiye|17|0|0||1764287
+Kayra Elmalı|28|F|22|Türkiye|16|6|0||2719184
+Osman Işıklı|61|F|30|Türkiye|13|9|0||1155199
+Kerem Hayta|35|F|25|Türkiye|8|4|0||1521134
 Kayrahan Yılmaz|58|F|20|Türkiye|6|5|0||2685524
-Arda Köksal|10|F|25|Türkiye|5|5|0||1562491
-Kerem Hayta|35|F|25|Türkiye|4|3|0||1521134
-Sebahattin Göktuğ Zengin|9|F|19|Türkiye|0|0|0||2015864

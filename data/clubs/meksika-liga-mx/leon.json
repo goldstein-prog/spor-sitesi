@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Julio González",
@@ -44,19 +44,6 @@
    "assists": 0,
    "minutes": null,
    "class": 4.0
-  },
-  {
-   "name": "Sebastian Vegas",
-   "num": 5,
-   "pos": "DF",
-   "age": 17,
-   "nat": "Venezuela",
-   "apps": 12,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 3.5
   },
   {
    "name": "Iván Moreno",
@@ -124,21 +111,8 @@
    "class": 4.0
   },
   {
-   "name": "Abraham Villegas",
-   "num": 33,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Meksika",
-   "apps": 0,
-   "sub": 0,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Valentín Gauthier",
-   "num": 2,
+   "num": null,
    "pos": "DF",
    "age": 23,
    "nat": "Uruguay",
@@ -166,7 +140,7 @@
    "name": "José David Ramírez",
    "num": 28,
    "pos": "OS",
-   "age": 30,
+   "age": 31,
    "nat": "Meksika",
    "apps": null,
    "sub": null,
@@ -308,13 +282,13 @@
   {
    "name": "Jesús Lara",
    "num": 203,
-   "pos": "KL",
-   "age": 20,
-   "nat": "Venezuela",
+   "pos": "OS",
+   "age": 21,
+   "nat": "Meksika",
    "apps": 13,
    "sub": 6,
-   "goals": null,
-   "assists": null,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.0
   },

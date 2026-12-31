@@ -15,7 +15,7 @@ Li Shuaiqi|38|D|18||0|0|0|0
 Guo Hao|28|M|33|China PR|10|8|0|0
 Wang Qiuming|30|M|33|China PR|29|11|0|0
 Shi Yan|40|M|24||11|11|0|0
-Bruno Xadas|8|M|28|Portugal|29|0|8|10
+Bruno Xadas|8|M|29|Portugal|29|0|8|10
 Huang Jiahui|14|M|26|China PR|26|3|1|1
 Liu Junxian|19|M|25||9|9|1|1
 Li Yongjia|22|M|25||2|2|0|0

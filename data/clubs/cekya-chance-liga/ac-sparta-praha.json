@@ -4,7 +4,7 @@
  "city": "Prag",
  "stadium": "epet ARENA",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Krisztián Hegyi",
@@ -12,11 +12,11 @@
    "pos": "KL",
    "age": 24,
    "nat": "Macaristan",
-   "apps": 0,
+   "apps": 1,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 0,
+   "minutes": 90,
    "class": 5.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "Norveç",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 1350,
+   "minutes": 1440,
    "class": 5.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 24,
    "nat": "Hollanda",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 3,
-   "minutes": 608,
-   "class": 5.0
+   "minutes": 637,
+   "class": 5.25
   },
   {
    "name": "Pavel Kadeřábek",
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 34,
    "nat": "Çekya",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 374,
+   "minutes": 435,
    "class": 5.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Çekya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 513,
+   "minutes": 574,
    "class": 5.0
   },
   {
@@ -129,11 +129,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Fransa",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 800,
+   "minutes": 890,
    "class": 5.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 19,
    "nat": "Macaristan",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 233,
+   "minutes": 262,
    "class": 4.5
   },
   {
@@ -194,11 +194,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Kosta Rika",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 4,
    "assists": 1,
-   "minutes": 1036,
+   "minutes": 1065,
    "class": 5.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "Danimarka",
-   "apps": 0,
+   "apps": 1,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 0,
+   "minutes": 9,
    "class": 5.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "İskoçya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 4,
    "assists": 3,
-   "minutes": 746,
+   "minutes": 827,
    "class": 5.0
   },
   {
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Çekya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 3,
-   "assists": 2,
-   "minutes": 745,
+   "assists": 3,
+   "minutes": 835,
    "class": 5.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Norveç",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 437,
+   "minutes": 479,
    "class": 5.0
   },
   {
@@ -311,11 +311,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Ekvador",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 6,
    "assists": 4,
-   "minutes": 1131,
+   "minutes": 1221,
    "class": 5.0
   },
   {
@@ -324,11 +324,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Gambiya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 472,
+   "minutes": 533,
    "class": 5.0
   },
   {
@@ -342,7 +342,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": 715,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Patrik Vydra",
@@ -350,11 +350,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Çekya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 2,
-   "minutes": 653,
+   "minutes": 701,
    "class": 5.0
   },
   {
@@ -363,11 +363,11 @@
    "pos": "FV",
    "age": 26,
    "nat": "Norveç",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
-   "goals": 10,
+   "goals": 11,
    "assists": 2,
-   "minutes": 1249,
+   "minutes": 1339,
    "class": 5.0
   },
   {

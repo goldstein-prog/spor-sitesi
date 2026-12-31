@@ -4,7 +4,7 @@
  "city": "Brno",
  "stadium": "",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Jiří Borek",
@@ -25,18 +25,18 @@
    "pos": "KL",
    "age": 19,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 990,
+   "minutes": 1080,
    "class": 3.5
   },
   {
    "name": "Tadeáš Stoppen",
    "num": 32,
    "pos": "KL",
-   "age": 22,
+   "age": 23,
    "nat": "Çekya",
    "apps": 6,
    "sub": 0,
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 20,
    "nat": "Liberya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 735,
-   "class": 4.0
+   "minutes": 824,
+   "class": 4.25
   },
   {
    "name": "Jakub Fulnek",
@@ -90,12 +90,12 @@
    "pos": "DF",
    "age": 22,
    "nat": "Fransa",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": 4,
-   "minutes": 1116,
-   "class": 4.0
+   "minutes": 1206,
+   "class": 4.5
   },
   {
    "name": "Štěpán Harazim",
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 31,
    "nat": "Çekya",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 81,
+   "minutes": 82,
    "class": 4.0
   },
   {
@@ -142,11 +142,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 1530,
+   "minutes": 1620,
    "class": 4.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 31,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 882,
+   "minutes": 972,
    "class": 4.0
   },
   {
@@ -194,11 +194,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Çekya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 842,
+   "minutes": 932,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "İsveç",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 536,
+   "minutes": 544,
    "class": 4.0
   },
   {
@@ -220,11 +220,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "Mali",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 337,
+   "minutes": 345,
    "class": 4.0
   },
   {
@@ -233,11 +233,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Hollanda",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": 1,
-   "minutes": 735,
+   "minutes": 755,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
-   "assists": 0,
-   "minutes": 983,
+   "assists": 1,
+   "minutes": 1065,
    "class": 4.0
   },
   {
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "Yeşil Burun Adaları",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
-   "goals": 2,
+   "goals": 3,
    "assists": 4,
-   "minutes": 985,
+   "minutes": 1075,
    "class": 4.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "OS",
    "age": 35,
    "nat": "Çekya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": 2,
-   "minutes": 629,
+   "minutes": 674,
    "class": 4.0
   },
   {
@@ -324,12 +324,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Polonya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 2,
    "assists": 0,
-   "minutes": 457,
-   "class": 3.5
+   "minutes": 502,
+   "class": 3.75
   },
   {
    "name": "Jan Sedlák",
@@ -361,7 +361,7 @@
    "name": "Vukadin Vukadinovič",
    "num": 77,
    "pos": "OS",
-   "age": 35,
+   "age": 36,
    "nat": "Sırbistan",
    "apps": 2,
    "sub": 0,
@@ -387,13 +387,13 @@
    "name": "Alexis Alégué Elandi",
    "num": 7,
    "pos": "FV",
-   "age": 29,
+   "age": 30,
    "nat": "Kamerun",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 3,
    "assists": 1,
-   "minutes": 1325,
+   "minutes": 1407,
    "class": 4.0
   },
   {
@@ -402,11 +402,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "Senegal",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 3,
    "assists": 2,
-   "minutes": 962,
+   "minutes": 1032,
    "class": 4.0
   },
   {

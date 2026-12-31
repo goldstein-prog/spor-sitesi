@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Shibo Liu",
@@ -140,7 +140,7 @@
    "name": "Zhao Hongli",
    "num": 3,
    "pos": "DF",
-   "age": 36,
+   "age": 37,
    "nat": "Çin",
    "apps": 2,
    "sub": 2,
@@ -173,7 +173,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Peng Xinli",
@@ -264,7 +264,7 @@
    "goals": 2,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Nélson Luz",

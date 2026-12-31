@@ -4,7 +4,7 @@
  "city": "Olomouc",
  "stadium": "Andrův stadion",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Matúš Hruška",
@@ -25,11 +25,11 @@
    "pos": "KL",
    "age": 22,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1530,
+   "minutes": 1620,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Brezilya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 709,
+   "minutes": 733,
    "class": 4.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 25,
    "nat": "İsveç",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": 2,
-   "minutes": 577,
-   "class": 4.0
+   "minutes": 667,
+   "class": 4.5
   },
   {
    "name": "Matěj Hadaš",
@@ -77,18 +77,18 @@
    "pos": "DF",
    "age": 23,
    "nat": "Çekya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 2,
    "assists": 1,
-   "minutes": 518,
-   "class": 4.0
+   "minutes": 553,
+   "class": 4.25
   },
   {
    "name": "Tomáš Huk",
    "num": 5,
    "pos": "DF",
-   "age": 31,
+   "age": 32,
    "nat": "Slovakya",
    "apps": 4,
    "sub": 0,
@@ -103,11 +103,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Çekya",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 270,
+   "minutes": 336,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "İsviçre",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 2,
    "assists": 0,
-   "minutes": 1384,
+   "minutes": 1474,
    "class": 4.0
   },
   {
@@ -129,25 +129,25 @@
    "pos": "DF",
    "age": 25,
    "nat": "Slovakya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 1324,
+   "minutes": 1399,
    "class": 4.0
   },
   {
    "name": "Stephane Noumbissie",
    "num": 26,
    "pos": "DF",
-   "age": 19,
+   "age": 20,
    "nat": "Kamerun",
    "apps": 2,
    "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": 67,
-   "class": 3.5
+   "class": 4.0
   },
   {
    "name": "Filip Slavíček",
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Gine",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 0,
    "assists": 2,
-   "minutes": 1297,
+   "minutes": 1312,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Çekya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 1180,
+   "minutes": 1235,
    "class": 4.0
   },
   {
@@ -220,11 +220,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Nijerya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 4,
    "assists": 2,
-   "minutes": 1387,
+   "minutes": 1462,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": 3,
-   "minutes": 1291,
+   "minutes": 1381,
    "class": 4.0
   },
   {
@@ -259,12 +259,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Hırvatistan",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": 2,
-   "minutes": 276,
-   "class": 4.0
+   "minutes": 311,
+   "class": 4.25
   },
   {
    "name": "Jáchym Šíp",
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 305,
+   "minutes": 320,
    "class": 4.0
   },
   {
@@ -285,11 +285,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Hırvatistan",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
-   "assists": 0,
-   "minutes": 1049,
+   "assists": 1,
+   "minutes": 1139,
    "class": 4.0
   },
   {
@@ -376,11 +376,11 @@
    "pos": "FV",
    "age": 22,
    "nat": "İzlanda",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 224,
+   "minutes": 279,
    "class": 4.0
   },
   {
@@ -389,11 +389,11 @@
    "pos": "FV",
    "age": 24,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 6,
    "assists": 3,
-   "minutes": 1138,
+   "minutes": 1228,
    "class": 4.0
   }
  ]

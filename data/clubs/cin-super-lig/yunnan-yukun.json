@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Wang Zhifeng",
@@ -134,7 +134,7 @@
    "goals": 5,
    "assists": 3,
    "minutes": null,
-   "class": 3.5
+   "class": 4.0
   },
   {
    "name": "Tsui Wang Kit",
@@ -218,7 +218,7 @@
    "name": "Alexandru Ionita",
    "num": 10,
    "pos": "OS",
-   "age": 31,
+   "age": 32,
    "nat": "Romanya",
    "apps": 29,
    "sub": 1,
@@ -368,7 +368,7 @@
    "goals": 5,
    "assists": 4,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   }
  ]
 }

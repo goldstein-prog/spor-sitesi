@@ -4,7 +4,7 @@
  "city": "Luhansk",
  "stadium": "Slavutych-Arena, Zaporizhzhia",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Sallieu Bah",
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "Hırvatistan",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 449,
+   "minutes": 539,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 688,
+   "minutes": 778,
    "class": 4.0
   },
   {
@@ -51,7 +51,7 @@
    "pos": "FV",
    "age": 34,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
@@ -64,11 +64,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Brezilya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1080,
+   "minutes": 1170,
    "class": 4.0
   },
   {
@@ -90,7 +90,7 @@
    "pos": "DF",
    "age": 23,
    "nat": "Avusturya",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
@@ -103,11 +103,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 319,
+   "minutes": 346,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "FV",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 431,
+   "minutes": 520,
    "class": 4.0
   },
   {
@@ -129,12 +129,12 @@
    "pos": "DF",
    "age": 24,
    "nat": "Bosnia & Herzegovina",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 543,
-   "class": 4.0
+   "minutes": 632,
+   "class": 4.25
   },
   {
    "name": "Domagoj Jelavić",
@@ -142,11 +142,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "Hırvatistan",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 982,
+   "minutes": 1026,
    "class": 4.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 534,
+   "minutes": 624,
    "class": 4.0
   },
   {
@@ -189,29 +189,16 @@
    "class": 4.0
   },
   {
-   "name": "Gerson Leal Rodrigues",
-   "num": 7,
-   "pos": "FV",
-   "age": 31,
-   "nat": "Lüksemburg",
-   "apps": 3,
-   "sub": 0,
-   "goals": 0,
-   "assists": null,
-   "minutes": 73,
-   "class": 4.0
-  },
-  {
    "name": "Italo Guilherme Machado Henrique",
    "num": 40,
    "pos": "DF",
    "age": 24,
    "nat": "Brezilya",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 67,
+   "minutes": 94,
    "class": 4.0
   },
   {
@@ -233,11 +220,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
-   "goals": 2,
+   "goals": 3,
    "assists": null,
-   "minutes": 1263,
+   "minutes": 1308,
    "class": 4.0
   },
   {
@@ -246,11 +233,11 @@
    "pos": "DF",
    "age": 36,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1200,
+   "minutes": 1290,
    "class": 4.0
   },
   {
@@ -259,18 +246,18 @@
    "pos": "OS",
    "age": 23,
    "nat": "Bosnia & Herzegovina",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 713,
+   "minutes": 775,
    "class": 4.0
   },
   {
    "name": "Leovigildo Junior Reis Rodrigues",
    "num": 10,
    "pos": "DF",
-   "age": 30,
+   "age": 31,
    "nat": "Brezilya",
    "apps": 4,
    "sub": 0,
@@ -285,11 +272,11 @@
    "pos": "KL",
    "age": 25,
    "nat": "Ukrayna",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 500,
+   "minutes": 590,
    "class": 4.0
   },
   {
@@ -311,11 +298,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 752,
+   "minutes": 814,
    "class": 4.0
   },
   {

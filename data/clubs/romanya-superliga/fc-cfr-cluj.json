@@ -4,7 +4,7 @@
  "city": "Cluj-Napoca",
  "stadium": "Dr. Constantin Rădulescu",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Rares Florian Gal",
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1456,
+   "minutes": 1550,
    "class": 4.5
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "-",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 338,
+   "minutes": 432,
    "class": 4.5
   },
   {
@@ -64,24 +64,24 @@
    "pos": "OS",
    "age": 27,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 8,
    "assists": null,
-   "minutes": 1415,
-   "class": 4.5
+   "minutes": 1493,
+   "class": 5.0
   },
   {
    "name": "Simao Pedro Dias Da Rocha",
    "num": 14,
    "pos": "DF",
-   "age": 25,
+   "age": 26,
    "nat": "-",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 944,
+   "minutes": 1038,
    "class": 4.5
   },
   {
@@ -90,12 +90,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1002,
-   "class": 4.5
+   "minutes": 1028,
+   "class": 4.75
   },
   {
    "name": "Sergiu Florin Bus",
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 23,
    "nat": "-",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 853,
+   "minutes": 947,
    "class": 4.5
   },
   {
@@ -129,11 +129,11 @@
    "pos": "FV",
    "age": 33,
    "nat": "-",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 114,
+   "minutes": 130,
    "class": 4.5
   },
   {
@@ -155,11 +155,11 @@
    "pos": "DF",
    "age": 40,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1343,
+   "minutes": 1437,
    "class": 4.5
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 35,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1688,
+   "minutes": 1782,
    "class": 4.5
   },
   {
@@ -181,11 +181,11 @@
    "pos": "FV",
    "age": 22,
    "nat": "-",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 762,
+   "minutes": 830,
    "class": 4.5
   },
   {
@@ -220,11 +220,11 @@
    "pos": "KL",
    "age": 29,
    "nat": "-",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 573,
+   "minutes": 667,
    "class": 4.5
   }
  ],

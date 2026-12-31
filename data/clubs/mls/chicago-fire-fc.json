@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Josh Cohen",
@@ -73,7 +73,7 @@
   },
   {
    "name": "Jack Elliott",
-   "num": 3,
+   "num": null,
    "pos": "DF",
    "age": 31,
    "nat": "İngiltere",
@@ -95,7 +95,7 @@
    "goals": 1,
    "assists": 6,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Samual Rogers",
@@ -125,7 +125,7 @@
   },
   {
    "name": "Noah Allen",
-   "num": 32,
+   "num": null,
    "pos": "DF",
    "age": 22,
    "nat": "Yunanistan",
@@ -160,7 +160,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Mbekezeli Mbokazi",
@@ -173,7 +173,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Anton Saletros",
@@ -268,7 +268,7 @@
   },
   {
    "name": "David Poreba",
-   "num": 29,
+   "num": null,
    "pos": "OS",
    "age": 24,
    "nat": "Polonya",
@@ -296,7 +296,7 @@
    "name": "Philip Zinckernagel",
    "num": 11,
    "pos": "FV",
-   "age": 31,
+   "age": 32,
    "nat": "Danimarka",
    "apps": 35,
    "sub": 1,

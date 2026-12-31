@@ -20,6 +20,48 @@
    },
    "value": 0.3,
    "valued": "2026-12-12"
+  },
+  {
+   "name": "Mert Hakan Yandaş",
+   "last_club": "fenerbahce",
+   "date": "2026-12-27",
+   "reason": "Sözleşme feshi (karşılıklı anlaşma)",
+   "record": {
+    "name": "Mert Hakan Yandaş",
+    "num": 8,
+    "pos": "OS",
+    "age": 32,
+    "nat": "Türkiye",
+    "apps": 3,
+    "sub": 3,
+    "goals": 0,
+    "assists": 0,
+    "minutes": 38,
+    "class": 4.5
+   },
+   "value": 1.1,
+   "valued": "2026-12-31"
+  },
+  {
+   "name": "Mbaye Diagne",
+   "last_club": "amed-sportif-faaliyetler",
+   "date": "2026-11-26",
+   "reason": "Sözleşme feshi (karşılıklı anlaşma)",
+   "record": {
+    "name": "Mbaye Diagne",
+    "num": 45,
+    "pos": "FV",
+    "age": 35,
+    "nat": "Senegal",
+    "apps": 9,
+    "sub": 5,
+    "goals": 2,
+    "assists": 0,
+    "minutes": null,
+    "class": 5
+   },
+   "value": 0.25,
+   "valued": "2026-12-31"
   }
  ]
 }

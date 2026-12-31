@@ -1,28 +1,30 @@
-Adrián Rodríguez|13|G|25|Argentina|0|0|0|0
-Antonio Sivera|1|G|30|Spain|13|0|0|1
+Adrián Rodríguez|13|G|26|Argentina|1|0|0|0
+Antonio Sivera|1|G|30|Spain|16|0|0|1
 Grégoire Swiderski|31|G|21|Canada|0|0|0|0
 Rúben Montero|33|G|21|Spain|0|0|0|0
-Ville Koski|16|D|24|Finland|13|1|1|0
-Jonny|17|D|32|Spain|11|1|0|0
+Ville Koski|16|D|24|Finland|17|1|1|0
+Jonny|17|D|32|Spain|15|2|0|0
 Facundo Garcés|5|D|27|Malaysia||||
-Nahuel Tenaglia|14|D|30|Argentina|13|0|1|0
-Nicolás Valentini|2|D|25|Argentina|8|2|0|0
-Ángel Pérez|7|D|24|Spain|12|1|1|4
-Youssef Lekhedim|3|D|21|Morocco|10|8|0|0
-Xanet Oláiz|27|D|21|Spain|2|2|0|0
-Pablo Ibáñez|19|M|28|Spain|13|1|1|0
-Denis Suárez|4|M|32|Spain|11|5|1|0
-Carles Aleñá|10|M|28|Spain|8|5|0|1
-Carlos Protesoni|23|M|28|Uruguay|6|4|0|0
-Ander Guevara|6|M|29|Spain|8|5|0|0
-Antonio Blanco|8|M|26|Spain|12|1|0|1
-Selu Diallo|24|M|23|Guinea|0|0|0|0
+Nahuel Tenaglia|14|D|30|Argentina|17|0|1|0
+Nicolás Valentini|2|D|25|Argentina|10|3|0|0
+Ángel Pérez|7|D|24|Spain|16|1|2|6
+Carlos Ballestero|30|D|22|Spain|0|0|0|0
+Youssef Lekhedim|3|D|21|Morocco|13|10|0|0
+Xanet Oláiz|27|D|21|Spain|3|3|0|0
+Ibón Martinez De Aramaiona Bercedo|32|D||||||
+Pablo Ibáñez|19|M|28|Spain|16|1|1|0
+Denis Suárez|4|M|32|Spain|15|5|1|0
+Carles Aleñá|10|M|28|Spain|10|7|0|1
+Carlos Protesoni|23|M|28|Uruguay|7|5|0|0
+Ander Guevara|6|M|29|Spain|11|7|0|0
+Antonio Blanco|8|M|26|Spain|16|1|0|1
+Selu Diallo|24|M|23|Guinea|1|1|0|0
 Mikel Rodriguez|18|M|24|Spain|3|1|1|0
-Miguel Rodríguez|22|F|23|Spain|3|3|0|0
-Toni Martínez|11|F|29|Spain|12|4|0|0
-Mariano Díaz|9|F|33|Dominican Republic|13|9|4|4
-Lucas Boyé|15|F|30|Argentina|12|0|6|1
+Miguel Rodríguez|22|F|23|Spain|6|6|0|0
+Toni Martínez|11|F|29|Spain|16|4|6|0
+Mariano Díaz|9|F|33|Dominican Republic|17|11|4|5
+Lucas Boyé|15|F|30|Argentina|14|0|8|1
 Hugo Novoa|12|F|23|Spain|4|4|1|0
-Abde Rebbach|21|F|28|Algeria|13|1|0|0
-Aitor Mañas|20|F|23|Spain|9|8|1|0
+Abde Rebbach|21|F|28|Algeria|17|2|0|1
+Aitor Mañas|20|F|23|Spain|11|10|1|0
 Izei Hernandez|29|F|19|Spain|0|0|0|0

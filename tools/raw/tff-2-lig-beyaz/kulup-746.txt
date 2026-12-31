@@ -1,25 +1,26 @@
-Übeyd Adıyaman|26|G|29|Türkiye|11|0|0||1041538
-Furkan Taş|31|G|29|Türkiye|2|0|0||1156266
-Muhammed Kerem Türkmen|1|G|19|Türkiye|0|0|0||1933724
-Emre Keskin|5|D|26|Türkiye|13|0|0||1401824
+Übeyd Adıyaman|26|G|29|Türkiye|15|0|0||1041538
+Furkan Taş|31|G|29|Türkiye|3|1|0||1156266
+Emre Keskin|5|D|27|Türkiye|17|0|1||1401824
+Halil Çiçek|8|D|22|Türkiye|14|7|0||1693827
+Adem Doğan|30|D|25|Türkiye|13|3|1||1587252
+Hakan Özkan|3|D|27|Türkiye|13|0|2||1351255
 Sırat Yeşilördek|23|D|29|Türkiye|12|0|0||1258585
-Berkay Aydoğmuş|10|D|22|Türkiye|10|10|0||1943144
-Halil Çiçek|8|D|22|Türkiye|10|3|0||1693827
-Hakan Özkan|3|D|27|Türkiye|9|0|1||1351255
-Mertcan Aktaş|7|D|32|Türkiye|8|0|1||953764
-Haşim Arda Sarman|4|D|23|Türkiye|6|1|0||1620266
-Enes Kuşçu|9|D|21|Türkiye|6|6|0||2032540
+Mertcan Aktaş|7|D|32|Türkiye|11|3|1||953764
+Haşim Arda Sarman|4|D|23|Türkiye|8|1|0||1620266
 Aytuğ Batur Kömeç|15|D|22|Türkiye|1|1|0||1742713
-Süleyman Güneş|17|M|29|Türkiye|13|4|1||1059957
-Tolunay Yurtseven|11|M|29|Türkiye|12|0|3||1153205
-Mustafa Hüseyin Seyhan|12|M|30|Türkiye|12|6|1||952223
-Mustafa Erkasap|25|M|23|Türkiye|12|2|1||1806753
-Abdurrahman Üresin|22|M|22|Türkiye|9|0|0||1820718
-Adem Doğan|30|M|25|Türkiye|9|3|0||1587252
-Furkan Çelik|19|M|20|Türkiye|0|0|0||1873275
+Muhammed Kerem Türkmen|1|D|19|Türkiye|0|0|0||1933724
+Süleyman Güneş|17|M|29|Türkiye|17|4|5||1059957
+Tolunay Yurtseven|11|M|29|Türkiye|16|0|4||1153205
+Mustafa Erkasap|25|M|23|Türkiye|15|3|1||1806753
+Mustafa Hüseyin Seyhan|12|M|30|Türkiye|14|8|1||952223
+Berkay Aydoğmuş|10|M|22|Türkiye|14|10|3||1943144
+Abdurrahman Üresin|22|M|22|Türkiye|13|0|0||1820718
+Enes Kuşçu|9|M|21|Türkiye|7|7|0||2032540
+Berkan Aksoy|70|M|21|Türkiye|6|6|0||1742703
+Furkan Çelik|19|M|20|Türkiye|2|2|0||1873275
+Alperen Kanber|28|M|16|Türkiye|0|0|0||2220776
 Tolgahan Alan|38|M|24|Türkiye|0|0|0||1709484
 Batuhan Üzgül|58|M|20|Türkiye|0|0|0||1839215
-Mutlu Güler|77|F|28|Türkiye|13|0|7||1051537
-Mustafa Batuhan Altıntaş|99|F|30|Türkiye|10|0|8||1150163
-Mert Aktaş|94|F|23|Türkiye|7|6|1||1627330
-Berkan Aksoy|70|F|21|Türkiye|4|4|0||1742703
+Mutlu Güler|77|F|28|Türkiye|17|0|9||1051537
+Mustafa Batuhan Altıntaş|99|F|30|Türkiye|14|1|12||1150163
+Mert Aktaş|94|F|23|Türkiye|11|9|3||1627330

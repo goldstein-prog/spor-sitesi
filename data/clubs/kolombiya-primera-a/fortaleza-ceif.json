@@ -121,7 +121,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Joan Cajares",
@@ -277,7 +277,7 @@
    "goals": 4,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Brandón Mejía",
@@ -303,7 +303,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Juan Sebastian Herrera",
@@ -394,7 +394,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Julio Sinisterra",
@@ -407,7 +407,7 @@
    "goals": 0,
    "assists": 2,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   }
  ]
 }

@@ -48,6 +48,17 @@ FIXES = {
     ("liga-portugal", "arouca", "Ivan Martínez"): {"pos": "F", "age": 28},  # Iván Martínez Gonzálvez, d. 17.8.1998, forvet
 }
 
+# ESPN kadrosu gerçeğin gerisinde kaldığında (iki kaynakla doğrulanmış resmî transfer işlendi ama ESPN güncellenmedi ya da
+# ESPN oyuncuyu resmî ayrılık olmadan listeden çıkardı): ham veriden düşülecek / sitedeki kayıttan korunacak oyuncular.
+DROP = {
+    ("premier-lig", "tottenham-hotspur", "Richarlison"),  # 24.12.2026 Trabzonspor'a transfer (ESPN + KAP); ESPN hâlâ Tottenham'da
+    ("mls", "lafc", "Hugo Lloris"),  # 11.12.2026 futbolu bıraktı (LAFC resmî açıklaması + Reuters/AP)
+}
+KEEP = {
+    ("super-lig", "trabzonspor", "Richarlison"),  # aynı transfer
+    ("super-lig", "eyupspor", "Jawad El Yamiq"),  # ESPN kadrodan çıkardı; resmî ayrılık yok (31.12.2026 kontrol)
+}
+
 
 def get(url, tries=4):
     for i in range(tries):
@@ -126,9 +137,24 @@ def do_fetch(league):
             pos, age = fx.get("pos", pos), fx.get("age", a.get("age") or "")
             lines.append("|".join([name, a.get("jersey") or "", pos, str(age),
                                    a.get("citizenship") or "", apps, sub, g, ast]))
+        lines = patch_lines(league, slug, lines)
         open(raw_path(league, slug), "w", encoding="utf-8").write("\n".join(lines) + "\n")
         print(f"{league}/{slug}: {len(lines)} oyuncu (sezon {season})")
         time.sleep(0.3)
+
+
+def patch_lines(league, slug, lines):
+    lines = [l for l in lines if (league, slug, l.split("|")[0]) not in DROP]
+    have = {l.split("|")[0] for l in lines}
+    keep = [n for (lg, sl, n) in KEEP if lg == league and sl == slug and n not in have]
+    if keep:
+        c = clubs(league).get(slug)
+        for p in (c or {}).get("players", []):
+            if p["name"] in keep:
+                f = lambda x: "" if x is None else str(x)
+                lines.append("|".join([p["name"], f(p.get("num")), {"KL": "G", "DF": "D", "OS": "M", "FV": "F"}[p["pos"]], f(p.get("age")),
+                                       p.get("nat") or "", f(p.get("apps")), f(p.get("sub")), f(p.get("goals")), f(p.get("assists"))]))
+    return lines
 
 
 def parse_raw(path):

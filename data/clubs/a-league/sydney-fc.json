@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (aus.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Harrison Devenish-Meares",
@@ -12,7 +12,7 @@
    "pos": "KL",
    "age": 30,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -25,7 +25,7 @@
    "pos": "DF",
    "age": 35,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -38,10 +38,10 @@
    "pos": "DF",
    "age": 31,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
+   "assists": 1,
    "minutes": null,
    "class": 3.5
   },
@@ -51,7 +51,7 @@
    "pos": "DF",
    "age": 24,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -64,10 +64,10 @@
    "pos": "DF",
    "age": 24,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
-   "goals": 0,
-   "assists": 0,
+   "goals": 1,
+   "assists": 1,
    "minutes": null,
    "class": 3.5
   },
@@ -77,8 +77,8 @@
    "pos": "DF",
    "age": 24,
    "nat": "Avustralya",
-   "apps": 1,
-   "sub": 0,
+   "apps": 5,
+   "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -90,12 +90,12 @@
    "pos": "DF",
    "age": 19,
    "nat": "Avustralya",
-   "apps": 5,
-   "sub": 5,
+   "apps": 6,
+   "sub": 6,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Takahiro Sekine",
@@ -103,8 +103,8 @@
    "pos": "OS",
    "age": 31,
    "nat": "Japonya",
-   "apps": 4,
-   "sub": 0,
+   "apps": 6,
+   "sub": 2,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -116,8 +116,8 @@
    "pos": "OS",
    "age": 25,
    "nat": "Avustralya",
-   "apps": 1,
-   "sub": 0,
+   "apps": 5,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
    "minutes": null,
@@ -129,12 +129,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Wataru Kamijo",
@@ -142,12 +142,12 @@
    "pos": "OS",
    "age": 20,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Joseph Lacey",
@@ -155,12 +155,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Avustralya",
-   "apps": 4,
-   "sub": 4,
+   "apps": 7,
+   "sub": 7,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   },
   {
    "name": "Abel Walatee",
@@ -194,9 +194,9 @@
    "pos": "FV",
    "age": 23,
    "nat": "Avustralya",
-   "apps": 3,
-   "sub": 3,
-   "goals": 1,
+   "apps": 7,
+   "sub": 7,
+   "goals": 4,
    "assists": 0,
    "minutes": null,
    "class": 3.5
@@ -207,10 +207,10 @@
    "pos": "FV",
    "age": 26,
    "nat": "Avustralya",
-   "apps": 5,
+   "apps": 9,
    "sub": 0,
-   "goals": 4,
-   "assists": 1,
+   "goals": 5,
+   "assists": 2,
    "minutes": null,
    "class": 3.5
   },
@@ -220,12 +220,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "Avustralya",
-   "apps": 5,
-   "sub": 2,
+   "apps": 8,
+   "sub": 3,
    "goals": 0,
-   "assists": 2,
+   "assists": 4,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Mathias Macallister",
@@ -246,12 +246,12 @@
    "pos": "FV",
    "age": 17,
    "nat": "Avustralya",
-   "apps": 4,
-   "sub": 2,
+   "apps": 8,
+   "sub": 3,
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 3.0
+   "class": 3.25
   }
  ]
 }

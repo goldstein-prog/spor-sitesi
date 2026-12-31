@@ -4,7 +4,7 @@
  "city": "Jitomir",
  "stadium": "Tsentralnyi Stadion, Zhytomyr",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Oleksandr Andriyevskiy",
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 34,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1041,
+   "minutes": 1086,
    "class": 4.5
   },
   {
@@ -38,12 +38,12 @@
    "pos": "DF",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1080,
-   "class": 4.5
+   "minutes": 1170,
+   "class": 5.0
   },
   {
    "name": "Oleksandr Filippov",
@@ -51,11 +51,11 @@
    "pos": "FV",
    "age": 34,
    "nat": "Ukrayna",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 81,
+   "minutes": 93,
    "class": 4.5
   },
   {
@@ -77,11 +77,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 837,
+   "minutes": 927,
    "class": 4.5
   },
   {
@@ -116,11 +116,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 746,
+   "minutes": 790,
    "class": 4.5
   },
   {
@@ -129,11 +129,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1035,
+   "minutes": 1125,
    "class": 4.5
   },
   {
@@ -142,11 +142,11 @@
    "pos": "KL",
    "age": 33,
    "nat": "Ukrayna",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 622,
+   "minutes": 712,
    "class": 4.5
   },
   {
@@ -155,11 +155,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Venezuela",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 295,
+   "minutes": 339,
    "class": 4.5
   },
   {
@@ -168,11 +168,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 510,
+   "minutes": 555,
    "class": 4.5
   },
   {
@@ -194,24 +194,24 @@
    "pos": "OS",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 684,
+   "minutes": 774,
    "class": 4.5
   },
   {
    "name": "Mykola Haiduchyk",
    "num": 89,
    "pos": "FV",
-   "age": 26,
+   "age": 27,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
-   "goals": 2,
+   "goals": 3,
    "assists": null,
-   "minutes": 648,
+   "minutes": 686,
    "class": 4.5
   },
   {
@@ -220,11 +220,11 @@
    "pos": "FV",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 9,
    "assists": null,
-   "minutes": 744,
+   "minutes": 795,
    "class": 4.5
   },
   {
@@ -233,11 +233,11 @@
    "pos": "DF",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 7,
+   "apps": 8,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 432,
+   "minutes": 477,
    "class": 4.5
   },
   {
@@ -259,11 +259,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Gürcistan",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 590,
+   "minutes": 634,
    "class": 4.5
   },
   {
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 182,
+   "minutes": 272,
    "class": 4.5
   },
   {
@@ -298,12 +298,12 @@
    "pos": "OS",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 8,
    "assists": null,
-   "minutes": 921,
-   "class": 4.5
+   "minutes": 998,
+   "class": 5.0
   }
  ],
  "no_assists": true

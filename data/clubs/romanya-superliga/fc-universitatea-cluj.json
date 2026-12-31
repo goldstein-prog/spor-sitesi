@@ -4,7 +4,7 @@
  "city": "Cluj-Napoca",
  "stadium": "Cluj Arena",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Stefan Daniel Lefter",
@@ -12,11 +12,11 @@
    "pos": "KL",
    "age": 22,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1667,
+   "minutes": 1765,
    "class": 4.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 20,
    "nat": "-",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 134,
+   "minutes": 138,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "DF",
    "age": 32,
    "nat": "-",
-   "apps": 19,
+   "apps": 20,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1771,
+   "minutes": 1869,
    "class": 4.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "-",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 924,
+   "minutes": 996,
    "class": 4.0
   },
   {
@@ -64,11 +64,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "-",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1111,
+   "minutes": 1137,
    "class": 4.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 963,
+   "minutes": 1035,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "-",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 348,
+   "minutes": 432,
    "class": 4.0
   },
   {
@@ -129,11 +129,11 @@
    "pos": "FV",
    "age": 28,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
-   "goals": 9,
+   "goals": 11,
    "assists": null,
-   "minutes": 1380,
+   "minutes": 1478,
    "class": 4.0
   },
   {
@@ -142,18 +142,18 @@
    "pos": "OS",
    "age": 26,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 878,
+   "minutes": 904,
    "class": 4.0
   },
   {
    "name": "Issouf Macalou",
    "num": 19,
    "pos": "FV",
-   "age": 27,
+   "age": 28,
    "nat": "-",
    "apps": 17,
    "sub": 0,
@@ -181,12 +181,12 @@
    "pos": "DF",
    "age": 29,
    "nat": "-",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1012,
-   "class": 4.0
+   "minutes": 1110,
+   "class": 4.25
   },
   {
    "name": "Elio Capradossi",
@@ -233,11 +233,11 @@
    "pos": "OS",
    "age": 37,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1743,
+   "minutes": 1841,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "FV",
    "age": 25,
    "nat": "-",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1063,
+   "minutes": 1161,
    "class": 4.0
   },
   {
@@ -259,11 +259,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "-",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 736,
+   "minutes": 834,
    "class": 4.0
   },
   {
@@ -285,18 +285,18 @@
    "pos": "OS",
    "age": 24,
    "nat": "-",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 214,
+   "minutes": 228,
    "class": 4.0
   },
   {
    "name": "Neofytos Michael",
    "num": 93,
    "pos": "KL",
-   "age": 32,
+   "age": 33,
    "nat": "-",
    "apps": 2,
    "sub": 0,
@@ -311,11 +311,11 @@
    "pos": "OS",
    "age": 32,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1676,
+   "minutes": 1774,
    "class": 4.0
   },
   {

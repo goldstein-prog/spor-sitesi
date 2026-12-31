@@ -26,6 +26,6 @@ Zoran Arsenić|24|D|32|Hırvatistan|4|2|1|0
 Jan Kuchta|7|F|29|Çekya|6|2|0|0
 Samuel Kovacik|99|M|19|Slovakya|0|0|0|0
 Wojciech Urbański|53|M|21|Polonya|16|4|0|0
-Bartosz Kapustka|67|M|29|Polonya|17|1|2|0
+Bartosz Kapustka|67|M|30|Polonya|17|1|2|0
 Kamil Piątkowski|91|D|26|Polonya|17|0|0|1
 Michal Sevcik|23|M|24|Çekya|15|2|4|1

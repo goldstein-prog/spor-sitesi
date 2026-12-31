@@ -3,7 +3,7 @@ Zhao Bo|33|G|33|China PR|23|0|0|0
 Huo Shenping|32|G|23||0|0|0|0
 Peicheng Zhao|24|G|||0|0|0|0
 Wang Chang|3|D|33||6|5|0|1
-Tong Lei|16|D|28|China PR|23|6|0|0
+Tong Lei|16|D|29|China PR|23|6|0|0
 Lucas Pos|36|D|28|USA|24|1|0|1
 Sun Guowen|26|D|33|China PR|27|2|0|0
 Liu Haofan|5|D|23||24|1|0|1
@@ -15,7 +15,7 @@ Zhang Aihui|38|D|21||18|3|1|0
 Yanbin Wang|47|D|||0|0|0|0
 Wu Wei|14|M|29|China PR|15|7|0|0
 Alexander N'doumbou|8|M|34|Gabon|19|15|0|0
-Zhang Jiaqi|29|M|34||12|4|0|0
+Zhang Jiaqi|29|M|35||12|4|0|0
 Alexandru Mitrita|28|M|31|Romania|24|0|12|13
 Marko Tolic|10|M|30|Croatia|28|4|9|7
 Jin Cheng|22|M|31||22|7|2|4

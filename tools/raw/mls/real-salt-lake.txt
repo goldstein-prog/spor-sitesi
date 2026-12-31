@@ -1,5 +1,5 @@
 Rafael|1|G|36|Brazil|36|0|0|0
-Mason Stajduhar|31|G|28|USA|1|0|0|0
+Mason Stajduhar|31|G|29|USA|1|0|0|0
 Max Kerkvliet|24|G|21|USA|0|0|0|0
 Luis Rivera|37|D|19|USA||||
 Juan Arias|21|D|22|Colombia|8|1|0|0
@@ -9,7 +9,7 @@ Alexandros Katranis|98|D|28|Greece|17|8|0|2
 Samuel Junqua|29|D|30|USA|24|11|0|2
 Philip Quinton|26|D|27|USA|33|4|0|2
 Kobi Henry|3|D|22|USA|15|1|0|0
-Lukas Engel|4|D|27|Denmark|18|2|1|0
+Lukas Engel|4|D|28|Denmark|18|2|1|0
 Luc de Fougerolles|44|D|21|Canada|10|2|1|2
 Gio Villa|41|D|18|USA||||
 Ruben Messalles|77|D|24|USA|0|0|0|0
@@ -27,7 +27,7 @@ Colin Guske|25|M|19|USA|9|6|0|0
 Owen Anderson|30|M|19|USA|1|1|0|0
 Antonio Riquelme|38|M|18|Chile|0|0|0|0
 Dušan Žagar|28|M|||0|0|0|0
-Saba Lobjanidze|12|F|31|Georgia|22|10|4|5
+Saba Lobjanidze|12|F|32|Georgia|22|10|4|5
 Taylor Booth|18|F|25|USA|3|3|0|0
 Morgan Guilavogui|9|F|28|Guinea|30|4|6|10
 Jason Shokalook|13|F|24|USA|4|3|0|0

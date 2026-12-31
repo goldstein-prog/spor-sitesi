@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Wang Guoming",
@@ -101,7 +101,7 @@
    "name": "Du Changjie",
    "num": 28,
    "pos": "DF",
-   "age": 28,
+   "age": 29,
    "nat": "Çin",
    "apps": 1,
    "sub": 1,
@@ -114,7 +114,7 @@
    "name": "Gerbig Oliver",
    "num": 3,
    "pos": "DF",
-   "age": 27,
+   "age": 28,
    "nat": "Hong Kong",
    "apps": 18,
    "sub": 13,
@@ -173,7 +173,7 @@
    "goals": 10,
    "assists": 6,
    "minutes": null,
-   "class": 3.5
+   "class": 4.0
   },
   {
    "name": "Wang Shangyuan",
@@ -270,7 +270,7 @@
    "name": "Fan Xulin",
    "num": 30,
    "pos": "OS",
-   "age": 20,
+   "age": 21,
    "nat": "-",
    "apps": 2,
    "sub": 2,

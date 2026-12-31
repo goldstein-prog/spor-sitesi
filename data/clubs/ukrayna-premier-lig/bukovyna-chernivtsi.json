@@ -4,7 +4,7 @@
  "city": "Chernivtsi",
  "stadium": "Bukovyna",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Fedir Babak",
@@ -12,11 +12,11 @@
    "pos": "FV",
    "age": 20,
    "nat": "Ukrayna",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 42,
+   "minutes": 55,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 30,
    "nat": "Ukrayna",
-   "apps": 1,
+   "apps": 2,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 0,
+   "minutes": 13,
    "class": 4.0
   },
   {
@@ -68,7 +68,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 346,
+   "minutes": 321,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Nijerya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 439,
+   "minutes": 463,
    "class": 4.0
   },
   {
@@ -107,7 +107,7 @@
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 471,
+   "minutes": 434,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "OS",
    "age": 32,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 977,
+   "minutes": 1001,
    "class": 4.0
   },
   {
@@ -172,7 +172,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 469,
+   "minutes": 455,
    "class": 4.0
   },
   {
@@ -181,11 +181,11 @@
    "pos": "FV",
    "age": 28,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 889,
+   "minutes": 925,
    "class": 4.0
   },
   {
@@ -224,7 +224,7 @@
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 386,
+   "minutes": 361,
    "class": 4.0
   },
   {
@@ -315,7 +315,7 @@
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 810,
+   "minutes": 796,
    "class": 4.0
   }
  ],

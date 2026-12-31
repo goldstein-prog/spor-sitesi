@@ -1,9 +1,9 @@
 David Ospina|26|G|38|Colombia||||
 Óscar Jiménez|1|G|38|Mexico|17|0|0|0
-Jordan García|33|G|18|Colombia|0|0|0|0
+Jordan Garcia|33|M|18|Colombia|0|0|0|0
 Roberto Barragán|22|G|22|Mexico|0|0|0|0
 Walter Clar|37|D|32|Paraguay|11|5|0|0
-Lucho Sánchez|3|D|26|Mexico|5|0|0|0
+Luis Sánchez|3|M|26|Colombia|5|0|0|0
 Armando Escobar|27|D|33|Mexico|8|5|0|0
 Eduardo Tercero|4|D|30|Mexico|15|1|1|0
 Nicolás Carrera|6|D|24|USA|16|2|1|0
@@ -13,7 +13,7 @@ Cristóbal Alfaro|14|D|19|Mexico|6|3|0|0
 Santiago Naelson Garcia Altamirano|199|D|||1|1|0|0
 Diego Mendoza Torres|194|D|||0|0|0|0
 Christian Bermúdez|18|M|39|Mexico|4|4|0|0
-Maximiliano Garcia|13|D|23|Paraguay|3|3|0|0
+Maximiliano García|13|M|26|Mexico|3|3|0|0
 Javier Ibarra|21|M|28|Mexico|1|1|0|0
 Martín Sarrafiore|30|M|29|Argentina|14|2|3|1
 Jhojan Julio|7|M|28|Ecuador|17|0|3|4

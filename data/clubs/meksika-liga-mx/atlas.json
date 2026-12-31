@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Camilo Vargas",
@@ -36,7 +36,7 @@
    "name": "Jorge Sánchez",
    "num": 3,
    "pos": "DF",
-   "age": 28,
+   "age": 29,
    "nat": "Meksika",
    "apps": 14,
    "sub": 3,
@@ -189,19 +189,6 @@
    "class": 4.0
   },
   {
-   "name": "Edgar Zaldivar",
-   "num": 6,
-   "pos": "OS",
-   "age": 30,
-   "nat": "Meksika",
-   "apps": 16,
-   "sub": 6,
-   "goals": 2,
-   "assists": 1,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Kevin Zenón",
    "num": 20,
    "pos": "OS",
@@ -257,7 +244,7 @@
    "name": "Jesús Serrato",
    "num": 192,
    "pos": "OS",
-   "age": 20,
+   "age": 21,
    "nat": "Meksika",
    "apps": 4,
    "sub": 4,

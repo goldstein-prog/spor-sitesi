@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Lucas Hoyos",
@@ -95,7 +95,7 @@
    "goals": 4,
    "assists": 3,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Daniel Chica",
@@ -179,7 +179,7 @@
    "name": "Will Reilly",
    "num": 28,
    "pos": "OS",
-   "age": 23,
+   "age": 24,
    "nat": "ABD",
    "apps": 11,
    "sub": 3,
@@ -192,7 +192,7 @@
    "name": "Jay Fortune",
    "num": 35,
    "pos": "OS",
-   "age": 23,
+   "age": 24,
    "nat": "Trinidad ve Tobago",
    "apps": 19,
    "sub": 9,
@@ -204,9 +204,9 @@
   {
    "name": "Luke Brennan",
    "num": 20,
-   "pos": "OS",
-   "age": 21,
-   "nat": "ABD",
+   "pos": "FV",
+   "age": 25,
+   "nat": "İngiltere",
    "apps": 20,
    "sub": 16,
    "goals": 0,
@@ -251,7 +251,7 @@
    "goals": 1,
    "assists": 3,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Miguel Almirón",
@@ -278,45 +278,6 @@
    "assists": 1,
    "minutes": null,
    "class": 5
-  },
-  {
-   "name": "Fafà Picault",
-   "num": 22,
-   "pos": "FV",
-   "age": 35,
-   "nat": "Haiti",
-   "apps": 23,
-   "sub": 15,
-   "goals": 4,
-   "assists": 2,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Sergio Santos",
-   "num": 19,
-   "pos": "FV",
-   "age": 32,
-   "nat": "Brezilya",
-   "apps": 9,
-   "sub": 9,
-   "goals": 0,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.5
-  },
-  {
-   "name": "Cayman Togashi",
-   "num": 30,
-   "pos": "FV",
-   "age": 33,
-   "nat": "Japonya",
-   "apps": 7,
-   "sub": 6,
-   "goals": 0,
-   "assists": 1,
-   "minutes": null,
-   "class": 4.5
   },
   {
    "name": "Cameron Dunbar",

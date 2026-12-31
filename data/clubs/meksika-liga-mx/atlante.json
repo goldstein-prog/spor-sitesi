@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "David Ospina",
@@ -61,9 +61,9 @@
   {
    "name": "Lucho Sánchez",
    "num": 3,
-   "pos": "DF",
+   "pos": "OS",
    "age": 26,
-   "nat": "Meksika",
+   "nat": "Kolombiya",
    "apps": 5,
    "sub": 0,
    "goals": 0,
@@ -165,9 +165,9 @@
   {
    "name": "Maximiliano Garcia",
    "num": 13,
-   "pos": "DF",
-   "age": 23,
-   "nat": "Paraguay",
+   "pos": "OS",
+   "age": 26,
+   "nat": "Meksika",
    "apps": 3,
    "sub": 3,
    "goals": 0,

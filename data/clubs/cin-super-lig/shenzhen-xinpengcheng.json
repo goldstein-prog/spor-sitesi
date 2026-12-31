@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Peng",
@@ -134,7 +134,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Shen Huanming",

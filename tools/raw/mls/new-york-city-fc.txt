@@ -1,22 +1,22 @@
-Tomas Romero|30|G|25|El Salvador|2|1|0|0
+Tomas Romero|30|G|26|El Salvador|2|1|0|0
 Greg Ranjitsingh|18|G|33|Trinidad and Tobago|0|0|0|0
 Matt Freese|49|G|28|USA|33|0|0|0
 Thiago Martins|13|D|31|Brazil|30|0|0|0
 Matt Miazga|3|D|31|USA|0|0|0|0
-Kevin O'Toole|22|D|27|USA|25|7|0|2
+Kevin O'Toole|22|D|28|USA|25|7|0|2
+James Sands|6|D|26|USA|19|0|1|1
 Raul Gustavo|34|D|27|Brazil|24|9|0|0
 Kai Trewin|5|D|25|Australia|15|1|0|1
 Tayvon Gray|24|D|24|Jamaica|30|0|1|1
 Kamran Acito|45|D|22|USA|0|0|0|0
-Mitja Ilenic|35|D|21|Slovenia|5|3|0|0
-Max Murray|23|D|19|England|3|1|0|0
+Mitja Ilenic|35|D|22|Slovenia|5|3|0|0
+Max Murray|23|D|24|USA|3|1|0|0
 Andrew Baiera|38|D|19|USA|3|3|0|0
 João Loiola|44|D|21|Brazil||||
-Nico Cavallo|2|D|24|USA|19|3|0|1
+Nico Cavallo|2|D|25|USA|19|3|0|1
 Maxi Morález|10|M|39|Argentina|14|0|1|6
 Nicolás Fernández|7|M|26|Argentina|33|0|16|11
 Aiden O'Neill|21|M|28|Australia|20|2|0|2
-James Sands|6|M|26|USA|19|0|1|1
 Andrés Perea|8|M|26|USA|23|4|4|2
 Keaton Parks|55|M|29|USA|21|7|2|0
 Cooper Flax|27|M|22|USA|0|0|0|0

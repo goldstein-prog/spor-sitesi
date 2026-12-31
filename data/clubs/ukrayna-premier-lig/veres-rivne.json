@@ -4,7 +4,7 @@
  "city": "Rivne",
  "stadium": "",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Mykyta Alexandrov",
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 21,
    "nat": "Ukrayna",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 295,
+   "minutes": 385,
    "class": 4.0
   },
   {
@@ -38,12 +38,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 654,
-   "class": 4.0
+   "minutes": 744,
+   "class": 4.25
   },
   {
    "name": "Nathanael Dane Blair",
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 856,
+   "minutes": 929,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Slovenya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1164,
+   "minutes": 1254,
    "class": 4.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Brezilya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 482,
+   "minutes": 507,
    "class": 4.0
   },
   {
@@ -121,7 +121,7 @@
    "goals": 0,
    "assists": null,
    "minutes": 241,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Valentyn Horokh",
@@ -142,12 +142,25 @@
    "pos": "OS",
    "age": 31,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1229,
+   "minutes": 1319,
    "class": 4.0
+  },
+  {
+   "name": "Oleksandr Kharechko",
+   "num": 13,
+   "pos": "KL",
+   "age": 19,
+   "nat": "Ukrayna",
+   "apps": 1,
+   "sub": 0,
+   "goals": null,
+   "assists": null,
+   "minutes": 90,
+   "class": 3.5
   },
   {
    "name": "Luka Khokhashvili",
@@ -181,12 +194,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Ruanda",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 467,
-   "class": 3.5
+   "minutes": 483,
+   "class": 3.75
   },
   {
    "name": "Fabricio Yan Peishoto Barros Limeira",
@@ -207,11 +220,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Portekiz",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 1096,
+   "minutes": 1176,
    "class": 4.0
   },
   {
@@ -220,11 +233,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 628,
+   "minutes": 644,
    "class": 4.0
   },
   {
@@ -233,11 +246,11 @@
    "pos": "FV",
    "age": 19,
    "nat": "Ukrayna",
-   "apps": 2,
+   "apps": 3,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 165,
+   "minutes": 245,
    "class": 3.5
   },
   {
@@ -246,11 +259,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1026,
+   "minutes": 1099,
    "class": 4.0
   },
   {
@@ -259,11 +272,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1006,
+   "minutes": 1015,
    "class": 4.0
   },
   {
@@ -285,11 +298,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Yunanistan",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 745,
+   "minutes": 835,
    "class": 4.0
   },
   {
@@ -311,11 +324,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1184,
+   "minutes": 1193,
    "class": 4.0
   },
   {
@@ -337,12 +350,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "Gambiya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 260,
-   "class": 4.0
+   "minutes": 324,
+   "class": 4.25
   }
  ],
  "no_assists": true

@@ -1,6 +1,6 @@
 Carlos Moreno|25|G|28|Mexico|19|0|1|0
 Jose Eulogio Téllez|31|G|22|Mexico|0|0|0|0
-Juan Román Ramírez Hernández|191|G||||||
+Juan Román Ramírez Hernández||G||||||
 Eduardo Bauermann|4|D|30|Brazil|18|0|2|0
 Francisco Venegas|15|D|28|Mexico|17|0|1|0
 Sergio Barreto|2|D|27|Argentina|18|0|0|2

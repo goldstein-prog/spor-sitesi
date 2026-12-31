@@ -4,7 +4,7 @@
  "city": "Torreón",
  "stadium": "Estadio Corona",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Carlos Acevedo",
@@ -29,6 +29,19 @@
    "sub": 0,
    "goals": null,
    "assists": null,
+   "minutes": null,
+   "class": 4.0
+  },
+  {
+   "name": "Jonathan Pérez",
+   "num": 28,
+   "pos": "DF",
+   "age": 21,
+   "nat": "Meksika",
+   "apps": 8,
+   "sub": 3,
+   "goals": 0,
+   "assists": 0,
    "minutes": null,
    "class": 4.0
   },
@@ -150,19 +163,6 @@
    "class": 4.0
   },
   {
-   "name": "Javier Güemez",
-   "num": 6,
-   "pos": "OS",
-   "age": 35,
-   "nat": "Meksika",
-   "apps": 7,
-   "sub": 7,
-   "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
    "name": "Efraín Orona",
    "num": 14,
    "pos": "OS",
@@ -185,19 +185,6 @@
    "sub": 10,
    "goals": 0,
    "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
-   "name": "Ezequiel Bullaude",
-   "num": 10,
-   "pos": "OS",
-   "age": 26,
-   "nat": "Arjantin",
-   "apps": 17,
-   "sub": 0,
-   "goals": 3,
-   "assists": 5,
    "minutes": null,
    "class": 4.0
   },
@@ -301,19 +288,6 @@
    "apps": 3,
    "sub": 1,
    "goals": 1,
-   "assists": 0,
-   "minutes": null,
-   "class": 4.0
-  },
-  {
-   "name": "Esteban Lozano",
-   "num": 20,
-   "pos": "FV",
-   "age": 23,
-   "nat": "Meksika",
-   "apps": 10,
-   "sub": 6,
-   "goals": 3,
    "assists": 0,
    "minutes": null,
    "class": 4.0

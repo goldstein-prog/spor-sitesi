@@ -43,7 +43,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Ramón Arias",
@@ -355,7 +355,7 @@
    "goals": 4,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Santiago López",
@@ -368,7 +368,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Ian Subiabre",
@@ -407,7 +407,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   }
  ]
 }

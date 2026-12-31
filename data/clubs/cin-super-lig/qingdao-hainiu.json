@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Mou Pengfei",
@@ -199,7 +199,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Cheuk Pan Ngan",
@@ -348,7 +348,7 @@
    "name": "Song Wenjie",
    "num": 19,
    "pos": "FV",
-   "age": 35,
+   "age": 36,
    "nat": "Çin",
    "apps": 20,
    "sub": 13,

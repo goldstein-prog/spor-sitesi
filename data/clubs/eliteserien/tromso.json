@@ -108,7 +108,7 @@
    "goals": 6,
    "assists": 4,
    "minutes": null,
-   "class": 4.0
+   "class": 4.75
   },
   {
    "name": "Vince Osuji",
@@ -212,7 +212,7 @@
    "goals": 6,
    "assists": 3,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Sigurd Jacobsen Prestmo",
@@ -303,7 +303,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   }
  ]
 }

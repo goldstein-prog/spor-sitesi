@@ -4,7 +4,7 @@
  "city": "Graz",
  "stadium": "Merkur Arena",
  "source": "ESPN kadro istatistikleri (aut.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Ammar Helac",
@@ -12,7 +12,7 @@
    "pos": "KL",
    "age": 28,
    "nat": "Avusturya",
-   "apps": 6,
+   "apps": 8,
    "sub": 0,
    "goals": null,
    "assists": null,
@@ -64,7 +64,7 @@
    "pos": "DF",
    "age": 31,
    "nat": "Avusturya",
-   "apps": 8,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
@@ -77,7 +77,7 @@
    "pos": "DF",
    "age": 24,
    "nat": "Avusturya",
-   "apps": 10,
+   "apps": 11,
    "sub": 2,
    "goals": 0,
    "assists": 0,
@@ -116,7 +116,7 @@
    "pos": "DF",
    "age": 22,
    "nat": "Almanya",
-   "apps": 10,
+   "apps": 12,
    "sub": 1,
    "goals": 0,
    "assists": 0,
@@ -129,12 +129,12 @@
    "pos": "DF",
    "age": 21,
    "nat": "İngiltere",
-   "apps": 6,
+   "apps": 8,
    "sub": 1,
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Luís Balbo",
@@ -147,7 +147,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Arjan Malic",
@@ -160,7 +160,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Jon Gorenc Stankovic",
@@ -168,7 +168,7 @@
    "pos": "OS",
    "age": 30,
    "nat": "Slovenya",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 2,
    "assists": 0,
@@ -181,9 +181,9 @@
    "pos": "OS",
    "age": 30,
    "nat": "Gürcistan",
-   "apps": 0,
+   "apps": 1,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": 0,
    "minutes": null,
    "class": 4.5
@@ -194,7 +194,7 @@
    "pos": "OS",
    "age": 29,
    "nat": "Avusturya",
-   "apps": 10,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": 0,
@@ -233,7 +233,7 @@
    "pos": "OS",
    "age": 24,
    "nat": "Avusturya",
-   "apps": 13,
+   "apps": 14,
    "sub": 1,
    "goals": 1,
    "assists": 4,
@@ -246,7 +246,7 @@
    "pos": "OS",
    "age": 23,
    "nat": "İsviçre",
-   "apps": 8,
+   "apps": 9,
    "sub": 1,
    "goals": 0,
    "assists": 0,
@@ -259,12 +259,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Avusturya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Luca Weinhandl",
@@ -272,12 +272,12 @@
    "pos": "OS",
    "age": 17,
    "nat": "Avusturya",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Seedy Jatta",
@@ -285,7 +285,7 @@
    "pos": "FV",
    "age": 23,
    "nat": "Norveç",
-   "apps": 7,
+   "apps": 8,
    "sub": 2,
    "goals": 2,
    "assists": 0,
@@ -309,14 +309,14 @@
    "name": "Oumar Diakité",
    "num": 14,
    "pos": "FV",
-   "age": 22,
+   "age": 23,
    "nat": "Fildişi Sahili",
-   "apps": 6,
+   "apps": 8,
    "sub": 0,
-   "goals": 9,
+   "goals": 12,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 5.0
   },
   {
    "name": "Belmin Beganovic",

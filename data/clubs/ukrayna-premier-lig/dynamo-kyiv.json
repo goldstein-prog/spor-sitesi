@@ -4,19 +4,19 @@
  "city": "Kiev",
  "stadium": "Valeriy Lobanovskyi Stadyumu",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Keasse Paul Henri Bah",
    "num": 42,
    "pos": "OS",
-   "age": 21,
+   "age": 22,
    "nat": "Fildişi Sahili",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 278,
+   "minutes": 305,
    "class": 5.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 931,
+   "minutes": 946,
    "class": 5.0
   },
   {
@@ -55,7 +55,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 278,
+   "minutes": 249,
    "class": 5.0
   },
   {
@@ -94,7 +94,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 330,
+   "minutes": 302,
    "class": 5.0
   },
   {
@@ -140,13 +140,13 @@
    "name": "Justin Antonius Lonwijk",
    "num": 21,
    "pos": "OS",
-   "age": 26,
+   "age": 27,
    "nat": "Hollanda",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": null,
-   "minutes": 494,
+   "minutes": 506,
    "class": 5.0
   },
   {
@@ -199,7 +199,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 933,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Ruslan Neshcheret",
@@ -224,7 +224,7 @@
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 538,
+   "minutes": 537,
    "class": 5.0
   },
   {
@@ -259,12 +259,12 @@
    "pos": "FV",
    "age": 20,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 6,
    "assists": null,
-   "minutes": 885,
-   "class": 5.0
+   "minutes": 912,
+   "class": 5.25
   },
   {
    "name": "Denys Popov",
@@ -285,7 +285,7 @@
    "pos": "OS",
    "age": 21,
    "nat": "Brezilya",
-   "apps": 1,
+   "apps": 2,
    "sub": 0,
    "goals": 0,
    "assists": null,
@@ -367,14 +367,14 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1103,
+   "minutes": 1090,
    "class": 5.0
   },
   {
    "name": "Aliou Thiaré",
    "num": 66,
    "pos": "DF",
-   "age": 22,
+   "age": 23,
    "nat": "Senegal",
    "apps": 7,
    "sub": 0,
@@ -389,11 +389,11 @@
    "pos": "DF",
    "age": 29,
    "nat": "Ukrayna",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 206,
+   "minutes": 218,
    "class": 5.0
   },
   {
@@ -419,7 +419,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 640,
+   "minutes": 612,
    "class": 5.0
   }
  ],

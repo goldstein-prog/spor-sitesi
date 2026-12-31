@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (usa.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Stefan Frei",
@@ -160,7 +160,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Gallatin Sandnes",
@@ -254,6 +254,19 @@
    "class": 4.5
   },
   {
+   "name": "Nikola Petkovic",
+   "num": 44,
+   "pos": "OS",
+   "age": 23,
+   "nat": "Sırbistan",
+   "apps": 4,
+   "sub": 2,
+   "goals": 0,
+   "assists": 0,
+   "minutes": null,
+   "class": 4.5
+  },
+  {
    "name": "Snyder Brunell",
    "num": 37,
    "pos": "OS",
@@ -264,7 +277,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Sebastian Gomez",
@@ -277,7 +290,7 @@
    "goals": 4,
    "assists": 3,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Charlie Gaffney",
@@ -348,7 +361,7 @@
    "name": "Jesús Ferreira",
    "num": 27,
    "pos": "FV",
-   "age": 25,
+   "age": 26,
    "nat": "ABD",
    "apps": 26,
    "sub": 7,
@@ -400,7 +413,7 @@
    "name": "Rafael Jauregui",
    "num": 42,
    "pos": "FV",
-   "age": 21,
+   "age": 22,
    "nat": "ABD",
    "apps": 1,
    "sub": 1,

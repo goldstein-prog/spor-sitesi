@@ -15,8 +15,8 @@ Harbor Miller|26|D|19|USA|32|11|0|5
 Marco Reus|18|M|37|Germany|31|7|8|13
 Sergi Roberto|6|M|34|Spain|11|2|1|2
 Erik Thommy|27|M|32|Germany|23|10|2|1
-Pablo Ruiz|17|M|27|Argentina|11|2|1|1
-Lucas Sanabria|8|M|22|Uruguay|31|14|2|1
+Pablo Ruiz|17|M|28|Argentina|11|2|1|1
+Lucas Sanabria|8|M|23|Uruguay|31|14|2|1
 Ricard Puig|10|M|27|Spain||||
 Justin Haak|15|M|25|USA|33|2|2|2
 Elijah Wynder|22|M|23|USA|20|8|0|0
@@ -25,7 +25,6 @@ Vicente Garcia|45|M|16|USA|0|0|0|0
 Mason Vanney|88|M|19|USA|0|0|0|0
 Brett Phan|90|M|18|USA|0|0|0|0
 Troy Elgersma|76|M|22|USA|7|6|1|0
-João Klauss|99|F|29|Brazil|17|4|10|1
 Hirving Lozano|11|F|31|Mexico|10|2|2|1
 Robert Taylor|21|F|32|Finland|19|6|3|4
 Joseph Paintsil|28|F|28|Ghana|26|4|7|4

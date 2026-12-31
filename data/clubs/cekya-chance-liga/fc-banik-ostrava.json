@@ -4,7 +4,7 @@
  "city": "Ostrava",
  "stadium": "Městský stadion",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Matouš Babka",
@@ -51,11 +51,11 @@
    "pos": "KL",
    "age": 28,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1260,
+   "minutes": 1350,
    "class": 4.5
   },
   {
@@ -103,12 +103,12 @@
    "pos": "DF",
    "age": 36,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": 2,
-   "minutes": 755,
-   "class": 4.5
+   "minutes": 845,
+   "class": 4.75
   },
   {
    "name": "Matúš Kmeť",
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Slovakya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
-   "minutes": 227,
+   "assists": 1,
+   "minutes": 300,
    "class": 4.5
   },
   {
@@ -129,12 +129,12 @@
    "pos": "DF",
    "age": 19,
    "nat": "Çekya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 1326,
-   "class": 4.0
+   "minutes": 1416,
+   "class": 4.25
   },
   {
    "name": "Roan Nogha",
@@ -142,11 +142,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Kamerun",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 1385,
+   "minutes": 1475,
    "class": 4.5
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 661,
+   "minutes": 667,
    "class": 4.5
   },
   {
@@ -181,12 +181,12 @@
    "pos": "DF",
    "age": 20,
    "nat": "İsviçre",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 410,
-   "class": 4.5
+   "minutes": 427,
+   "class": 4.75
   },
   {
    "name": "Abdullahi Bewene",
@@ -194,11 +194,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Nijerya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": 0,
-   "minutes": 1377,
+   "minutes": 1467,
    "class": 4.5
   },
   {
@@ -207,11 +207,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": 3,
-   "minutes": 1093,
+   "minutes": 1183,
    "class": 4.5
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 2,
    "assists": 2,
-   "minutes": 645,
+   "minutes": 718,
    "class": 4.5
   },
   {
@@ -259,12 +259,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Macaristan",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
-   "goals": 2,
+   "goals": 4,
    "assists": 1,
-   "minutes": 605,
-   "class": 4.5
+   "minutes": 689,
+   "class": 4.75
   },
   {
    "name": "David Planka",
@@ -272,12 +272,12 @@
    "pos": "OS",
    "age": 21,
    "nat": "Çekya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 796,
-   "class": 4.5
+   "minutes": 802,
+   "class": 4.75
   },
   {
    "name": "Filip Šancl",
@@ -298,11 +298,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Fildişi Sahili",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
-   "assists": 0,
-   "minutes": 851,
+   "assists": 1,
+   "minutes": 868,
    "class": 4.5
   },
   {
@@ -324,11 +324,11 @@
    "pos": "FV",
    "age": 32,
    "nat": "Çekya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 652,
+   "minutes": 687,
    "class": 4.5
   },
   {
@@ -337,11 +337,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 3,
    "assists": 1,
-   "minutes": 907,
+   "minutes": 991,
    "class": 4.5
   },
   {
@@ -363,12 +363,12 @@
    "pos": "FV",
    "age": 18,
    "nat": "Çekya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 952,
-   "class": 4.0
+   "minutes": 1007,
+   "class": 4.25
   }
  ]
 }

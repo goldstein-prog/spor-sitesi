@@ -4,7 +4,7 @@
  "city": "Zabrze",
  "stadium": "Arena Zabrze",
  "source": "Ekstraklasa resmî sitesi (ekstraklasa.org)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Erik Janza",
@@ -17,7 +17,7 @@
    "goals": 1,
    "assists": 3,
    "minutes": 969,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Sondre Liseth",
@@ -25,11 +25,11 @@
    "pos": "FV",
    "age": 29,
    "nat": "Norveç",
-   "apps": 13,
-   "sub": 7,
+   "apps": 14,
+   "sub": 8,
    "goals": 1,
    "assists": 2,
-   "minutes": 620,
+   "minutes": 640,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Polonya",
-   "apps": 17,
+   "apps": 18,
    "sub": 2,
    "goals": 6,
    "assists": 3,
-   "minutes": 1297,
+   "minutes": 1386,
    "class": 4.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 17,
+   "apps": 18,
    "sub": 2,
    "goals": 2,
    "assists": 1,
-   "minutes": 1209,
+   "minutes": 1270,
    "class": 4.0
   },
   {
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 30,
    "nat": "İspanya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 1440,
+   "minutes": 1530,
    "class": 4.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "Çekya",
-   "apps": 15,
+   "apps": 16,
    "sub": 5,
    "goals": 1,
    "assists": 0,
-   "minutes": 927,
+   "minutes": 997,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "ABD",
-   "apps": 6,
-   "sub": 2,
+   "apps": 7,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
-   "minutes": 212,
+   "minutes": 236,
    "class": 4.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "OS",
    "age": 18,
    "nat": "Polonya",
-   "apps": 3,
-   "sub": 3,
+   "apps": 4,
+   "sub": 4,
    "goals": 0,
    "assists": 0,
-   "minutes": 31,
+   "minutes": 32,
    "class": 3.5
   },
   {
@@ -168,11 +168,11 @@
    "pos": "DF",
    "age": 23,
    "nat": "Polonya",
-   "apps": 3,
+   "apps": 4,
    "sub": 1,
    "goals": 0,
    "assists": 1,
-   "minutes": 136,
+   "minutes": 226,
    "class": 4.0
   },
   {
@@ -181,11 +181,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "İspanya",
-   "apps": 14,
+   "apps": 15,
    "sub": 3,
-   "goals": 4,
+   "goals": 5,
    "assists": 0,
-   "minutes": 1011,
+   "minutes": 1101,
    "class": 4.0
   },
   {
@@ -225,7 +225,7 @@
    "goals": 3,
    "assists": 2,
    "minutes": 1394,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Malthe Hojholt",
@@ -233,11 +233,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "Danimarka",
-   "apps": 10,
+   "apps": 11,
    "sub": 2,
    "goals": 0,
    "assists": 0,
-   "minutes": 756,
+   "minutes": 846,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "FV",
    "age": 29,
    "nat": "Slovakya",
-   "apps": 17,
-   "sub": 10,
+   "apps": 18,
+   "sub": 11,
    "goals": 4,
    "assists": 0,
-   "minutes": 695,
+   "minutes": 724,
    "class": 4.0
   },
   {
@@ -259,11 +259,11 @@
    "pos": "DF",
    "age": 30,
    "nat": "Polonya",
-   "apps": 5,
+   "apps": 6,
    "sub": 1,
    "goals": 0,
    "assists": 0,
-   "minutes": 390,
+   "minutes": 480,
    "class": 4.0
   },
   {
@@ -285,11 +285,11 @@
    "pos": "KL",
    "age": 23,
    "nat": "Almanya",
-   "apps": 17,
+   "apps": 18,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1530,
+   "minutes": 1620,
    "class": 4.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "FV",
    "age": 24,
    "nat": "İsveç",
-   "apps": 6,
-   "sub": 3,
+   "apps": 7,
+   "sub": 4,
    "goals": 0,
    "assists": 1,
-   "minutes": 239,
+   "minutes": 268,
    "class": 4.0
   }
  ]

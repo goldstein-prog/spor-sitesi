@@ -3,7 +3,7 @@ Adeyinka Victor Adeoye|29|M|20|Nigeria|2|0|0|
 Illia Badenko||M|21|Ukraine|0|0|0|
 Oleksandr Bieliaiev|21|M|27|Ukraine|14|0|0|
 Arsen Bilinskyi||D|18|Ukraine|0|0|0|
-Yehor Butenko||M|18|Ukraine|0|0|0|
+Yehor Butenko||M|19|Ukraine|0|0|0|
 Kostiantyn Bychek|77|M|26|Ukraine|9|0|0|
 Oleksandr Chobitko|12|G|19|Ukraine|0|0||
 Anton Demchenko|97|F|21|Ukraine|2|0|0|
@@ -28,7 +28,6 @@ Artem Oleksenko||M|19|Ukraine|0|0|0|
 Vadym Opolskyi||G|19|Ukraine|0|0||
 Raymond Frimpong Owusu|24|F|24|Ghana|13|0|2|
 Yevhenii Pasich|42|D|33|Ukraine|13|0|0|
-Ivan Petriak|7|M|32|Ukraine|8|0|1|
 Rodion Plaksa|10|M|24|Ukraine|9|0|1|
 Oleksandr Postemskyi||M|20|Ukraine|0|0|0|
 Yurii Potimkov|69|D|24|Ukraine|5|0|0|
@@ -37,7 +36,6 @@ Dmytro Semenov|50|D|27|Ukraine|8|0|0|
 Myroslav Serdiuk|17|D|27|Ukraine|10|0|0|
 Oleksandr Shvets||F|19|Ukraine|0|0|0|
 Kyrylo Siheiev|66|M|22|Ukraine|7|0|0|
-Mykhailo Slipchuk||F|19|Ukraine|0|0|0|
 Tymofii Slobodianiuk||F|19|Ukraine|0|0|0|
 Yevhenii Smyrnyi|8|F|28|Ukraine|14|0|3|
 Roman Solodarenko|11|F|42|Ukraine|0|0|0|

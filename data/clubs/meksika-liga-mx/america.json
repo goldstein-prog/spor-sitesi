@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Fernando Tapia",
@@ -88,8 +88,8 @@
    "name": "Kevin Álvarez",
    "num": 5,
    "pos": "DF",
-   "age": 30,
-   "nat": "Honduras",
+   "age": 27,
+   "nat": "Meksika",
    "apps": 14,
    "sub": 4,
    "goals": 1,
@@ -133,19 +133,6 @@
    "sub": 1,
    "goals": 0,
    "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Ramón Juarez",
-   "num": 29,
-   "pos": "DF",
-   "age": 25,
-   "nat": "Meksika",
-   "apps": 8,
-   "sub": 1,
-   "goals": 0,
-   "assists": 1,
    "minutes": null,
    "class": 5.0
   },
@@ -211,19 +198,6 @@
    "sub": 3,
    "goals": 0,
    "assists": 0,
-   "minutes": null,
-   "class": 5.0
-  },
-  {
-   "name": "Raphael Veiga",
-   "num": 23,
-   "pos": "OS",
-   "age": 31,
-   "nat": "Brezilya",
-   "apps": 9,
-   "sub": 1,
-   "goals": 1,
-   "assists": 2,
    "minutes": null,
    "class": 5.0
   },

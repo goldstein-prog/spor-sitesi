@@ -4,7 +4,7 @@
  "city": "Prag",
  "stadium": "Fortuna Arena",
  "source": "Chance Liga resmî sitesi (chanceliga.cz)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Nazar Domčak",
@@ -38,11 +38,11 @@
    "pos": "KL",
    "age": 25,
    "nat": "Çekya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1350,
+   "minutes": 1440,
    "class": 5.0
   },
   {
@@ -69,7 +69,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": 622,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Tomáš Holeš",
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 33,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": 1,
-   "minutes": 1141,
+   "minutes": 1231,
    "class": 5.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Nijerya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 3,
-   "minutes": 627,
+   "minutes": 655,
    "class": 5.0
   },
   {
@@ -103,11 +103,24 @@
    "pos": "DF",
    "age": 26,
    "nat": "Çekya",
-   "apps": 8,
+   "apps": 9,
    "sub": 0,
    "goals": 3,
    "assists": 1,
-   "minutes": 543,
+   "minutes": 633,
+   "class": 5.5
+  },
+  {
+   "name": "Hamidou Kante",
+   "num": 24,
+   "pos": "DF",
+   "age": 22,
+   "nat": "Senegal",
+   "apps": 0,
+   "sub": 0,
+   "goals": 0,
+   "assists": 0,
+   "minutes": 0,
    "class": 5.0
   },
   {
@@ -116,12 +129,12 @@
    "pos": "DF",
    "age": 20,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 597,
-   "class": 5.0
+   "minutes": 642,
+   "class": 5.25
   },
   {
    "name": "Ange N'Guessan",
@@ -134,7 +147,7 @@
    "goals": 2,
    "assists": 1,
    "minutes": 658,
-   "class": 5.0
+   "class": 5.25
   },
   {
    "name": "Igoh Ogbu",
@@ -168,11 +181,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Çekya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 0,
    "assists": 0,
-   "minutes": 767,
+   "minutes": 812,
    "class": 5.0
   },
   {
@@ -181,11 +194,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Çekya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 1079,
+   "minutes": 1169,
    "class": 5.0
   },
   {
@@ -194,11 +207,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Nijerya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 6,
    "assists": 3,
-   "minutes": 1060,
+   "minutes": 1140,
    "class": 5.0
   },
   {
@@ -220,12 +233,12 @@
    "pos": "OS",
    "age": 20,
    "nat": "Çekya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 1,
    "assists": 0,
-   "minutes": 421,
-   "class": 5.0
+   "minutes": 466,
+   "class": 5.25
   },
   {
    "name": "Oskar Kubiak",
@@ -233,12 +246,12 @@
    "pos": "OS",
    "age": 20,
    "nat": "Polonya",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 448,
-   "class": 5.0
+   "minutes": 510,
+   "class": 5.25
   },
   {
    "name": "David Moses",
@@ -246,11 +259,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Nijerya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 455,
+   "minutes": 465,
    "class": 5.0
   },
   {
@@ -259,11 +272,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "Polonya",
-   "apps": 15,
+   "apps": 16,
    "sub": 0,
    "goals": 5,
    "assists": 1,
-   "minutes": 1108,
+   "minutes": 1184,
    "class": 5.0
   },
   {
@@ -285,11 +298,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "Çekya",
-   "apps": 16,
+   "apps": 17,
    "sub": 0,
    "goals": 1,
-   "assists": 6,
-   "minutes": 1335,
+   "assists": 7,
+   "minutes": 1425,
    "class": 5.0
   },
   {
@@ -298,12 +311,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Nijerya",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
-   "goals": 3,
+   "goals": 4,
    "assists": 6,
-   "minutes": 885,
-   "class": 4.5
+   "minutes": 975,
+   "class": 4.75
   },
   {
    "name": "Tomáš Chorý",
@@ -324,11 +337,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "Çekya",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 7,
    "assists": 1,
-   "minutes": 785,
+   "minutes": 830,
    "class": 5.0
   },
   {
@@ -350,11 +363,11 @@
    "pos": "FV",
    "age": 33,
    "nat": "Slovakya",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 174,
+   "minutes": 188,
    "class": 5.0
   },
   {

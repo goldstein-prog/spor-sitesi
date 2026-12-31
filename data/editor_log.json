@@ -61,6 +61,53 @@
     "https://www.sozcu.com.tr/basaksehir-de-kotu-haberi-nuri-sahin-acikladi-6-8-ay-oynayamayacak-p383845",
     "https://beinsports.com.tr/haber/fenerbahce-maci-oncesi-istanbul-basaksehirde-stoper-krizi"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "harry-kane",
+   "player": "Harry Kane",
+   "club": "Bayern Münih",
+   "class": [
+    9.5,
+    9.0
+   ],
+   "event": "Sakatlık",
+   "reason": "Sol ayak bileğinde sindesmoz bağı yırtığı, ameliyat (Bayern açıklaması 21.11.2026); Max Eberl'e göre yaklaşık 3 ay (Aralık değer güncellemesi, editör notları gözden geçirmesi)",
+   "sources": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/21/england-captain-harry-kane-is-expected-to-miss-a-few-months-with-left-ankle-injury",
+    "https://www.ibtimes.co.uk/harry-kane-ankle-surgery-bayern-munich-absence-1833792"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "mario-gila",
+   "player": "Mario Gila",
+   "club": "Milan",
+   "class": [
+    7,
+    6.5
+   ],
+   "event": "Sakatlık",
+   "reason": "Sol dizde patella tendonu tam kopması ve diz kapağı çıkığı, ameliyat (Milan resmî açıklaması 20.12.2026); sezonu kapattı (Aralık değer güncellemesi, editör notları gözden geçirmesi)",
+   "sources": [
+    "https://www.acmilan.com/en/news/articles/media/2026-12-20/official-statement-mario-gila",
+    "https://www.ilgiorno.it/milano/sport/milan/mario-gila-infortunio-ginocchio-campionato-milan-fvdzfxqw"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "khvicha-kvaratskhelia",
+   "player": "Khvicha Kvaratskhelia",
+   "club": "Paris Saint-Germain",
+   "class": [
+    9.0,
+    8.5
+   ],
+   "event": "Sakatlık",
+   "reason": "Sağ dizde ön çapraz bağ yırtığı, ameliyat (PSG açıklamaları 21.10.2026 ve 27.10.2026) (Aralık değer güncellemesi, editör notları gözden geçirmesi)",
+   "sources": [
+    "https://www.psg.fr"
+   ]
   }
  ]
 }

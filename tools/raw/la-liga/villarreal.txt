@@ -1,31 +1,32 @@
-Péter Gulácsi|25|G|36|Hungary|9|0|0|0
-Luiz Júnior|1|G|25|Brazil|4|0|0|0
+Péter Gulácsi|25|G|36|Hungary|11|0|0|0
+Luiz Júnior|1|G|25|Brazil|6|0|0|0
 Rubén Gómez|13|G|24|Spain|0|0|0|0
 Yakiv Kinareykin|35|G|23|Ukraine||||
-Juan Foyth|8|D|28|Argentina|6|0|0|0
-Alex Freeman|3|D|22|USA|12|5|1|0
-Logan Costa|2|D|25|Cape Verde Islands|3|0|0|0
-Carlos Romero|20|D|25|Spain|9|3|1|0
-Sergi Cardona|23|D|27|Spain|8|2|0|1
-Santiago Mouriño|15|D|24|Uruguay|10|3|0|0
-Renato Veiga|12|D|23|Portugal|12|0|0|1
+Juan Foyth|8|D|28|Argentina|8|2|0|0
+Alex Freeman|3|D|22|USA|16|5|1|1
+Logan Costa|2|D|25|Cape Verde Islands|7|0|0|0
+Carlos Romero|20|D|25|Spain|13|3|3|0
+Sergi Cardona|23|D|27|Spain|12|4|0|2
+Santiago Mouriño|15|D|24|Uruguay|14|4|0|0
+Renato Veiga|12|D|23|Portugal|13|0|0|1
 Pau Navarro|6|D|21|Spain|7|1|0|0
 César Bonafé Ceita|32|D|||0|0|0|0
-Santi Comesaña|14|M|30|Spain|12|3|0|0
-Pape Gueye|18|M|27|Senegal|12|2|3|0
-Alberto Moleiro|10|M|23|Spain|13|3|2|5
+Santi Comesaña|14|M|30|Spain|16|4|0|1
+Pape Gueye|18|M|27|Senegal|16|3|4|1
+Alberto Moleiro|10|M|23|Spain|17|4|2|7
 Nathan Saliba|24|M|22|Canada|7|4|0|0
 Alassane Diatta|5|M|21|Senegal|0|0|0|0
-Carlos Macià|16|M|18|Spain|9|5|0|0
-Cheikh Ahmad Tidiane Thiam|30|M|||0|0|0|0
+Carlos Macià|16|M|18|Spain|13|6|0|0
+Cheikh Ahmad Tidiane Thiam|30|M|||1|1|0|0
 Mauro Roca Martínez|37|M||||||
-Sergio Barrera Martín|38|M||||||
-Gerard Moreno|7|F|34|Spain|10|5|2|0
-Ayoze Pérez|22|F|33|Spain|13|5|1|3
-Nicolas Pépé|19|F|31|Ivory Coast|9|4|2|1
-Tajon Buchanan|17|F|27|Canada|11|3|2|0
-Tani Oluwaseyi|21|F|26|Canada|8|5|1|0
-Georges Mikautadze|9|F|26|Georgia|13|6|3|1
-Ilias Akhomach|11|F|22|Morocco|9|4|0|2
+Sergio Barrera Martín|38|M|||0|0|0|0
+Gerard Moreno|7|F|34|Spain|14|9|2|0
+Ayoze Pérez|22|F|33|Spain|17|9|2|3
+Nicolas Pépé|19|F|31|Ivory Coast|11|4|3|2
+Tajon Buchanan|17|F|27|Canada|13|3|2|0
+Tani Oluwaseyi|21|F|26|Canada|10|5|1|0
+Georges Mikautadze|9|F|26|Georgia|17|6|8|1
+Ilias Akhomach|11|F|22|Morocco|10|5|0|2
 Joselillo|28|F|19|Spain|0|0|0|0
-Nizar El Jmili Ben Hamou|27|F|||2|2|0|0
+Albert García|29|F|22|Spain||||
+Nizar El Jmili|27|F|||3|3|0|0

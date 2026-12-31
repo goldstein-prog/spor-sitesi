@@ -4,7 +4,7 @@
  "city": "Poznań",
  "stadium": "Stadion Poznań",
  "source": "Ekstraklasa resmî sitesi (ekstraklasa.org)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Karol Delikat",
@@ -12,11 +12,11 @@
    "pos": "OS",
    "age": 18,
    "nat": "Polonya",
-   "apps": 2,
-   "sub": 2,
+   "apps": 4,
+   "sub": 3,
    "goals": 2,
    "assists": 0,
-   "minutes": 66,
+   "minutes": 151,
    "class": 4.5
   },
   {
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "Polonya",
-   "apps": 11,
+   "apps": 13,
    "sub": 8,
    "goals": 1,
    "assists": 0,
-   "minutes": 221,
+   "minutes": 446,
    "class": 5.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "İsveç",
-   "apps": 12,
-   "sub": 4,
+   "apps": 14,
+   "sub": 5,
    "goals": 2,
    "assists": 2,
-   "minutes": 594,
+   "minutes": 651,
    "class": 5.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 32,
    "nat": "Polonya",
-   "apps": 16,
+   "apps": 18,
    "sub": 2,
-   "goals": 0,
+   "goals": 1,
    "assists": 1,
-   "minutes": 1091,
+   "minutes": 1361,
    "class": 5.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 20,
    "nat": "Polonya",
-   "apps": 16,
+   "apps": 17,
    "sub": 1,
    "goals": 1,
    "assists": 2,
-   "minutes": 1395,
-   "class": 5.0
+   "minutes": 1485,
+   "class": 5.25
   },
   {
    "name": "Joel Pereira",
@@ -77,12 +77,12 @@
    "pos": "DF",
    "age": 30,
    "nat": "Portekiz",
-   "apps": 16,
+   "apps": 18,
    "sub": 1,
    "goals": 0,
    "assists": 6,
-   "minutes": 1363,
-   "class": 5.0
+   "minutes": 1543,
+   "class": 5.25
   },
   {
    "name": "Antoni Kozubal",
@@ -94,7 +94,7 @@
    "sub": 1,
    "goals": 2,
    "assists": 0,
-   "minutes": 851,
+   "minutes": 887,
    "class": 5.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "Polonya",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": 1,
-   "minutes": 1125,
+   "minutes": 1395,
    "class": 5.0
   },
   {
@@ -129,11 +129,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Honduras",
-   "apps": 14,
-   "sub": 7,
-   "goals": 2,
+   "apps": 16,
+   "sub": 8,
+   "goals": 3,
    "assists": 3,
-   "minutes": 693,
+   "minutes": 796,
    "class": 5.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "KL",
    "age": 29,
    "nat": "Polonya",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1350,
+   "minutes": 1620,
    "class": 5.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "FV",
    "age": 25,
    "nat": "İran",
-   "apps": 10,
-   "sub": 2,
+   "apps": 12,
+   "sub": 3,
    "goals": 5,
    "assists": 0,
-   "minutes": 580,
+   "minutes": 657,
    "class": 5.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "FV",
    "age": 25,
    "nat": "İspanya",
-   "apps": 12,
+   "apps": 14,
    "sub": 2,
    "goals": 6,
-   "assists": 7,
-   "minutes": 904,
+   "assists": 8,
+   "minutes": 1038,
    "class": 5.0
   },
   {
@@ -225,7 +225,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": 827,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Terry Yegbe",
@@ -233,11 +233,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "Gana",
-   "apps": 9,
-   "sub": 2,
+   "apps": 11,
+   "sub": 3,
    "goals": 0,
    "assists": 0,
-   "minutes": 718,
+   "minutes": 853,
    "class": 5.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "FV",
    "age": 23,
    "nat": "Fildişi Sahili",
-   "apps": 16,
-   "sub": 7,
+   "apps": 17,
+   "sub": 8,
    "goals": 5,
    "assists": 0,
-   "minutes": 790,
+   "minutes": 903,
    "class": 5.0
   },
   {
@@ -259,11 +259,11 @@
    "pos": "OS",
    "age": 26,
    "nat": "Finlandiya",
-   "apps": 9,
-   "sub": 7,
+   "apps": 10,
+   "sub": 9,
    "goals": 0,
-   "assists": 3,
-   "minutes": 268,
+   "assists": 4,
+   "minutes": 325,
    "class": 5.0
   },
   {
@@ -272,11 +272,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "Polonya",
-   "apps": 12,
-   "sub": 5,
+   "apps": 13,
+   "sub": 6,
    "goals": 1,
    "assists": 0,
-   "minutes": 545,
+   "minutes": 564,
    "class": 5.0
   },
   {
@@ -285,11 +285,11 @@
    "pos": "FV",
    "age": 33,
    "nat": "İsveç",
-   "apps": 9,
+   "apps": 11,
    "sub": 3,
-   "goals": 3,
+   "goals": 6,
    "assists": 3,
-   "minutes": 468,
+   "minutes": 623,
    "class": 5.0
   },
   {
@@ -298,11 +298,11 @@
    "pos": "OS",
    "age": 29,
    "nat": "İsveç",
-   "apps": 11,
-   "sub": 8,
+   "apps": 13,
+   "sub": 10,
    "goals": 0,
    "assists": 0,
-   "minutes": 391,
+   "minutes": 468,
    "class": 5.0
   },
   {
@@ -311,11 +311,11 @@
    "pos": "OS",
    "age": 25,
    "nat": "İsveç",
-   "apps": 14,
+   "apps": 16,
    "sub": 3,
    "goals": 7,
    "assists": 3,
-   "minutes": 923,
+   "minutes": 1059,
    "class": 5.0
   }
  ]

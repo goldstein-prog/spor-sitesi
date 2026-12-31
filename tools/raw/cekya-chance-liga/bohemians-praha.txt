@@ -15,7 +15,7 @@ Jan Vondra|22|D|31|Çekya|1|0|0|0
 Aleš Čermák|47|M|32|Çekya|16|0|6|3
 Šimon Černý|70|M|20|Çekya|15|0|1|0
 Jan Kovařík|19|M|38|Çekya|7|0|0|1
-Roman Květ|16|M|28|Çekya|16|0|5|3
+Roman Květ|16|M|29|Çekya|16|0|5|3
 Oliver Mikuda|66|M|21|Çekya|1|0|0|0
 Samuel Obinaja|62|M|21|Ukrayna|11|0|1|0
 Václav Pilař|11|M|38|Çekya|13|0|0|1

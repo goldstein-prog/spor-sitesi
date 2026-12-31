@@ -1,35 +1,35 @@
 Wojciech Szczesny|13|G|36|Poland|1|1|0|0
-Dominik Livakovic|25|G|31|Croatia|1|0|0|0
-Joan García|1|G|25|Spain|12|0|0|0
+Dominik Livakovic|25|G|31|Croatia|2|1|0|0
+Joan García|1|G|25|Spain|17|0|0|0
 Iker Rodríguez|35|G|18|Spain|0|0|0|0
 Eder Aller|31|G|19|Spain|0|0|0|0
 Álex Campos|41|D|18|Spain|0|0|0|0
-Eric García|24|D|25|Spain|10|2|1|0
-João Cancelo|2|D|32|Portugal|10|4|1|1
-Andreas Christensen|15|D|30|Denmark|7|3|0|1
-Jules Koundé|23|D|28|France|7|4|1|1
-Gerard Martín|18|D|24|Spain|12|2|1|0
-Alejandro Balde|3|D|23|Spain|3|3|0|0
-Pau Cubarsí|5|D|19|Spain|9|0|0|2
-Xavi Espart|12|D|19|Spain|8|0|1|2
+Eric García|24|D|25|Spain|15|2|1|0
+João Cancelo|2|D|32|Portugal|15|7|2|3
+Andreas Christensen|15|D|30|Denmark|9|5|0|1
+Jules Koundé|23|D|28|France|12|5|1|1
+Gerard Martín|18|D|24|Spain|17|3|1|1
+Alejandro Balde|3|D|23|Spain|4|4|0|1
+Pau Cubarsí|5|D|19|Spain|14|0|0|2
+Xavi Espart|12|D|19|Spain|9|1|1|2
 Guillem Víctor|40|D|19|Spain|0|0|0|0
 Jordi Pesquer|33|D|17|Spain|0|0|0|0
-Frenkie de Jong|21|M|29|Netherlands|4|2|0|0
-Dani Olmo|20|M|28|Spain|10|7|1|3
-Rodri|16|M|30|Spain|10|2|1|1
-Pedri|8|M|24|Spain|13|2|1|3
-Gavi|6|M|22|Spain|6|4|0|0
-Fermín López|7|M|23|Spain|12|2|8|5
-Marc Bernal|22|M|19|Spain|11|6|0|2
-Brian Fariñas|4|M|20|Spain|2|0|0|0
+Frenkie de Jong|21|M|29|Netherlands|5|2|0|0
+Dani Olmo|20|M|28|Spain|15|8|2|4
+Rodri|16|M|30|Spain|15|3|1|2
+Pedri|8|M|24|Spain|17|4|1|4
+Gavi|6|M|22|Spain|11|8|1|0
+Fermín López|7|M|23|Spain|15|2|10|6
+Marc Bernal|22|M|19|Spain|12|7|0|2
+Brian Fariñas|4|M|20|Spain|3|1|0|0
 Orian Goren|32|M|17|Israel|0|0|0|0
 Ebrima Tunkara|30|M|16|Spain|0|0|0|0
-Gabriel Jesus|9|F|29|Brazil|7|5|3|1
-Raphinha|11|F|29|Brazil|12|1|15|3
-Anthony Gordon|17|F|25|England|12|4|2|4
-Karim Adeyemi|14|F|24|Germany|13|8|2|2
+Gabriel Jesus|9|F|29|Brazil|11|8|5|1
+Raphinha|11|F|30|Brazil|17|2|24|5
+Anthony Gordon|17|F|25|England|17|4|3|5
+Karim Adeyemi|14|F|24|Germany|18|10|3|4
 Roony Bardghji|19|F|21|Sweden||||
-Lamine Yamal|10|F|19|Spain|13|0|10|9
-Jesse Bisiwu|27|F|18|Belgium||||
+Lamine Yamal|10|F|19|Spain|15|0|12|11
+Jesse Bisiwu|27|F|18|Belgium|0|0|0|0
 Hamza Abdelkarim|29|F|18|Egypt|2|2|0|0
-Òscar Gistau||F|18|Spain||||
+Òscar Gistau|42|F|18|Spain||||

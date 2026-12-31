@@ -1,29 +1,32 @@
 Fraser Forster|17|G|38|England||||
 Michele Di Gregorio|20|G|29|Italy|0|0|0|0
-Djordje Petrovic|1|G|27|Serbia|11|0|0|0
+Djordje Petrovic|1|D|20|Serbia|18|0|0|0
 Mack Allan|55|G||||||
-Adam Smith|15|D|35|England|11|0|0|0
+Adam Smith|15|D|35|England|17|0|0|0
 Max Aarons|28|D|26|England||||
-James Hill|5|D|24|England|11|0|0|1
+James Hill|5|D|24|England|18|0|1|2
 Julián Araujo|2|D|25|Mexico||||
-Bafodé Diakité|18|D|25|France|5|5|0|0
-Adrien Truffert|3|D|25|France|11|0|0|1
-Julio Soler|6|D|21|Argentina|1|1|0|0
-António Silva|14|D|23|Portugal|11|0|0|0
-Veljko Milosavljevic|44|D|19|Serbia||||
-David Brooks|7|M|29|Wales|5|4|0|0
-Ryan Christie|10|M|31|Scotland|10|4|0|0
-Tyler Adams|12|M|27|USA|11|2|0|0
-Lewis Cook|4|M|29|England|11|7|0|1
-Marcus Tavernier|16|M|27|England|11|0|5|1
+Bafodé Diakité|18|D|25|France|8|8|0|0
+Adrien Truffert|3|D|25|France|17|0|0|1
+Julio Soler|6|D|21|Argentina|3|2|0|0
+António Silva|14|D|23|Portugal|18|0|1|0
+Veljko Milosavljevic|44|D|19|Serbia|0|0|0|0
+Harold Ikenna William|56|D||||||
+David Brooks|7|M|29|Wales|11|10|1|0
+Ryan Christie|10|M|31|Scotland|16|8|0|0
+Tyler Adams|12|M|27|USA|18|2|0|0
+Lewis Cook|4|M|29|England|14|9|0|1
+Marcus Tavernier|16|M|27|England|18|2|6|1
 Juanlu Sanchez|24|M|23|Spain|1|1|0|0
-Alex Scott|8|M|23|England|6|1|1|0
+Alex Scott|8|M|23|England|13|3|1|1
 Alex Tóth|27|M|21|Hungary|2|2|0|0
-Evanilson|9|F|27|Brazil|11|0|6|4
-Justin Kluivert|19|F|27|Netherlands|9|1|2|2
-Amine Adli|21|F|26|Morocco|4|4|1|0
+Malcom Dacosta|51|M|18|Ecuador||||
+Charlie Stevens|53|M|19|Wales||||
+Evanilson|9|F|27|Brazil|18|1|6|5
+Justin Kluivert|19|F|27|Netherlands|15|2|4|3
+Amine Adli|21|F|26|Morocco|9|7|1|0
 Daniel Jebbison|29|F|23|Canada|3|3|0|0
-Ben Gannon-Doak|11|F|21|Scotland|8|8|0|0
-Álvaro Rodríguez|30|F|22|Uruguay|6|6|0|0
-Rayan|37|F|20|Brazil|11|0|1|0
-Junior Kroupi|22|F|20|France|4|4|0|1
+Ben Gannon-Doak|11|F|21|Scotland|10|10|0|0
+Álvaro Rodríguez|30|F|22|Uruguay|10|10|0|0
+Rayan|37|F|20|Brazil|18|1|1|0
+Junior Kroupi|22|F|20|France|11|7|0|1

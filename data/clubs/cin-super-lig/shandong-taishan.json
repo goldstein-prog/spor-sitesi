@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Wang Dalei",
@@ -49,7 +49,7 @@
    "name": "Liu Qiwei",
    "num": 36,
    "pos": "KL",
-   "age": 20,
+   "age": 21,
    "nat": "-",
    "apps": 2,
    "sub": 0,
@@ -101,14 +101,14 @@
    "name": "Liu Yang",
    "num": 11,
    "pos": "DF",
-   "age": 31,
+   "age": 35,
    "nat": "Çin",
    "apps": 26,
    "sub": 0,
    "goals": 2,
    "assists": 4,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Huang Zhengyu",
@@ -153,7 +153,7 @@
    "name": "Shi Songchen",
    "num": 15,
    "pos": "DF",
-   "age": 20,
+   "age": 21,
    "nat": "-",
    "apps": 14,
    "sub": 12,
@@ -173,7 +173,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Li Yuanyi",
@@ -225,7 +225,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Guilherme Madruga",
@@ -251,7 +251,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Valeri Qazaishvili",
@@ -277,7 +277,7 @@
    "goals": 19,
    "assists": 9,
    "minutes": null,
-   "class": 4.0
+   "class": 4.5
   },
   {
    "name": "Chen Pu",

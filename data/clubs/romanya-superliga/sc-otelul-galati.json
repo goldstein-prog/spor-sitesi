@@ -4,7 +4,7 @@
  "city": "Galați",
  "stadium": "Oțelul",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Cosmin Andrei Dur Bozoanca",
@@ -12,11 +12,11 @@
    "pos": "KL",
    "age": 28,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1736,
+   "minutes": 1927,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "-",
-   "apps": 14,
+   "apps": 16,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1069,
+   "minutes": 1260,
    "class": 4.0
   },
   {
@@ -64,24 +64,24 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1711,
+   "minutes": 1782,
    "class": 4.0
   },
   {
    "name": "Fabio Patrick Dos Reis Dos Santos Fernandes",
    "num": 9,
    "pos": "FV",
-   "age": 32,
+   "age": 33,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 1456,
+   "minutes": 1544,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "FV",
    "age": 30,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1346,
+   "minutes": 1526,
    "class": 4.0
   },
   {
@@ -142,11 +142,11 @@
    "pos": "DF",
    "age": 24,
    "nat": "-",
-   "apps": 1,
+   "apps": 2,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 5,
+   "minutes": 11,
    "class": 4.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1295,
+   "minutes": 1480,
    "class": 4.0
   },
   {
@@ -168,11 +168,11 @@
    "pos": "OS",
    "age": 17,
    "nat": "-",
-   "apps": 3,
+   "apps": 4,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 29,
+   "minutes": 40,
    "class": 3.5
   },
   {
@@ -194,12 +194,12 @@
    "pos": "FV",
    "age": 21,
    "nat": "-",
-   "apps": 18,
+   "apps": 19,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 912,
-   "class": 4.0
+   "minutes": 952,
+   "class": 4.25
   },
   {
    "name": "Pedro Nuno Fernandes Ferreira",
@@ -207,24 +207,24 @@
    "pos": "OS",
    "age": 31,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
-   "goals": 4,
+   "goals": 5,
    "assists": null,
-   "minutes": 1562,
+   "minutes": 1753,
    "class": 4.0
   },
   {
    "name": "Miguel Angelo Gomes Silva",
    "num": 28,
    "pos": "DF",
-   "age": 30,
+   "age": 31,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 973,
+   "minutes": 1164,
    "class": 4.0
   },
   {
@@ -233,12 +233,12 @@
    "pos": "OS",
    "age": 20,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 609,
-   "class": 4.0
+   "minutes": 749,
+   "class": 4.25
   },
   {
    "name": "Christian Kendji Wagatsuma Ferreira",
@@ -246,14 +246,14 @@
    "pos": "DF",
    "age": 26,
    "nat": "-",
-   "apps": 8,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 478,
+   "minutes": 558,
    "class": 4.0
   }
  ],
- "hidden_players": 7,
+ "hidden_players": 8,
  "no_assists": true
 }

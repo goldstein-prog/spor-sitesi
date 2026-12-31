@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Antonio Rodríguez",
@@ -23,7 +23,7 @@
    "name": "Jorge Hernández",
    "num": 29,
    "pos": "KL",
-   "age": 27,
+   "age": 28,
    "nat": "Meksika",
    "apps": 0,
    "sub": 0,
@@ -296,7 +296,7 @@
    "name": "Jonathan Padilla",
    "num": 31,
    "pos": "FV",
-   "age": 20,
+   "age": 21,
    "nat": "Meksika",
    "apps": 15,
    "sub": 8,

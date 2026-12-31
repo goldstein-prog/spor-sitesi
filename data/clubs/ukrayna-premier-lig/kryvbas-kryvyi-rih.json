@@ -4,7 +4,7 @@
  "city": "Kryvyi Rih",
  "stadium": "",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Matvii Bodnar",
@@ -12,11 +12,11 @@
    "pos": "FV",
    "age": 18,
    "nat": "Ukrayna",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 52,
+   "minutes": 69,
    "class": 3.5
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "İsrail",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 363,
+   "minutes": 453,
    "class": 4.0
   },
   {
@@ -64,12 +64,12 @@
    "pos": "DF",
    "age": 21,
    "nat": "Portekiz",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1024,
-   "class": 4.0
+   "minutes": 1114,
+   "class": 4.25
   },
   {
    "name": "Giovani Aimar Herbert Forcheney",
@@ -82,7 +82,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 1035,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Dmytro Hodia",
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 21,
    "nat": "Ukrayna",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 99,
+   "minutes": 189,
    "class": 4.0
   },
   {
@@ -103,12 +103,12 @@
    "pos": "DF",
    "age": 21,
    "nat": "Brezilya",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1065,
-   "class": 4.0
+   "minutes": 1155,
+   "class": 4.25
   },
   {
    "name": "Joseph Edward Jones Cordoba",
@@ -129,11 +129,11 @@
    "pos": "FV",
    "age": 21,
    "nat": "Tanzanya",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 124,
+   "minutes": 196,
    "class": 4.0
   },
   {
@@ -142,12 +142,12 @@
    "pos": "OS",
    "age": 19,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 661,
-   "class": 3.5
+   "minutes": 733,
+   "class": 3.75
   },
   {
    "name": "Oleksandr Kemkin",
@@ -155,11 +155,11 @@
    "pos": "KL",
    "age": 24,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1214,
+   "minutes": 1304,
    "class": 4.0
   },
   {
@@ -181,11 +181,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 2,
+   "apps": 3,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 12,
+   "minutes": 15,
    "class": 4.0
   },
   {
@@ -212,7 +212,7 @@
    "goals": 0,
    "assists": null,
    "minutes": 358,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Aharon Roy Nawi (Nabi)",
@@ -220,11 +220,11 @@
    "pos": "OS",
    "age": 22,
    "nat": "İsrail",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1210,
+   "minutes": 1300,
    "class": 4.0
   },
   {
@@ -233,11 +233,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Ukrayna",
-   "apps": 14,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 871,
+   "minutes": 957,
    "class": 4.0
   },
   {
@@ -246,11 +246,11 @@
    "pos": "OS",
    "age": 24,
    "nat": "Venezuela",
-   "apps": 9,
+   "apps": 10,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": null,
-   "minutes": 418,
+   "minutes": 435,
    "class": 4.0
   },
   {
@@ -290,7 +290,7 @@
    "goals": 1,
    "assists": null,
    "minutes": 1222,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Oleksii Tovarnytskyi",
@@ -298,11 +298,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 287,
+   "minutes": 377,
    "class": 4.0
   },
   {
@@ -311,11 +311,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "Ukrayna",
-   "apps": 12,
+   "apps": 13,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 966,
+   "minutes": 1056,
    "class": 4.0
   }
  ],

@@ -1,13 +1,13 @@
 Matvei Igonen|38|G|30|Estonia|30|0|0|1
 Willie Jakobsson|1|G|24|Sweden|0|0|0|0
 Liam Karlsson|25|G||Sweden|0|0|0|0
-Sebastian Ohlsson|7|D|33|Sweden|28|5|1|0
+Sebastian Ohlsson|7|D|34|Sweden|28|5|1|0
 Daniel Sundgren|6|D|36|Sweden|23|3|1|3
 Nasiru Moro|15|D|30|Ghana|9|4|1|0
 Ahmad Faqa|2|D|23|Syria|16|1|0|0
 Juhani Pikkarainen|5|D|28|Finland|6|0|1|1
 Nikolai Skuseth|3|D|22|Norway|18|0|0|1
-Jesús Hernández|28|D|22|Spain|3|2|0|0
+Jesús Hernández|28|D|23|Spain|3|2|0|0
 Leo Robertson||D|19|Sweden||||
 Samba Diatara|18|D|22|Senegal|29|5|1|1
 Bilal Hussein|8|M|26|Sweden|22|3|0|1

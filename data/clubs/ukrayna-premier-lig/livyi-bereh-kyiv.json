@@ -4,7 +4,7 @@
  "city": "Kiev",
  "stadium": "Arena Livyi Bereh",
  "source": "Ukrayna Premier Ligi resmî sitesi (upl.ua)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Ernest Astakhov",
@@ -25,11 +25,11 @@
    "pos": "OS",
    "age": 34,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 656,
+   "minutes": 662,
    "class": 4.0
   },
   {
@@ -49,13 +49,13 @@
    "name": "Artem Cheliadin",
    "num": 38,
    "pos": "OS",
-   "age": 26,
+   "age": 27,
    "nat": "Ukrayna",
    "apps": 9,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 631,
+   "minutes": 629,
    "class": 4.0
   },
   {
@@ -82,7 +82,7 @@
    "goals": 0,
    "assists": null,
    "minutes": 400,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Vendell Florentsio Brito",
@@ -94,8 +94,8 @@
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 876,
-   "class": 4.0
+   "minutes": 843,
+   "class": 4.25
   },
   {
    "name": "Roman Heresh",
@@ -103,11 +103,11 @@
    "pos": "FV",
    "age": 21,
    "nat": "Ukrayna",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 22,
+   "minutes": 23,
    "class": 4.0
   },
   {
@@ -172,7 +172,7 @@
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 895,
+   "minutes": 888,
    "class": 4.0
   },
   {
@@ -185,7 +185,7 @@
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 367,
+   "minutes": 350,
    "class": 4.0
   },
   {
@@ -218,13 +218,13 @@
    "name": "Dmytro Shastal",
    "num": 7,
    "pos": "OS",
-   "age": 30,
+   "age": 31,
    "nat": "Ukrayna",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 707,
+   "minutes": 723,
    "class": 4.0
   },
   {
@@ -238,7 +238,7 @@
    "goals": 2,
    "assists": null,
    "minutes": 1215,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Oleh Sokolov",
@@ -259,11 +259,11 @@
    "pos": "OS",
    "age": 23,
    "nat": "Brezilya",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 529,
+   "minutes": 544,
    "class": 4.0
   },
   {
@@ -272,18 +272,18 @@
    "pos": "DF",
    "age": 24,
    "nat": "Orta Afrika Cumhuriyeti",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 183,
+   "minutes": 199,
    "class": 4.0
   },
   {
    "name": "Vitalii Tishchenko",
    "num": 22,
    "pos": "OS",
-   "age": 20,
+   "age": 21,
    "nat": "Ukrayna",
    "apps": 3,
    "sub": 0,

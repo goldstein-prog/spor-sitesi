@@ -4,7 +4,7 @@
  "city": "Ploiești",
  "stadium": "Ilie Oană",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Andres Mihai Dumitrescu",
@@ -12,11 +12,11 @@
    "pos": "DF",
    "age": 25,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 1641,
+   "minutes": 1808,
    "class": 4.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 37,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1475,
+   "minutes": 1665,
    "class": 4.0
   },
   {
@@ -38,11 +38,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 1497,
+   "minutes": 1687,
    "class": 4.0
   },
   {
@@ -51,11 +51,11 @@
    "pos": "OS",
    "age": 27,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
-   "goals": 4,
+   "goals": 5,
    "assists": null,
-   "minutes": 1329,
+   "minutes": 1508,
    "class": 4.0
   },
   {
@@ -77,11 +77,11 @@
    "pos": "DF",
    "age": 27,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1435,
+   "minutes": 1625,
    "class": 4.0
   },
   {
@@ -90,11 +90,11 @@
    "pos": "OS",
    "age": 34,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1185,
+   "minutes": 1331,
    "class": 4.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "OS",
    "age": 20,
    "nat": "-",
-   "apps": 5,
+   "apps": 6,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 147,
+   "minutes": 158,
    "class": 4.0
   },
   {
@@ -116,11 +116,11 @@
    "pos": "DF",
    "age": 22,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 984,
+   "minutes": 1028,
    "class": 4.0
   },
   {
@@ -155,11 +155,11 @@
    "pos": "DF",
    "age": 26,
    "nat": "-",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 226,
+   "minutes": 249,
    "class": 4.0
   },
   {
@@ -168,12 +168,12 @@
    "pos": "FV",
    "age": 17,
    "nat": "-",
-   "apps": 11,
+   "apps": 12,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 228,
-   "class": 3.5
+   "minutes": 242,
+   "class": 3.75
   },
   {
    "name": "Lukas Zima",
@@ -181,11 +181,11 @@
    "pos": "KL",
    "age": 32,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1637,
+   "minutes": 1827,
    "class": 4.0
   },
   {
@@ -207,11 +207,11 @@
    "pos": "DF",
    "age": 28,
    "nat": "-",
-   "apps": 18,
+   "apps": 20,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 859,
+   "minutes": 1005,
    "class": 4.0
   },
   {
@@ -220,12 +220,12 @@
    "pos": "FV",
    "age": 19,
    "nat": "-",
-   "apps": 13,
+   "apps": 15,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 706,
-   "class": 3.5
+   "minutes": 861,
+   "class": 3.75
   }
  ],
  "hidden_players": 6,

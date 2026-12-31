@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-11",
+   "player": "Hugo Lloris",
+   "from": "LAFC",
+   "to": "Futbolu bıraktı",
+   "type": "Emeklilik"
+  },
+  {
+   "date": "2026-12-27",
+   "player": "Mert Hakan Yandaş",
+   "from": "Fenerbahçe",
+   "to": "Serbest",
+   "type": "Sözleşme feshi"
+  },
+  {
+   "date": "2026-11-26",
+   "player": "Mbaye Diagne",
+   "from": "Amedspor",
+   "to": "Serbest",
+   "type": "Sözleşme feshi"
+  },
   {
    "date": "2026-12-24",
    "player": "Richarlison",

@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Dong Hengyi",
@@ -62,7 +62,7 @@
    "name": "Tong Lei",
    "num": 16,
    "pos": "DF",
-   "age": 28,
+   "age": 29,
    "nat": "Çin",
    "apps": 23,
    "sub": 6,
@@ -121,7 +121,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Wang Shiqin",
@@ -160,7 +160,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   },
   {
    "name": "Wu Wei",
@@ -192,7 +192,7 @@
    "name": "Zhang Jiaqi",
    "num": 29,
    "pos": "OS",
-   "age": 34,
+   "age": 35,
    "nat": "-",
    "apps": 12,
    "sub": 4,
@@ -212,7 +212,7 @@
    "goals": 12,
    "assists": 13,
    "minutes": null,
-   "class": 3.5
+   "class": 4.5
   },
   {
    "name": "Marko Tolic",
@@ -355,7 +355,7 @@
    "goals": 9,
    "assists": 6,
    "minutes": null,
-   "class": 3.5
+   "class": 3.75
   }
  ]
 }

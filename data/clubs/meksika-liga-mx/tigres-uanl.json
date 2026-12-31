@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (mex.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Nahuel Guzmán",
@@ -49,8 +49,8 @@
    "name": "Diego Ramírez",
    "num": 200,
    "pos": "OS",
-   "age": 34,
-   "nat": "Arjantin",
+   "age": 32,
+   "nat": "Peru",
    "apps": 1,
    "sub": 1,
    "goals": 0,
@@ -166,7 +166,7 @@
    "name": "Joaquim",
    "num": 28,
    "pos": "DF",
-   "age": 27,
+   "age": 28,
    "nat": "Brezilya",
    "apps": 14,
    "sub": 2,

@@ -4,7 +4,7 @@
  "city": "Częstochowa",
  "stadium": "Miejski Stadion Piłkarski Raków",
  "source": "Ekstraklasa resmî sitesi (ekstraklasa.org)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Tarik Karić",
@@ -62,14 +62,14 @@
    "name": "Abraham Ojo",
    "num": 22,
    "pos": "OS",
-   "age": 19,
+   "age": 20,
    "nat": "Nijerya",
    "apps": 2,
    "sub": 1,
    "goals": 0,
    "assists": 0,
    "minutes": 55,
-   "class": 4.0
+   "class": 4.5
   },
   {
    "name": "Jean Carlos",
@@ -95,7 +95,7 @@
    "goals": 1,
    "assists": 3,
    "minutes": 822,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Kacper Trelowski",
@@ -147,7 +147,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": 277,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Adam Basse",
@@ -160,7 +160,7 @@
    "goals": 0,
    "assists": 0,
    "minutes": 172,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Mahir Emreli",
@@ -212,7 +212,7 @@
    "goals": 0,
    "assists": 1,
    "minutes": 303,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Wiktor Żołneczko",

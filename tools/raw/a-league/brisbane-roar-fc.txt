@@ -1,24 +1,25 @@
 Dean Bouzanis|1|G|36|Australia|0|0|0|0
 Oscar Page|23|G|19|Australia||||
-George Plusnin|40|G|||4|0|0|1
-Tom Aldred|5|D|36|Scotland|4|0|1|0
-Tate Russell|13|D|27|Australia|4|0|0|1
-Joel King|16|D|26|Australia|4|0|0|0
-Hosine Bility|15|D|25|Australia|2|2|0|0
-Dimitrios Valkanis|3|D|21|Australia||||
-Jacob Nasso|2|D|20|Australia|1|1|0|0
+George Plusnin|40|G|||8|0|0|1
+Tom Aldred|5|D|36|Scotland|8|0|1|0
+Tate Russell|13|D|27|Australia|8|0|0|1
+Joel King|16|D|26|Australia|8|0|1|0
+Hosine Bility|15|D|25|Australia|5|4|0|0
+Dimitrios Valkanis|3|D|21|Australia|1|1|0|0
+Jacob Nasso|2|D|20|Australia|3|3|0|0
 Niall Thom|39|D|20|Australia|1|1|0|0
 Archie Mitchell|53|D|17|Australia||||
-Nam Tae-Hee|10|M|35|South Korea|4|0|1|0
-Tyrese Francois|8|M|26|Australia|4|0|0|0
-Milorad Stajic|77|M|24|Bosnia and Herzegovina|4|0|0|0
-Emin Durakovic|14|M|21|Australia|2|2|0|0
-Jordan Lauton|44|M|23|Australia|3|3|0|1
-Noah Maieroni|6|M|21|Australia|4|0|0|0
-Emmett Shaw|41|M|17|Australia|1|1|0|0
-Max Court|21|M|17|Australia||||
-Marko Ilic|11|F|28|Serbia|4|4|0|0
-Virgiliu Postolachi|9|F|26|Moldova|4|0|0|0
-Nathan Amanatidis|22|F|20|Australia|4|4|0|0
+Nelson Deng|52|D|||0|0|0|0
+Nam Tae-Hee|10|M|35|South Korea|8|0|2|1
+Tyrese Francois|8|M|26|Australia|8|1|0|0
+Milorad Stajic|77|M|24|Bosnia and Herzegovina|7|0|0|0
+Emin Durakovic|14|M|21|Australia|5|5|0|0
+Jordan Lauton|44|M|23|Australia|7|6|0|1
+Noah Maieroni|6|M|21|Australia|8|0|0|0
+Emmett Shaw|41|M|17|Australia|3|3|0|0
+Max Court|21|M|17|Australia|1|1|0|0
+Marko Ilic|11|G|28|Serbia|8|4|1|1
+Virgiliu Postolachi|9|F|26|Moldova|8|2|0|0
+Nathan Amanatidis|22|F|20|Australia|8|6|0|1
 Justin Vidic|17|F|22|Australia|4|0|2|0
-Sabit Ngor|19|F|25|Australia|4|0|1|0
+Sabit Ngor|19|F|25|Australia|8|0|1|0

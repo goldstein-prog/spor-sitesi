@@ -4,7 +4,7 @@
  "city": "",
  "stadium": "",
  "source": "ESPN kadro istatistikleri (chn.1)",
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Zhang Yan",
@@ -270,7 +270,7 @@
    "name": "Jeffinho",
    "num": 47,
    "pos": "FV",
-   "age": 26,
+   "age": 27,
    "nat": "Brezilya",
    "apps": 27,
    "sub": 1,
@@ -296,7 +296,7 @@
    "name": "Ange Kouamé",
    "num": 7,
    "pos": "FV",
-   "age": 29,
+   "age": 30,
    "nat": "Chinese Taipei",
    "apps": 29,
    "sub": 6,

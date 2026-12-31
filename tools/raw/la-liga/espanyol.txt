@@ -1,32 +1,32 @@
 Marko Dmitrovic|13|G|34|Serbia|7|0|0|0
-Ángel Fortuño|1|G|25|Spain|6|0|0|0
+Ángel Fortuño|1|G|25|Spain|10|0|0|0
 Llorenç Serred|31|G|21|Spain|0|0|0|0
-Leandro Cabrera|6|D|35|Uruguay|10|0|1|0
+Leandro Cabrera|6|D|35|Uruguay|13|2|1|0
 Andoni Gorosabel|2|D|30|Spain|0|0|0|0
 Unai Núñez|14|D|29|Spain|8|3|0|0
-Vanja Drkusic|16|D|27|Slovenia|7|3|0|0
-Omar El Hilali|23|D|23|Morocco|12|0|0|1
-Clemens Riedel|5|D|23|Germany|9|2|0|0
-Quilindschy Hartman|3|D|25|Netherlands|7|2|0|0
+Vanja Drkusic|16|D|27|Slovenia|10|3|0|0
+Omar El Hilali|23|D|23|Morocco|15|0|0|1
+Clemens Riedel|5|D|23|Germany|12|2|1|0
+Quilindschy Hartman|3|D|25|Netherlands|11|3|0|0
 José Ángel López|32|D|20|Spain|2|1|0|0
-Roger Hinojo|21|D|21|Spain|11|1|0|0
+Roger Hinojo|21|D|21|Spain|14|1|0|0
 Adama Timera|27|D|21|France|0|0|0|0
-Pere Milla|11|M|34|Spain|8|6|0|0
-Edu Expósito|8|M|30|Spain|12|1|1|0
-Pol Lozano|10|M|27|Spain|9|4|0|0
-Urko Gonzalez|4|M|25|Spain|9|3|0|0
+Pere Milla|11|M|34|Spain|10|7|0|1
+Edu Expósito|8|M|30|Spain|16|2|1|0
+Pol Lozano|10|M|27|Spain|13|6|0|0
+Urko Gonzalez|4|M|25|Spain|10|4|0|0
 Cala|22|M|26|Spain|11|4|1|0
-Gabriel Moscardo|20|M|21|Brazil|8|6|0|0
-Javi Hernandez|28|M|22|Spain|13|2|0|6
-Rafael Bauza|26|M|21|Spain|6|3|0|1
+Gabriel Moscardo|20|M|21|Brazil|9|6|0|0
+Javi Hernandez|28|M|22|Spain|17|3|1|7
+Rafael Bauza|26|M|21|Spain|8|4|0|1
 Enrique García|19|F|37|Spain||||
-Javier Puado|7|F|28|Spain|4|4|0|0
-Tyrhys Dolan|24|F|24|England|10|3|1|1
-Jofre Carreras|17|F|25|Spain|3|3|0|0
-Bryan Zaragoza|15|F|25|Spain|9|4|1|1
-Roberto Fernández|9|F|24|Spain|13|0|7|0
-Marcos Fernández|18|F|23|Spain|10|9|1|1
+Javier Puado|7|F|28|Spain|6|5|0|0
+Tyrhys Dolan|24|F|25|England|13|5|1|1
+Jofre Carreras|17|F|25|Spain|6|6|0|0
+Bryan Zaragoza|15|F|25|Spain|12|4|1|2
+Roberto Fernández|9|F|24|Spain|17|0|9|1
+Marcos Fernández|18|F|23|Spain|14|12|1|1
 Jan Peries Duran|33|F|||1|1|0|0
-Alejandro Santiago|36|F|||3|0|0|0
+Alejandro Santiago|36|F|||7|1|0|0
 Víctor Mullerat Tomas|29|F|||0|0|0|0
 Makar Kotovshchikov|34|F|||0|0|0|0

@@ -95,7 +95,7 @@
    "goals": 1,
    "assists": 5,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Lucas Esquivel",
@@ -108,7 +108,7 @@
    "goals": 2,
    "assists": 5,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Filipinho",
@@ -173,7 +173,7 @@
    "goals": 1,
    "assists": 0,
    "minutes": null,
-   "class": 4.0
+   "class": 4.25
   },
   {
    "name": "Bruno Baldini",
@@ -277,7 +277,7 @@
    "goals": 1,
    "assists": 2,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "João Cruz",
@@ -290,7 +290,7 @@
    "goals": 2,
    "assists": 7,
    "minutes": null,
-   "class": 4.5
+   "class": 4.75
   },
   {
    "name": "Chiqueti",

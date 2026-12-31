@@ -4,7 +4,7 @@
  "city": "Bükreş",
  "stadium": "Arena Națională",
  "source": "Romanya Profesyonel Futbol Ligi resmî sitesi (lpf.ro)",
- "updated": "2026-12-12",
+ "updated": "2026-12-31",
  "players": [
   {
    "name": "Valentin Cretu",
@@ -12,11 +12,11 @@
    "pos": "DF",
    "age": 37,
    "nat": "-",
-   "apps": 13,
+   "apps": 15,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1074,
+   "minutes": 1165,
    "class": 5.0
   },
   {
@@ -25,11 +25,11 @@
    "pos": "DF",
    "age": 29,
    "nat": "-",
-   "apps": 15,
+   "apps": 17,
    "sub": 0,
-   "goals": 0,
+   "goals": 1,
    "assists": null,
-   "minutes": 1373,
+   "minutes": 1561,
    "class": 5.0
   },
   {
@@ -38,12 +38,12 @@
    "pos": "FV",
    "age": 19,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1517,
-   "class": 4.5
+   "minutes": 1705,
+   "class": 4.75
   },
   {
    "name": "Joyskim Aurelien Dawa Tchakonte",
@@ -51,18 +51,18 @@
    "pos": "DF",
    "age": 30,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 2,
    "assists": null,
-   "minutes": 1407,
-   "class": 5.0
+   "minutes": 1595,
+   "class": 5.25
   },
   {
    "name": "Meriton Korenica",
    "num": 7,
    "pos": "FV",
-   "age": 29,
+   "age": 30,
    "nat": "-",
    "apps": 13,
    "sub": 0,
@@ -90,11 +90,11 @@
    "pos": "FV",
    "age": 27,
    "nat": "-",
-   "apps": 7,
+   "apps": 9,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 465,
+   "minutes": 605,
    "class": 5.0
   },
   {
@@ -103,11 +103,11 @@
    "pos": "FV",
    "age": 25,
    "nat": "-",
-   "apps": 13,
+   "apps": 14,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 834,
+   "minutes": 880,
    "class": 5.0
   },
   {
@@ -129,11 +129,11 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 10,
+   "apps": 11,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 513,
+   "minutes": 561,
    "class": 5.0
   },
   {
@@ -155,12 +155,25 @@
    "pos": "OS",
    "age": 28,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 3,
    "assists": null,
-   "minutes": 957,
+   "minutes": 1054,
    "class": 5.0
+  },
+  {
+   "name": "David Avram",
+   "num": 19,
+   "pos": "FV",
+   "age": 16,
+   "nat": "-",
+   "apps": 1,
+   "sub": 0,
+   "goals": 0,
+   "assists": null,
+   "minutes": 30,
+   "class": 4.5
   },
   {
    "name": "Mihai Vladut Toma",
@@ -168,11 +181,11 @@
    "pos": "OS",
    "age": 19,
    "nat": "-",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 247,
+   "minutes": 296,
    "class": 4.5
   },
   {
@@ -181,11 +194,11 @@
    "pos": "OS",
    "age": 33,
    "nat": "-",
-   "apps": 16,
+   "apps": 18,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 1206,
+   "minutes": 1379,
    "class": 5.0
   },
   {
@@ -194,11 +207,11 @@
    "pos": "KL",
    "age": 26,
    "nat": "-",
-   "apps": 15,
+   "apps": 17,
    "sub": 0,
    "goals": null,
    "assists": null,
-   "minutes": 1391,
+   "minutes": 1579,
    "class": 5.0
   },
   {
@@ -207,12 +220,12 @@
    "pos": "DF",
    "age": 34,
    "nat": "-",
-   "apps": 12,
+   "apps": 14,
    "sub": 0,
-   "goals": 1,
+   "goals": 2,
    "assists": null,
-   "minutes": 1014,
-   "class": 5.0
+   "minutes": 1153,
+   "class": 5.25
   },
   {
    "name": "Mihai Razvan Udrea",
@@ -233,25 +246,25 @@
    "pos": "OS",
    "age": 30,
    "nat": "-",
-   "apps": 13,
+   "apps": 15,
    "sub": 0,
    "goals": 1,
    "assists": null,
-   "minutes": 1091,
+   "minutes": 1231,
    "class": 5.0
   },
   {
    "name": "Alexandru Constantin Stoian",
    "num": 90,
    "pos": "FV",
-   "age": 18,
+   "age": 19,
    "nat": "-",
-   "apps": 17,
+   "apps": 19,
    "sub": 0,
    "goals": 4,
    "assists": null,
-   "minutes": 767,
-   "class": 4.5
+   "minutes": 955,
+   "class": 4.75
   },
   {
    "name": "Ronny Joel Andre Labonne",
@@ -259,11 +272,11 @@
    "pos": "DF",
    "age": 29,
    "nat": "-",
-   "apps": 6,
+   "apps": 7,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 327,
+   "minutes": 375,
    "class": 5.0
   },
   {
@@ -272,11 +285,11 @@
    "pos": "FV",
    "age": 19,
    "nat": "-",
-   "apps": 4,
+   "apps": 5,
    "sub": 0,
    "goals": 0,
    "assists": null,
-   "minutes": 80,
+   "minutes": 95,
    "class": 4.5
   }
  ],

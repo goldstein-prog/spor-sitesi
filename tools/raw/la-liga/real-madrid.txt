@@ -1,36 +1,38 @@
 Javier Navarro|31|G|19|Spain|0|0|0|0
-Thibaut Courtois|1|G|34|Belgium|12|0|0|0
+Thibaut Courtois|1|G|34|Belgium|17|0|0|0
 Andriy Lunin|13|G|27|Ukraine|1|0|0|0
 Sergio Mestre|26|G|21|Spain|0|0|0|0
 Illia Voloshyn|39|G|19|Ukraine|0|0|0|0
-Antonio Rüdiger|22|D|33|Germany|4|1|1|0
-Denzel Dumfries|24|D|30|Netherlands|8|3|0|0
-Ferland Mendy|23|D|31|France||||
-Trent Alexander-Arnold|12|D|28|England|8|3|0|1
-Éder Militão|3|D|28|Brazil|1|1|0|0
-Ibrahima Konaté|16|D|27|France|12|0|0|0
-Marc Cucurella|17|D|28|Spain|13|5|0|0
-Álvaro Carreras|18|D|23|Spain|6|1|1|0
+Antonio Rüdiger|22|D|33|Germany|8|1|2|0
+Denzel Dumfries|24|D|30|Netherlands|11|6|0|0
+Ferland Mendy|23|D|31|France|1|1|0|0
+Trent Alexander-Arnold|12|D|28|England|9|4|0|1
+Éder Militão|3|D|28|Brazil|2|2|0|0
+Ibrahima Konaté|16|D|27|France|14|0|0|0
+Marc Cucurella|17|D|28|Spain|17|5|0|0
+Álvaro Carreras|18|D|23|Spain|8|2|1|0
 Mario Rivas|33|D|19|Spain|0|0|0|0
-Dean Huijsen|4|D|21|Spain|11|0|0|0
+Dean Huijsen|4|D|21|Spain|15|0|1|0
+Oscar Naasei Oppong|40|D|21|Ghana||||
 Raúl Asencio|2|D|23|Spain|0|0|0|0
 Joan Martínez|30|D|19|Spain||||
 Jesús Fortea|28|D|19|Spain||||
-Bernardo Silva|20|M|32|Portugal|11|4|0|1
-Federico Valverde|8|M|28|Uruguay|12|1|1|2
-Brahim Díaz|21|M|27|Morocco|6|5|0|0
-Aurélien Tchouaméni|14|M|26|France|8|1|0|1
-Eduardo Camavinga|6|M|24|France|12|9|0|1
-Jude Bellingham|5|M|23|England|13|1|5|3
-Arda Güler|15|M|21|Türkiye|13|2|3|4
-Thiago Pitarch|27|M|19|Spain|1|1|0|0
+Bernardo Silva|20|M|32|Portugal|15|7|1|1
+Federico Valverde|8|M|28|Uruguay|17|1|1|2
+Brahim Díaz|21|M|27|Morocco|8|6|0|0
+Aurélien Tchouaméni|14|M|26|France|12|1|0|1
+Eduardo Camavinga|6|M|24|France|16|9|1|1
+Jude Bellingham|5|M|23|England|17|1|6|6
+Arda Güler|15|M|21|Türkiye|18|2|5|8
+Thiago Pitarch|27|M|19|Spain|2|2|0|0
 Sergio Martínez|38|M|19|Spain|0|0|0|0
 Jorge Cestero|29|M|20|Spain|0|0|0|0
-Alexis Ciria|36|M|||0|0|0|0
-Kylian Mbappé|10|F|27|France|13|0|13|3
-Vinícius Júnior|7|F|26|Brazil|9|2|1|3
+Kylian Mbappé|10|F|28|France|18|1|17|4
+Vinícius Júnior|7|F|26|Brazil|14|3|3|3
 Rodrygo|11|F|25|Brazil||||
-Endrick|9|F|20|Brazil|5|4|0|0
+Endrick|9|F|20|Brazil|7|6|0|0
 Daniel Yañez|35|F|19|Spain||||
-Carlos Espí|19|F|21|Spain|8|8|3|0
-Yan Diomande|25|F|20|Ivory Coast|13|5|3|2
+Carlos Espí|19|F|21|Spain|12|12|4|0
+Yan Diomande|25|F|20|Ivory Coast|17|6|3|3
+Ángel Carvajal|41|F|20|Chile||||
+Alexis Ciria|36|F|||0|0|0|0
