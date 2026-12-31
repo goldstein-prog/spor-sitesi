@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "careers": 812,
+ "updated": "2026-12-31",
+ "careers": 843,
  "queue": [
   {
    "club": "Jong Ajax",
@@ -59,6 +59,19 @@
    ]
   },
   {
+   "club": "Spezia",
+   "links": 7,
+   "players": [
+    "pio-esposito",
+    "ethan-ampadu",
+    "lucien-agoume",
+    "tommaso-pobega",
+    "mikael-ellertsson",
+    "jeff-chabot",
+    "daniel-maldini"
+   ]
+  },
+  {
    "club": "Mirandés",
    "links": 7,
    "players": [
@@ -69,6 +82,18 @@
     "juanlu-sanchez",
     "jon-gorrotxategi",
     "inigo-vicente"
+   ]
+  },
+  {
+   "club": "Fortuna Düsseldorf",
+   "links": 6,
+   "players": [
+    "christos-tzolis",
+    "ao-tanaka",
+    "yannick-engelhardt",
+    "isak-johannesson",
+    "dzenan-pejcinovic",
+    "kevin-danso"
    ]
   },
   {
@@ -83,25 +108,14 @@
    ]
   },
   {
-   "club": "Spezia",
+   "club": "Villarreal B",
    "links": 5,
    "players": [
-    "pio-esposito",
-    "ethan-ampadu",
-    "lucien-agoume",
-    "tommaso-pobega",
-    "mikael-ellertsson"
-   ]
-  },
-  {
-   "club": "Fortuna Düsseldorf",
-   "links": 5,
-   "players": [
-    "christos-tzolis",
-    "ao-tanaka",
-    "yannick-engelhardt",
-    "isak-johannesson",
-    "dzenan-pejcinovic"
+    "ilias-akhomach",
+    "filip-jrgensen",
+    "carlos-romero",
+    "pau-navarro",
+    "fer-nino"
    ]
   },
   {
@@ -223,21 +237,30 @@
    ]
   },
   {
+   "club": "Barnsley",
+   "links": 3,
+   "players": [
+    "harvey-barnes",
+    "oliver-mcburnie",
+    "gaga-slonina"
+   ]
+  },
+  {
+   "club": "Carlisle United",
+   "links": 3,
+   "players": [
+    "jarrad-branthwaite",
+    "jordan-pickford",
+    "regan-slater"
+   ]
+  },
+  {
    "club": "Barcelona B",
    "links": 3,
    "players": [
     "marc-cucurella",
     "alejandro-grimaldo",
     "sergio-gomez"
-   ]
-  },
-  {
-   "club": "Villarreal B",
-   "links": 3,
-   "players": [
-    "ilias-akhomach",
-    "filip-jrgensen",
-    "carlos-romero"
    ]
   },
   {
@@ -305,14 +328,6 @@
    ]
   },
   {
-   "club": "Barnsley",
-   "links": 2,
-   "players": [
-    "harvey-barnes",
-    "oliver-mcburnie"
-   ]
-  },
-  {
    "club": "Luton Town",
    "links": 2,
    "players": [
@@ -326,14 +341,6 @@
    "players": [
     "younes-ebnoutalib",
     "guglielmo-vicario"
-   ]
-  },
-  {
-   "club": "Carlisle United",
-   "links": 2,
-   "players": [
-    "jarrad-branthwaite",
-    "jordan-pickford"
    ]
   },
   {
@@ -390,6 +397,22 @@
    "players": [
     "nilson-angulo",
     "oscar-zambrano"
+   ]
+  },
+  {
+   "club": "Crewe Alexandra",
+   "links": 2,
+   "players": [
+    "harry-wilson",
+    "harvey-davies"
+   ]
+  },
+  {
+   "club": "Scunthorpe United",
+   "links": 2,
+   "players": [
+    "hayden-hackney",
+    "regan-slater"
    ]
   },
   {
@@ -454,6 +477,14 @@
    "players": [
     "oliver-mcburnie",
     "jordan-pickford"
+   ]
+  },
+  {
+   "club": "Eupen",
+   "links": 2,
+   "players": [
+    "giannis-konstantelias",
+    "gaga-slonina"
    ]
   },
   {
@@ -863,24 +894,10 @@
    ]
   },
   {
-   "club": "Crewe Alexandra",
-   "links": 1,
-   "players": [
-    "harry-wilson"
-   ]
-  },
-  {
    "club": "Crotone",
    "links": 1,
    "players": [
     "moussa-diaby"
-   ]
-  },
-  {
-   "club": "Scunthorpe United",
-   "links": 1,
-   "players": [
-    "hayden-hackney"
    ]
   },
   {
@@ -1136,17 +1153,45 @@
    ]
   },
   {
-   "club": "Eupen",
-   "links": 1,
-   "players": [
-    "giannis-konstantelias"
-   ]
-  },
-  {
    "club": "Pescara",
    "links": 1,
    "players": [
     "romano-floriani"
+   ]
+  },
+  {
+   "club": "Hajduk Split",
+   "links": 1,
+   "players": [
+    "niko-sigur"
+   ]
+  },
+  {
+   "club": "Dagenham & Redbridge",
+   "links": 1,
+   "players": [
+    "matty-cash"
+   ]
+  },
+  {
+   "club": "Wigan Athletic",
+   "links": 1,
+   "players": [
+    "martial-godo"
+   ]
+  },
+  {
+   "club": "Crawley Town",
+   "links": 1,
+   "players": [
+    "harvey-davies"
+   ]
+  },
+  {
+   "club": "Cultural Leonesa",
+   "links": 1,
+   "players": [
+    "emiliano-buendia"
    ]
   }
  ]
