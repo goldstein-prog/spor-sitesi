@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-31-iddia-manchester-united-besiktas-vlahovic",
+ "source_id": "50927856",
+ "date": "2026-12-31T12:10:00Z",
+ "league": "super-lig",
+ "title": "İddia: Manchester United, Beşiktaş'tan Duşan Vlahović'i soruyor",
+ "lead": "Turkish Football'un iddiasına göre Manchester United, Beşiktaş forması giyen Duşan Vlahović'in transfer durumunu öğrenmek için temas kurdu.",
+ "body": [
+  "Habere göre Manchester United, yazın Juventus'tan bonservissiz olarak Beşiktaş'a geçen Duşan Vlahović hakkında bilgi aldı. Bu sezon 21 maçta 15 gol atan forvetin performansı, aralarında Tottenham'ın da bulunduğu Avrupa kulüplerinin dikkatini çekiyor. United'ın listesindeki bir diğer isim ise Freiburg'un 23 yaşındaki forveti Igor Matanović. Bu sezon 24 maçta 14 gol atan oyuncuyu Hırvat gazetesi Sportske Novosti'ye göre Bayern Münih de izliyor; Freiburg'un 80 milyon euro istediği belirtiliyor.",
+  "Daily Mail'in iddiasına göre Tottenham, Omar Marmoush ve Dominic Solanke'nin golde zorlanması nedeniyle Inter'in 29 yaşındaki forveti Marcus Thuram'ı düşünüyor. Habere göre Thuram'ın Inter ile sözleşmesinin bitmesine 12 ay kaldı ve Piero Ausilio'nun Tottenham'a ortak sportif direktör olarak gelmesi hâlinde Thuram listenin başında yer alacak.",
+  "Bild'e göre Borussia Dortmund, Manchester United ile anılan Nico Schlotterbeck için Ocak'ta 80 milyon euronun üzerinde teklif bekliyor; Bundesliga'da ilk dört arasında yalnızca iki puan fark olduğu için kulüp satışa sıcak bakmıyor. Florian Plettenberg ise Liverpool'un 26 yaşındaki bek oyuncusu Jeremie Frimpong'un Ocak'ta ayrılmama kararı aldığını yazdı. Evening Standard da Chelsea'nin Oxford United'ın 18 yaşındaki kanadı Mo Missanga için ısrarcı olduğunu, birkaç teklifinin reddedildiğini ve Arsenal ile Leeds'in de oyuncuyla ilgilendiğini iddia etti."
+ ],
+ "players": [
+  "dusan-vlahovic",
+  "igor-matanovic",
+  "marcus-thuram",
+  "omar-marmoush",
+  "dominic-solanke",
+  "nico-schlotterbeck",
+  "jeremie-frimpong"
+ ],
+ "clubs": [
+  "besiktas",
+  "manchester-united",
+  "sc-freiburg",
+  "tottenham-hotspur",
+  "inter",
+  "borussia-dortmund",
+  "liverpool",
+  "chelsea"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas"
+ }
+}

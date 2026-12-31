@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-31-kmi-paneli-maguire-penalti-hatali",
+ "source_id": "50928275",
+ "date": "2026-12-31T11:15:00Z",
+ "league": "premier-lig",
+ "title": "Uzman paneli: Manchester United'ın Arsenal'e karşı kazandığı penaltı yanlıştı",
+ "lead": "Premier Lig'in Kilit Maç Olayları paneli, Manchester United'ın Arsenal'e 3-2 yenildiği maçta Harry Maguire pozisyonunda verilen penaltının hatalı olduğuna oy birliğiyle karar verdi.",
+ "body": [
+  "United, Arsenal karşısında 2-0 gerideyken ilk yarının sonuna doğru Gabriel'in Harry Maguire'ı tuttuğu gerekçesiyle penaltı kazandı ve Bruno Fernandes bu penaltıyı gole çevirdi. Beş kişilik panel, hakem Jarred Gillett'ın kararının yanlış olduğu konusunda tam uzlaştı. Panele göre üst vücut teması vardı ancak etkili değildi ve Maguire'ın abartılı düşüşünü haklı çıkarmıyordu. Buna karşın panel, temasın yoruma açık olması nedeniyle kararın sahadaki hakemde kalması gerektiğini belirterek VAR'daki James Bell'in müdahale etmemesini 4'e 1 oyla doğru buldu.",
+  "Panel ayrıca Aston Villa'dan João Gomes'in 21 Aralık'taki Chelsea maçında gördüğü ikinci sarı kartın hatalı olduğuna, VAR'daki Paul Howard'ın inceleme önermesi gerektiğine 3'e 2 oyla hükmetti. İkinci sarı kartlar için VAR incelemesi geçen yazki Dünya Kupası'nda başlamış ve 2026-27 sezonunda kurallara eklenmişti. Panel, aynı maçta Alysson'a gösterilen doğrudan kırmızı kartın VAR müdahalesiyle kaldırılmasını da doğru buldu; Villa o maçı 2-0 kazanmıştı. Crystal Palace'tan Darío Osorio'nun Habib Diarra'ya yaptığı müdahale sonrası gördüğü ikinci sarı kartın VAR'da incelenmesi de onaylandı.",
+  "Panelin verilerine göre 16. haftadaki kilit pozisyonlarda saha içi kararların yüzde 87'si doğruydu. Sezon genelinde incelenen 362 pozisyonda bu oran yüzde 86, VAR müdahalesiyle birlikte yüzde 96 oldu."
+ ],
+ "players": [
+  "harry-maguire",
+  "gabriel-magalhaes",
+  "bruno-fernandes",
+  "joao-gomes",
+  "alysson",
+  "dario-osorio",
+  "habib-diarra"
+ ],
+ "clubs": [
+  "manchester-united",
+  "arsenal",
+  "aston-villa",
+  "chelsea",
+  "crystal-palace"
+ ],
+ "source": {
+  "name": "ESPN",
+  "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty"
+ }
+}
