@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:51+00:00",
+ "updated": "2026-12-31T20:54+00:00",
  "matches": [
   {
    "id": "401882750",
@@ -1748,6 +1748,181 @@
      "G",
      "B",
      "B",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401882742",
+   "league": "la-liga",
+   "date": "2027-01-08T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "elche",
+   "away": "getafe",
+   "hs": null,
+   "as": null,
+   "venue": "Estadio Martínez Valero",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Matías Dituro",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Buba Sangaré",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Roy Revivo",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Marc Aguado",
+      "jersey": "8",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Víctor Chust",
+      "jersey": "23",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pedro Bigas",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Javier Morcillo",
+      "jersey": "47",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Martim Neto",
+      "jersey": "16",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Fer Niño",
+      "jersey": "14",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "José Antonio Morente",
+      "jersey": "20",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Germán Valera",
+      "jersey": "11",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "B",
+     "M",
+     "M",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "David Soria",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Dani Carvajal",
+      "jersey": "14",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Johan Mojica",
+      "jersey": "22",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Sebastián Boselli",
+      "jersey": "15",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Djené",
+      "jersey": "2",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Zaid Romero",
+      "jersey": "24",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Andrés García",
+      "jersey": "21",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Nemanja Gudelj",
+      "jersey": "8",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Ivan Azón",
+      "jersey": "20",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Martín Satriano",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Mario Martín",
+      "jersey": "6",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "M",
+     "B",
+     "M",
+     "M",
      "G"
     ]
    }

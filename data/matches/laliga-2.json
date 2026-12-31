@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:51+00:00",
+ "updated": "2026-12-31T20:54+00:00",
  "matches": [
   {
    "id": "401883077",
@@ -153,6 +153,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadio Municipal Nuevo Pepico Amat",
+   "light": true
+  },
+  {
+   "id": "401882282",
+   "league": "laliga-2",
+   "date": "2027-01-08T19:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "cd-sabadell",
+   "away": "real-valladolid",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadi Municipal de la Nova Creu Alta",
    "light": true
   }
  ]

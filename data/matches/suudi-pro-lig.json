@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:51+00:00",
+ "updated": "2026-12-31T20:54+00:00",
  "matches": [
   {
    "id": "401900844",
@@ -387,15 +387,164 @@
    "id": "401900843",
    "league": "suudi-pro-lig",
    "date": "2026-12-31T17:00Z",
-   "state": "in",
-   "status": "STATUS_HALFTIME",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "al-ittihad",
    "away": "al-taawoun",
-   "hs": "1",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "venue": "Prince Abdullah Al-Faisal Stadium",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Youssef En-Nesyri",
+      "out": ""
+     },
+     {
+      "min": "43'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Abdi Faris",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Al Saedi",
+      "out": "Oscar Dorley"
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Al Kuwaykibi",
+      "out": "Parfait Guiagon"
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Muath",
+      "out": "Abdi Faris"
+     },
+     {
+      "min": "57'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Abderrazak Hamdallah",
+      "out": ""
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Muhannad Al-Shanqiti",
+      "out": "Ahmed Al-Julaydan"
+     },
+     {
+      "min": "69'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "George Ilenikhena",
+      "out": "Marwan Al-Sahafi"
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Rakan Altulayhi",
+      "out": "Nasser Al Haleel"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saleh Al-Shehri",
+      "out": "Houssem Aouar"
+     },
+     {
+      "min": "84'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Ahmed Al Ghamdi",
+      "out": "Dion Lopy"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohammed Al Aqel",
+      "out": "Nedim Bajrami"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Ahmed Sharahili",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Mohammed Al Aqel",
+      "out": ""
+     },
+     {
+      "min": "90'+7'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "George Ilenikhena",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "51.8",
+      "totalShots": "14",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "12",
+      "offsides": "1",
+      "saves": "2",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "48.2",
+      "totalShots": "12",
+      "shotsOnTarget": "4",
+      "wonCorners": "2",
+      "foulsCommitted": "6",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "0",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900845",

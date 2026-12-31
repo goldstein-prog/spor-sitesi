@@ -1,4 +1,176 @@
 {
- "updated": "2026-12-31T17:51+00:00",
- "matches": []
+ "updated": "2026-12-31T20:54+00:00",
+ "matches": [
+  {
+   "id": "401884691",
+   "league": "bundesliga",
+   "date": "2027-01-08T19:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "borussia-dortmund",
+   "away": "mainz",
+   "hs": null,
+   "as": null,
+   "venue": "Signal Iduna Park",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Alexander Meyer",
+      "jersey": "33",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Maximilian Beier",
+      "jersey": "14",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Nico Schlotterbeck",
+      "jersey": "4",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Kouakou Gadou",
+      "jersey": "22",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Carney Chukwuemeka",
+      "jersey": "17",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Jobe Bellingham",
+      "jersey": "7",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Fábio Silva",
+      "jersey": "21",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Serhou Guirassy",
+      "jersey": "9",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Joey Veerman",
+      "jersey": "25",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [
+     "Felix Nmecha"
+    ],
+    "banned": [
+     "Waldemar Anton",
+     "Julian Ryerson"
+    ],
+    "form": [
+     "G",
+     "M",
+     "G",
+     "G",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-5-2",
+    "xi": [
+     {
+      "name": "Robin Zentner",
+      "jersey": "27",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Silvan Widmer",
+      "jersey": "30",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Phillipp Mwene",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Stefan Posch",
+      "jersey": "4",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Fabio Gruber",
+      "jersey": "3",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Danny da Costa",
+      "jersey": "21",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Lee Jae-Sung",
+      "jersey": "7",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Nadiem Amiri",
+      "jersey": "10",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Sheraldo Becker",
+      "jersey": "23",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Phillip Tietz",
+      "jersey": "9",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Eric Martel",
+      "jersey": "5",
+      "place": 11,
+      "pos": "AM"
+     }
+    ],
+    "out": [
+     "Kaishu Sano",
+     "Anthony Caci"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "G",
+     "G",
+     "M",
+     "B"
+    ]
+   }
+  }
+ ]
 }

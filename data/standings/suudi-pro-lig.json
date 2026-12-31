@@ -28,9 +28,9 @@
   },
   {
    "team": "Al Ittihad",
-   "o": 16,
+   "o": 17,
    "av": 13,
-   "p": 33
+   "p": 34
   },
   {
    "team": "Al Ettifaq",
@@ -87,16 +87,16 @@
    "p": 14
   },
   {
+   "team": "Al Taawoun",
+   "o": 17,
+   "av": -13,
+   "p": 13
+  },
+  {
    "team": "Al Riyadh",
    "o": 16,
    "av": -25,
    "p": 13
-  },
-  {
-   "team": "Al Taawoun",
-   "o": 16,
-   "av": -13,
-   "p": 12
   },
   {
    "team": "Al Fateh",
