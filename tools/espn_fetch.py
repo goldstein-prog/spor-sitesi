@@ -53,6 +53,7 @@ FIXES = {
 DROP = {
     ("premier-lig", "tottenham-hotspur", "Richarlison"),  # 24.12.2026 Trabzonspor'a transfer (ESPN + KAP); ESPN hâlâ Tottenham'da
     ("mls", "lafc", "Hugo Lloris"),  # 11.12.2026 futbolu bıraktı (LAFC resmî açıklaması + Reuters/AP)
+    ("guney-afrika-premiership", "mamelodi-sundowns", "Arthur"),  # Arthur Sales 1.1.2027'de hayatını kaybetti (kulüp açıklaması)
 }
 KEEP = {
     ("super-lig", "trabzonspor", "Richarlison"),  # aynı transfer
