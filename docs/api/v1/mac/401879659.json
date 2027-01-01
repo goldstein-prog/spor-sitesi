@@ -1,1 +1,1 @@
-{"id":"401879659","league":"championship","date":"2027-01-01T15:00Z","completed":false,"home":"norwich-city","away":"lincoln-city","score":null,"venue":"Carrow Road","referee":null,"prob":{"home":0.673,"draw":0.195,"away":0.131},"xg":[2.09,0.8]}
+{"id":"401879659","league":"championship","date":"2027-01-01T15:00Z","completed":true,"home":"norwich-city","away":"lincoln-city","score":["3","0"],"venue":"Carrow Road","referee":null,"prob":{"home":0.69,"draw":0.188,"away":0.122},"xg":[2.15,0.78]}

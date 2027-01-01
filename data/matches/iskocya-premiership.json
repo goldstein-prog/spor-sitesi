@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:09+00:00",
  "matches": [
   {
    "id": "401878302",
@@ -2079,6 +2079,90 @@
    "hs": "0",
    "as": "0",
    "venue": "The SMISA Stadium",
+   "light": true
+  },
+  {
+   "id": "401878284",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "aberdeen",
+   "away": "heart-of-midlothian",
+   "hs": "0",
+   "as": "0",
+   "venue": "Pittodrie Stadium",
+   "light": true
+  },
+  {
+   "id": "401878283",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "celtic",
+   "away": "dundee",
+   "hs": "0",
+   "as": "0",
+   "venue": "Celtic Park",
+   "light": true
+  },
+  {
+   "id": "401878281",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "hibernian",
+   "away": "motherwell",
+   "hs": "0",
+   "as": "0",
+   "venue": "Easter Road",
+   "light": true
+  },
+  {
+   "id": "401878280",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "kilmarnock",
+   "away": "st-mirren",
+   "hs": "0",
+   "as": "0",
+   "venue": "The BBSP Stadium",
+   "light": true
+  },
+  {
+   "id": "401878279",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "st-johnstone",
+   "away": "falkirk",
+   "hs": "0",
+   "as": "0",
+   "venue": "McDiarmid Park",
+   "light": true
+  },
+  {
+   "id": "401878282",
+   "league": "iskocya-premiership",
+   "date": "2027-01-09T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "dundee-united",
+   "away": "rangers",
+   "hs": "0",
+   "as": "0",
+   "venue": "Tannadice Park",
    "light": true
   }
  ]

@@ -1,102 +1,102 @@
 {
  "updated": "2027-01-01",
- "week": 30,
+ "week": 0,
  "rows": [
   {
    "team": "Bodo/Glimt",
-   "o": 30,
-   "av": 52,
-   "p": 74
-  },
-  {
-   "team": "Viking FK",
-   "o": 30,
-   "av": 51,
-   "p": 71
-  },
-  {
-   "team": "Rosenborg",
-   "o": 30,
-   "av": 26,
-   "p": 54
-  },
-  {
-   "team": "Lillestrom",
-   "o": 30,
-   "av": 1,
-   "p": 51
-  },
-  {
-   "team": "Tromso",
-   "o": 30,
-   "av": 12,
-   "p": 50
-  },
-  {
-   "team": "Molde",
-   "o": 30,
-   "av": 15,
-   "p": 45
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "SK Brann",
-   "o": 30,
-   "av": 3,
-   "p": 39
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Fredrikstad",
-   "o": 30,
-   "av": -15,
-   "p": 35
-  },
-  {
-   "team": "Sandefjord",
-   "o": 30,
-   "av": -5,
-   "p": 34
-  },
-  {
-   "team": "Sarpsborg FK",
-   "o": 30,
-   "av": -13,
-   "p": 34
-  },
-  {
-   "team": "KFUM Oslo",
-   "o": 30,
-   "av": -23,
-   "p": 34
-  },
-  {
-   "team": "Vålerenga",
-   "o": 30,
-   "av": -13,
-   "p": 33
-  },
-  {
-   "team": "Kristiansund BK",
-   "o": 30,
-   "av": -17,
-   "p": 33
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Hamarkameratene",
-   "o": 30,
-   "av": -20,
-   "p": 32
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Aalesund",
-   "o": 30,
-   "av": -17,
-   "p": 28
+   "team": "Haugesund",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "IK Start",
-   "o": 30,
-   "av": -37,
-   "p": 25
+   "team": "KFUM Oslo",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Kristiansund BK",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Lillestrom",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Molde",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Rosenborg",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Sandefjord",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Sarpsborg FK",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Stromsgodset",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Tromso",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Vålerenga",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Viking FK",
+   "o": 0,
+   "av": 0,
+   "p": 0
   }
  ]
 }

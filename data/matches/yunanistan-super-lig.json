@@ -1,4 +1,61 @@
 {
- "updated": "2027-01-01T02:40+00:00",
- "matches": []
+ "updated": "2027-01-01T18:09+00:00",
+ "matches": [
+  {
+   "id": "401896700",
+   "league": "yunanistan-super-lig",
+   "date": "2027-01-09T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "levadiakos",
+   "away": "ofi-crete",
+   "hs": "0",
+   "as": "0",
+   "venue": "Levadia Municipal Stadium",
+   "light": true
+  },
+  {
+   "id": "401896703",
+   "league": "yunanistan-super-lig",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "aek-athens",
+   "away": "atromitos",
+   "hs": "0",
+   "as": "0",
+   "venue": "OPAP Arena",
+   "light": true
+  },
+  {
+   "id": "401896800",
+   "league": "yunanistan-super-lig",
+   "date": "2027-01-09T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "kalamata",
+   "away": "olympiacos",
+   "hs": "0",
+   "as": "0",
+   "venue": "Dimotiko Gipedo Neapolis Nikaias",
+   "light": true
+  },
+  {
+   "id": "401896799",
+   "league": "yunanistan-super-lig",
+   "date": "2027-01-09T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "iraklis",
+   "away": "volos-nfc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Kaftanzoglio Ethniko Stadio",
+   "light": true
+  }
+ ]
 }

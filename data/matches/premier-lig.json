@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:08+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -3382,76 +3382,9 @@
    "as": null,
    "venue": "Elland Road",
    "home_team": {
-    "source": "son maç",
-    "formation": "3-4-2-1",
-    "xi": [
-     {
-      "name": "James Trafford",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jayden Bogle",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RM"
-     },
-     {
-      "name": "James Justin",
-      "jersey": "24",
-      "place": 3,
-      "pos": "LM"
-     },
-     {
-      "name": "Tarik Muharemovic",
-      "jersey": "5",
-      "place": 4,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Nico Elvedi",
-      "jersey": "30",
-      "place": 5,
-      "pos": "CD"
-     },
-     {
-      "name": "Joe Rodon",
-      "jersey": "6",
-      "place": 6,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Ethan Ampadu",
-      "jersey": "4",
-      "place": 7,
-      "pos": "CM-R"
-     },
-     {
-      "name": "Ao Tanaka",
-      "jersey": "22",
-      "place": 8,
-      "pos": "CM-L"
-     },
-     {
-      "name": "Dominic Calvert-Lewin",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Sean Longstaff",
-      "jersey": "8",
-      "place": 10,
-      "pos": "CF-R"
-     },
-     {
-      "name": "Noah Okafor",
-      "jersey": "19",
-      "place": 11,
-      "pos": "CF-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [
@@ -3463,76 +3396,9 @@
     ]
    },
    "away_team": {
-    "source": "son maç",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Jordan Pickford",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
-     },
-     {
-      "name": "Jake O'Brien",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Vitaliy Mykolenko",
-      "jersey": "16",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "James Garner",
-      "jersey": "37",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "James Tarkowski",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jarrad Branthwaite",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Charly Alcaraz",
-      "jersey": "24",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Harrison Armstrong",
-      "jersey": "45",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Brennan Johnson",
-      "jersey": "22",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Kiernan Dewsbury-Hall",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Tyrique George",
-      "jersey": "19",
-      "place": 11,
-      "pos": "AM-L"
-     }
-    ],
+    "source": "resmî",
+    "formation": null,
+    "xi": [],
     "out": [],
     "banned": [],
     "form": [

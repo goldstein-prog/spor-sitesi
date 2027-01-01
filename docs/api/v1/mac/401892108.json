@@ -1,1 +1,1 @@
-{"id":"401892108","league":"a-league","date":"2027-01-01T08:00Z","completed":false,"home":"western-sydney-wanderers-fc","away":"macarthur-fc","score":null,"venue":"CommBank Stadium","referee":null,"prob":{"home":0.494,"draw":0.251,"away":0.254},"xg":[1.58,1.06]}
+{"id":"401892108","league":"a-league","date":"2027-01-01T08:00Z","completed":true,"home":"western-sydney-wanderers-fc","away":"macarthur-fc","score":["3","1"],"venue":"CommBank Stadium","referee":null,"prob":{"home":0.53,"draw":0.243,"away":0.227},"xg":[1.67,1.0]}

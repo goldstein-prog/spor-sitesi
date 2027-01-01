@@ -1,102 +1,102 @@
 {
  "updated": "2027-01-01",
- "week": 30,
+ "week": 0,
  "rows": [
   {
-   "team": "Colo Colo",
-   "o": 30,
-   "av": 31,
-   "p": 65
-  },
-  {
-   "team": "Universidad de Chile",
-   "o": 30,
-   "av": 29,
-   "p": 57
-  },
-  {
-   "team": "Universidad Católica",
-   "o": 30,
-   "av": 20,
-   "p": 55
-  },
-  {
-   "team": "Everton CD",
-   "o": 30,
-   "av": 10,
-   "p": 44
-  },
-  {
-   "team": "Coquimbo Unido",
-   "o": 30,
-   "av": 5,
-   "p": 44
-  },
-  {
-   "team": "Deportes Limache",
-   "o": 30,
-   "av": 6,
-   "p": 43
-  },
-  {
-   "team": "La Serena",
-   "o": 30,
-   "av": -1,
-   "p": 42
-  },
-  {
-   "team": "Ñublense",
-   "o": 30,
-   "av": -7,
-   "p": 42
-  },
-  {
-   "team": "Deportes Concepcion",
-   "o": 30,
-   "av": -5,
-   "p": 39
-  },
-  {
-   "team": "Palestino",
-   "o": 30,
-   "av": -4,
-   "p": 38
-  },
-  {
-   "team": "Huachipato",
-   "o": 30,
-   "av": -7,
-   "p": 38
-  },
-  {
-   "team": "O'Higgins",
-   "o": 30,
-   "av": -10,
-   "p": 35
-  },
-  {
    "team": "Audax Italiano",
-   "o": 30,
-   "av": -8,
-   "p": 34
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Cobreloa",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Cobresal",
-   "o": 30,
-   "av": -11,
-   "p": 33
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Unión La Calera",
-   "o": 30,
-   "av": -16,
-   "p": 33
+   "team": "Colo Colo",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Universidad de Concepción",
-   "o": 30,
-   "av": -32,
-   "p": 26
+   "team": "Coquimbo Unido",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Deportes Concepcion",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Deportes Limache",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Everton CD",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Huachipato",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "La Serena",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "O'Higgins",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Palestino",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "San Luis",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Universidad Católica",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Universidad de Chile",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Ñublense",
+   "o": 0,
+   "av": 0,
+   "p": 0
   }
  ]
 }

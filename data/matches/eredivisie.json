@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:09+00:00",
  "matches": [
   {
    "id": "401875502",
@@ -13,6 +13,34 @@
    "hs": "0",
    "as": "0",
    "venue": "De Grolsch Veste",
+   "light": true
+  },
+  {
+   "id": "401875501",
+   "league": "eredivisie",
+   "date": "2027-01-09T15:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "sparta-rotterdam",
+   "away": "excelsior",
+   "hs": "0",
+   "as": "0",
+   "venue": "Sparta-Stadion Het Kasteel",
+   "light": true
+  },
+  {
+   "id": "401875500",
+   "league": "eredivisie",
+   "date": "2027-01-09T17:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "pec-zwolle",
+   "away": "fc-utrecht",
+   "hs": "0",
+   "as": "0",
+   "venue": "MAC³PARK Stadion",
    "light": true
   }
  ]

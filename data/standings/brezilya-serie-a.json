@@ -1,126 +1,126 @@
 {
  "updated": "2027-01-01",
- "week": 38,
+ "week": 0,
  "rows": [
   {
-   "team": "Flamengo",
-   "o": 38,
-   "av": 43,
-   "p": 82
-  },
-  {
-   "team": "Palmeiras",
-   "o": 38,
-   "av": 35,
-   "p": 75
-  },
-  {
-   "team": "Cruzeiro",
-   "o": 38,
-   "av": 11,
-   "p": 72
-  },
-  {
-   "team": "Fluminense",
-   "o": 38,
-   "av": 13,
-   "p": 63
-  },
-  {
-   "team": "Bahia",
-   "o": 38,
-   "av": 6,
-   "p": 60
-  },
-  {
    "team": "Athletico-PR",
-   "o": 38,
-   "av": 6,
-   "p": 58
-  },
-  {
-   "team": "Santos",
-   "o": 38,
-   "av": 5,
-   "p": 56
-  },
-  {
-   "team": "Red Bull Bragantino",
-   "o": 38,
-   "av": 5,
-   "p": 53
-  },
-  {
-   "team": "Vasco da Gama",
-   "o": 38,
+   "o": 0,
    "av": 0,
-   "p": 53
+   "p": 0
   },
   {
    "team": "Atlético-MG",
-   "o": 38,
-   "av": 1,
-   "p": 52
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "São Paulo",
-   "o": 38,
-   "av": 1,
-   "p": 49
+   "team": "Bahia",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Corinthians",
-   "o": 38,
-   "av": 3,
-   "p": 47
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Coritiba",
-   "o": 38,
-   "av": -11,
-   "p": 47
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Vitória",
-   "o": 38,
-   "av": -16,
-   "p": 44
+   "team": "Cruzeiro",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Mirassol",
-   "o": 38,
-   "av": -8,
-   "p": 44
+   "team": "Flamengo",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Fluminense",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Fortaleza",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
    "team": "Grêmio",
-   "o": 38,
-   "av": -8,
-   "p": 44
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Botafogo",
-   "o": 38,
-   "av": -16,
-   "p": 43
+   "team": "Juventude",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Internacional",
-   "o": 38,
-   "av": -8,
-   "p": 41
+   "team": "Mirassol",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Remo",
-   "o": 38,
-   "av": -25,
-   "p": 32
+   "team": "Novorizontino",
+   "o": 0,
+   "av": 0,
+   "p": 0
   },
   {
-   "team": "Chapecoense",
-   "o": 38,
-   "av": -37,
-   "p": 25
+   "team": "Palmeiras",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Red Bull Bragantino",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Santos",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "São Paulo",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Vasco da Gama",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Vila Nova",
+   "o": 0,
+   "av": 0,
+   "p": 0
+  },
+  {
+   "team": "Vitória",
+   "o": 0,
+   "av": 0,
+   "p": 0
   }
  ]
 }

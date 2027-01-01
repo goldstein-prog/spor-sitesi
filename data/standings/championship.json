@@ -1,54 +1,66 @@
 {
  "updated": "2027-01-01",
- "week": 24,
+ "week": 25,
  "rows": [
   {
    "team": "Middlesbrough",
-   "o": 24,
-   "av": 17,
-   "p": 48
+   "o": 25,
+   "av": 23,
+   "p": 51
+  },
+  {
+   "team": "West Bromwich Albion",
+   "o": 25,
+   "av": 9,
+   "p": 46
   },
   {
    "team": "Stoke City",
-   "o": 24,
-   "av": 9,
+   "o": 25,
+   "av": 8,
    "p": 45
   },
   {
    "team": "Wolverhampton Wanderers",
-   "o": 24,
-   "av": 14,
+   "o": 25,
+   "av": 12,
    "p": 44
   },
   {
-   "team": "West Bromwich Albion",
-   "o": 24,
-   "av": 8,
-   "p": 43
-  },
-  {
    "team": "Birmingham City",
-   "o": 24,
-   "av": 12,
-   "p": 39
+   "o": 25,
+   "av": 13,
+   "p": 42
   },
   {
    "team": "West Ham United",
-   "o": 24,
-   "av": 19,
-   "p": 38
+   "o": 25,
+   "av": 20,
+   "p": 41
   },
   {
    "team": "Swansea City",
-   "o": 24,
-   "av": 7,
-   "p": 37
+   "o": 25,
+   "av": 9,
+   "p": 40
   },
   {
    "team": "Norwich City",
-   "o": 24,
-   "av": 12,
-   "p": 36
+   "o": 25,
+   "av": 15,
+   "p": 39
+  },
+  {
+   "team": "Southampton",
+   "o": 25,
+   "av": 10,
+   "p": 38
+  },
+  {
+   "team": "Queens Park Rangers",
+   "o": 25,
+   "av": 6,
+   "p": 37
   },
   {
    "team": "Sheffield United",
@@ -57,76 +69,64 @@
    "p": 36
   },
   {
-   "team": "Southampton",
-   "o": 24,
-   "av": 9,
-   "p": 35
+   "team": "Bolton Wanderers",
+   "o": 25,
+   "av": -5,
+   "p": 36
   },
   {
    "team": "Wrexham",
-   "o": 24,
-   "av": 2,
+   "o": 25,
+   "av": 1,
    "p": 35
   },
   {
-   "team": "Queens Park Rangers",
-   "o": 24,
-   "av": 5,
-   "p": 34
-  },
-  {
-   "team": "Bolton Wanderers",
-   "o": 24,
-   "av": -6,
+   "team": "Millwall",
+   "o": 25,
+   "av": -1,
    "p": 33
   },
   {
    "team": "Blackburn Rovers",
-   "o": 24,
+   "o": 25,
    "av": -4,
-   "p": 32
+   "p": 33
   },
   {
    "team": "Cardiff City",
-   "o": 24,
-   "av": -1,
+   "o": 25,
+   "av": -2,
    "p": 31
   },
   {
-   "team": "Millwall",
-   "o": 24,
-   "av": -3,
-   "p": 30
-  },
-  {
    "team": "Portsmouth",
-   "o": 24,
-   "av": -3,
+   "o": 25,
+   "av": -4,
    "p": 30
   },
   {
    "team": "Charlton Athletic",
-   "o": 24,
-   "av": -9,
+   "o": 25,
+   "av": -11,
    "p": 28
   },
   {
    "team": "Watford",
-   "o": 24,
-   "av": -16,
-   "p": 22
-  },
-  {
-   "team": "Lincoln City",
-   "o": 24,
-   "av": -16,
+   "o": 25,
+   "av": -17,
    "p": 22
   },
   {
    "team": "Derby County",
-   "o": 24,
+   "o": 25,
    "av": -17,
-   "p": 21
+   "p": 22
+  },
+  {
+   "team": "Lincoln City",
+   "o": 25,
+   "av": -19,
+   "p": 22
   },
   {
    "team": "Burnley",
@@ -136,14 +136,14 @@
   },
   {
    "team": "Bristol City",
-   "o": 24,
-   "av": -24,
+   "o": 25,
+   "av": -25,
    "p": 20
   },
   {
    "team": "Preston North End",
-   "o": 24,
-   "av": -10,
+   "o": 25,
+   "av": -16,
    "p": 19
   }
  ]

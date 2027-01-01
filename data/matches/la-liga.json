@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:08+00:00",
  "matches": [
   {
    "id": "401882750",
@@ -1921,6 +1921,363 @@
     "form": [
      "M",
      "B",
+     "M",
+     "M",
+     "G"
+    ]
+   }
+  },
+  {
+   "id": "401882744",
+   "league": "la-liga",
+   "date": "2027-01-09T13:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "atletico-madrid",
+   "away": "racing-santander",
+   "hs": null,
+   "as": null,
+   "venue": "Riyadh Air Metropolitano",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-5-1",
+    "xi": [
+     {
+      "name": "Jan Oblak",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Marcos Llorente",
+      "jersey": "14",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Alejandro Grimaldo",
+      "jersey": "22",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Pablo Barrios",
+      "jersey": "8",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Cristian Romero",
+      "jersey": "21",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Dávid Hancko",
+      "jersey": "17",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Giuliano Simeone",
+      "jersey": "20",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Johnny Cardoso",
+      "jersey": "5",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Lee Kang-In",
+      "jersey": "7",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Koke",
+      "jersey": "6",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Arnau Ortiz",
+      "jersey": "16",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "M",
+     "B",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Julen Agirrezabala",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jorge Salinas",
+      "jersey": "17",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Jeanuël Belocian",
+      "jersey": "24",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "André Almeida",
+      "jersey": "8",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "Pedro Felipe",
+      "jersey": "22",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Facundo González",
+      "jersey": "16",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Iker Luque",
+      "jersey": "19",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Iván Martín",
+      "jersey": "23",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Yassir Zabiri",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Sergio Canales",
+      "jersey": "20",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Iñigo Vicente",
+      "jersey": "10",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
+    "out": [
+     "Pedro Felipe "
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
+     "M",
+     "B",
+     "M"
+    ]
+   }
+  },
+  {
+   "id": "401882743",
+   "league": "la-liga",
+   "date": "2027-01-09T15:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "deportivo",
+   "away": "rayo-vallecano",
+   "hs": null,
+   "as": null,
+   "venue": "Riazor",
+   "home_team": {
+    "source": "son maç",
+    "formation": "4-4-2",
+    "xi": [
+     {
+      "name": "Leo Román",
+      "jersey": "13",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Adrià Altimira",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Giacomo Quagliata",
+      "jersey": "12",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Mario Soriano Carreno",
+      "jersey": "21",
+      "place": 4,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Lucas Noubi",
+      "jersey": "4",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Miguel Loureiro",
+      "jersey": "15",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "David Mella",
+      "jersey": "11",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Lorenzo Amatucci",
+      "jersey": "16",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Bil Nsongo",
+      "jersey": "32",
+      "place": 9,
+      "pos": "CF-L"
+     },
+     {
+      "name": "Pierre-Emerick Aubameyang",
+      "jersey": "7",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Diego Villares",
+      "jersey": "8",
+      "place": 11,
+      "pos": "LM"
+     }
+    ],
+    "out": [
+     "José María Giménez"
+    ],
+    "banned": [],
+    "form": [
+     "M",
+     "M",
+     "G",
+     "B",
+     "M"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "4-3-3",
+    "xi": [
+     {
+      "name": "Emil Audero",
+      "jersey": "25",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Andrei Ratiu",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Adrià Pedrosa",
+      "jersey": "17",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "Óscar Valentín",
+      "jersey": "23",
+      "place": 4,
+      "pos": "CM"
+     },
+     {
+      "name": "Mujaid Sadick",
+      "jersey": "15",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Pathé Ciss",
+      "jersey": "6",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Isi Palazón",
+      "jersey": "7",
+      "place": 7,
+      "pos": "RM"
+     },
+     {
+      "name": "Unai López",
+      "jersey": "8",
+      "place": 8,
+      "pos": "LM"
+     },
+     {
+      "name": "Sergio Camello",
+      "jersey": "10",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Jorge de Frutos",
+      "jersey": "19",
+      "place": 10,
+      "pos": "RF"
+     },
+     {
+      "name": "Álvaro García",
+      "jersey": "18",
+      "place": 11,
+      "pos": "LF"
+     }
+    ],
+    "out": [
+     "Florian Lejeune",
+     "Pedro Díaz"
+    ],
+    "banned": [],
+    "form": [
+     "G",
+     "G",
      "M",
      "M",
      "G"

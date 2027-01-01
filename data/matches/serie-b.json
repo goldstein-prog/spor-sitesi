@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:08+00:00",
  "matches": [
   {
    "id": "401899478",
@@ -1670,6 +1670,104 @@
     },
     "attendance": null
    }
+  },
+  {
+   "id": "401899467",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "cesena",
+   "away": "modena",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Dino Manuzzi",
+   "light": true
+  },
+  {
+   "id": "401899466",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "juve-stabia",
+   "away": "sampdoria",
+   "hs": "0",
+   "as": "0",
+   "venue": "Romeo Menti di Castellammare",
+   "light": true
+  },
+  {
+   "id": "401899464",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "mantova",
+   "away": "carrarese",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Danilo Martelli",
+   "light": true
+  },
+  {
+   "id": "401899463",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "padova",
+   "away": "cremonese",
+   "hs": "0",
+   "as": "0",
+   "venue": "Euganeo",
+   "light": true
+  },
+  {
+   "id": "401899460",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "sudtirol",
+   "away": "benevento",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Druso",
+   "light": true
+  },
+  {
+   "id": "401899465",
+   "league": "serie-b",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "vicenza",
+   "away": "virtus-entella",
+   "hs": "0",
+   "as": "0",
+   "venue": "Romeo Menti di Vicenza",
+   "light": true
+  },
+  {
+   "id": "401899462",
+   "league": "serie-b",
+   "date": "2027-01-09T16:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "palermo",
+   "away": "empoli",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Renzo Barbera",
+   "light": true
   }
  ]
 }

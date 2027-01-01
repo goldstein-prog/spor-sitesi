@@ -1,18 +1,18 @@
 {
  "updated": "2027-01-01",
- "week": 9,
+ "week": 10,
  "rows": [
+  {
+   "team": "Western Sydney Wanderers FC",
+   "o": 10,
+   "av": 7,
+   "p": 20
+  },
   {
    "team": "Wellington Phoenix",
    "o": 9,
    "av": 10,
    "p": 19
-  },
-  {
-   "team": "Western Sydney Wanderers FC",
-   "o": 9,
-   "av": 5,
-   "p": 17
   },
   {
    "team": "Melbourne City FC",
@@ -28,8 +28,8 @@
   },
   {
    "team": "Macarthur FC",
-   "o": 9,
-   "av": 3,
+   "o": 10,
+   "av": 1,
    "p": 15
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "team": "Auckland FC",
-   "o": 9,
-   "av": -2,
+   "o": 10,
+   "av": -3,
    "p": 12
   },
   {
@@ -57,16 +57,16 @@
    "p": 9
   },
   {
+   "team": "Adelaide United FC",
+   "o": 10,
+   "av": -6,
+   "p": 8
+  },
+  {
    "team": "Central Coast Mariners FC",
    "o": 10,
    "av": -12,
    "p": 6
-  },
-  {
-   "team": "Adelaide United FC",
-   "o": 9,
-   "av": -7,
-   "p": 5
   },
   {
    "team": "Newcastle Jets",

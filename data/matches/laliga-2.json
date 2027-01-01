@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40+00:00",
+ "updated": "2027-01-01T18:08+00:00",
  "matches": [
   {
    "id": "401883077",
@@ -167,6 +167,62 @@
    "hs": "0",
    "as": "0",
    "venue": "Estadi Municipal de la Nova Creu Alta",
+   "light": true
+  },
+  {
+   "id": "401883298",
+   "league": "laliga-2",
+   "date": "2027-01-09T13:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "rc-celta-fortuna",
+   "away": "granada",
+   "hs": "0",
+   "as": "0",
+   "venue": "Balaidos",
+   "light": true
+  },
+  {
+   "id": "401883070",
+   "league": "laliga-2",
+   "date": "2027-01-09T15:15Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "albacete",
+   "away": "fc-andorra",
+   "hs": "0",
+   "as": "0",
+   "venue": "Carlos Belmonte",
+   "light": true
+  },
+  {
+   "id": "401883069",
+   "league": "laliga-2",
+   "date": "2027-01-09T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "almeria",
+   "away": "las-palmas",
+   "hs": "0",
+   "as": "0",
+   "venue": "Power Horse Stadium",
+   "light": true
+  },
+  {
+   "id": "401882283",
+   "league": "laliga-2",
+   "date": "2027-01-09T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "mallorca",
+   "away": "real-oviedo",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadi Mallorca Son Moix",
    "light": true
   }
  ]

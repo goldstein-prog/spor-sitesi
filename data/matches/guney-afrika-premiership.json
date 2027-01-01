@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:41+00:00",
+ "updated": "2027-01-01T18:09+00:00",
  "matches": [
   {
    "id": "401901969",
@@ -41,6 +41,48 @@
    "hs": "0",
    "as": "0",
    "venue": "Princess Magogo Stadium",
+   "light": true
+  },
+  {
+   "id": "401901975",
+   "league": "guney-afrika-premiership",
+   "date": "2027-01-09T13:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "kruger-united",
+   "away": "sekhukhune-united-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "Mbombela Stadium",
+   "light": true
+  },
+  {
+   "id": "401901973",
+   "league": "guney-afrika-premiership",
+   "date": "2027-01-09T13:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "polokwane-city-fc",
+   "away": "chippa-united",
+   "hs": "0",
+   "as": "0",
+   "venue": "Old Peter Mokaba Stadium",
+   "light": true
+  },
+  {
+   "id": "401901972",
+   "league": "guney-afrika-premiership",
+   "date": "2027-01-09T16:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "golden-arrows",
+   "away": "richards-bay-fc",
+   "hs": "0",
+   "as": "0",
+   "venue": "King Goodwill Zwelithini Stadium",
    "light": true
   }
  ]

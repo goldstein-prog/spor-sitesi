@@ -1,1 +1,1 @@
-{"id":"401879660","league":"championship","date":"2027-01-01T12:30Z","completed":false,"home":"millwall","away":"wolves","score":null,"venue":"The Den","referee":null,"prob":{"home":0.342,"draw":0.264,"away":0.394},"xg":[1.24,1.35]}
+{"id":"401879660","league":"championship","date":"2027-01-01T12:30Z","completed":true,"home":"millwall","away":"wolves","score":["2","0"],"venue":"The Den","referee":null,"prob":{"home":0.358,"draw":0.265,"away":0.377},"xg":[1.27,1.31]}

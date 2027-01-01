@@ -1,1 +1,1 @@
-{"id":"401879664","league":"championship","date":"2027-01-01T15:00Z","completed":false,"home":"bristol-city","away":"west-ham-united","score":null,"venue":"Ashton Gate","referee":null,"prob":{"home":0.18,"draw":0.224,"away":0.595},"xg":[0.9,1.85]}
+{"id":"401879664","league":"championship","date":"2027-01-01T15:00Z","completed":true,"home":"bristol-city","away":"west-ham-united","score":["1","2"],"venue":"Ashton Gate","referee":null,"prob":{"home":0.18,"draw":0.224,"away":0.596},"xg":[0.9,1.85]}
