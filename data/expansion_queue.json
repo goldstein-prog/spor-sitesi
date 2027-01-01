@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31",
- "careers": 843,
+ "updated": "2027-01-01",
+ "careers": 875,
  "queue": [
   {
    "club": "Jong Ajax",
-   "links": 17,
+   "links": 18,
    "players": [
     "jorrel-hato",
     "ryan-gravenberch",
@@ -22,7 +22,8 @@
     "noa-lang",
     "frenkie-de-jong",
     "youri-regeer",
-    "pascal-struijk"
+    "pascal-struijk",
+    "stanis-idumbo"
    ]
   },
   {
@@ -44,7 +45,7 @@
   },
   {
    "club": "Jong PSV",
-   "links": 10,
+   "links": 11,
    "players": [
     "donyell-malen",
     "ismael-saibari",
@@ -55,7 +56,23 @@
     "malik-tillman",
     "cj-egan-riley",
     "gianluca-scamacca",
-    "johan-bakayoko"
+    "johan-bakayoko",
+    "jordan-teze"
+   ]
+  },
+  {
+   "club": "Mirandés",
+   "links": 9,
+   "players": [
+    "nicolas-jackson",
+    "sergio-camello",
+    "javi-hernandez",
+    "joaquin-panichelli",
+    "juanlu-sanchez",
+    "jon-gorrotxategi",
+    "inigo-vicente",
+    "benat-prados",
+    "hugo-rincon"
    ]
   },
   {
@@ -69,19 +86,6 @@
     "mikael-ellertsson",
     "jeff-chabot",
     "daniel-maldini"
-   ]
-  },
-  {
-   "club": "Mirandés",
-   "links": 7,
-   "players": [
-    "nicolas-jackson",
-    "sergio-camello",
-    "javi-hernandez",
-    "joaquin-panichelli",
-    "juanlu-sanchez",
-    "jon-gorrotxategi",
-    "inigo-vicente"
    ]
   },
   {
@@ -105,6 +109,28 @@
     "dominic-solanke",
     "lois-openda",
     "mason-mount"
+   ]
+  },
+  {
+   "club": "Bordeaux",
+   "links": 5,
+   "players": [
+    "aurelien-tchouameni",
+    "jules-kounde",
+    "amad-diallo",
+    "dilane-bakwa",
+    "raoul-bellanova"
+   ]
+  },
+  {
+   "club": "Salernitana",
+   "links": 5,
+   "players": [
+    "antonio-raimondo",
+    "ederson",
+    "radu-dragusin",
+    "matteo-ruggeri",
+    "boulaye-dia"
    ]
   },
   {
@@ -139,16 +165,6 @@
    ]
   },
   {
-   "club": "Bordeaux",
-   "links": 4,
-   "players": [
-    "aurelien-tchouameni",
-    "jules-kounde",
-    "amad-diallo",
-    "dilane-bakwa"
-   ]
-  },
-  {
    "club": "NAC Breda",
    "links": 4,
    "players": [
@@ -179,16 +195,6 @@
    ]
   },
   {
-   "club": "Salernitana",
-   "links": 4,
-   "players": [
-    "antonio-raimondo",
-    "ederson",
-    "radu-dragusin",
-    "matteo-ruggeri"
-   ]
-  },
-  {
    "club": "Jong AZ",
    "links": 4,
    "players": [
@@ -216,6 +222,25 @@
     "javi-hernandez",
     "yangel-herrera",
     "sergio-gomez"
+   ]
+  },
+  {
+   "club": "Scunthorpe United",
+   "links": 4,
+   "players": [
+    "hayden-hackney",
+    "regan-slater",
+    "rory-mahady",
+    "jacob-murphy"
+   ]
+  },
+  {
+   "club": "Blackpool",
+   "links": 3,
+   "players": [
+    "morgan-rogers",
+    "kiernan-dewsbury-hall",
+    "jacob-murphy"
    ]
   },
   {
@@ -285,14 +310,6 @@
    "players": [
     "hugo-ekitike",
     "oliver-provstgaard"
-   ]
-  },
-  {
-   "club": "Blackpool",
-   "links": 2,
-   "players": [
-    "morgan-rogers",
-    "kiernan-dewsbury-hall"
    ]
   },
   {
@@ -408,11 +425,11 @@
    ]
   },
   {
-   "club": "Scunthorpe United",
+   "club": "Sheffield Wednesday",
    "links": 2,
    "players": [
-    "hayden-hackney",
-    "regan-slater"
+    "shea-charles",
+    "jacob-murphy"
    ]
   },
   {
@@ -456,6 +473,14 @@
    ]
   },
   {
+   "club": "Swindon Town",
+   "links": 2,
+   "players": [
+    "jake-o-brien",
+    "jacob-murphy"
+   ]
+  },
+  {
    "club": "SPAL",
    "links": 2,
    "players": [
@@ -480,11 +505,27 @@
    ]
   },
   {
+   "club": "Shrewsbury Town",
+   "links": 2,
+   "players": [
+    "ryan-giles",
+    "daniel-james"
+   ]
+  },
+  {
    "club": "Eupen",
    "links": 2,
    "players": [
     "giannis-konstantelias",
     "gaga-slonina"
+   ]
+  },
+  {
+   "club": "Pescara",
+   "links": 2,
+   "players": [
+    "romano-floriani",
+    "raoul-bellanova"
    ]
   },
   {
@@ -915,13 +956,6 @@
    ]
   },
   {
-   "club": "Sheffield Wednesday",
-   "links": 1,
-   "players": [
-    "shea-charles"
-   ]
-  },
-  {
    "club": "FC Ingolstadt 04",
    "links": 1,
    "players": [
@@ -1003,13 +1037,6 @@
    "links": 1,
    "players": [
     "daichi-kamada"
-   ]
-  },
-  {
-   "club": "Swindon Town",
-   "links": 1,
-   "players": [
-    "jake-o-brien"
    ]
   },
   {
@@ -1111,13 +1138,6 @@
    ]
   },
   {
-   "club": "Shrewsbury Town",
-   "links": 1,
-   "players": [
-    "ryan-giles"
-   ]
-  },
-  {
    "club": "RWDM",
    "links": 1,
    "players": [
@@ -1153,13 +1173,6 @@
    ]
   },
   {
-   "club": "Pescara",
-   "links": 1,
-   "players": [
-    "romano-floriani"
-   ]
-  },
-  {
    "club": "Hajduk Split",
    "links": 1,
    "players": [
@@ -1192,6 +1205,48 @@
    "links": 1,
    "players": [
     "emiliano-buendia"
+   ]
+  },
+  {
+   "club": "Haverfordwest",
+   "links": 1,
+   "players": [
+    "daniel-james"
+   ]
+  },
+  {
+   "club": "Afan Lido",
+   "links": 1,
+   "players": [
+    "daniel-james"
+   ]
+  },
+  {
+   "club": "SSV Ulm 1846",
+   "links": 1,
+   "players": [
+    "maurice-krattenmacher"
+   ]
+  },
+  {
+   "club": "SpVgg Unterhaching",
+   "links": 1,
+   "players": [
+    "maurice-krattenmacher"
+   ]
+  },
+  {
+   "club": "Colchester United",
+   "links": 1,
+   "players": [
+    "jacob-murphy"
+   ]
+  },
+  {
+   "club": "Southend United",
+   "links": 1,
+   "players": [
+    "jacob-murphy"
    ]
   }
  ]
