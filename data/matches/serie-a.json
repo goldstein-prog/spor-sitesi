@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08+00:00",
+ "updated": "2027-01-01T21:18+00:00",
  "matches": [
   {
    "id": "401875057",
@@ -3876,6 +3876,185 @@
      "G",
      "B",
      "B"
+    ]
+   }
+  },
+  {
+   "id": "401874997",
+   "league": "serie-a",
+   "date": "2027-01-09T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "bologna",
+   "away": "genoa",
+   "hs": null,
+   "as": null,
+   "venue": "Renato Dall'Ara",
+   "home_team": {
+    "source": "son maç",
+    "formation": "3-4-3",
+    "xi": [
+     {
+      "name": "Lukasz Skorupski",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Nadir Zortea",
+      "jersey": "20",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Juan Miranda",
+      "jersey": "33",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Arthur Theate",
+      "jersey": "3",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nicoló Casale",
+      "jersey": "16",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Matteo Darmian",
+      "jersey": "36",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Oussama El Azzouzi",
+      "jersey": "17",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Nikola Moro",
+      "jersey": "6",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Jens Odgaard",
+      "jersey": "21",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Samuel Mbangula",
+      "jersey": "11",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Nicolò Cambiaghi",
+      "jersey": "28",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [
+     "Tommaso Pobega",
+     "Lewis Ferguson",
+     "Riccardo Orsolini"
+    ],
+    "banned": [],
+    "form": [
+     "B",
+     "B",
+     "G",
+     "M",
+     "G"
+    ]
+   },
+   "away_team": {
+    "source": "son maç",
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "Justin Bijlow",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Mikael Ellertsson",
+      "jersey": "77",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Mario Mitaj",
+      "jersey": "2",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Johan Vásquez",
+      "jersey": "22",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Alessandro Marcandalli",
+      "jersey": "27",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "Kingsley Ehizibue",
+      "jersey": "3",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Morten Frendrup",
+      "jersey": "32",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Djibril Sow",
+      "jersey": "97",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Milutin Osmajic",
+      "jersey": "18",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Junior Messias",
+      "jersey": "10",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Hamed Traoré",
+      "jersey": "25",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
+    "out": [],
+    "banned": [],
+    "form": [
+     "G",
+     "M",
+     "B",
+     "M",
+     "M"
     ]
    }
   }

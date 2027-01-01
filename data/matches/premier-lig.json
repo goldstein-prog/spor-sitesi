@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08+00:00",
+ "updated": "2027-01-01T21:18+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -3373,18 +3373,85 @@
    "id": "401879182",
    "league": "premier-lig",
    "date": "2027-01-01T20:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "status": "STATUS_SECOND_HALF",
    "completed": false,
    "home": "leeds-united",
    "away": "everton",
-   "hs": null,
-   "as": null,
+   "hs": "3",
+   "as": "0",
    "venue": "Elland Road",
    "home_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     {
+      "name": "James Trafford",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jayden Bogle",
+      "jersey": "2",
+      "place": 2,
+      "pos": "RM"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "jersey": "3",
+      "place": 3,
+      "pos": "LM"
+     },
+     {
+      "name": "Tarik Muharemovic",
+      "jersey": "5",
+      "place": 4,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Nico Elvedi",
+      "jersey": "30",
+      "place": 5,
+      "pos": "CD"
+     },
+     {
+      "name": "James Justin",
+      "jersey": "24",
+      "place": 6,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "jersey": "4",
+      "place": 7,
+      "pos": "CM-R"
+     },
+     {
+      "name": "Ao Tanaka",
+      "jersey": "22",
+      "place": 8,
+      "pos": "CM-L"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "jersey": "9",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Sean Longstaff",
+      "jersey": "8",
+      "place": 10,
+      "pos": "CF-R"
+     },
+     {
+      "name": "Noah Okafor",
+      "jersey": "19",
+      "place": 11,
+      "pos": "CF-L"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [
@@ -3397,8 +3464,75 @@
    },
    "away_team": {
     "source": "resmî",
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     {
+      "name": "Jordan Pickford",
+      "jersey": "1",
+      "place": 1,
+      "pos": "G"
+     },
+     {
+      "name": "Jake O'Brien",
+      "jersey": "15",
+      "place": 2,
+      "pos": "RB"
+     },
+     {
+      "name": "Vitaliy Mykolenko",
+      "jersey": "16",
+      "place": 3,
+      "pos": "LB"
+     },
+     {
+      "name": "James Garner",
+      "jersey": "37",
+      "place": 4,
+      "pos": "LM"
+     },
+     {
+      "name": "James Tarkowski",
+      "jersey": "6",
+      "place": 5,
+      "pos": "CD-R"
+     },
+     {
+      "name": "Jarrad Branthwaite",
+      "jersey": "4",
+      "place": 6,
+      "pos": "CD-L"
+     },
+     {
+      "name": "Merlin Röhl",
+      "jersey": "34",
+      "place": 7,
+      "pos": "AM-R"
+     },
+     {
+      "name": "Harrison Armstrong",
+      "jersey": "45",
+      "place": 8,
+      "pos": "RM"
+     },
+     {
+      "name": "Brennan Johnson",
+      "jersey": "22",
+      "place": 9,
+      "pos": "F"
+     },
+     {
+      "name": "Kiernan Dewsbury-Hall",
+      "jersey": "8",
+      "place": 10,
+      "pos": "AM"
+     },
+     {
+      "name": "Charly Alcaraz",
+      "jersey": "24",
+      "place": 11,
+      "pos": "AM-L"
+     }
+    ],
     "out": [],
     "banned": [],
     "form": [

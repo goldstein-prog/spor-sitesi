@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08+00:00",
+ "updated": "2027-01-01T21:18+00:00",
  "matches": [
   {
    "id": "401880075",
@@ -5806,15 +5806,188 @@
    "id": "401879663",
    "league": "championship",
    "date": "2027-01-01T17:30Z",
-   "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "burnley",
    "away": "sheffield-united",
-   "hs": "0",
+   "hs": "4",
    "as": "2",
    "venue": "Turf Moor",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "1'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Jordan Ayew",
+      "out": ""
+     },
+     {
+      "min": "10'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Romelle Donovan",
+      "out": ""
+     },
+     {
+      "min": "40'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Aaron Ramsey",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "home",
+      "who": "Largie Ramazani",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Zeki Amdouni",
+      "out": "Anel Ahmedhodzic"
+     },
+     {
+      "min": "51'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Japhet Tanganga",
+      "out": ""
+     },
+     {
+      "min": "54'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Ugo Raghouber",
+      "out": ""
+     },
+     {
+      "min": "56'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Jaydon Banel",
+      "out": ""
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tyrese Campbell",
+      "out": "Romelle Donovan"
+     },
+     {
+      "min": "62'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jairo Riedewald",
+      "out": "Ben Brereton Díaz"
+     },
+     {
+      "min": "63'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Hannibal Mejbri",
+      "out": "Aaron Ramsey"
+     },
+     {
+      "min": "65'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Ugo Raghouber",
+      "out": ""
+     },
+     {
+      "min": "74'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Josh Laurent",
+      "out": ""
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Patrick Bamford",
+      "out": "Rhys Norrington-Davies"
+     },
+     {
+      "min": "85'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Kyle Walker",
+      "out": "Connor Roberts"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mark McGuinness",
+      "out": "Hamza Choudhury"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Sam McCallum",
+      "out": "Harrison Burrows"
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "g",
+      "s": "home",
+      "who": "Largie Ramazani",
+      "out": ""
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "59.6",
+      "totalShots": "20",
+      "shotsOnTarget": "10",
+      "wonCorners": "8",
+      "foulsCommitted": "16",
+      "offsides": "1",
+      "saves": "0",
+      "yellowCards": "3",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "40.4",
+      "totalShots": "9",
+      "shotsOnTarget": "2",
+      "wonCorners": "3",
+      "foulsCommitted": "7",
+      "offsides": "2",
+      "saves": "6",
+      "yellowCards": "1",
+      "redCards": "0"
+     }
+    },
+    "attendance": 19268
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:09+00:00",
+ "updated": "2027-01-01T21:19+00:00",
  "matches": [
   {
    "id": "401900844",
@@ -900,15 +900,156 @@
    "id": "401900840",
    "league": "suudi-pro-lig",
    "date": "2027-01-01T16:30Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "al-nassr",
    "away": "al-hilal",
    "hs": "0",
    "as": "1",
    "venue": "Al-Awwal Park",
-   "light": true
+   "light": true,
+   "detail": {
+    "events": [
+     {
+      "min": "23'",
+      "half": 1,
+      "k": "s",
+      "s": "away",
+      "who": "Sultan Mandash",
+      "out": "Gabriel Martinelli"
+     },
+     {
+      "min": "29'",
+      "half": 1,
+      "k": "g",
+      "s": "away",
+      "who": "Sultan Mandash",
+      "out": ""
+     },
+     {
+      "min": "45'",
+      "half": 1,
+      "k": "y",
+      "s": "away",
+      "who": "Yassine Bounou",
+      "out": ""
+     },
+     {
+      "min": "53'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "João Félix",
+      "out": ""
+     },
+     {
+      "min": "64'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Theo Hernández",
+      "out": ""
+     },
+     {
+      "min": "71'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Sergej Milinkovic-Savic",
+      "out": ""
+     },
+     {
+      "min": "75'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Mohamed Simakan",
+      "out": ""
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Mohamed Kanno",
+      "out": "Nasser Al-Dawsari"
+     },
+     {
+      "min": "82'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Moteb Al-Harbi",
+      "out": "Theo Hernández"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Abdulrahman Ghareeb",
+      "out": "Cristiano Ronaldo"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Saad Haqawi",
+      "out": "Rakan Al Ghamdi"
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Mohamed Kanno",
+      "out": ""
+     },
+     {
+      "min": "90'+3'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Rúben Neves",
+      "out": ""
+     },
+     {
+      "min": "90'+4'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Salem Al-Dawsari",
+      "out": "Crysencio Summerville"
+     }
+    ],
+    "stats": {
+     "home": {
+      "possessionPct": "49.6",
+      "totalShots": "11",
+      "shotsOnTarget": "2",
+      "wonCorners": "2",
+      "foulsCommitted": "12",
+      "offsides": "4",
+      "saves": "3",
+      "yellowCards": "2",
+      "redCards": "0"
+     },
+     "away": {
+      "possessionPct": "50.4",
+      "totalShots": "7",
+      "shotsOnTarget": "4",
+      "wonCorners": "4",
+      "foulsCommitted": "15",
+      "offsides": "2",
+      "saves": "2",
+      "yellowCards": "5",
+      "redCards": "0"
+     }
+    },
+    "attendance": null
+   }
   },
   {
    "id": "401900841",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:09+00:00",
+ "updated": "2027-01-01T21:18+00:00",
  "matches": [
   {
    "id": "401875502",
@@ -41,6 +41,34 @@
    "hs": "0",
    "as": "0",
    "venue": "MAC³PARK Stadion",
+   "light": true
+  },
+  {
+   "id": "401875499",
+   "league": "eredivisie",
+   "date": "2027-01-09T19:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "willem-ii",
+   "away": "ajax-amsterdam",
+   "hs": "0",
+   "as": "0",
+   "venue": "Koning Willem II Stadion",
+   "light": true
+  },
+  {
+   "id": "401875498",
+   "league": "eredivisie",
+   "date": "2027-01-09T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "az-alkmaar",
+   "away": "heerenveen",
+   "hs": "0",
+   "as": "0",
+   "venue": "AFAS Stadion",
    "light": true
   }
  ]

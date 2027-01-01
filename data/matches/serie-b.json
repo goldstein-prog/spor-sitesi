@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08+00:00",
+ "updated": "2027-01-01T21:18+00:00",
  "matches": [
   {
    "id": "401899478",
@@ -1767,6 +1767,20 @@
    "hs": "0",
    "as": "0",
    "venue": "Stadio Renzo Barbera",
+   "light": true
+  },
+  {
+   "id": "401899469",
+   "league": "serie-b",
+   "date": "2027-01-09T18:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "arezzo",
+   "away": "hellas-verona",
+   "hs": "0",
+   "as": "0",
+   "venue": "Stadio Città di Arezzo",
    "light": true
   }
  ]
