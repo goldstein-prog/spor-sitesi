@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-31T20:54+00:00",
- "matches": []
+ "updated": "2027-01-01T02:41+00:00",
+ "matches": [
+  {
+   "id": "401944096",
+   "league": "meksika-liga-mx",
+   "date": "2027-01-09T01:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "home": "atlante",
+   "away": "queretaro",
+   "hs": "0",
+   "as": "0",
+   "venue": "Estadio Banorte",
+   "light": true
+  }
+ ]
 }
