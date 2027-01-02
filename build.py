@@ -798,8 +798,8 @@ def build():
           "<p class='muted'>Maç saati değişirse hatırlatma birkaç saat içinde kendini günceller. Telefonun pil tasarrufu hatırlatmayı birkaç dakika geciktirebilir. Takip listen yalnız bu telefonda durur.</p></div>" + BILDIRIM,
           [("Maç hatırlatmaları", None)], noindex=True)
     write(["gizlilik"], "Gizlilik Politikası", "Kramponomi sitesi ve uygulamasının gizlilik politikası.", f"""<h1>Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 20 Aralık 2026. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
-<section class="card"><h2>Geliştirici</h2><p>Kramponomi, <b>Turqaven Interactive</b> tarafından geliştirilir. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
+<p class="muted">Son güncelleme: 2 Ocak 2027. Bu metin Kramponomi web sitesi ve Kramponomi Android uygulaması için geçerlidir.</p>
+<section class="card"><h2>Veri sorumlusu ve geliştirici</h2><p>Kramponomi, Turqaven Interactive adıyla uygulama geliştiren <b>Ömer ANLAR</b> tarafından geliştirilir. 6698 sayılı KVKK kapsamında veri sorumlusu Ömer ANLAR'dır. İletişim: <a href="mailto:turqaveninteractive@gmail.com">turqaveninteractive@gmail.com</a></p></section>
 <section class="card"><h2>Kısaca</h2><p>Kramponomi'yi kullanmak için hesap gerekmez; adını, e-postanı veya konumunu istemeyiz. Tek istisna, isteğe bağlı <b>"Kim kazanır?" tahmin oyunudur</b>: oynamak istersen Google hesabınla giriş yaparsın (aşağıda ayrıntısı var). Uygulamada reklam, takip aracı veya analiz aracı yoktur.</p></section>
 <section class="card"><h2>Hangi veriler işlenir?</h2><ul>
 <li><b>Barındırma:</b> Site GitHub Pages üzerinde yayınlanır. Sayfa istekleri sırasında IP adresi gibi teknik kayıtları GitHub tutar; bunlara bizim erişimimiz yoktur (GitHub gizlilik bildirimi geçerlidir).</li>
