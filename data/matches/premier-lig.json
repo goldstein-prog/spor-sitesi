@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:18+00:00",
+ "updated": "2027-01-02T02:40+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -3373,175 +3373,178 @@
    "id": "401879182",
    "league": "premier-lig",
    "date": "2027-01-01T20:00Z",
-   "state": "in",
-   "status": "STATUS_SECOND_HALF",
-   "completed": false,
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "completed": true,
    "home": "leeds-united",
    "away": "everton",
    "hs": "3",
-   "as": "0",
+   "as": "1",
    "venue": "Elland Road",
-   "home_team": {
-    "source": "resmî",
-    "formation": "3-4-2-1",
-    "xi": [
+   "detail": {
+    "events": [
      {
-      "name": "James Trafford",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+      "min": "9'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Noah Okafor",
+      "out": ""
      },
      {
-      "name": "Jayden Bogle",
-      "jersey": "2",
-      "place": 2,
-      "pos": "RM"
+      "min": "24'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Sean Longstaff",
+      "out": ""
      },
      {
-      "name": "Gabriel Gudmundsson",
-      "jersey": "3",
-      "place": 3,
-      "pos": "LM"
+      "min": "45'",
+      "half": 1,
+      "k": "g",
+      "s": "home",
+      "who": "Dominic Calvert-Lewin",
+      "out": ""
      },
      {
-      "name": "Tarik Muharemovic",
-      "jersey": "5",
-      "place": 4,
-      "pos": "CD-L"
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Thierno Barry",
+      "out": "Brennan Johnson"
      },
      {
-      "name": "Nico Elvedi",
-      "jersey": "30",
-      "place": 5,
-      "pos": "CD"
+      "min": "45'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Jack Grealish",
+      "out": "Merlin Röhl"
      },
      {
-      "name": "James Justin",
-      "jersey": "24",
-      "place": 6,
-      "pos": "CD-R"
+      "min": "46'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Vitaliy Mykolenko",
+      "out": ""
      },
      {
-      "name": "Ethan Ampadu",
-      "jersey": "4",
-      "place": 7,
-      "pos": "CM-R"
+      "min": "57'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Michael Keane",
+      "out": "Jarrad Branthwaite"
      },
      {
-      "name": "Ao Tanaka",
-      "jersey": "22",
-      "place": 8,
-      "pos": "CM-L"
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Harry Wilson",
+      "out": "Noah Okafor"
      },
      {
-      "name": "Dominic Calvert-Lewin",
-      "jersey": "9",
-      "place": 9,
-      "pos": "F"
+      "min": "70'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Anton Stach",
+      "out": "Sean Longstaff"
      },
      {
-      "name": "Sean Longstaff",
-      "jersey": "8",
-      "place": 10,
-      "pos": "CF-R"
+      "min": "76'",
+      "half": 2,
+      "k": "y",
+      "s": "home",
+      "who": "Jayden Bogle",
+      "out": ""
      },
      {
-      "name": "Noah Okafor",
-      "jersey": "19",
-      "place": 11,
-      "pos": "CF-L"
+      "min": "78'",
+      "half": 2,
+      "k": "s",
+      "s": "away",
+      "who": "Tyrique George",
+      "out": "Kiernan Dewsbury-Hall"
+     },
+     {
+      "min": "80'",
+      "half": 2,
+      "k": "g",
+      "s": "away",
+      "who": "Charly Alcaraz",
+      "out": ""
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Daniel James",
+      "out": "Ao Tanaka"
+     },
+     {
+      "min": "83'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Joe Rodon",
+      "out": "Gabriel Gudmundsson"
+     },
+     {
+      "min": "88'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "Harrison Armstrong",
+      "out": ""
+     },
+     {
+      "min": "90'",
+      "half": 2,
+      "k": "y",
+      "s": "away",
+      "who": "James Garner",
+      "out": ""
+     },
+     {
+      "min": "90'+1'",
+      "half": 2,
+      "k": "s",
+      "s": "home",
+      "who": "Lukas Nmecha",
+      "out": "Jayden Bogle"
      }
     ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "G",
-     "B",
-     "G",
-     "M",
-     "G"
-    ]
-   },
-   "away_team": {
-    "source": "resmî",
-    "formation": "4-2-3-1",
-    "xi": [
-     {
-      "name": "Jordan Pickford",
-      "jersey": "1",
-      "place": 1,
-      "pos": "G"
+    "stats": {
+     "home": {
+      "possessionPct": "54.9",
+      "totalShots": "14",
+      "shotsOnTarget": "6",
+      "wonCorners": "9",
+      "foulsCommitted": "8",
+      "offsides": "2",
+      "saves": "1",
+      "yellowCards": "1",
+      "redCards": "0"
      },
-     {
-      "name": "Jake O'Brien",
-      "jersey": "15",
-      "place": 2,
-      "pos": "RB"
-     },
-     {
-      "name": "Vitaliy Mykolenko",
-      "jersey": "16",
-      "place": 3,
-      "pos": "LB"
-     },
-     {
-      "name": "James Garner",
-      "jersey": "37",
-      "place": 4,
-      "pos": "LM"
-     },
-     {
-      "name": "James Tarkowski",
-      "jersey": "6",
-      "place": 5,
-      "pos": "CD-R"
-     },
-     {
-      "name": "Jarrad Branthwaite",
-      "jersey": "4",
-      "place": 6,
-      "pos": "CD-L"
-     },
-     {
-      "name": "Merlin Röhl",
-      "jersey": "34",
-      "place": 7,
-      "pos": "AM-R"
-     },
-     {
-      "name": "Harrison Armstrong",
-      "jersey": "45",
-      "place": 8,
-      "pos": "RM"
-     },
-     {
-      "name": "Brennan Johnson",
-      "jersey": "22",
-      "place": 9,
-      "pos": "F"
-     },
-     {
-      "name": "Kiernan Dewsbury-Hall",
-      "jersey": "8",
-      "place": 10,
-      "pos": "AM"
-     },
-     {
-      "name": "Charly Alcaraz",
-      "jersey": "24",
-      "place": 11,
-      "pos": "AM-L"
+     "away": {
+      "possessionPct": "45.1",
+      "totalShots": "9",
+      "shotsOnTarget": "2",
+      "wonCorners": "1",
+      "foulsCommitted": "7",
+      "offsides": "4",
+      "saves": "3",
+      "yellowCards": "3",
+      "redCards": "0"
      }
-    ],
-    "out": [],
-    "banned": [],
-    "form": [
-     "B",
-     "M",
-     "M",
-     "M",
-     "B"
-    ]
+    },
+    "attendance": 37060
    }
   },
   {
@@ -5356,8 +5359,8 @@
       "pos": "CD-L"
      },
      {
-      "name": "Charly Alcaraz",
-      "jersey": "24",
+      "name": "Merlin Röhl",
+      "jersey": "34",
       "place": 7,
       "pos": "AM-R"
      },
@@ -5380,8 +5383,8 @@
       "pos": "AM"
      },
      {
-      "name": "Tyrique George",
-      "jersey": "19",
+      "name": "Charly Alcaraz",
+      "jersey": "24",
       "place": 11,
       "pos": "AM-L"
      }
@@ -5389,11 +5392,11 @@
     "out": [],
     "banned": [],
     "form": [
+     "M",
+     "M",
+     "M",
      "B",
-     "M",
-     "M",
-     "M",
-     "B"
+     "M"
     ]
    },
    "away_team": {
@@ -6568,8 +6571,8 @@
       "pos": "RM"
      },
      {
-      "name": "James Justin",
-      "jersey": "24",
+      "name": "Gabriel Gudmundsson",
+      "jersey": "3",
       "place": 3,
       "pos": "LM"
      },
@@ -6586,8 +6589,8 @@
       "pos": "CD"
      },
      {
-      "name": "Joe Rodon",
-      "jersey": "6",
+      "name": "James Justin",
+      "jersey": "24",
       "place": 6,
       "pos": "CD-R"
      },
@@ -6625,10 +6628,10 @@
     "out": [],
     "banned": [],
     "form": [
-     "G",
      "B",
      "G",
      "M",
+     "G",
      "G"
     ]
    },

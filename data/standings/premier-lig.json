@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "week": 18,
  "rows": [
   {
@@ -21,16 +21,16 @@
    "p": 34
   },
   {
+   "team": "Leeds United",
+   "o": 19,
+   "av": 15,
+   "p": 33
+  },
+  {
    "team": "Liverpool",
    "o": 18,
    "av": 10,
    "p": 33
-  },
-  {
-   "team": "Leeds United",
-   "o": 18,
-   "av": 13,
-   "p": 30
   },
   {
    "team": "Brentford",
@@ -82,8 +82,8 @@
   },
   {
    "team": "Everton",
-   "o": 18,
-   "av": -7,
+   "o": 19,
+   "av": -9,
    "p": 19
   },
   {
